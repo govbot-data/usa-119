@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><pLaw xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+
+<?I97 140 STAT. ?>
+<?I98 140 STAT. ?>
+<?I99 140 STAT. ?>
+<?I50 PUBLIC LAW 119–134—OCT. 20, 2026?>
+<?I51 PUBLIC LAW 119–134—OCT. 20, 2026?>
+<?I52 PUBLIC LAW 119–134—OCT. 20, 2026?>
+
+
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>Public Law 119–134: To amend the Mineral Leasing Act to extend the period of time during which the Secretary of the Interior is required to collect a fee for each new application for a permit to drill, and for other purposes.</dc:title>
+<dc:type>Public Law</dc:type><docNumber>134</docNumber>
+<citableAs>Public Law 119–134</citableAs><citableAs>140 Stat. 1097</citableAs>
+<approvedDate>2026-10-20</approvedDate>
+<dc:date>2026-10-20</dc:date>
+<dc:publisher>United States Government Publishing Office</dc:publisher><dc:creator>National Archives and Records Administration</dc:creator><dc:creator>Office of the Federal Register</dc:creator><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-10-27</processedDate>
+<congress>119</congress><publicPrivate>public</publicPrivate>
+</meta>
+<preface><centerRunningHead>PUBLIC LAW 119–134—OCT. 20, 2026</centerRunningHead>
+<page identifier="/us/stat/140/1097">140 STAT. 1097</page>
+<dc:type>Public Law</dc:type><docNumber>119–134</docNumber>
+<congress value="119">119th Congress</congress>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize12" style="-uslm-lc:I658005">An Act</docTitle>
+<officialTitle class="indentUp0 firstIndent1 fontsize8" style="-uslm-lc:I658011">To amend the Mineral Leasing Act to extend the period of time during which the Secretary of the Interior is required to collect a fee for each new application for a permit to drill, and for other purposes.<sidenote><p class="centered fontsize8" id="xcc12c3a5-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658076"><approvedDate date="2026-10-20">Oct. 20, 2026</approvedDate></p><p class="centered fontsize8" id="xcc12c3a6-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658076">[<ref href="/us/bill/119/hr/7831">H.R. 7831</ref>]<?GPOvSpace 08?></p></sidenote></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I658120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula><sidenote><p class="leftAlign firstIndent0 fontsize8" id="xcc12c3a7-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658180">License to Drill Act.</p></sidenote>
+<section id="d5534e88" identifier="/us/pl/119/134/s1" style="-uslm-lc:I658146"><num class="bold" value="1">SECTION 1. </num><sidenote><p class="leftAlign firstIndent0 fontsize8" id="xcc12c3a8-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658180"><ref href="/us/usc/t30/s181">30 USC 181 note</ref>.</p></sidenote><heading>SHORT TITLE.</heading><content style="-uslm-lc:I658120">  This Act may be cited as the “<shortTitle role="act">License to Drill Act</shortTitle>”.</content></section>
+<section id="d5534e103" identifier="/us/pl/119/134/s2" role="instruction" style="-uslm-lc:I658141"><num class="fontsize12" value="2">SEC. 2. </num><heading class="fontsize12">BLM OIL AND GAS PERMIT PROCESSING FEE.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="xcc1311c9-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658120">  Section 35(d) of the Mineral Leasing Act (<ref href="/us/usc/t30/s191/d">30 U.S.C. 191(d)</ref>) <amendingAction type="amend">is amended</amendingAction>—</chapeau><paragraph class="fontsize10" id="ycc1311ca-d20f-11f1-a37f-e7703b762a33" identifier="/us/pl/119/134/s2/1" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>in paragraph (1), by <amendingAction type="delete">striking</amendingAction> “<quotedText>2026</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>2037</quotedText>”;</content></paragraph>
+<paragraph class="fontsize10" id="ycc1311cb-d20f-11f1-a37f-e7703b762a33" identifier="/us/pl/119/134/s2/2" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><chapeau>in paragraph (3)—</chapeau><subparagraph class="fontsize10" id="ycc1311cc-d20f-11f1-a37f-e7703b762a33" identifier="/us/pl/119/134/s2/2/A" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="A">(A) </num><content>by <amendingAction type="delete">striking</amendingAction> “<quotedText>Of the fees collected under this subsection for a fiscal year, the</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>The</quotedText>”; and</content></subparagraph>
+<subparagraph class="fontsize10" id="ycc1311cd-d20f-11f1-a37f-e7703b762a33" identifier="/us/pl/119/134/s2/2/B" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="B">(B) </num><content>by <amendingAction type="delete">striking</amendingAction> “<quotedText>transfer—</quotedText>” and all that follows through “<quotedText>the Fund</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>transfer, for each of fiscal years 2027 through 2037, all of the fees collected under this subsection for each such fiscal year to the BLM Permit Processing Improvement Fund</quotedText>”; and</content></subparagraph>
+</paragraph>
+<paragraph class="fontsize10" id="ycc1311ce-d20f-11f1-a37f-e7703b762a33" identifier="/us/pl/119/134/s2/3" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><content>in paragraph (4), by <amendingAction type="delete">striking</amendingAction> “<quotedText>2026</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>2037</quotedText>”.</content></paragraph>
+</section>
+<action>
+<actionDescription style="-uslm-lc:I658030">Approved</actionDescription> <date date="2026-10-20">October 20, 2026</date>.</action>
+</main>
+<legislativeHistory>
+<heading class="block" style="-uslm-lc:I658031"><inline class="underline">LEGISLATIVE HISTORY</inline>—<ref href="/us/bill/119/hr/7831">H.R. 7831</ref> (<ref href="/us/bill/119/s/5039">S. 5039</ref>):</heading>
+<note>
+<headingText style="-uslm-lc:I658032">HOUSE REPORTS:</headingText> ┐No. <ref href="/us/hrpt/119/665">119–665</ref> (<committee>Comm. on Natural Resources</committee>).
+</note>
+<note>
+<heading class="block" style="-uslm-lc:I658032">CONGRESSIONAL RECORD, Vol. 172 (2026):</heading>
+<p class="indentUp4 firstIndent-1" id="xcc1311cf-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658035">June 2, considered and passed House.</p><p class="indentUp4 firstIndent-1" id="xcc1311d0-d20f-11f1-a37f-e7703b762a33" style="-uslm-lc:I658035">Sept. 30, considered and passed Senate.</p></note>
+</legislativeHistory>
+<endMarker>○</endMarker>
+</pLaw>
