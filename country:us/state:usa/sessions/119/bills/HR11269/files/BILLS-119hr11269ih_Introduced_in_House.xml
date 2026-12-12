@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H85612112DAD4413C89C1E33D89A2EF63" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 11269 IH: Quality Higher Education Act of 2026</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-12-08</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 11269</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20261208">December 8, 2026</action-date><action-desc><sponsor name-id="W000808">Ms. Wilson of Florida</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HED00">Committee on Education and Workforce</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend section 496 of the Higher Education Act of 1965 to establish accreditation standards for student achievement and to update the accreditation review process, and for other purposes.</official-title></form><legis-body id="H5AA599A3DE35470CACE36D84D6A70C7F" style="OLC"> 
+<section id="H26BD5DC19F0644198F22F799790DDEB4" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Quality Higher Education Act of 2026</short-title></quote>.</text></section> <section id="HA74CCC2B4CEA40DE9B013277C1B3CF57"><enum>2.</enum><header>Rulemaking requirements for accrediting agency recognition</header> <subsection id="HFEFD2D281C34451BB7F62BAA088B9FED"><enum>(a)</enum><header>Regulations</header><text>Section 496(o) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(o)</external-xref>) is amended—</text> 
+<paragraph id="H4273EB13B2E240CE81C6C925B93286B1"><enum>(1)</enum><text display-inline="yes-display-inline">by striking <quote>The Secretary shall</quote> and inserting the following:</text> <quoted-block style="OLC" id="HA199629E90FA4D2C848D786002283397" display-inline="no-display-inline"> <paragraph id="HBE5F224BD29E489EA1AAC01FBC820E38"><enum>(1)</enum><header>In general</header><text display-inline="yes-display-inline">The Secretary shall</text></paragraph><after-quoted-block>;</after-quoted-block></quoted-block></paragraph> 
+<paragraph id="H2870C73237F748C2B8CFEA2738F650F7"><enum>(2)</enum><text>in the second sentence, by striking <quote>Notwithstanding</quote> and inserting <quote>Except as otherwise provided in paragraph (2), notwithstanding</quote>; and</text></paragraph> <paragraph id="HA8417C327BB741C4A346D25EFBF48E68"><enum>(3)</enum><text>by adding at the end the following:</text> 
+<quoted-block style="OLC" id="H37376C2C44934B3382C50A71C80C4CCE" display-inline="no-display-inline"> 
+<paragraph id="H74B8EFF8D48F46CF9FBBB247D76A264B"><enum>(2)</enum><header>Required standards to assess the success of an institution with respect to student achievement</header><text display-inline="yes-display-inline">Not later than December 31, 2028, the Secretary shall establish each of the following:</text> <subparagraph id="H96CDB2AF867A495699851062350DA841"><enum>(A)</enum><text>The standards for accreditation that beginning on July 1, 2029, agencies and associations shall use under subsection (a)(5)(A) to assess the success of an institution with respect to student achievement, which shall include an assessment of each of the following:</text> 
+<clause id="H60AC7FB2E745427A93B2502A45CCE661"><enum>(i)</enum><text>Student success using standards on completion rates, as such standards are established under this subparagraph.</text></clause> <clause id="HE3879CEE9378423A98980006BE99F290"><enum>(ii)</enum><text display-inline="yes-display-inline">Labor market outcomes using each of the following standards established under this subparagraph:</text> 
+<subclause id="H1BDFBF0E6A2D4ACDA44EBEE99B5A00B8"><enum>(I)</enum><text display-inline="yes-display-inline">Standards on the share of graduates earning above the median earnings of a working adult described in section 454(c)(3). </text></subclause> <subclause id="H58AED67D2FAA41309E54A60CE58EBE3C"><enum>(II)</enum><text>Standards on the debt-to-earnings rates of graduates.</text></subclause></clause></subparagraph> 
+<subparagraph id="HB64AB97D1E2544E1A895760909201F25"><enum>(B)</enum><text>The definition of each standard established under subparagraph (A), and the allowable data sources that an institution can use to demonstrate compliance with each such standard. </text></subparagraph> <subparagraph id="H8E4BBB41C4C24EF5925F58F7E5A8EF85"><enum>(C)</enum><text>With respect to institutions that, on or after July 1, 2029, fail to meet an accreditation standard used pursuant to subsection (a)(5)(A) by the accrediting agency or association that accredits such institutions—</text> 
+<clause id="H732938EB2E0344A9A1D2EF73487AC487"><enum>(i)</enum><text>a common set of steps or consequences that shall be imposed by such agency or association on each such institution, with common terminology;</text></clause> <clause id="H0FF5CF4529A443D7B33FDD1FEDD6C23C"><enum>(ii)</enum><text display-inline="yes-display-inline">the allowable data sources for such an institution to demonstrate compliance with such standard; and</text></clause> 
+<clause id="H98D06D5D3AB04163802C52B30EDE733F"><enum>(iii)</enum><text display-inline="yes-display-inline">timelines for such an institution to demonstrate compliance with such standard to remain accredited.</text></clause></subparagraph></paragraph><after-quoted-block>.</after-quoted-block></quoted-block></paragraph></subsection> <subsection id="HAB2750685BF847D69E50EF2E84EC2FE2"><enum>(b)</enum><header>Conforming amendments</header> <paragraph id="H2C2F401027D4463DB382C99F30AE7AA1"><enum>(1)</enum><header>Limitation on scope of criteria</header><text>Section 496(g) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(g)</external-xref>) is amended by striking the last sentence.</text></paragraph> 
+<paragraph id="H54008804803B492D98D259AA082EE470" commented="no"><enum>(2)</enum><header>Rule of construction</header><text display-inline="yes-display-inline">Section 496(p) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(p)</external-xref>) is amended by striking <quote>Nothing</quote> and inserting <quote>Except as otherwise provided in subsection (o)(2), nothing</quote>.</text></paragraph></subsection> <subsection id="HB9A3AAFC16324CED8FA28D278C5D53F0"><enum>(c)</enum><header>Requirements on regional meetings and negotiated rulemaking</header><text display-inline="yes-display-inline">The requirements of section 492 of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1098a">20 U.S.C. 1098a</external-xref>) shall not apply to the rulemaking to be carried out under paragraph (2) of section 496(o) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(o)</external-xref>) (as added by this section).</text></subsection></section> 
+<section id="H965BB930FFDA424A8BFE5256A1AA5065"><enum>3.</enum><header>Standards for accreditation of agencies and associations</header> 
+<subsection id="H575D1F3923F040F793C0D3B07515A442">
+        <enum>(a)</enum>
+        <header>Optional and required standards To assess the success of an institution with respect
+          to student achievement</header>
+ <text display-inline="yes-display-inline">Section 496(a)(5) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(a)(5)</external-xref>) is amended to read as follows:</text>
+        <quoted-block id="HF13C02211FC84527829B211874A05649" style="OLC">
+          <paragraph id="HE621CA5969F3481486DBD84DDC8C1D36">
+            <enum>(5)</enum>
+ <text display-inline="yes-display-inline">beginning on July 1, 2029, the standards for accreditation of the agency or association assess the institution’s—</text>
+            <subparagraph id="H1A1062120C754BB28132EEEF0EF9D6DC">
+              <enum>(A)</enum>
+ <text>success with respect to student achievement which—</text> <clause id="HB03B6EA7AAC04A338523E735A1CD316B"> <enum>(i)</enum> <text>shall be assessed using the standards established under subsection (o)(2) for assessing student success and labor market outcomes;</text>
+              </clause>
+              <clause id="H79623E708A344088B2227DE1EB1CCD1C">
+                <enum>(ii)</enum>
+ <text>may be assessed—</text> <subclause id="H40CEE610D2254954BC3E59DFDA48B8B8"> <enum>(I)</enum> <text display-inline="yes-display-inline">using standards determined relevant by the accrediting agency or association for assessing student success, which may include standards on retention rates, and rates of transfer from two-year to four-year institutions;</text>
+                </subclause>
+                <subclause id="HB0564848CAA74D4CB9765437F558BD36">
+                  <enum>(II)</enum>
+ <text display-inline="yes-display-inline">using standards determined relevant by the accrediting agency or association for assessing labor market outcomes, which may include standards on job placement rates, return on investment, and licensure passage rates; and</text>
+                </subclause>
+                <subclause id="H9860F5096C104AE7B68D38477049F551">
+                  <enum>(III)</enum>
+ <text>on any other domain of achievement (other than student success and labor market outcomes)—</text>
+                  <item id="H8C90C623EC9340D6A799B2B06EA8F595">
+                    <enum>(aa)</enum>
+ <text>determined to be relevant by the accrediting agency or association to assess the success of an institution with respect to student achievement; and</text>
+                  </item>
+                  <item id="H14AD7B340BEC41C6B046E7AF119C6FF0">
+                    <enum>(bb)</enum>
+ <text>using standards determined relevant by such agency or association for assessing such domain;</text>
+                  </item>
+                </subclause>
+              </clause>
+              <clause id="H3CC01CBF1AB745FDA06DC0F90167AC30">
+                <enum>(iii)</enum>
+ <text display-inline="yes-display-inline">shall be assessed using a single performance benchmark established by the agency or association for each standard used by the agency or association under clauses (i) and (ii), which shall be the same performance benchmark for all institutions (without regard to the peer group of an institution), except that such a performance benchmark may differ for each credential level offered by an institution; and</text>
+              </clause>
+              <clause id="H324E809D1C8E42FCA87ADBDA37895AE8">
+                <enum>(iv)</enum>
+ <text>may be assessed for each peer group of institutions (as such groups are defined by the agency or association) using any optional standard determined to be relevant by such agency or association under clause (ii) to assess student success, labor market outcomes, or any other domain of achievement described in clause (ii)(III), as long as—</text>
+                <subclause id="H4D0559ACF99F497688760B4D1880082F">
+                  <enum>(I)</enum>
+ <text>each standard selected for a peer group of institutions is the same standard for, and is applied consistently to, all the institutions in the peer group;</text>
+                </subclause>
+                <subclause id="HB704FDCB66784F47A96BC10C2F81830F">
+                  <enum>(II)</enum>
+ <text>such a peer group of institutions is not based solely on—</text> <item id="H71E0542040E64C5BBDACBA38B8E838E3"> <enum>(aa)</enum> <text>the demographic characteristics of the students attending such institutions;</text>
+                  </item>
+                  <item id="H3DCB81C0FFAF4F07AD54E29653A18F57">
+                    <enum>(bb)</enum>
+ <text>the educational sector of the institution (including whether the institution is a public institution, a proprietary institution, or a nonprofit institution); or</text>
+                  </item>
+                  <item id="H70C91D1B708646E1A41FB3EC3E5612FB">
+                    <enum>(cc)</enum>
+ <text>the modality of instruction; and</text> </item> </subclause> <subclause id="H2656826AEDA5421F9A5D3433B8A855C1"> <enum>(III)</enum> <text>such a peer group of institutions is composed of the greater of—</text>
+                  <item id="HB34EBAA79B174A83A9D5CE710353F955">
+                    <enum>(aa)</enum>
+ <text>50 institutions of higher education accredited by the agency or association; or</text>
+                  </item>
+                  <item id="H284EFF426D4045C6AC64E62BA857AF5D">
+                    <enum>(bb)</enum>
+ <text>25 percent of institutions of higher education so accredited;</text> </item> </subclause> </clause> </subparagraph> <subparagraph id="HD46C466EE4824F899346F7A0FB07F9F4"> <enum>(B)</enum> <text>student achievement outcomes and program outcomes disaggregated by the subgroups specified in section 153(a)(3) of the Education Sciences Reform Act of 2002 (<external-xref legal-doc="usc" parsable-cite="usc/20/9543">20 U.S.C. 9543(a)(3)</external-xref>);</text>
+            </subparagraph>
+            <subparagraph id="H229C1F39848F499D8401DD1F91A25971">
+              <enum>(C)</enum>
+ <text>curricula, including program length, course sequencing, and objectives related to credentialing;</text>
+            </subparagraph>
+            <subparagraph id="H2F49F09444FC4AFAA6AB93FC75A84062">
+              <enum>(D)</enum>
+ <text>faculty;</text> </subparagraph> <subparagraph id="HDFC6314CB6B94AF79227B4B98E2F779A"> <enum>(E)</enum> <text>student support services;</text>
+            </subparagraph>
+            <subparagraph id="H6D8265777D4143A4A9E5106498521360">
+              <enum>(F)</enum>
+ <text display-inline="yes-display-inline">recruiting and admissions practices, academic calendars, catalogs, publications, grading, and advertising;</text>
+            </subparagraph>
+            <subparagraph id="H036648A92708468D9AD2E6B52E828FFD">
+              <enum>(G)</enum>
+ <text>fiscal and administrative capacity (which shall include the institution’s governance) as appropriate to the specified scale of operations; and</text>
+            </subparagraph>
+            <subparagraph id="H035287AC9DA14C528702550BCCB1EF0F">
+              <enum>(H)</enum>
+ <text display-inline="yes-display-inline">facilities, equipment, and supplies;</text> </subparagraph> <subparagraph id="HFE5E1F2C47384946A6BB2B2C0D7FD143"> <enum>(I)</enum> <text>measures of program length and the objectives of the degrees or credentials offered;</text>
+            </subparagraph>
+            <subparagraph id="HCE7095E11FB74134893B5F75FE5E0F6B">
+              <enum>(J)</enum>
+ <text>record of student complaints received by, or available to, the agency or association; and</text>
+            </subparagraph>
+            <subparagraph id="H86D950B3177B4DCABD7B2A8E1147CAD9">
+              <enum>(K)</enum>
+ <text>record of compliance with the institution’s program responsibilities under this title based on the most recent student loan default rate data provided by the Secretary, the results of financial or compliance audits, program reviews, and any such other information as the Secretary may provide to the agency or association;</text>
+            </subparagraph>
+          </paragraph>
+          <after-quoted-block>.</after-quoted-block>
+        </quoted-block>
+      </subsection> 
+<subsection id="H5BE016CD54904818A3804569929BCFFD"><enum>(b)</enum><header>Publicly accessible information</header><text display-inline="yes-display-inline">Section 496(a) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(a)</external-xref>) is amended—</text> <paragraph id="H10BE8AA5870E404F8995099FF1FC8E31"><enum>(1)</enum><text>by redesignating paragraphs (6) through (8) as paragraphs (7) through (9), respectively; and</text></paragraph> 
+<paragraph id="H1D0D9B682B854B4A906F47364FB5A2D0"><enum>(2)</enum><text>by inserting after paragraph (5) the following:</text> <quoted-block id="HF17B771C9CDE408080B42CB1711E31A8" style="OLC"> <paragraph id="H1A9612892BEB4042845125ECA5F26038"><enum>(6)</enum><text>beginning on July 1, 2029, such agency or association makes available on a publicly accessible website, up-to-date information on—</text> 
+<subparagraph id="HC33664DAF2A74B0980CC0C29882403B9"><enum>(A)</enum><text>the performance benchmark established for each standard used by the agency or association under clauses (i) and (ii) of paragraph (5)(A) and the rationale for the establishment of such performance benchmark;</text></subparagraph> <subparagraph id="H268ECC086D5D45E99BC1DB26CED569D8"><enum>(B)</enum><text>a list of the institutions that failed to meet the performance benchmark for any such standard during the most recent 5-year period;</text></subparagraph> 
+<subparagraph id="HA489365E322247029EEF05FB8032B903"><enum>(C)</enum><text>any sanction, adverse action, or other action taken with respect to an institution during the most recent 5-year period, and the reason for such sanction or adverse action;</text></subparagraph> <subparagraph id="H688B6912110D4ACBBAECE827E03662B6"><enum>(D)</enum><text>the definition used by the agency or association under paragraph (5)(A)(iv) to define each peer group of institutions, and a list of institutions in each such peer group; and</text></subparagraph> 
+<subparagraph id="H3CA2415901C74860B1512E6185034CC8"><enum>(E)</enum><text>the student achievement standards selected by the agency or association under paragraph (5)(A)(ii) for each such peer group of institutions, the rationale for the selection of such standards, and how such standards are factored into the accreditation process;</text></subparagraph></paragraph><after-quoted-block>.</after-quoted-block></quoted-block></paragraph></subsection></section> <section id="H73E61DB929A645C39F2373C16EE10B32"><enum>4.</enum><header>Definition of a public member</header><text display-inline="no-display-inline">Section 496(b)(2) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(b)(2)</external-xref>) is amended by inserting <quote>, and who does not have, and during the 5 preceding years has not had, a fiduciary obligation to an institution</quote> after <quote>membership organization</quote>.</text></section> 
+<section id="H0164D6FA14174F3899A1B8B54959325B"><enum>5.</enum><header>Evaluation of quality and achievement measures</header><text display-inline="no-display-inline">Section 496 of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b</external-xref>) is amended by adding at the end the following:</text> <quoted-block id="H9120BCC307EE462282C1DD3FFF88DD1D" style="OLC"> <subsection id="HA4724A663979429C97DD5A8F993E8CFE"><enum>(r)</enum><header>Evaluation of quality and achievement measures</header> <paragraph id="H7D5AE0DF1E0B4ACAAA2535D5EBCCFEB1"><enum>(1)</enum><header>Evaluation requirements</header> <subparagraph id="H53D928E87F0A4266B414896EE32DAC9D"><enum>(A)</enum><header>In general</header><text>The Secretary shall direct the National Advisory Committee on Institutional Quality and Integrity to—</text> 
+<clause id="HCC9E6498988A4127840B7E353197A410"><enum>(i)</enum><text>regularly evaluate the effectiveness of the standards used by accrediting agencies and associations under subsection (a)(5)(A), and the performance benchmarks established for each such standard; and</text></clause> <clause id="HCD2673E289D244CBBA8504DA14ED5DBB"><enum>(ii)</enum><text>compare similarly situated accrediting agencies or associations, as determined in accordance with subparagraph (B), based on the standards and the performance benchmarks used under subsection (a)(5)(A) by such agencies and associations.</text></clause></subparagraph> 
+<subparagraph id="H9D6251E95D494AE28B45F4AA477493A2"><enum>(B)</enum><header>Determination of similarly situated accrediting agencies or associations</header><text display-inline="yes-display-inline">For purposes of subparagraph (A)(ii), accrediting agencies and associations shall not be determined to be similarly situated solely based on the educational sector (as such term is described in subsection (a)(5)(A)(iv)(II)(bb)) to which the institutions accredited by such agencies and associations belong.</text></subparagraph></paragraph> <paragraph id="HAB9A951EBA9E49E4AD67A2EF15CCD280"><enum>(2)</enum><header>Accreditor standards</header><text>The Secretary may, on the basis of the evaluation and comparison carried out pursuant to paragraph (1), require an accrediting agency or association to review and revise a standard used, or a performance benchmark established for such a standard, by such agency or association, in a case in which the Secretary determines—</text> 
+<subparagraph id="HD7A402F65046453FBAF8F9B4551EAE58"><enum>(A)</enum><text>that the standard is not appropriate for the peer group of institutions for which such standard was used;</text></subparagraph> <subparagraph id="H439B1AEE11A64A8E8F28A33617D62379" commented="no"><enum>(B)</enum><text display-inline="yes-display-inline">that a performance benchmark established for the standard is too low; or</text></subparagraph> 
+<subparagraph id="H396AB1C558914AFEB213552CDBA383A6"><enum>(C)</enum><text>another reason for such a review and revision.</text></subparagraph></paragraph></subsection><after-quoted-block>.</after-quoted-block></quoted-block></section> <section id="H75086E63CD364EED81D20CE5FA343CDB"><enum>6.</enum><header>New accrediting agencies and associations</header><text display-inline="no-display-inline">Section 496 of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b</external-xref>) is further amended by adding at the end the following:</text> 
+<quoted-block id="HDB1E4ED2E51D48B098289A9E77EBB693" style="OLC"> 
+<subsection id="H8D3B67F15E79483F876BA5F3CAC07084" commented="no"><enum>(s)</enum><header>New accrediting agencies</header> 
+<paragraph id="H48ABB1456BA74B8DADA7557A26BEFFE2" commented="no"><enum>(1)</enum><header>In general</header><text display-inline="yes-display-inline">In addition to meeting the requirements of subsections (a) and (c), for an accreditation agency or association to be recognized by the Secretary, for the first time, as a reliable authority as to the quality of education or training offered for the purposes of this Act or for other Federal purposes, such accrediting agency or association shall demonstrate to the Secretary each of the following:</text> <subparagraph id="H54CF6EE1258F4C828FA301BD8FE7ED62" commented="no"><enum>(A)</enum><text>Not less than 2 years of experience accrediting institutions.</text></subparagraph> 
+<subparagraph id="H72427F46146546C88E648F75782C7944" commented="no"><enum>(B)</enum><text>At least one institution or program will be relying on the recognition of such agency or association under this paragraph to establish or continue eligibility to participate in programs under this title or other Federal programs.</text></subparagraph></paragraph> <paragraph id="H7B01BEB225CD402A926E6CE7272EFAC9" commented="no"><enum>(2)</enum><header>Limitation</header><text>The Secretary shall limit the number of institutions or programs an agency or association may accredit during the initial period of recognition of such agency or association.</text></paragraph> 
+<paragraph id="H4C711D1831C8477E986EBA3342700789" commented="no"><enum>(3)</enum><header>Publication of documents</header><text display-inline="yes-display-inline">The Secretary shall ensure that all applications and supporting documents from each accrediting agency and association recognized pursuant to paragraph (1) are published on the website of an accrediting agency or association not later than 60 days after submission of such applications and documents to the Secretary, in a manner consistent with—</text> <subparagraph id="H3293F860041940FA9917D85DAF53DAF7"><enum>(A)</enum><text>the requirements for public records requests; and</text></subparagraph> 
+<subparagraph id="H0A5FDC18C8CA4EEFA80954157BE58B12"><enum>(B)</enum><text>section 552 of title 5, United States Code.</text></subparagraph></paragraph></subsection><after-quoted-block>.</after-quoted-block></quoted-block></section> <section id="H96E286C8DA78405DA217313727A80CD5"><enum>7.</enum><header>Risk-based reviews</header><text display-inline="no-display-inline">Section 496(n)(2) of the Higher Education Act of 1965 (<external-xref legal-doc="usc" parsable-cite="usc/20/1099b">20 U.S.C. 1099b(n)(2)</external-xref>) is amended to read as follows:</text> 
+<quoted-block id="H75092B3655C343D08709AD4A3A69562A" style="OLC"> 
+<paragraph id="H5F71DE7A8F844DACAA4C5E9385BA1127" indent="up1"><enum>(2)</enum><text>The Secretary shall prioritize review of accrediting agencies or associations based on each of the following factors:</text> <subparagraph id="H321905E7B9AF41FE9744DEE4B0343B83"><enum>(A)</enum><text display-inline="yes-display-inline">Whether any of the institutions accredited by the agency or association precipitously closed without an approved teach-out agreement in place when such an agreement was required under section 496(c)(3)(C).</text></subparagraph> 
+<subparagraph id="HCE8305E33A1147AB83A961086F65F7F3"><enum>(B)</enum><text display-inline="yes-display-inline">Whether there are a significant number of compliance issues under this title related to financial responsibility, gainful employment, borrower defense, or deceptive practices (including substantial misrepresentation and aggressive recruiting) among the institutions accredited by such agency or association.</text></subparagraph> <subparagraph id="HC403BDDDE6B64AC0B2ACA0C4062F4DF0"><enum>(C)</enum><text>Whether the Secretary has received persistent or a high volume of serious complaints about the institutions or programs accredited by such agency or association.</text></subparagraph> 
+<subparagraph id="HCB556EC8FA9C403ABFAD6FA0D18FD091"><enum>(D)</enum><text>Whether the agency or association, during the 5-year period preceding the date of review under this section, has significantly increased the number of institutions it accredits.</text></subparagraph> <subparagraph id="H1C938F4B65FB4A75898320F329DF3B12"><enum>(E)</enum><text>The number of noncompliant findings identified in the Department’s official decision letter for the application for renewal of recognition of such agency or association.</text></subparagraph></paragraph><after-quoted-block>.</after-quoted-block></quoted-block></section> 
+<section id="H89090C19C9F845F5AE6B2AB82584B2B2"><enum>8.</enum><header>Accreditation weaponization prevention</header><text display-inline="no-display-inline">The Secretary of Education, or the head of any other Federal agency, may not finalize, implement, or enforce the final rule entitled <quote>Accreditation, Innovation, and Modernization: The Secretary’s Recognition of Accrediting Agencies: Institutional Eligibility Under the Higher Education Act of 1965, as Amended, Student Assistance General Provisions</quote> published in the Federal Register on October 30, 2026 (91 Fed. Reg. 68626 et seq.) or any substantially similar rule.</text></section> 
+<section id="HDB0AA3BB83B6463FA99C1E4CD7B76131"><enum>9.</enum><header>Effective date</header><text display-inline="no-display-inline">The amendments made by this Act to the Higher Education Act of 1965 shall take effect on July 1, 2028.</text></section> </legis-body></bill>
+
