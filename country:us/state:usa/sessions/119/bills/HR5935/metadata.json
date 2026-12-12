@@ -75,6 +75,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ken Calvert",
       "classification": "primary",
       "entity_type": "person",
@@ -121,7 +129,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "R000599"
+      "R000599",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "C000059"

@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Juan Ciscomani",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "G000551",
       "C001132",
       "S001183",
-      "G000606"
+      "G000606",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "C001133"

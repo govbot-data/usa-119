@@ -513,6 +513,14 @@
       "organization_id": null
     },
     {
+      "name": "Bill Foster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Foster\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jerrold Nadler",
       "classification": "primary",
       "entity_type": "person",
@@ -609,7 +617,8 @@
       "D000623",
       "P000597",
       "S000510",
-      "C001112"
+      "C001112",
+      "F000454"
     ],
     "sponsor_bioguides": [
       "N000002"

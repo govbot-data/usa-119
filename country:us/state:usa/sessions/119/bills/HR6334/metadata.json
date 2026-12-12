@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Daniel S. Goldman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel S. Goldman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jake Auchincloss",
       "classification": "primary",
       "entity_type": "person",
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001228"
+      "M001228",
+      "G000599"
     ],
     "sponsor_bioguides": [
       "A000148"

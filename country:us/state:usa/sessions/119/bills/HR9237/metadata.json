@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 9237",
-  "title": "Take Care of America's Veterans Act",
+  "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -11,7 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
+      "title": "Take Care of America's Veterans Act"
+    },
+    {
+      "note": "",
+      "title": "Veterans Infrastructure and Transformation Act of 2026"
     },
     {
       "note": "",
@@ -19,7 +23,7 @@
     },
     {
       "note": "",
-      "title": "Veterans Infrastructure and Transformation Act of 2026"
+      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     },
     {
       "note": "",
@@ -229,13 +233,45 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T21:22:16Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:16Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:16Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Voice Vote.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:16Z"
       }
     }
   ],
@@ -723,6 +759,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed Amendment Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237eas/xml/BILLS-119hr9237eas.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237eas/pdf/BILLS-119hr9237eas.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -739,6 +790,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "SAMDT 7077",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7077",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "HAMDT 240",
       "links": [
@@ -927,7 +989,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:16Z",
+    "logs_latest_update": "2026-12-12T15:29:16Z",
     "text_extraction_latest_update": "2026-11-27T21:40:03.484998Z"
   }
 }

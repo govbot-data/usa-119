@@ -167,6 +167,14 @@
       "organization_id": null
     },
     {
+      "name": "Frank Pallone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Pallone\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel S. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -221,7 +229,8 @@
       "V000138",
       "E000297",
       "M001231",
-      "S001201"
+      "S001201",
+      "P000034"
     ],
     "sponsor_bioguides": [
       "G000599"

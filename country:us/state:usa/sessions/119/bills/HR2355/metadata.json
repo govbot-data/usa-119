@@ -239,6 +239,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Blake D. Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -302,7 +310,8 @@
       "D000623",
       "R000603",
       "S001228",
-      "H001072"
+      "H001072",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "M001213"

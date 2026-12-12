@@ -93,6 +93,38 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:02Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:07Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-11T14:52:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:07Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-11T14:58:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -218,7 +250,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:02Z",
+    "logs_latest_update": "2026-12-12T15:29:07Z",
     "text_extraction_latest_update": "2026-12-11T22:45:01.400905Z"
   }
 }

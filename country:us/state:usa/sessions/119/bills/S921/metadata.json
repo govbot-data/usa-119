@@ -199,6 +199,26 @@
       "_processing": {
         "log_file_created": "2026-12-10T21:48:20Z"
       }
+    },
+    {
+      "description": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:28:55Z"
+      }
+    },
+    {
+      "description": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:28:55Z"
+      }
     }
   ],
   "sponsorships": [
@@ -435,7 +455,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:48:20Z",
+    "logs_latest_update": "2026-12-12T15:28:55Z",
     "text_extraction_latest_update": "2026-12-10T21:50:06.045040Z"
   }
 }

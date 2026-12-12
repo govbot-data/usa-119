@@ -177,6 +177,14 @@
       "organization_id": null
     },
     {
+      "name": "Valerie P. Foushee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Valerie P. Foushee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ted Lieu",
       "classification": "primary",
       "entity_type": "person",
@@ -231,7 +239,8 @@
       "P000614",
       "H001068",
       "K000402",
-      "N000147"
+      "N000147",
+      "F000477"
     ],
     "sponsor_bioguides": [
       "L000582"

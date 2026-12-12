@@ -129,6 +129,14 @@
       "organization_id": null
     },
     {
+      "name": "Wesley Bell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wesley Bell\"}",
+      "organization_id": null
+    },
+    {
       "name": "Norma J. Torres",
       "classification": "primary",
       "entity_type": "person",
@@ -177,7 +185,8 @@
       "C001110",
       "H001068",
       "L000593",
-      "L000582"
+      "L000582",
+      "B001324"
     ],
     "sponsor_bioguides": [
       "T000474"

@@ -479,6 +479,14 @@
       "organization_id": null
     },
     {
+      "name": "Becca Balint",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Becca Balint\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brian K. Fitzpatrick",
       "classification": "primary",
       "entity_type": "person",
@@ -578,7 +586,8 @@
       "G000597",
       "M000312",
       "M001188",
-      "M001241"
+      "M001241",
+      "B001318"
     ],
     "sponsor_bioguides": [
       "F000466"

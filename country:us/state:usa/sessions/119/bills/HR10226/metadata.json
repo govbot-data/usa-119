@@ -113,6 +113,14 @@
       "organization_id": null
     },
     {
+      "name": "Sydney Kamlager-Dove",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sydney Kamlager-Dove\"}",
+      "organization_id": null
+    },
+    {
       "name": "Madeleine Dean",
       "classification": "primary",
       "entity_type": "person",
@@ -159,7 +167,8 @@
       "L000606",
       "Q000023",
       "H001094",
-      "P000608"
+      "P000608",
+      "K000400"
     ],
     "sponsor_bioguides": [
       "D000631"

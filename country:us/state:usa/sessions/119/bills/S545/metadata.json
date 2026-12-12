@@ -355,6 +355,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Catherine Cortez Masto",
       "classification": "primary",
       "entity_type": "person",
@@ -467,7 +475,8 @@
       "C001056",
       "D000563",
       "C001098",
-      "M001176"
+      "M001176",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "C001113"

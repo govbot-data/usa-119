@@ -466,6 +466,14 @@
       "organization_id": null
     },
     {
+      "name": "Yassamin Ansari",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yassamin Ansari\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janice D. Schakowsky",
       "classification": "primary",
       "entity_type": "person",
@@ -564,7 +572,8 @@
       "D000629",
       "S001226",
       "B001307",
-      "C001110"
+      "C001110",
+      "A000381"
     ],
     "sponsor_bioguides": [
       "S001145"

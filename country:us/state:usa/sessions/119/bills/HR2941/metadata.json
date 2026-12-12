@@ -503,6 +503,14 @@
       "organization_id": null
     },
     {
+      "name": "Frank Pallone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Pallone\"}",
+      "organization_id": null
+    },
+    {
       "name": "Darin LaHood",
       "classification": "primary",
       "entity_type": "person",
@@ -610,7 +618,8 @@
       "B001285",
       "S001223",
       "M001246",
-      "G000583"
+      "G000583",
+      "P000034"
     ],
     "sponsor_bioguides": [
       "L000585"

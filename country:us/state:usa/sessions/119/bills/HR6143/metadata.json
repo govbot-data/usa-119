@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "Mark B. Messmer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark B. Messmer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ashley Hinson",
       "classification": "primary",
       "entity_type": "person",
@@ -173,7 +181,8 @@
       "M001215",
       "G000583",
       "D000230",
-      "H001093"
+      "H001093",
+      "M001233"
     ],
     "sponsor_bioguides": [
       "H001091"

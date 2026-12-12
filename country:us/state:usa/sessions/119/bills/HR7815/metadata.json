@@ -479,6 +479,14 @@
       "organization_id": null
     },
     {
+      "name": "Kimberlyn King-Hinds",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kimberlyn King-Hinds\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jack Bergman",
       "classification": "primary",
       "entity_type": "person",
@@ -572,7 +580,8 @@
       "T000486",
       "M000312",
       "G000593",
-      "L000593"
+      "L000593",
+      "K000404"
     ],
     "sponsor_bioguides": [
       "B001301"

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5888",
-  "title": "A bill to amend the Higher Education Act of 1965 to require institutions of higher education to provide notice to students receiving work-study assistance about potential eligibility for participation in the supplemental nutrition assistance program, and for other purposes.",
+  "title": "Opportunity To Address College Hunger Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Higher Education Act of 1965 to require institutions of higher education to provide notice to students receiving work-study assistance about potential eligibility for participation in the supplemental nutrition assistance program, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5888"
@@ -113,7 +118,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5888is/xml/BILLS-119s5888is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5888is/pdf/BILLS-119s5888is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

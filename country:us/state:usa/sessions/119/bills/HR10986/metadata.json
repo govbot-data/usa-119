@@ -273,6 +273,14 @@
       "organization_id": null
     },
     {
+      "name": "Juan Vargas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Juan Vargas\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rashida Tlaib",
       "classification": "primary",
       "entity_type": "person",
@@ -339,7 +347,8 @@
       "P000034",
       "R000621",
       "O000172",
-      "E000299"
+      "E000299",
+      "V000130"
     ],
     "sponsor_bioguides": [
       "T000481"

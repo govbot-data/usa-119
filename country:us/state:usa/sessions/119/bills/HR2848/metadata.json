@@ -175,6 +175,14 @@
       "organization_id": null
     },
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jared Huffman",
       "classification": "primary",
       "entity_type": "person",
@@ -236,7 +244,8 @@
       "V000081",
       "L000557",
       "L000582",
-      "S001226"
+      "S001226",
+      "L000397"
     ],
     "sponsor_bioguides": [
       "H001068"

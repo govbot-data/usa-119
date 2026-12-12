@@ -405,6 +405,22 @@
       "organization_id": null
     },
     {
+      "name": "James C. Justice",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James C. Justice\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Van Hollen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Van Hollen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tammy Baldwin",
       "classification": "primary",
       "entity_type": "person",
@@ -495,7 +511,9 @@
       "W000802",
       "F000479",
       "K000393",
-      "K000394"
+      "K000394",
+      "J000312",
+      "V000128"
     ],
     "sponsor_bioguides": [
       "B001230"

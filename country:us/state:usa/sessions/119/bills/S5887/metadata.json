@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5887",
-  "title": "A bill to designate the Quindaro Townsite National Historic Landmark, and for other purposes.",
+  "title": "Quindaro Townsite National Historic Landmark Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to designate the Quindaro Townsite National Historic Landmark, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5887"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5887is/xml/BILLS-119s5887is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5887is/pdf/BILLS-119s5887is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

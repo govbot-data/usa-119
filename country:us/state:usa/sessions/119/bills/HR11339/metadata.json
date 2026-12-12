@@ -66,6 +66,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Veronica Escobar",
       "classification": "primary",
       "entity_type": "person",
@@ -92,7 +100,8 @@
     "cosponsor_bioguides": [
       "T000482",
       "A000381",
-      "S001226"
+      "S001226",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "E000299"

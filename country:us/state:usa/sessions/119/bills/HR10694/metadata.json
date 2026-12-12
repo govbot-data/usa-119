@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Janelle S. Bynum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Janelle S. Bynum\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marie Gluesenkamp Perez",
       "classification": "primary",
       "entity_type": "person",
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "K000399"
+      "K000399",
+      "B001326"
     ],
     "sponsor_bioguides": [
       "G000600"

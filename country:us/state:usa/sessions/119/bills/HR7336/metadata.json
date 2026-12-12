@@ -159,6 +159,14 @@
       "organization_id": null
     },
     {
+      "name": "Marie Gluesenkamp Perez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marie Gluesenkamp Perez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janice D. Schakowsky",
       "classification": "primary",
       "entity_type": "person",
@@ -218,7 +226,8 @@
       "S001190",
       "P000620",
       "S001201",
-      "T000469"
+      "T000469",
+      "G000600"
     ],
     "sponsor_bioguides": [
       "S001145"

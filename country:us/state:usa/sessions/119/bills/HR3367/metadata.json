@@ -303,6 +303,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Pocan",
       "classification": "primary",
       "entity_type": "person",
@@ -380,7 +388,8 @@
       "S001225",
       "M001223",
       "T000488",
-      "W000822"
+      "W000822",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "P000607"

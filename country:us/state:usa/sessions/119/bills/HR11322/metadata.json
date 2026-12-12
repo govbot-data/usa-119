@@ -74,6 +74,14 @@
       "organization_id": null
     },
     {
+      "name": "Janelle S. Bynum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Janelle S. Bynum\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alma S. Adams",
       "classification": "primary",
       "entity_type": "person",
@@ -101,7 +109,8 @@
       "D000230",
       "C001072",
       "F000481",
-      "J000309"
+      "J000309",
+      "B001326"
     ],
     "sponsor_bioguides": [
       "A000370"

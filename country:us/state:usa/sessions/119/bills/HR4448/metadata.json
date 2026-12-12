@@ -535,6 +535,14 @@
       "organization_id": null
     },
     {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brandon Gill",
       "classification": "primary",
       "entity_type": "person",
@@ -641,7 +649,8 @@
       "T000478",
       "H001102",
       "S001229",
-      "L000597"
+      "L000597",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "G000603"

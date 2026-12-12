@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Helping Emergency Responders Overcome Act"
+      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes."
+      "title": "Helping Emergency Responders Overcome Act"
     }
   ],
   "other_identifiers": [
@@ -411,6 +411,38 @@
       "organization_id": null
     },
     {
+      "name": "Jay Obernolte",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jay Obernolte\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lois Frankel",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lois Frankel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Terri A. Sewell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terri A. Sewell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bill Foster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Foster\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ami Bera",
       "classification": "primary",
       "entity_type": "person",
@@ -495,7 +527,11 @@
       "P000620",
       "L000599",
       "M000312",
-      "G000559"
+      "G000559",
+      "O000019",
+      "F000462",
+      "S001185",
+      "F000454"
     ],
     "sponsor_bioguides": [
       "B001287"

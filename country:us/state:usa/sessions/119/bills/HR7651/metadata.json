@@ -843,6 +843,14 @@
       "organization_id": null
     },
     {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert F. Onder",
       "classification": "primary",
       "entity_type": "person",
@@ -979,7 +987,8 @@
       "B001307",
       "C001051",
       "J000304",
-      "Y000067"
+      "Y000067",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "O000177"

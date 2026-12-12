@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Glenn Grothman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Glenn Grothman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -137,7 +145,8 @@
       "T000481",
       "W000831",
       "L000397",
-      "E000299"
+      "E000299",
+      "G000576"
     ],
     "sponsor_bioguides": [
       "D000624"

@@ -96,7 +96,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by recorded vote: 404 - 17 (Roll no. 353).",
+      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by recorded vote: 404 - 17 (Roll no. 353). (text: CR H6832-6833)",
       "date": "2026-12-10T20:55:24+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -146,6 +146,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1693eh/xml/BILLS-119hres1693eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1693eh/pdf/BILLS-119hres1693eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    },
     {
       "note": "Reported in House",
       "links": [
@@ -199,7 +214,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:01Z",
+    "logs_latest_update": "2026-12-12T15:28:56Z",
     "text_extraction_latest_update": "2026-12-11T22:44:13.140688Z"
   }
 }

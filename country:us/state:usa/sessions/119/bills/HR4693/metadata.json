@@ -143,6 +143,14 @@
       "organization_id": null
     },
     {
+      "name": "Frederica S. Wilson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frederica S. Wilson\"}",
+      "organization_id": null
+    },
+    {
       "name": "Summer L. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -200,7 +208,8 @@
       "T000481",
       "T000487",
       "O000172",
-      "N000147"
+      "N000147",
+      "W000808"
     ],
     "sponsor_bioguides": [
       "L000602"

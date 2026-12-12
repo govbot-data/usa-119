@@ -323,6 +323,14 @@
       "organization_id": null
     },
     {
+      "name": "Bonnie Watson Coleman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bonnie Watson Coleman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Raul Ruiz",
       "classification": "primary",
       "entity_type": "person",
@@ -396,7 +404,8 @@
       "J000298",
       "D000530",
       "B001326",
-      "V000138"
+      "V000138",
+      "W000822"
     ],
     "sponsor_bioguides": [
       "R000599"

@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Suhas Subramanyam",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Suhas Subramanyam\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pablo Jose Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
@@ -167,7 +175,8 @@
       "J000310",
       "T000193",
       "S000344",
-      "E000297"
+      "E000297",
+      "S001230"
     ],
     "sponsor_bioguides": [
       "H001103"

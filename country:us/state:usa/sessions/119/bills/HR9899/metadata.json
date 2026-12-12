@@ -423,6 +423,14 @@
       "organization_id": null
     },
     {
+      "name": "Alexandria Ocasio-Cortez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alexandria Ocasio-Cortez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jason Crow",
       "classification": "primary",
       "entity_type": "person",
@@ -515,7 +523,8 @@
       "D000530",
       "C001110",
       "V000130",
-      "T000487"
+      "T000487",
+      "O000172"
     ],
     "sponsor_bioguides": [
       "C001121"

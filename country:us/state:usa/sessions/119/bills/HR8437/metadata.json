@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To advance next-generation geothermal electricity generation demonstration projects in new regions, and for other purposes."
+      "title": "Geothermal Power Opportunity With Expanded Regions Act"
     },
     {
       "note": "",
-      "title": "Geothermal Power Opportunity With Expanded Regions Act"
+      "title": "To advance next-generation geothermal electricity generation demonstration projects in new regions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "Lizzie Fletcher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lizzie Fletcher\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nicholas J. Begich",
       "classification": "primary",
       "entity_type": "person",
@@ -179,7 +187,8 @@
       "H001103",
       "F000480",
       "S001226",
-      "W000830"
+      "W000830",
+      "F000468"
     ],
     "sponsor_bioguides": [
       "B001323"

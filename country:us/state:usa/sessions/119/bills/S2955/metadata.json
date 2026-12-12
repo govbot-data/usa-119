@@ -261,6 +261,14 @@
       "organization_id": null
     },
     {
+      "name": "Todd Young",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Todd Young\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jim Banks",
       "classification": "primary",
       "entity_type": "person",
@@ -333,7 +341,8 @@
       "C001096",
       "L000577",
       "B001236",
-      "S001184"
+      "S001184",
+      "Y000064"
     ],
     "sponsor_bioguides": [
       "B001299"

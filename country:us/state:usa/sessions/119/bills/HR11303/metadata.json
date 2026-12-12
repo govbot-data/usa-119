@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Kelly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Kelly\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brett Guthrie",
       "classification": "primary",
       "entity_type": "person",
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "B001300"
+      "B001300",
+      "K000376"
     ],
     "sponsor_bioguides": [
       "G000558"

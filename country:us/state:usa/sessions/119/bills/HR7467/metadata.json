@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Teresa Leger Fernandez",
       "classification": "primary",
       "entity_type": "person",
@@ -128,7 +136,8 @@
       "R000606",
       "S001230",
       "J000298",
-      "F000466"
+      "F000466",
+      "L000582"
     ],
     "sponsor_bioguides": [
       "L000273"

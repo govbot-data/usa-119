@@ -901,6 +901,14 @@
       "organization_id": null
     },
     {
+      "name": "Suzan K. DelBene",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Suzan K. DelBene\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janelle S. Bynum",
       "classification": "primary",
       "entity_type": "person",
@@ -1043,7 +1051,8 @@
       "A000380",
       "J000309",
       "D000635",
-      "F000454"
+      "F000454",
+      "D000617"
     ],
     "sponsor_bioguides": [
       "B001326"

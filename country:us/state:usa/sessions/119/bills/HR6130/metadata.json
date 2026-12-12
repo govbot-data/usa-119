@@ -2055,6 +2055,14 @@
       "organization_id": null
     },
     {
+      "name": "Morgan McGarvey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Morgan McGarvey\"}",
+      "organization_id": null
+    },
+    {
       "name": "Vern Buchanan",
       "classification": "primary",
       "entity_type": "person",
@@ -2348,7 +2356,8 @@
       "R000395",
       "S001228",
       "M001208",
-      "L000607"
+      "L000607",
+      "M001220"
     ],
     "sponsor_bioguides": [
       "B001260"

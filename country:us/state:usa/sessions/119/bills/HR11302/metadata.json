@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11302",
-  "title": "To amend title XVIII of the Social Security Act to set a limit on cost-sharing for certain anticancer drugs under part D of the Medicare program.",
+  "title": "MCAP Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Medicare Cancer Affordability and Protection Act"
+    },
+    {
+      "note": "",
+      "title": "To amend title XVIII of the Social Security Act to set a limit on cost-sharing for certain anticancer drugs under part D of the Medicare program."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11302"
@@ -59,7 +68,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11302ih/xml/BILLS-119hr11302ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11302ih/pdf/BILLS-119hr11302ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

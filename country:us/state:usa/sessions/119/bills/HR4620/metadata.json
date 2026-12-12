@@ -642,6 +642,14 @@
       "organization_id": null
     },
     {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "Beth Van Duyne",
       "classification": "primary",
       "entity_type": "person",
@@ -762,7 +770,8 @@
       "F000478",
       "T000478",
       "D000594",
-      "L000597"
+      "L000597",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "V000134"

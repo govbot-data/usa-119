@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Robert J. Wittman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert J. Wittman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Haridopolos",
       "classification": "primary",
       "entity_type": "person",
@@ -106,7 +114,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001227"
+      "M001227",
+      "W000804"
     ],
     "sponsor_bioguides": [
       "H001099"

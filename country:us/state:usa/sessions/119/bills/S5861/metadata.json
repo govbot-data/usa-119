@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5861",
-  "title": "A bill to establish a fund within the Department of the Treasury for the establishment or expansion of financing and investment programs designed to support the development, commercialization, scaling, and domestic production of eligible advanced technologies and strategically important industries, and for other purposes.",
+  "title": "Innovation Hubs for America Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to establish a fund within the Department of the Treasury for the establishment or expansion of financing and investment programs designed to support the development, commercialization, scaling, and domestic production of eligible advanced technologies and strategically important industries, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5861"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5861is/xml/BILLS-119s5861is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5861is/pdf/BILLS-119s5861is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -107,6 +107,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jim Banks",
       "classification": "primary",
       "entity_type": "person",
@@ -175,7 +183,8 @@
       "T000278",
       "H001076",
       "S001208",
-      "R000605"
+      "R000605",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "B001299"

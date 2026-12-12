@@ -299,6 +299,14 @@
       "organization_id": null
     },
     {
+      "name": "Jimmy Patronis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jimmy Patronis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maria Elvira Salazar",
       "classification": "primary",
       "entity_type": "person",
@@ -385,7 +393,8 @@
       "S001200",
       "C001131",
       "N000188",
-      "B001278"
+      "B001278",
+      "P000622"
     ],
     "sponsor_bioguides": [
       "S000168"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to reauthorize Regional Ocean Partnerships, and for other purposes."
+      "title": "Regional Ocean Partnerships Reauthorization Act of 2026"
     },
     {
       "note": "",
-      "title": "Regional Ocean Partnerships Reauthorization Act of 2026"
+      "title": "A bill to reauthorize Regional Ocean Partnerships, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -74,6 +74,28 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T10:40:49Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:28:58Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:28:58Z"
       }
     }
   ],
@@ -200,6 +222,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3791es/xml/BILLS-119s3791es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3791es/pdf/BILLS-119s3791es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    },
+    {
       "note": "Reported to Senate",
       "links": [
         {
@@ -292,7 +329,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T10:40:49Z",
+    "logs_latest_update": "2026-12-12T15:28:58Z",
     "text_extraction_latest_update": "2026-09-16T10:42:41.451726Z"
   }
 }

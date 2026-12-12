@@ -433,6 +433,14 @@
       "organization_id": null
     },
     {
+      "name": "Bill Foster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Foster\"}",
+      "organization_id": null
+    },
+    {
       "name": "Neal P. Dunn",
       "classification": "primary",
       "entity_type": "person",
@@ -516,7 +524,8 @@
       "G000604",
       "S001183",
       "H001090",
-      "M001233"
+      "M001233",
+      "F000454"
     ],
     "sponsor_bioguides": [
       "D000628"

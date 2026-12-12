@@ -143,6 +143,14 @@
       "organization_id": null
     },
     {
+      "name": "Nanette Diaz Barrag\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nanette Diaz Barrag\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ayanna Pressley",
       "classification": "primary",
       "entity_type": "person",
@@ -194,7 +202,8 @@
       "N000147",
       "R000617",
       "S001223",
-      "T000488"
+      "T000488",
+      "B001300"
     ],
     "sponsor_bioguides": [
       "P000617"

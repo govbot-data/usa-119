@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tammy Duckworth",
       "classification": "primary",
       "entity_type": "person",
@@ -217,7 +225,8 @@
       "M001176",
       "P000145",
       "W000802",
-      "V000128"
+      "V000128",
+      "S001150"
     ],
     "sponsor_bioguides": [
       "D000622"

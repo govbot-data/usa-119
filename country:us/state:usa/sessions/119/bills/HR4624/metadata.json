@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Muhammad Ali American Boxing Revival Act"
+      "title": "To amend the Professional Boxing Safety Act of 1996 to establish requirements for unified boxing organizations, to further enhance the well-being of professional boxers, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Professional Boxing Safety Act of 1996 to establish requirements for unified boxing organizations, to further enhance the well-being of professional boxers, and for other purposes."
+      "title": "Muhammad Ali American Boxing Revival Act"
     }
   ],
   "other_identifiers": [
@@ -287,6 +287,18 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:08Z"
       }
+    },
+    {
+      "description": "Became Public Law No: 119-162.",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:16Z"
+      }
     }
   ],
   "sponsorships": [
@@ -550,7 +562,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-162",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ162/PLAW-119publ162.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
@@ -588,7 +609,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:08Z",
+    "logs_latest_update": "2026-12-12T15:29:16Z",
     "text_extraction_latest_update": "2026-12-11T22:43:43.299549Z"
   }
 }

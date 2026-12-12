@@ -47,6 +47,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
       "name": "James R. Walkinshaw",
       "classification": "primary",
       "entity_type": "person",
@@ -86,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "N000147"
+    ],
     "sponsor_bioguides": [
       "W000831"
     ]

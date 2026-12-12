@@ -98,7 +98,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354).",
+      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354). (text: CR H6842)",
       "date": "2026-12-10T22:39:09+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -128,6 +128,16 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:03Z"
       }
+    },
+    {
+      "description": "Received in the Senate and referred to the Committee on Foreign Relations.",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T15:29:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -150,6 +160,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "SJRES 185",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HCONRES 40",
       "legislative_session": "119",
       "relation_type": "companion"
@@ -161,6 +176,16 @@
     },
     {
       "identifier": "HCONRES 93",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HCONRES 89",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HCONRES 75",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -181,6 +206,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres126eh/xml/BILLS-119hconres126eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres126eh/pdf/BILLS-119hconres126eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -224,7 +264,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:03Z",
+    "logs_latest_update": "2026-12-12T15:29:09Z",
     "text_extraction_latest_update": "2026-12-11T22:43:34.006260Z"
   }
 }
