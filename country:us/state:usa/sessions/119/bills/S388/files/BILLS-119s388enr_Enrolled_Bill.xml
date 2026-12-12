@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><bill xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>119 S 388 ENR: To amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act with respect to the implementation of building codes, and for other purposes.</dc:title>
+<dc:type>Senate Bill</dc:type><docNumber>388</docNumber><citableAs>119 S 388 ENR</citableAs>
+<citableAs>119s388enr</citableAs>
+<citableAs>119 S. 388 ENR</citableAs>
+<dc:creator>United States Senate</dc:creator><dc:publisher>United States Government Publishing Office</dc:publisher><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights><docStage>ENR</docStage>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-12</processedDate>
+<congress>119</congress><session>2</session><publicPrivate>public</publicPrivate>
+</meta>
+<preface><dc:type>S.</dc:type><docNumber>388</docNumber>
+
+<congress style="-uslm-lc:I665502" value="119">One Hundred Nineteenth Congress of the United States of America</congress><session style="-uslm-lc:I665503" value="2">A T T  H  E S  E  C  O  N  D S  E  S  S  I  O  N</session>
+<enrolledDateline style="-uslm-lc:I665504">Begun and held at the City of Washington on Saturday, the third day of January, two thousand and twenty six</enrolledDateline>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize18" style="-uslm-lc:I665505">An Act</docTitle>
+<officialTitle class="centered fontsize8" style="-uslm-lc:I665511">To amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act with respect to the implementation of building codes, and for other purposes.<?GPOvSpace 08?></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I650120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula>
+<section id="d613e62" identifier="/us/bill/119/s/388/s1" style="-uslm-lc:I650146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I650120">  This Act may be cited as the “<shortTitle role="act">Promoting Resilient Buildings Act</shortTitle>”.</content></section>
+<section id="d613e72" identifier="/us/bill/119/s/388/s2" style="-uslm-lc:I650141"><num class="bold" value="2">SEC. 2. </num><heading>PROMOTING RESILIENT BUILDINGS.</heading><subsection class="firstIndent0 fontsize10" id="y82b155b3-f5ed-11f1-b3dc-35359fb7dac2" identifier="/us/bill/119/s/388/s2/a" role="instruction" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="a">(a) </num><heading class="fontsize10"><inline class="smallCaps">Predisaster Hazard Mitigation</inline>.—</heading><chapeau>Section 203(a) of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (<ref href="/us/usc/t42/s5133/a">42 U.S.C. 5133(a)</ref>) <amendingAction type="amend">is amended</amendingAction>—</chapeau><paragraph class="firstIndent0 fontsize10" id="y82b155b4-f5ed-11f1-b3dc-35359fb7dac2" identifier="/us/bill/119/s/388/s2/a/1" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>by <amendingAction type="delete">striking</amendingAction> the subsection heading and <amendingAction type="insert">inserting</amendingAction> “<quotedText><headingText class="smallCaps">Definitions</headingText></quotedText>”;</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y82b155b5-f5ed-11f1-b3dc-35359fb7dac2" identifier="/us/bill/119/s/388/s2/a/2" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>by <amendingAction type="delete">striking</amendingAction> “<quotedText>In this section, the term</quotedText>” and <amendingAction type="insert">inserting</amendingAction> the following:<quotedContent><paragraph class="indentUp0 firstIndent0 fontsize10" id="y82b155b6-f5ed-11f1-b3dc-35359fb7dac2" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">“(2) </num><heading class="fontsize10"><inline class="smallCaps">Small impoverished community</inline>.—</heading><content>The term”</content></paragraph>
+</quotedContent>; and</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y82b155b7-f5ed-11f1-b3dc-35359fb7dac2" identifier="/us/bill/119/s/388/s2/a/3" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><content>by <amendingAction type="insert">inserting</amendingAction> before paragraph (2), as so designated, <quotedContent>“In this section:<paragraph class="indentUp0 firstIndent0 fontsize10" id="y82b17cc8-f5ed-11f1-b3dc-35359fb7dac2" role="definitions" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">“(1) </num><heading class="fontsize10"><inline class="smallCaps">Latest published editions</inline>.—</heading><content>The term ‘<term>latest published editions</term>’ means the 2 most recently published editions of relevant consensus-based codes, specifications, and standards.”</content></paragraph>
+</quotedContent>.</content></paragraph>
+</subsection>
+<subsection class="firstIndent0 fontsize10" id="y82b17cc9-f5ed-11f1-b3dc-35359fb7dac2" identifier="/us/bill/119/s/388/s2/b" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="b">(b) </num><heading class="fontsize10"><inline class="smallCaps">Rule of Construction</inline>.—</heading><content>Nothing in this section or the amendments made by this section shall be construed to affect any program other than the predisaster hazard mitigation program established under section 203 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (<ref href="/us/usc/t42/s5133">42 U.S.C. 5133</ref>).</content></subsection>
+</section>
+</main>
+<signatures>
+<signature><role style="-uslm-lc:I650114">Speaker of the House of Representatives.</role></signature>
+<signature><role style="-uslm-lc:I650114">Vice President of the United States and  President of the Senate.</role></signature>
+</signatures>
+</bill>
