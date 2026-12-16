@@ -63,7 +63,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 7021",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3989",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",

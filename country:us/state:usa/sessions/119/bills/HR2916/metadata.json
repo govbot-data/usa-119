@@ -222,6 +222,28 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:51:51Z"
       }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6506)",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
     }
   ],
   "sponsorships": [
@@ -366,7 +388,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T05:51:51Z",
+    "logs_latest_update": "2026-12-16T02:06:54Z",
     "text_extraction_latest_update": "2026-12-12T19:24:00.850744Z",
     "text_extraction_from_logs_update": "2026-12-04T05:51:51Z"
   }

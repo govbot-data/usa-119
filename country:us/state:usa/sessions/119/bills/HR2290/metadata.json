@@ -239,6 +239,26 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:11Z"
       }
+    },
+    {
+      "description": "Resolving differences -- House actions: House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "House agreed to Senate amendments with amendments pursuant to H. Res. 1697 (consideration: CR H7072-7113, H7146; text: CR H7072-7108)",
+      "date": "2026-12-15T00:00:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -773,7 +793,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:11Z",
+    "logs_latest_update": "2026-12-16T02:06:49Z",
     "text_extraction_latest_update": "2026-12-12T16:40:19.944858Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
   }

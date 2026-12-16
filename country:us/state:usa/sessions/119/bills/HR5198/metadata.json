@@ -271,6 +271,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tracey Mann",
       "classification": "primary",
       "entity_type": "person",
@@ -338,7 +346,8 @@
       "K000009",
       "D000629",
       "L000397",
-      "B001326"
+      "B001326",
+      "D000230"
     ],
     "sponsor_bioguides": [
       "M000871"

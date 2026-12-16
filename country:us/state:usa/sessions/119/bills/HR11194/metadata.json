@@ -331,6 +331,30 @@
       "organization_id": null
     },
     {
+      "name": "Teresa Leger Fernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Teresa Leger Fernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Quigley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Quigley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jes\\u00fas G. \\\"Chuy\\\" Garc\\u00eda\"}",
+      "organization_id": null
+    },
+    {
       "name": "Raul Ruiz",
       "classification": "primary",
       "entity_type": "person",
@@ -405,7 +429,10 @@
       "D000530",
       "B001326",
       "V000138",
-      "W000822"
+      "W000822",
+      "L000273",
+      "Q000023",
+      "G000586"
     ],
     "sponsor_bioguides": [
       "R000599"

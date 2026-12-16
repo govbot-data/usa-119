@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Clayton Act to provide for the divestiture of certain transactions, and for other purposes."
+      "title": "Correcting Lapsed Enforcement in Antitrust Norms for Mergers Act"
     },
     {
       "note": "",
-      "title": "Correcting Lapsed Enforcement in Antitrust Norms for Mergers Act"
+      "title": "To amend the Clayton Act to provide for the divestiture of certain transactions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -50,6 +50,14 @@
     }
   ],
   "sponsorships": [
+    {
+      "name": "Mark Pocan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Pocan\"}",
+      "organization_id": null
+    },
     {
       "name": "Becca Balint",
       "classification": "primary",
@@ -90,7 +98,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "P000607"
+    ],
     "sponsor_bioguides": [
       "B001318"
     ]

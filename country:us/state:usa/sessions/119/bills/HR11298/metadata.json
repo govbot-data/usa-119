@@ -63,6 +63,14 @@
       "organization_id": null
     },
     {
+      "name": "Kevin Mullin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Mullin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy A. Carter",
       "classification": "primary",
       "entity_type": "person",
@@ -104,7 +112,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "T000193",
-      "C000537"
+      "C000537",
+      "M001225"
     ],
     "sponsor_bioguides": [
       "C001125"

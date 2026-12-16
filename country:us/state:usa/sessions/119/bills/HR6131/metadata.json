@@ -503,6 +503,30 @@
       "organization_id": null
     },
     {
+      "name": "Mark Pocan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Pocan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Deborah K. Ross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Deborah K. Ross\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Timothy M. Kennedy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Timothy M. Kennedy\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -599,7 +623,10 @@
       "M001208",
       "M001229",
       "M001225",
-      "R000621"
+      "R000621",
+      "P000607",
+      "R000305",
+      "K000402"
     ],
     "sponsor_bioguides": [
       "C001080"

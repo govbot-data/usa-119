@@ -97,6 +97,70 @@
       "_processing": {
         "log_file_created": "2026-09-19T10:48:54Z"
       }
+    },
+    {
+      "description": "Mr. Guthrie moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-12-14T20:40:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H7070-7072)",
+      "date": "2026-12-14T20:40:13+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6207.",
+      "date": "2026-12-14T20:40:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-12-14T20:51:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)",
+      "date": "2026-12-14T20:51:52+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-14T20:51:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -270,7 +334,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T10:48:54Z",
+    "logs_latest_update": "2026-12-16T02:06:57Z",
     "text_extraction_latest_update": "2026-12-12T18:24:37.126885Z",
     "text_extraction_from_logs_update": "2026-09-19T10:48:54Z"
   }

@@ -375,6 +375,14 @@
       "organization_id": null
     },
     {
+      "name": "Frank Pallone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Pallone\"}",
+      "organization_id": null
+    },
+    {
       "name": "Michael R. Turner",
       "classification": "primary",
       "entity_type": "person",
@@ -455,7 +463,8 @@
       "M001238",
       "R000621",
       "M001246",
-      "V000136"
+      "V000136",
+      "P000034"
     ],
     "sponsor_bioguides": [
       "T000463"

@@ -1479,6 +1479,14 @@
       "organization_id": null
     },
     {
+      "name": "Bennie G. Thompson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bennie G. Thompson\"}",
+      "organization_id": null
+    },
+    {
       "name": "Glenn Ivey",
       "classification": "primary",
       "entity_type": "person",
@@ -1703,7 +1711,8 @@
       "T000472",
       "M001137",
       "C001055",
-      "J000298"
+      "J000298",
+      "T000193"
     ],
     "sponsor_bioguides": [
       "I000058"

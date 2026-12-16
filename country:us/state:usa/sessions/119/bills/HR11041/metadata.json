@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -137,7 +145,8 @@
       "L000601",
       "D000617",
       "M001231",
-      "J000309"
+      "J000309",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "D000624"

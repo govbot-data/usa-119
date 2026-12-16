@@ -138,6 +138,14 @@
       "organization_id": null
     },
     {
+      "name": "Derek Schmidt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derek Schmidt\"}",
+      "organization_id": null
+    },
+    {
       "name": "Laurel M. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -195,7 +203,8 @@
       "F000485",
       "S001224",
       "G000576",
-      "P000622"
+      "P000622",
+      "S001228"
     ],
     "sponsor_bioguides": [
       "L000597"

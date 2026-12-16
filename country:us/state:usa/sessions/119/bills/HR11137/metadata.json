@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Blake D. Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "T000460"
+      "T000460",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "M001213"

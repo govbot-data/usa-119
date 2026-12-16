@@ -46,7 +46,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6404-6405)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -68,7 +68,7 @@
       }
     },
     {
-      "description": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "description": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -189,7 +189,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T15:28:58Z",
+    "logs_latest_update": "2026-12-16T02:06:59Z",
     "text_extraction_latest_update": "2026-12-12T15:50:27.127500Z",
     "text_extraction_from_logs_update": "2026-12-12T15:28:58Z"
   }

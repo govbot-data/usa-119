@@ -63,6 +63,16 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:08Z"
       }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 1700 Reported to House. Rule provides for consideration of H.R. 11245 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read.",
+      "date": "2026-12-14T22:52:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -78,6 +88,11 @@
   "related_bills": [
     {
       "identifier": "HRES 1691",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1700",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -235,7 +250,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:08Z",
+    "logs_latest_update": "2026-12-16T02:06:49Z",
     "text_extraction_latest_update": "2026-12-12T17:08:59.990158Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:08Z"
   }

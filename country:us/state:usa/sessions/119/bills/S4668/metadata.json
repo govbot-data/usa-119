@@ -319,6 +319,16 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:07Z"
       }
+    },
+    {
+      "description": "Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit.",
+      "date": "2026-12-14T22:49:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:53Z"
+      }
     }
   ],
   "sponsorships": [
@@ -411,6 +421,16 @@
     },
     {
       "identifier": "HR 9137",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1698",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11170",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -1323,7 +1343,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:07Z",
+    "logs_latest_update": "2026-12-16T02:06:53Z",
     "text_extraction_latest_update": "2026-12-12T19:21:17.168187Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:07Z"
   }

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To approve the location of a commemorative work for Thomas Paine, America\u2019s indispensable and unsung Founding Father."
+      "title": "To approve the location of a commemorative work for Thomas Paine, America's indispensable and unsung Founding Father."
     },
     {
       "note": "",
-      "title": "To approve the location of a commemorative work for Thomas Paine, America's indispensable and unsung Founding Father."
+      "title": "To approve the location of a commemorative work for Thomas Paine, America\u2019s indispensable and unsung Founding Father."
     }
   ],
   "other_identifiers": [
@@ -231,7 +231,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5866",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Referred in Senate",

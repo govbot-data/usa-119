@@ -559,6 +559,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -668,7 +676,8 @@
       "M001160",
       "V000138",
       "W000808",
-      "B001278"
+      "B001278",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "D000216"

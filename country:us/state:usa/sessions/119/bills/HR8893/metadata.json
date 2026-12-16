@@ -104,6 +104,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Valerie P. Foushee",
       "classification": "primary",
       "entity_type": "person",
@@ -166,7 +174,8 @@
       "B001292",
       "F000466",
       "V000138",
-      "H001068"
+      "H001068",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "F000477"

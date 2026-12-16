@@ -479,6 +479,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Raul Ruiz",
       "classification": "primary",
       "entity_type": "person",
@@ -578,7 +586,8 @@
       "S001223",
       "S001225",
       "T000481",
-      "M001238"
+      "M001238",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "R000599"

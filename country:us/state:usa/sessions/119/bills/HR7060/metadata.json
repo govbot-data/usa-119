@@ -135,6 +135,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher R. Deluzio",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher R. Deluzio\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jason Crow",
       "classification": "primary",
       "entity_type": "person",
@@ -191,7 +199,8 @@
       "C001119",
       "N000147",
       "T000488",
-      "M001241"
+      "M001241",
+      "D000530"
     ],
     "sponsor_bioguides": [
       "C001121"

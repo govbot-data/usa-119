@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 2385",
-  "title": "CREATE AI Act of 2025",
+  "title": "CREATE AI Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -11,11 +11,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025"
+      "title": "To establish the National Artificial Intelligence Research Resource, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish the National Artificial Intelligence Research Resource, and for other purposes."
+      "title": "CREATE AI Act of 2025"
+    },
+    {
+      "note": "",
+      "title": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -66,6 +74,90 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:12Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 815.",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Mr. Babin moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-12-14T22:10:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H7120-7122)",
+      "date": "2026-12-14T22:10:38+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2385.",
+      "date": "2026-12-14T22:10:39+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-12-14T22:25:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7120-7121)",
+      "date": "2026-12-14T22:25:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-14T22:25:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:54Z"
       }
     }
   ],
@@ -386,6 +478,21 @@
   ],
   "versions": [
     {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/xml/BILLS-119hr2385rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/pdf/BILLS-119hr2385rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -463,7 +570,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:12Z",
+    "logs_latest_update": "2026-12-16T02:06:54Z",
     "text_extraction_latest_update": "2026-12-12T15:39:39.520724Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
   }

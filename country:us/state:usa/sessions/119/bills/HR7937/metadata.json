@@ -159,6 +159,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald S. Beyer",
       "classification": "primary",
       "entity_type": "person",
@@ -218,7 +226,8 @@
       "L000606",
       "C001119",
       "W000187",
-      "L000273"
+      "L000273",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "B001292"

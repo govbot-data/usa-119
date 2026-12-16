@@ -53,6 +53,14 @@
       "organization_id": null
     },
     {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Hoeven",
       "classification": "primary",
       "entity_type": "person",
@@ -99,7 +107,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001096"
+      "C001096",
+      "L000570"
     ],
     "sponsor_bioguides": [
       "H001061"

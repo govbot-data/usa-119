@@ -74,6 +74,22 @@
       "organization_id": null
     },
     {
+      "name": "Kat Cammack",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kat Cammack\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "W. Gregory Steube",
       "classification": "primary",
       "entity_type": "person",
@@ -101,7 +117,9 @@
       "M001235",
       "C001132",
       "P000622",
-      "N000026"
+      "N000026",
+      "C001039",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "S001214"

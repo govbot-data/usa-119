@@ -139,6 +139,14 @@
       "organization_id": null
     },
     {
+      "name": "Daniel Meuser",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel Meuser\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jay Obernolte",
       "classification": "primary",
       "entity_type": "person",
@@ -189,7 +197,8 @@
       "M000317",
       "C001110",
       "G000607",
-      "Q000023"
+      "Q000023",
+      "M001204"
     ],
     "sponsor_bioguides": [
       "O000019"

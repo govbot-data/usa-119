@@ -85,7 +85,7 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6372-6374; text of amendment in the nature of a substitute: CR S6374)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -102,6 +102,28 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-12T15:29:15Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-14T19:08:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:47Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-14T19:19:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:47Z"
       }
     }
   ],
@@ -249,7 +271,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T15:29:15Z",
+    "logs_latest_update": "2026-12-16T02:06:47Z",
     "text_extraction_latest_update": "2026-12-12T17:44:11.561255Z",
     "text_extraction_from_logs_update": "2026-12-12T15:29:15Z"
   }

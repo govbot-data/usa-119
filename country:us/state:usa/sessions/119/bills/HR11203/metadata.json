@@ -175,6 +175,14 @@
       "organization_id": null
     },
     {
+      "name": "LaMonica McIver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"LaMonica McIver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andr\u00e9 Carson",
       "classification": "primary",
       "entity_type": "person",
@@ -230,7 +238,8 @@
       "W000788",
       "S001200",
       "B001313",
-      "V000130"
+      "V000130",
+      "M001229"
     ],
     "sponsor_bioguides": [
       "C001072"

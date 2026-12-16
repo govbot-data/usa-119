@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sean Casten",
       "classification": "primary",
       "entity_type": "person",
@@ -131,7 +139,8 @@
       "S001157",
       "G000553",
       "T000486",
-      "F000454"
+      "F000454",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "C001117"

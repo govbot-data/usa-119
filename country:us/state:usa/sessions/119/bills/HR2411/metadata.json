@@ -695,6 +695,14 @@
       "organization_id": null
     },
     {
+      "name": "Frank Pallone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Pallone\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andr\u00e9 Carson",
       "classification": "primary",
       "entity_type": "person",
@@ -821,7 +829,8 @@
       "R000305",
       "G000606",
       "A000381",
-      "K000009"
+      "K000009",
+      "P000034"
     ],
     "sponsor_bioguides": [
       "C001072"

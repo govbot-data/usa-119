@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Family and Medical Leave Act of 1993, to repeal certain limits on leave for married individuals employed by the same employer."
+      "title": "Fair Access for Individuals to Receive Leave Act"
     },
     {
       "note": "",
-      "title": "Fair Access for Individuals to Receive Leave Act"
+      "title": "A bill to amend the Family and Medical Leave Act of 1993, to repeal certain limits on leave for married individuals employed by the same employer."
     }
   ],
   "other_identifiers": [
@@ -108,6 +108,70 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T21:22:09Z"
+      }
+    },
+    {
+      "description": "Mr. Mackenzie moved to suspend the rules and pass the bill.",
+      "date": "2026-12-14T20:08:16+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H7064-7065)",
+      "date": "2026-12-14T20:08:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on S. 3321.",
+      "date": "2026-12-14T20:08:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "date": "2026-12-14T20:18:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7064)",
+      "date": "2026-12-14T20:18:29+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-14T20:18:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:49Z"
       }
     }
   ],
@@ -215,7 +279,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:09Z",
+    "logs_latest_update": "2026-12-16T02:06:49Z",
     "text_extraction_latest_update": "2026-12-12T16:28:44.318831Z",
     "text_extraction_from_logs_update": "2026-11-27T21:22:09Z"
   }

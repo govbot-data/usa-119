@@ -151,6 +151,14 @@
       "organization_id": null
     },
     {
+      "name": "Tammy Baldwin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Baldwin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Richard Blumenthal",
       "classification": "primary",
       "entity_type": "person",
@@ -218,7 +226,8 @@
       "M001169",
       "K000394",
       "S001181",
-      "W000779"
+      "W000779",
+      "B001230"
     ],
     "sponsor_bioguides": [
       "B001277"

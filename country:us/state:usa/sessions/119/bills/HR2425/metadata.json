@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pat Fallon",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
       "H001081",
       "V000134",
       "G000589",
-      "N000026"
+      "N000026",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "F000246"

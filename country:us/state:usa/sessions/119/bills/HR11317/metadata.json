@@ -47,6 +47,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Daniel S. Goldman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel S. Goldman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rudy Yakym",
       "classification": "primary",
       "entity_type": "person",
@@ -86,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "G000599"
+    ],
     "sponsor_bioguides": [
       "Y000067"
     ]

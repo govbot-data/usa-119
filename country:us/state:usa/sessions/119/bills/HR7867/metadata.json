@@ -439,6 +439,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -527,7 +535,8 @@
       "D000623",
       "F000483",
       "O000172",
-      "L000562"
+      "L000562",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "D000216"

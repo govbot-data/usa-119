@@ -133,6 +133,14 @@
       "organization_id": null
     },
     {
+      "name": "Elissa Slotkin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Elissa Slotkin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sheldon Whitehouse",
       "classification": "primary",
       "entity_type": "person",
@@ -189,7 +197,8 @@
       "G000555",
       "M001111",
       "S001150",
-      "C001088"
+      "C001088",
+      "S001208"
     ],
     "sponsor_bioguides": [
       "W000802"

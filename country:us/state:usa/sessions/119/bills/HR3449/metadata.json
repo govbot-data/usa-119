@@ -1265,6 +1265,14 @@
       "organization_id": null
     },
     {
+      "name": "Lauren Underwood",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lauren Underwood\"}",
+      "organization_id": null
+    },
+    {
       "name": "Henry C. \"Hank\" Johnson",
       "classification": "primary",
       "entity_type": "person",
@@ -1455,7 +1463,8 @@
       "D000230",
       "M001245",
       "B001278",
-      "R000621"
+      "R000621",
+      "U000040"
     ],
     "sponsor_bioguides": [
       "J000288"

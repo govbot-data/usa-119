@@ -89,6 +89,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jerry Moran",
       "classification": "primary",
       "entity_type": "person",
@@ -143,7 +151,8 @@
     "cosponsor_bioguides": [
       "K000383",
       "R000605",
-      "B001299"
+      "B001299",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "M000934"

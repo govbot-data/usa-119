@@ -63,6 +63,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ted Lieu",
       "classification": "primary",
       "entity_type": "person",
@@ -110,7 +118,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "T000468",
-      "N000147"
+      "N000147",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "L000582"

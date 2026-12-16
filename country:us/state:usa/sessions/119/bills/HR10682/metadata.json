@@ -170,6 +170,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nicole Malliotakis",
       "classification": "primary",
       "entity_type": "person",
@@ -231,7 +239,8 @@
       "A000372",
       "T000478",
       "G000583",
-      "S001185"
+      "S001185",
+      "D000230"
     ],
     "sponsor_bioguides": [
       "M000317"

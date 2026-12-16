@@ -165,6 +165,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Patty Murray",
       "classification": "primary",
       "entity_type": "person",
@@ -247,7 +255,8 @@
       "H000273",
       "K000367",
       "M000934",
-      "K000383"
+      "K000383",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "M001111"

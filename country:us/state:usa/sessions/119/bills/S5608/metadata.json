@@ -239,6 +239,14 @@
       "organization_id": null
     },
     {
+      "name": "Jacky Rosen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jacky Rosen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Crapo",
       "classification": "primary",
       "entity_type": "person",
@@ -301,7 +309,8 @@
       "C000127",
       "C001113",
       "G000574",
-      "S001181"
+      "S001181",
+      "R000608"
     ],
     "sponsor_bioguides": [
       "C000880"

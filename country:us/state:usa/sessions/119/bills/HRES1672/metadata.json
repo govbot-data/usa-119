@@ -384,6 +384,14 @@
       "organization_id": null
     },
     {
+      "name": "Seth Magaziner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Magaziner\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rashida Tlaib",
       "classification": "primary",
       "entity_type": "person",
@@ -466,7 +474,8 @@
       "B001313",
       "H001094",
       "B001278",
-      "J000298"
+      "J000298",
+      "M001223"
     ],
     "sponsor_bioguides": [
       "T000481"

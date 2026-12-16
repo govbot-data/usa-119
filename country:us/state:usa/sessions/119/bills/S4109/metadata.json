@@ -77,7 +77,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6386-6387)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -87,7 +87,7 @@
       }
     },
     {
-      "description": "The committee substitute withdrawn by Unanimous Consent.",
+      "description": "The committee substitute withdrawn by Unanimous Consent. (CR S6386-6387)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -109,7 +109,7 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6387)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -126,6 +126,28 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-12T15:29:00Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-14T19:08:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:53Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-14T19:20:04+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:53Z"
       }
     }
   ],
@@ -258,7 +280,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T15:29:00Z",
+    "logs_latest_update": "2026-12-16T02:06:53Z",
     "text_extraction_latest_update": "2026-12-12T17:53:34.332963Z",
     "text_extraction_from_logs_update": "2026-12-12T15:29:00Z"
   }

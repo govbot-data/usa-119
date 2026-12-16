@@ -1039,6 +1039,14 @@
       "organization_id": null
     },
     {
+      "name": "Greg Landsman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Greg Landsman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gwen Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -1208,7 +1216,8 @@
       "B001313",
       "T000491",
       "H001066",
-      "S001190"
+      "S001190",
+      "L000601"
     ],
     "sponsor_bioguides": [
       "M001160"

@@ -383,6 +383,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tom Cole",
       "classification": "primary",
       "entity_type": "person",
@@ -470,7 +478,8 @@
       "H001094",
       "L000560",
       "B001318",
-      "B001315"
+      "B001315",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "C001053"

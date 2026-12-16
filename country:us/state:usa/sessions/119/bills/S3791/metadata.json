@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to reauthorize Regional Ocean Partnerships, and for other purposes."
+      "title": "Regional Ocean Partnerships Reauthorization Act of 2026"
     },
     {
       "note": "",
-      "title": "Regional Ocean Partnerships Reauthorization Act of 2026"
+      "title": "A bill to reauthorize Regional Ocean Partnerships, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -89,13 +89,45 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "description": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401; text of amendment in the nature of a substitute: CR S6401)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-12T15:28:58Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:48Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-14T21:04:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:48Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-14T21:11:10+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:48Z"
       }
     }
   ],
@@ -329,7 +361,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T15:28:58Z",
+    "logs_latest_update": "2026-12-16T02:06:48Z",
     "text_extraction_latest_update": "2026-12-12T16:52:32.032461Z",
     "text_extraction_from_logs_update": "2026-12-12T15:28:58Z"
   }

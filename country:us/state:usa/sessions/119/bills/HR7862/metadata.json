@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Jimmy Patronis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jimmy Patronis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cliff Bentz",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
       "H001101",
       "W000814",
       "G000607",
-      "L000595"
+      "L000595",
+      "P000622"
     ],
     "sponsor_bioguides": [
       "B000668"

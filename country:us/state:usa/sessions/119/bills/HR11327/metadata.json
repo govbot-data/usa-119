@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11327",
-  "title": "To amend the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 to adjust the affordable housing allocations.",
+  "title": "GROW Affordable Housing Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Generating Resources and Opportunities Within Affordable Housing Act"
+    },
+    {
+      "note": "",
+      "title": "To amend the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 to adjust the affordable housing allocations."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11327"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11327ih/xml/BILLS-119hr11327ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11327ih/pdf/BILLS-119hr11327ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

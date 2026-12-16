@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+      "title": "Legislative Branch Appropriations Act, 2027"
     },
     {
       "note": "",
@@ -19,15 +19,15 @@
     },
     {
       "note": "",
-      "title": "Further Continuing Appropriations Act, 2027"
-    },
-    {
-      "note": "",
       "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants."
     },
     {
       "note": "",
-      "title": "Legislative Branch Appropriations Act, 2027"
+      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+    },
+    {
+      "note": "",
+      "title": "Further Continuing Appropriations Act, 2027"
     }
   ],
   "other_identifiers": [
@@ -297,7 +297,7 @@
       }
     },
     {
-      "description": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+      "description": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303. (CR S6351)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -307,7 +307,7 @@
       }
     },
     {
-      "description": "Considered by Senate.",
+      "description": "Considered by Senate. (consideration: CR S6351-6352)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -347,7 +347,7 @@
       }
     },
     {
-      "description": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+      "description": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304. (CR S6393)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -377,7 +377,7 @@
       }
     },
     {
-      "description": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+      "description": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305. (consideration: CR S6393)",
       "date": "2026-12-11T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -406,6 +406,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-12T15:28:59Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T02:06:50Z"
       }
     }
   ],
@@ -656,6 +668,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/uslm/BILLS-119hr1520enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/uslm/BILLS-119hr1520enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/xml/BILLS-119hr1520enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/pdf/BILLS-119hr1520enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed Amendment House",
       "links": [
@@ -1022,7 +1057,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T15:28:59Z",
+    "logs_latest_update": "2026-12-16T02:06:50Z",
     "text_extraction_latest_update": "2026-12-12T15:46:58.373347Z",
     "text_extraction_from_logs_update": "2026-12-12T15:28:59Z"
   }

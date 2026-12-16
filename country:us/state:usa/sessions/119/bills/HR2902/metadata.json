@@ -619,6 +619,14 @@
       "organization_id": null
     },
     {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
       "name": "David G. Valadao",
       "classification": "primary",
       "entity_type": "person",
@@ -735,7 +743,8 @@
       "K000398",
       "J000309",
       "D000623",
-      "M001205"
+      "M001205",
+      "D000629"
     ],
     "sponsor_bioguides": [
       "V000129"

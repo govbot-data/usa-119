@@ -191,6 +191,14 @@
       "organization_id": null
     },
     {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chrissy Houlahan",
       "classification": "primary",
       "entity_type": "person",
@@ -254,7 +262,8 @@
       "T000488",
       "H001103",
       "D000631",
-      "D000629"
+      "D000629",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "H001085"

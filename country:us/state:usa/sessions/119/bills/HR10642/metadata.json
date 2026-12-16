@@ -739,6 +739,14 @@
       "organization_id": null
     },
     {
+      "name": "Bonnie Watson Coleman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bonnie Watson Coleman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Joaquin Castro",
       "classification": "primary",
       "entity_type": "person",
@@ -864,7 +872,8 @@
       "G000604",
       "H001085",
       "T000482",
-      "S001225"
+      "S001225",
+      "W000822"
     ],
     "sponsor_bioguides": [
       "C001091"

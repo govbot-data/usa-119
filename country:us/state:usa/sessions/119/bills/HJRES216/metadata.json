@@ -474,6 +474,14 @@
       "organization_id": null
     },
     {
+      "name": "Analilia Mejia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Analilia Mejia\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nikema Williams",
       "classification": "primary",
       "entity_type": "person",
@@ -593,7 +601,8 @@
       "T000482",
       "U000040",
       "L000582",
-      "W000797"
+      "W000797",
+      "M001246"
     ],
     "sponsor_bioguides": [
       "W000788"

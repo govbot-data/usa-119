@@ -258,6 +258,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Monica De La Cruz",
       "classification": "primary",
       "entity_type": "person",
@@ -342,7 +350,8 @@
       "G000601",
       "H001095",
       "G000589",
-      "E000071"
+      "E000071",
+      "D000230"
     ],
     "sponsor_bioguides": [
       "D000594"

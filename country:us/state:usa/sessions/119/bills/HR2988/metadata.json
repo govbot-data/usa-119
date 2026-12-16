@@ -11,6 +11,14 @@
   "other_titles": [
     {
       "note": "",
+      "title": "Retirement Proxy Protection Act"
+    },
+    {
+      "note": "",
+      "title": "No Discrimination in My Benefits Act"
+    },
+    {
+      "note": "",
       "title": "Providing Complete Information to Retirement Investors Act"
     },
     {
@@ -20,14 +28,6 @@
     {
       "note": "",
       "title": "Increase Retirement Earnings Act"
-    },
-    {
-      "note": "",
-      "title": "Retirement Proxy Protection Act"
-    },
-    {
-      "note": "",
-      "title": "No Discrimination in My Benefits Act"
     }
   ],
   "other_identifiers": [
@@ -257,6 +257,11 @@
     {
       "identifier": "HR 1996",
       "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5339",
+      "legislative_session": "118",
       "relation_type": "companion"
     }
   ],

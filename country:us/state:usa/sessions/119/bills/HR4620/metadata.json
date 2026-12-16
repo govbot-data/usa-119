@@ -650,6 +650,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Flood",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Flood\"}",
+      "organization_id": null
+    },
+    {
       "name": "Beth Van Duyne",
       "classification": "primary",
       "entity_type": "person",
@@ -771,7 +779,8 @@
       "T000478",
       "D000594",
       "L000597",
-      "F000485"
+      "F000485",
+      "F000474"
     ],
     "sponsor_bioguides": [
       "V000134"

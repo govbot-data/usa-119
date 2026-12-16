@@ -75,6 +75,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Wasserman Schultz",
       "classification": "primary",
       "entity_type": "person",
@@ -123,7 +131,8 @@
     "cosponsor_bioguides": [
       "F000472",
       "S001200",
-      "C001039"
+      "C001039",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "W000797"

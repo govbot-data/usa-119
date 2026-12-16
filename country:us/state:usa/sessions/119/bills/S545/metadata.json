@@ -363,6 +363,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Catherine Cortez Masto",
       "classification": "primary",
       "entity_type": "person",
@@ -476,7 +484,8 @@
       "D000563",
       "C001098",
       "M001176",
-      "H001046"
+      "H001046",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "C001113"

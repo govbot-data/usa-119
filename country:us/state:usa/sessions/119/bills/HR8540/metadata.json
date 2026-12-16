@@ -231,6 +231,14 @@
       "organization_id": null
     },
     {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -309,7 +317,8 @@
       "D000530",
       "W000788",
       "H001094",
-      "T000481"
+      "T000481",
+      "D000629"
     ],
     "sponsor_bioguides": [
       "D000624"

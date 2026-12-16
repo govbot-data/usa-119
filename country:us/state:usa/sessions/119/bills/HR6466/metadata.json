@@ -727,6 +727,14 @@
       "organization_id": null
     },
     {
+      "name": "Lloyd Smucker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lloyd Smucker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark B. Messmer",
       "classification": "primary",
       "entity_type": "person",
@@ -857,7 +865,8 @@
       "G000603",
       "J000311",
       "M000871",
-      "S001228"
+      "S001228",
+      "S001199"
     ],
     "sponsor_bioguides": [
       "M001233"

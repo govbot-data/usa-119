@@ -455,6 +455,22 @@
       "organization_id": null
     },
     {
+      "name": "David Schweikert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David Schweikert\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pat Harrigan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pat Harrigan\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald G. Davis",
       "classification": "primary",
       "entity_type": "person",
@@ -545,7 +561,9 @@
       "M001217",
       "F000466",
       "G000581",
-      "R000619"
+      "R000619",
+      "S001183",
+      "H001101"
     ],
     "sponsor_bioguides": [
       "D000230"

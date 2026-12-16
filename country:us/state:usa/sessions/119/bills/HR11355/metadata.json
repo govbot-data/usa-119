@@ -466,6 +466,30 @@
       "organization_id": null
     },
     {
+      "name": "Donald S. Beyer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald S. Beyer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joseph D. Morelle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joseph D. Morelle\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
       "name": "Summer L. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -542,7 +566,10 @@
       "B001285",
       "T000488",
       "D000197",
-      "H001068"
+      "H001068",
+      "B001292",
+      "M001206",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "L000602"

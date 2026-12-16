@@ -239,6 +239,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mario Diaz-Balart",
       "classification": "primary",
       "entity_type": "person",
@@ -318,7 +326,8 @@
       "B001296",
       "S000168",
       "W000797",
-      "O000086"
+      "O000086",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "D000600"

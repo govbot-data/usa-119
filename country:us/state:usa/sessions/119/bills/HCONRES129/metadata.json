@@ -64,6 +64,30 @@
       "organization_id": null
     },
     {
+      "name": "Steny H. Hoyer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steny H. Hoyer\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Betty McCollum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Betty McCollum\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marcy Kaptur",
       "classification": "primary",
       "entity_type": "person",
@@ -106,7 +130,10 @@
     "cosponsor_bioguides": [
       "C001126",
       "F000459",
-      "K000404"
+      "K000404",
+      "H000874",
+      "N000147",
+      "M001143"
     ],
     "sponsor_bioguides": [
       "K000009"

@@ -779,6 +779,14 @@
       "organization_id": null
     },
     {
+      "name": "Lloyd Smucker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lloyd Smucker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert E. Latta",
       "classification": "primary",
       "entity_type": "person",
@@ -915,7 +923,8 @@
       "J000311",
       "M001235",
       "V000139",
-      "S001228"
+      "S001228",
+      "S001199"
     ],
     "sponsor_bioguides": [
       "L000566"

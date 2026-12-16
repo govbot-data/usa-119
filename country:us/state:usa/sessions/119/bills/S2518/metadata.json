@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Jacky Rosen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jacky Rosen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Michael Bennet",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +215,8 @@
       "L000570",
       "C001047",
       "T000278",
-      "H000273"
+      "H000273",
+      "R000608"
     ],
     "sponsor_bioguides": [
       "B001267"

@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -167,7 +175,8 @@
       "B001298",
       "C001059",
       "O000173",
-      "S000168"
+      "S000168",
+      "D000230"
     ],
     "sponsor_bioguides": [
       "G000583"
