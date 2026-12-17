@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><bill xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>119 S 2339 ENR: To reauthorize the Young Women’s Breast Health Education and Awareness Requires Learning Young Act of 2009.</dc:title>
+<dc:type>Senate Bill</dc:type><docNumber>2339</docNumber><citableAs>119 S 2339 ENR</citableAs>
+<citableAs>119s2339enr</citableAs>
+<citableAs>119 S. 2339 ENR</citableAs>
+<dc:creator>United States Senate</dc:creator><dc:publisher>United States Government Publishing Office</dc:publisher><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights><docStage>ENR</docStage>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-12</processedDate>
+<congress>119</congress><session>2</session><publicPrivate>public</publicPrivate>
+</meta>
+<preface><dc:type>S.</dc:type><docNumber>2339</docNumber>
+
+<congress style="-uslm-lc:I665502" value="119">One Hundred Nineteenth Congress of the United States of America</congress><session style="-uslm-lc:I665503" value="2">A T T  H  E S  E  C  O  N  D S  E  S  S  I  O  N</session>
+<enrolledDateline style="-uslm-lc:I665504">Begun and held at the City of Washington on Saturday, the third day of January, two thousand and twenty six</enrolledDateline>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize18" style="-uslm-lc:I665505">An Act</docTitle>
+<officialTitle class="centered fontsize8" style="-uslm-lc:I665511">To reauthorize the Young Women’s Breast Health Education and Awareness Requires Learning Young Act of 2009.<?GPOvSpace 08?></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I650120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula>
+<section id="d558e62" identifier="/us/bill/119/s/2339/s1" style="-uslm-lc:I650146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I650120">  This Act may be cited as the “<shortTitle role="act">EARLY Act Reauthorization of 2025</shortTitle>”.</content></section>
+<section id="d558e72" identifier="/us/bill/119/s/2339/s2" role="instruction" style="-uslm-lc:I650141"><num class="bold" value="2">SEC. 2. </num><heading>REAUTHORIZATION OF THE YOUNG WOMEN’S BREAST HEALTH EDUCATION AND AWARENESS REQUIRES LEARNING YOUNG ACT OF 2009.</heading><content style="-uslm-lc:I650120">  Section 399NN(h) of the Public Health Service Act (<ref href="/us/usc/t42/s280m/h">42 U.S.C. 280m(h)</ref>) <amendingAction type="amend">is amended</amendingAction> by <amendingAction type="delete">striking</amendingAction> “<quotedText>2022 through 2026</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>2027 through 2031</quotedText>”.</content></section>
+</main>
+<signatures>
+<signature><role style="-uslm-lc:I650114">Speaker of the House of Representatives.</role></signature>
+<signature><role style="-uslm-lc:I650114">Vice President of the United States and  President of the Senate.</role></signature>
+</signatures>
+</bill>
