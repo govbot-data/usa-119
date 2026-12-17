@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11376",
-  "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+  "title": "Examining Educational Redlining in Lending Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11376"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11376ih/xml/BILLS-119hr11376ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11376ih/pdf/BILLS-119hr11376ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

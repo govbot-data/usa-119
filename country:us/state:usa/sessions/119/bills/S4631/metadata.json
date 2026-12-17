@@ -55,16 +55,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-05-21T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:16Z"
-      }
-    },
-    {
       "description": "Received in the House.",
       "date": "2026-05-21T19:18:44+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -179,6 +169,36 @@
       "_processing": {
         "log_file_created": "2026-12-10T21:48:26Z"
       }
+    },
+    {
+      "description": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 4631 by Unanimous Consent.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:01Z"
+      }
+    },
+    {
+      "description": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:01Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -219,9 +239,37 @@
       "identifier": "S 4952",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5725",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4631enr/uslm/BILLS-119s4631enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4631enr/uslm/BILLS-119s4631enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4631enr/xml/BILLS-119s4631enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4631enr/pdf/BILLS-119s4631enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed Amendment House",
       "links": [
@@ -295,7 +343,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:48:26Z",
+    "logs_latest_update": "2026-12-17T12:16:01Z",
     "text_extraction_latest_update": "2026-12-12T16:26:41.627431Z",
     "text_extraction_from_logs_update": "2026-12-10T21:48:26Z"
   }

@@ -1583,6 +1583,14 @@
       "organization_id": null
     },
     {
+      "name": "James P. McGovern",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James P. McGovern\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald Norcross",
       "classification": "primary",
       "entity_type": "person",
@@ -1835,7 +1843,8 @@
       "V000138",
       "G000606",
       "P000597",
-      "K000009"
+      "K000009",
+      "M000312"
     ],
     "sponsor_bioguides": [
       "N000188"

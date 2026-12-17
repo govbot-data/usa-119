@@ -50,6 +50,14 @@
       "organization_id": null
     },
     {
+      "name": "Wesley Bell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wesley Bell\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jill N. Tokuda",
       "classification": "primary",
       "entity_type": "person",
@@ -74,7 +82,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "H001100"
+      "H001100",
+      "B001324"
     ],
     "sponsor_bioguides": [
       "T000487"

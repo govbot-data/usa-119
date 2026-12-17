@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Family and Medical Leave Act of 1993, to repeal certain limits on leave for married individuals employed by the same employer."
+      "title": "Fair Access for Individuals to Receive Leave Act"
     },
     {
       "note": "",
-      "title": "Fair Access for Individuals to Receive Leave Act"
+      "title": "A bill to amend the Family and Medical Leave Act of 1993, to repeal certain limits on leave for married individuals employed by the same employer."
     }
   ],
   "other_identifiers": [
@@ -141,7 +141,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7064)",
       "date": "2026-12-14T20:18:29+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -222,6 +222,21 @@
   ],
   "versions": [
     {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321enr/xml/BILLS-119s3321enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321enr/pdf/BILLS-119s3321enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in Senate",
       "links": [
         {
@@ -279,7 +294,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:49Z",
+    "logs_latest_update": "2026-12-17T12:15:56Z",
     "text_extraction_latest_update": "2026-12-16T02:08:55.102115Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:49Z"
   }

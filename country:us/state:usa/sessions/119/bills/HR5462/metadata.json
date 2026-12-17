@@ -159,6 +159,14 @@
       "organization_id": null
     },
     {
+      "name": "Brendan F. Boyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brendan F. Boyle\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel S. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -212,7 +220,8 @@
       "N000002",
       "H001090",
       "T000488",
-      "C001080"
+      "C001080",
+      "B001296"
     ],
     "sponsor_bioguides": [
       "G000599"

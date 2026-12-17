@@ -88,6 +88,22 @@
       "organization_id": null
     },
     {
+      "name": "Teresa Leger Fernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Teresa Leger Fernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Aumua Amata Coleman Radewagen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Aumua Amata Coleman Radewagen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marcy Kaptur",
       "classification": "primary",
       "entity_type": "person",
@@ -133,7 +149,9 @@
       "K000404",
       "H000874",
       "N000147",
-      "M001143"
+      "M001143",
+      "L000273",
+      "R000600"
     ],
     "sponsor_bioguides": [
       "K000009"

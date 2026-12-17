@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 5194",
-  "title": "A bill to amend title 28, United States Code, to improve the maintenance, alteration, and construction of United States courthouses, and for other purposes.",
+  "title": "Judicial Space and Facilities Management Effectiveness Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Judicial Space and Facilities Management Effectiveness Act of 2026"
+      "title": "A bill to amend title 28, United States Code, to improve the maintenance, alteration, and construction of United States courthouses, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -101,6 +101,14 @@
       "organization_id": null
     },
     {
+      "name": "Edward J. Markey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Edward J. Markey\"}",
+      "organization_id": null
+    },
+    {
       "name": "Richard J. Durbin",
       "classification": "primary",
       "entity_type": "person",
@@ -147,7 +155,8 @@
       "D000622",
       "T000476",
       "S001150",
-      "B001305"
+      "B001305",
+      "M000133"
     ],
     "sponsor_bioguides": [
       "D000563"

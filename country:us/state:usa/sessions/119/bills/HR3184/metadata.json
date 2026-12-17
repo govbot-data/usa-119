@@ -1325,6 +1325,14 @@
       "organization_id": null
     },
     {
+      "name": "Betty McCollum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Betty McCollum\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -1528,7 +1536,8 @@
       "F000468",
       "B001296",
       "C001136",
-      "S001159"
+      "S001159",
+      "M001143"
     ],
     "sponsor_bioguides": [
       "D000624"

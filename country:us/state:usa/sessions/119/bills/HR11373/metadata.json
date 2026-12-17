@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11373",
-  "title": "SECURE 2.0 Technical Corrections Act of 2026",
+  "title": "To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -11,7 +11,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022."
+      "title": "SECURE 2.0 Technical Corrections Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Recover COVID Unemployment Fraud in Banks Act"
+    },
+    {
+      "note": "",
+      "title": "Taxpayer Assistance and Service Act"
+    },
+    {
+      "note": "",
+      "title": "TAS Act"
     }
   ],
   "other_identifiers": [
@@ -95,7 +107,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357).",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)",
       "date": "2026-12-15T00:08:13+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -126,6 +138,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:06:59Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:18Z"
       }
     }
   ],
@@ -165,6 +187,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11373eh/xml/BILLS-119hr11373eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11373eh/pdf/BILLS-119hr11373eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -210,7 +247,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:59Z",
+    "logs_latest_update": "2026-12-17T12:16:18Z",
     "text_extraction_latest_update": "2026-12-16T02:08:55.350084Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:59Z"
   }

@@ -199,6 +199,14 @@
       "organization_id": null
     },
     {
+      "name": "Troy Downing",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy Downing\"}",
+      "organization_id": null
+    },
+    {
       "name": "John R. Moolenaar",
       "classification": "primary",
       "entity_type": "person",
@@ -257,7 +265,8 @@
       "J000307",
       "G000607",
       "F000474",
-      "F000475"
+      "F000475",
+      "D000634"
     ],
     "sponsor_bioguides": [
       "M001194"

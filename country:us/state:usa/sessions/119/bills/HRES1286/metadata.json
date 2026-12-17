@@ -496,6 +496,14 @@
       "organization_id": null
     },
     {
+      "name": "Ilhan Omar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ilhan Omar\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -592,7 +600,8 @@
       "K000385",
       "K000402",
       "R000621",
-      "M001231"
+      "M001231",
+      "O000173"
     ],
     "sponsor_bioguides": [
       "D000216"

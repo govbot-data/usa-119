@@ -69,6 +69,14 @@
       "organization_id": null
     },
     {
+      "name": "Todd Young",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Todd Young\"}",
+      "organization_id": null
+    },
+    {
       "name": "Thomas Roland Tillis",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
     "cosponsor_bioguides": [
       "C001088",
       "C000880",
-      "C001113"
+      "C001113",
+      "Y000064"
     ],
     "sponsor_bioguides": [
       "T000476"

@@ -777,6 +777,14 @@
       "organization_id": null
     },
     {
+      "name": "Lois Frankel",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lois Frankel\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gerald E. Connolly",
       "classification": "primary",
       "entity_type": "person",
@@ -912,7 +920,8 @@
       "J000298",
       "C001125",
       "M001246",
-      "A000380"
+      "A000380",
+      "F000462"
     ],
     "sponsor_bioguides": [
       "C001078"

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11306",
-  "title": "To require the Director of the National Science Foundation to support certain research on light pollution and the effects of such pollution on the environment, public health, and the expenditure of energy, and for other purposes.",
+  "title": "Artificial Light At Night Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Director of the National Science Foundation to support certain research on light pollution and the effects of such pollution on the environment, public health, and the expenditure of energy, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11306"
@@ -42,6 +47,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christian D. Menefee",
       "classification": "primary",
       "entity_type": "person",
@@ -51,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11306ih/xml/BILLS-119hr11306ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11306ih/pdf/BILLS-119hr11306ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -65,7 +94,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "L000397"
+    ],
     "sponsor_bioguides": [
       "M001245"
     ]

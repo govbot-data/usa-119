@@ -44,6 +44,86 @@
       "_processing": {
         "log_file_created": "2026-12-16T02:06:49Z"
       }
+    },
+    {
+      "description": "Considered as privileged matter. (consideration: CR H7193-7198; text: CR H7193)",
+      "date": "2026-12-15T18:19:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with one hour of debate on H. Res. 1699.",
+      "date": "2026-12-15T18:21:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Res. 1699, the Chair put the question on ordering the previous question and by voice vote announced the ayes had prevailed. Mr. McGovern demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "date": "2026-12-15T18:54:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business. (consideration: CR H7201-7202)",
+      "date": "2026-12-15T20:45:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "On ordering the previous question Agreed to by the Yeas and Nays: 213 - 210 (Roll no. 358).",
+      "date": "2026-12-15T21:15:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "Failed of passage/not agreed to in House On agreeing to the resolution Failed by recorded vote: 212 - 216 (Roll no. 359).",
+      "date": "2026-12-15T21:55:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "On agreeing to the resolution Failed by recorded vote: 212 - 216 (Roll no. 359).",
+      "date": "2026-12-15T21:55:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-15T21:55:11+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:15:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -117,7 +197,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:49Z",
+    "logs_latest_update": "2026-12-17T12:15:57Z",
     "text_extraction_latest_update": "2026-12-16T02:09:22.714775Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:49Z"
   }

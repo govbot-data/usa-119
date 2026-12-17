@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 6703",
-  "title": "Lower Health Care Premiums for All Americans Act",
+  "title": "America the Beautiful Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -9,6 +9,10 @@
   "subject": [],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Lower Health Care Premiums for All Americans Act"
+    },
     {
       "note": "",
       "title": "To ensure access to affordable health insurance."
@@ -177,13 +181,55 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2025-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:56Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:03Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:03Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:03Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:03Z"
       }
     }
   ],
@@ -211,6 +257,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed Amendment Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6703eas/xml/BILLS-119hr6703eas.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6703eas/pdf/BILLS-119hr6703eas.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    },
+    {
       "note": "Introduced in House",
       "links": [
         {
@@ -227,6 +288,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "SAMDT 7093",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7093",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "CBO: Estimated Budgetary Effects of H.R. 6703, the Lower Health Care Premiums for All Americans Act",
       "links": [
@@ -263,7 +335,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:34:56Z",
+    "logs_latest_update": "2026-12-17T12:16:03Z",
     "text_extraction_latest_update": "2026-12-12T15:57:31.343518Z",
     "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
   }

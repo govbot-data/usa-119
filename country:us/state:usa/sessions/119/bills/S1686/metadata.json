@@ -141,6 +141,30 @@
       "organization_id": null
     },
     {
+      "name": "Mark Kelly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Kelly\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy Baldwin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Baldwin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
       "name": "Todd Young",
       "classification": "primary",
       "entity_type": "person",
@@ -208,7 +232,10 @@
       "D000563",
       "A000382",
       "K000367",
-      "V000128"
+      "V000128",
+      "K000377",
+      "B001230",
+      "C001113"
     ],
     "sponsor_bioguides": [
       "Y000064"

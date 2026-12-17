@@ -607,6 +607,14 @@
       "organization_id": null
     },
     {
+      "name": "George Latimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"George Latimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -727,7 +735,8 @@
       "F000475",
       "F000470",
       "F000469",
-      "M001234"
+      "M001234",
+      "L000606"
     ],
     "sponsor_bioguides": [
       "K000376"

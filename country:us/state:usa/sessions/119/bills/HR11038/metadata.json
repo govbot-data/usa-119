@@ -155,6 +155,14 @@
       "organization_id": null
     },
     {
+      "name": "Ed Case",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ed Case\"}",
+      "organization_id": null
+    },
+    {
       "name": "Wesley Bell",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +215,8 @@
       "V000138",
       "Q000023",
       "W000797",
-      "T000468"
+      "T000468",
+      "C001055"
     ],
     "sponsor_bioguides": [
       "B001324"

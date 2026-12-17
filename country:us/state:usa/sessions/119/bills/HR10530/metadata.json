@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alma S. Adams",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "S001223",
       "W000808",
       "N000147",
-      "P000597"
+      "P000597",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "A000370"

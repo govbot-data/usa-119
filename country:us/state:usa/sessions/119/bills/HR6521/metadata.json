@@ -351,6 +351,14 @@
       "organization_id": null
     },
     {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel S. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -428,7 +436,8 @@
       "J000310",
       "H001066",
       "L000602",
-      "M001246"
+      "M001246",
+      "C001061"
     ],
     "sponsor_bioguides": [
       "G000599"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Community Involvement in Zone Improvement Plans Act of 2025"
+      "title": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025"
     },
     {
       "note": "",
-      "title": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025"
+      "title": "Community Involvement in Zone Improvement Plans Act of 2025"
     },
     {
       "note": "",
@@ -165,7 +165,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7062)",
       "date": "2026-12-14T19:58:32+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -227,6 +227,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175enr/xml/BILLS-119s3175enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175enr/pdf/BILLS-119s3175enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed in Senate",
       "links": [
@@ -301,7 +316,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:47Z",
+    "logs_latest_update": "2026-12-17T12:15:59Z",
     "text_extraction_latest_update": "2026-12-16T02:09:29.839173Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:47Z"
   }

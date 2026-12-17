@@ -73,6 +73,14 @@
       "organization_id": null
     },
     {
+      "name": "John Cornyn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Cornyn\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rick Scott",
       "classification": "primary",
       "entity_type": "person",
@@ -121,7 +129,8 @@
     "cosponsor_bioguides": [
       "B001305",
       "L000577",
-      "M001244"
+      "M001244",
+      "C001056"
     ],
     "sponsor_bioguides": [
       "S001217"

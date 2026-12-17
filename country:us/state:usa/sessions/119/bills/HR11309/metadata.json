@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11309",
-  "title": "To require the Secretary of Defense to conduct a study and report on the domestic tool and die casting industry, and for other purposes.",
+  "title": "Resilient Supply Chains for Troops Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Secretary of Defense to conduct a study and report on the domestic tool and die casting industry, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11309"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11309ih/xml/BILLS-119hr11309ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11309ih/pdf/BILLS-119hr11309ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

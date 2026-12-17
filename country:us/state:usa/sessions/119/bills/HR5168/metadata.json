@@ -817,6 +817,14 @@
       "organization_id": null
     },
     {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pablo Jose Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
@@ -957,7 +965,8 @@
       "C001131",
       "M001246",
       "R000617",
-      "V000130"
+      "V000130",
+      "C001061"
     ],
     "sponsor_bioguides": [
       "H001103"

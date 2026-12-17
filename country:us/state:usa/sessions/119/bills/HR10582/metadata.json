@@ -847,6 +847,22 @@
       "organization_id": null
     },
     {
+      "name": "Don Bacon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Don Bacon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nathaniel Moran",
       "classification": "primary",
       "entity_type": "person",
@@ -992,7 +1008,9 @@
       "S001159",
       "M001220",
       "C001110",
-      "G000558"
+      "G000558",
+      "B001298",
+      "C001112"
     ],
     "sponsor_bioguides": [
       "M001224"

@@ -319,6 +319,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Vasquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Vasquez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Carol D. Miller",
       "classification": "primary",
       "entity_type": "person",
@@ -403,7 +411,8 @@
       "C001068",
       "M001219",
       "C001061",
-      "G000599"
+      "G000599",
+      "V000136"
     ],
     "sponsor_bioguides": [
       "M001205"

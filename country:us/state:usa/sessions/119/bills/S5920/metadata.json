@@ -128,6 +128,14 @@
       "organization_id": null
     },
     {
+      "name": "Thomas Roland Tillis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas Roland Tillis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tim Scott",
       "classification": "primary",
       "entity_type": "person",
@@ -162,7 +170,8 @@
       "M001243",
       "B001319",
       "B001299",
-      "M001242"
+      "M001242",
+      "T000476"
     ],
     "sponsor_bioguides": [
       "S001184"

@@ -202,6 +202,14 @@
       "organization_id": null
     },
     {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzanne Bonamici",
       "classification": "primary",
       "entity_type": "person",
@@ -261,7 +269,8 @@
       "T000469",
       "V000136",
       "W000830",
-      "W000808"
+      "W000808",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "B001278"

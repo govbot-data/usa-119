@@ -121,6 +121,22 @@
       "organization_id": null
     },
     {
+      "name": "Chellie Pingree",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chellie Pingree\"}",
+      "organization_id": null
+    },
+    {
+      "name": "George Latimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"George Latimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Daniel S. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -174,7 +190,9 @@
       "V000133",
       "V000138",
       "K000398",
-      "Q000023"
+      "Q000023",
+      "P000597",
+      "L000606"
     ],
     "sponsor_bioguides": [
       "G000599"

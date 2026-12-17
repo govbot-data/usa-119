@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Sarah Elfreth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah Elfreth\"}",
+      "organization_id": null
+    },
+    {
       "name": "Susie Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -124,7 +132,8 @@
     "cosponsor_bioguides": [
       "C001133",
       "S001211",
-      "V000129"
+      "V000129",
+      "E000301"
     ],
     "sponsor_bioguides": [
       "L000590"

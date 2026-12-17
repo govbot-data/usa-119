@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald G. Davis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald G. Davis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Greg Landsman",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "W000795",
       "G000604",
       "S001225",
-      "G000583"
+      "G000583",
+      "D000230"
     ],
     "sponsor_bioguides": [
       "L000601"

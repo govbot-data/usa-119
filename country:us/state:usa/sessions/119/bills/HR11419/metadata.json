@@ -42,6 +42,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Claudia Tenney",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Claudia Tenney\"}",
+      "organization_id": null
+    },
+    {
       "name": "Beth Van Duyne",
       "classification": "primary",
       "entity_type": "person",
@@ -65,7 +73,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "T000478"
+    ],
     "sponsor_bioguides": [
       "V000134"
     ]

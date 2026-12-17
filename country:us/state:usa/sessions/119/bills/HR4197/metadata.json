@@ -543,6 +543,14 @@
       "organization_id": null
     },
     {
+      "name": "George Latimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"George Latimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chris Pappas",
       "classification": "primary",
       "entity_type": "person",
@@ -552,6 +560,26 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "S 1137",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 2629",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4432",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2279",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
     {
       "identifier": "S 2201",
       "legislative_session": "119",
@@ -650,7 +678,8 @@
       "G000598",
       "M001226",
       "C001119",
-      "C001125"
+      "C001125",
+      "L000606"
     ],
     "sponsor_bioguides": [
       "P000614"

@@ -70,6 +70,22 @@
       "organization_id": null
     },
     {
+      "name": "Josh Hawley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Hawley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mike Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marsha Blackburn",
       "classification": "primary",
       "entity_type": "person",
@@ -79,7 +95,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres996is/xml/BILLS-119sres996is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres996is/pdf/BILLS-119sres996is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -97,7 +129,9 @@
       "W000800",
       "C001075",
       "B001319",
-      "R000618"
+      "R000618",
+      "H001089",
+      "L000577"
     ],
     "sponsor_bioguides": [
       "B001243"

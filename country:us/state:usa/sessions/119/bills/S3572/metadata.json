@@ -77,6 +77,14 @@
       "organization_id": null
     },
     {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Boozman",
       "classification": "primary",
       "entity_type": "person",
@@ -126,7 +134,8 @@
       "P000145",
       "H001079",
       "L000571",
-      "A000382"
+      "A000382",
+      "C001113"
     ],
     "sponsor_bioguides": [
       "B001236"

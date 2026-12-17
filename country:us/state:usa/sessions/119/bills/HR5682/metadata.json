@@ -234,6 +234,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T02:06:54Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -254,6 +264,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5682enr/uslm/BILLS-119hr5682enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5682enr/uslm/BILLS-119hr5682enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5682enr/xml/BILLS-119hr5682enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5682enr/pdf/BILLS-119hr5682enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -378,7 +411,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:54Z",
+    "logs_latest_update": "2026-12-17T12:16:09Z",
     "text_extraction_latest_update": "2026-12-16T02:09:25.189854Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:54Z"
   }

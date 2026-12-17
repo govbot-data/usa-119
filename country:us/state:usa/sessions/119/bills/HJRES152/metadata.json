@@ -146,6 +146,14 @@
       "organization_id": null
     },
     {
+      "name": "Diana Harshbarger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Harshbarger\"}",
+      "organization_id": null
+    },
+    {
       "name": "Laurel M. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -204,7 +212,8 @@
       "S001224",
       "G000576",
       "P000622",
-      "S001228"
+      "S001228",
+      "H001086"
     ],
     "sponsor_bioguides": [
       "L000597"

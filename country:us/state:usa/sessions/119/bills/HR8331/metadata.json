@@ -135,6 +135,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald Norcross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald Norcross\"}",
+      "organization_id": null
+    },
+    {
       "name": "Abraham J. Hamadeh",
       "classification": "primary",
       "entity_type": "person",
@@ -185,7 +193,8 @@
       "D000230",
       "M001219",
       "F000484",
-      "F000472"
+      "F000472",
+      "N000188"
     ],
     "sponsor_bioguides": [
       "H001098"

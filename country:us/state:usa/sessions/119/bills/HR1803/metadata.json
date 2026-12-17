@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "George Latimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"George Latimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Grace Meng",
       "classification": "primary",
       "entity_type": "person",
@@ -171,7 +179,8 @@
       "F000466",
       "C001068",
       "K000402",
-      "T000486"
+      "T000486",
+      "L000606"
     ],
     "sponsor_bioguides": [
       "M001188"

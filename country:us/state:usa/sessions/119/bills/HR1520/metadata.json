@@ -11,15 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants."
-    },
-    {
-      "note": "",
       "title": "Further Continuing Appropriations Act, 2027"
-    },
-    {
-      "note": "",
-      "title": "Further Surface Transportation Extension Act of 2026"
     },
     {
       "note": "",
@@ -27,7 +19,19 @@
     },
     {
       "note": "",
+      "title": "Further Surface Transportation Extension Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes."
+    },
+    {
+      "note": "",
       "title": "Legislative Branch Appropriations Act, 2027"
+    },
+    {
+      "note": "",
+      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants."
     }
   ],
   "other_identifiers": [
@@ -418,6 +422,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:06:50Z"
+      }
+    },
+    {
+      "description": "Became Public Law No: 119-163.",
+      "date": "2026-12-12T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:01Z"
       }
     }
   ],
@@ -1004,7 +1020,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-163",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ163/PLAW-119publ163.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
@@ -1057,7 +1082,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:50Z",
+    "logs_latest_update": "2026-12-17T12:16:01Z",
     "text_extraction_latest_update": "2026-12-16T02:08:47.449878Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:50Z"
   }

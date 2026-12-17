@@ -629,6 +629,14 @@
       "organization_id": null
     },
     {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andr\u00e9 Carson",
       "classification": "primary",
       "entity_type": "person",
@@ -737,7 +745,8 @@
       "J000310",
       "K000402",
       "C001080",
-      "M001208"
+      "M001208",
+      "G000606"
     ],
     "sponsor_bioguides": [
       "C001072"

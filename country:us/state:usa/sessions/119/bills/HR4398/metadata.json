@@ -1339,6 +1339,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tom Emmer",
       "classification": "primary",
       "entity_type": "person",
@@ -1543,7 +1551,8 @@
       "S001190",
       "B001281",
       "G000583",
-      "H001068"
+      "H001068",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "E000294"

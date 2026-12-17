@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Vasquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Vasquez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steven Horsford",
       "classification": "primary",
       "entity_type": "person",
@@ -155,7 +163,8 @@
       "R000621",
       "K000389",
       "D000629",
-      "L000593"
+      "L000593",
+      "V000136"
     ],
     "sponsor_bioguides": [
       "H001066"

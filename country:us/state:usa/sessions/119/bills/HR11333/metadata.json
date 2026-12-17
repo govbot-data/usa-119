@@ -75,7 +75,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7059)",
       "date": "2026-12-14T19:47:42+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -107,6 +107,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T02:07:00Z"
       }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:16:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -121,6 +131,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11333eh/xml/BILLS-119hr11333eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11333eh/pdf/BILLS-119hr11333eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -162,7 +187,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:07:00Z",
+    "logs_latest_update": "2026-12-17T12:16:03Z",
     "text_extraction_latest_update": "2026-12-16T02:08:51.694469Z",
     "text_extraction_from_logs_update": "2026-12-16T02:07:00Z"
   }

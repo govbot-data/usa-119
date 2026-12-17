@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To increase the rates of pay under the statutory pay systems and for prevailing rate employees by 4.1 percent, and for other purposes."
+      "title": "Federal Adjustment of Income Rates Act"
     },
     {
       "note": "",
-      "title": "Federal Adjustment of Income Rates Act"
+      "title": "To increase the rates of pay under the statutory pay systems and for prevailing rate employees by 4.1 percent, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -403,6 +403,14 @@
       "organization_id": null
     },
     {
+      "name": "Lois Frankel",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lois Frankel\"}",
+      "organization_id": null
+    },
+    {
       "name": "James R. Walkinshaw",
       "classification": "primary",
       "entity_type": "person",
@@ -502,7 +510,8 @@
       "V000130",
       "L000560",
       "L000397",
-      "M001232"
+      "M001232",
+      "F000462"
     ],
     "sponsor_bioguides": [
       "W000831"

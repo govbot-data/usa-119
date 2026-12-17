@@ -69,6 +69,30 @@
       "organization_id": null
     },
     {
+      "name": "Shelley Moore Capito",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shelley Moore Capito\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Daines",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Daines\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cindy Hyde-Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -111,7 +135,10 @@
     "cosponsor_bioguides": [
       "K000383",
       "R000584",
-      "D000622"
+      "D000622",
+      "C001047",
+      "D000618",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "H001079"

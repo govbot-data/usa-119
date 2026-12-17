@@ -85,6 +85,14 @@
       "organization_id": null
     },
     {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kevin Cramer",
       "classification": "primary",
       "entity_type": "person",
@@ -150,7 +158,8 @@
       "L000571",
       "F000479",
       "S001208",
-      "S001217"
+      "S001217",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "C001096"

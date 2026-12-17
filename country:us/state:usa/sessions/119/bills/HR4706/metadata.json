@@ -223,6 +223,14 @@
       "organization_id": null
     },
     {
+      "name": "Troy Downing",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Troy Downing\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mary E. Miller",
       "classification": "primary",
       "entity_type": "person",
@@ -290,7 +298,8 @@
       "B001325",
       "M000194",
       "H001082",
-      "H001086"
+      "H001086",
+      "D000634"
     ],
     "sponsor_bioguides": [
       "M001211"

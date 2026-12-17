@@ -663,6 +663,14 @@
       "organization_id": null
     },
     {
+      "name": "Herbert C. Conaway",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Herbert C. Conaway\"}",
+      "organization_id": null
+    },
+    {
       "name": "Michael Lawler",
       "classification": "primary",
       "entity_type": "person",
@@ -779,7 +787,8 @@
       "D000594",
       "C001072",
       "A000380",
-      "F000485"
+      "F000485",
+      "C001136"
     ],
     "sponsor_bioguides": [
       "L000599"

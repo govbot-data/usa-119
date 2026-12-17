@@ -215,6 +215,14 @@
       "organization_id": null
     },
     {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
       "name": "LaMonica McIver",
       "classification": "primary",
       "entity_type": "person",
@@ -275,7 +283,8 @@
       "C001067",
       "D000096",
       "W000187",
-      "B000490"
+      "B000490",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "M001229"

@@ -105,6 +105,14 @@
       "organization_id": null
     },
     {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Todd Young",
       "classification": "primary",
       "entity_type": "person",
@@ -151,7 +159,8 @@
       "S000148",
       "H001104",
       "W000437",
-      "B001303"
+      "B001303",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "Y000064"

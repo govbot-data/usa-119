@@ -55,6 +55,14 @@
       "organization_id": null
     },
     {
+      "name": "Stephanie I. Bice",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephanie I. Bice\"}",
+      "organization_id": null
+    },
+    {
       "name": "Craig A. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -95,7 +103,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001039"
+      "C001039",
+      "B000740"
     ],
     "sponsor_bioguides": [
       "G000601"

@@ -69,6 +69,22 @@
       "organization_id": null
     },
     {
+      "name": "Ben R. Luj\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben R. Luj\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Curtis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Curtis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tim Sheehy",
       "classification": "primary",
       "entity_type": "person",
@@ -111,7 +127,9 @@
     "cosponsor_bioguides": [
       "C000127",
       "K000377",
-      "M001198"
+      "M001198",
+      "L000570",
+      "C001114"
     ],
     "sponsor_bioguides": [
       "S001232"

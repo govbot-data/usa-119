@@ -391,6 +391,14 @@
       "organization_id": null
     },
     {
+      "name": "Kelly Morrison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly Morrison\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher R. Deluzio",
       "classification": "primary",
       "entity_type": "person",
@@ -479,7 +487,8 @@
       "O000176",
       "B001318",
       "D000197",
-      "F000468"
+      "F000468",
+      "M001234"
     ],
     "sponsor_bioguides": [
       "D000530"

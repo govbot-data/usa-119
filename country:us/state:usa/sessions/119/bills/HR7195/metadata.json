@@ -73,6 +73,14 @@
       "organization_id": null
     },
     {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rick W. Allen",
       "classification": "primary",
       "entity_type": "person",
@@ -114,7 +122,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "F000484",
-      "G000604"
+      "G000604",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "A000372"

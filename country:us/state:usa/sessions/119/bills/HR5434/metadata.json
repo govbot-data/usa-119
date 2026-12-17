@@ -1471,6 +1471,14 @@
       "organization_id": null
     },
     {
+      "name": "Laura Gillen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Gillen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Raja Krishnamoorthi",
       "classification": "primary",
       "entity_type": "person",
@@ -1694,7 +1702,8 @@
       "B001328",
       "W000830",
       "V000136",
-      "B001292"
+      "B001292",
+      "G000602"
     ],
     "sponsor_bioguides": [
       "K000391"

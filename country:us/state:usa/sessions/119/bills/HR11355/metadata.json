@@ -490,6 +490,14 @@
       "organization_id": null
     },
     {
+      "name": "LaMonica McIver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"LaMonica McIver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Summer L. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -569,7 +577,8 @@
       "H001068",
       "B001292",
       "M001206",
-      "N000191"
+      "N000191",
+      "M001229"
     ],
     "sponsor_bioguides": [
       "L000602"

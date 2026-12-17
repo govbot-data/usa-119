@@ -90,6 +90,14 @@
       "organization_id": null
     },
     {
+      "name": "Daniel S. Goldman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel S. Goldman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -119,7 +127,8 @@
       "S001231",
       "K000391",
       "G000587",
-      "C001091"
+      "C001091",
+      "G000599"
     ],
     "sponsor_bioguides": [
       "R000617"

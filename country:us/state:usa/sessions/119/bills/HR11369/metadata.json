@@ -162,6 +162,14 @@
       "organization_id": null
     },
     {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nydia M. Vel\u00e1zquez",
       "classification": "primary",
       "entity_type": "person",
@@ -200,7 +208,8 @@
       "F000476",
       "M001246",
       "J000298",
-      "C001116"
+      "C001116",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "V000081"

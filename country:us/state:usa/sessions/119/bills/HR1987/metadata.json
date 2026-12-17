@@ -321,6 +321,14 @@
       "organization_id": null
     },
     {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher R. Deluzio",
       "classification": "primary",
       "entity_type": "person",
@@ -399,7 +407,8 @@
       "W000797",
       "C001123",
       "W000788",
-      "M001237"
+      "M001237",
+      "D000629"
     ],
     "sponsor_bioguides": [
       "D000530"

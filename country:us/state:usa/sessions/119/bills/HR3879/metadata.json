@@ -77,6 +77,21 @@
   ],
   "related_bills": [
     {
+      "identifier": "S 2456",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4158",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8072",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 2123",
       "legislative_session": "119",
       "relation_type": "companion"

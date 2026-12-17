@@ -473,6 +473,22 @@
       "organization_id": null
     },
     {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy Downing",
       "classification": "primary",
       "entity_type": "person",
@@ -564,7 +580,9 @@
       "H001066",
       "L000397",
       "H001094",
-      "C001117"
+      "C001117",
+      "L000582",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "D000634"

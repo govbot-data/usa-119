@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Vasquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Vasquez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janelle S. Bynum",
       "classification": "primary",
       "entity_type": "person",
@@ -176,7 +184,8 @@
       "K000391",
       "D000635",
       "H001085",
-      "Q000023"
+      "Q000023",
+      "V000136"
     ],
     "sponsor_bioguides": [
       "B001326"

@@ -93,6 +93,14 @@
       "organization_id": null
     },
     {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Raphael Warnock",
       "classification": "primary",
       "entity_type": "person",
@@ -154,7 +162,8 @@
       "W000805",
       "V000128",
       "B001288",
-      "L000570"
+      "L000570",
+      "S001150"
     ],
     "sponsor_bioguides": [
       "W000790"

@@ -167,7 +167,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7114)",
       "date": "2026-12-14T21:48:55+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -276,6 +276,21 @@
   ],
   "versions": [
     {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380enr/xml/BILLS-119s380enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380enr/pdf/BILLS-119s380enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in Senate",
       "links": [
         {
@@ -354,7 +369,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:07:05Z",
+    "logs_latest_update": "2026-12-17T12:16:02Z",
     "text_extraction_latest_update": "2026-12-16T02:08:34.655411Z",
     "text_extraction_from_logs_update": "2026-12-16T02:07:05Z"
   }

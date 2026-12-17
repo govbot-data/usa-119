@@ -101,6 +101,30 @@
       "organization_id": null
     },
     {
+      "name": "Christopher A. Coons",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher A. Coons\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Amy Klobuchar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Amy Klobuchar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Kennedy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Kennedy\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Boozman",
       "classification": "primary",
       "entity_type": "person",
@@ -158,7 +182,10 @@
       "T000476",
       "S001181",
       "B001299",
-      "D000622"
+      "D000622",
+      "C001088",
+      "K000367",
+      "K000393"
     ],
     "sponsor_bioguides": [
       "B001236"

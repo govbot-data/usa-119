@@ -1383,6 +1383,14 @@
       "organization_id": null
     },
     {
+      "name": "Laura Gillen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Gillen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sarah McBride",
       "classification": "primary",
       "entity_type": "person",
@@ -1589,7 +1597,8 @@
       "L000607",
       "M001237",
       "E000301",
-      "B001328"
+      "B001328",
+      "G000602"
     ],
     "sponsor_bioguides": [
       "M001238"

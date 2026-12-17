@@ -94,6 +94,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeff Merkley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeff Merkley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -140,7 +148,8 @@
       "D000622",
       "H001042",
       "S001150",
-      "V000128"
+      "V000128",
+      "M001176"
     ],
     "sponsor_bioguides": [
       "R000608"

@@ -297,6 +297,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher R. Deluzio",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher R. Deluzio\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Bost",
       "classification": "primary",
       "entity_type": "person",
@@ -377,7 +385,8 @@
       "H001058",
       "G000583",
       "B001291",
-      "L000562"
+      "L000562",
+      "D000530"
     ],
     "sponsor_bioguides": [
       "B001295"

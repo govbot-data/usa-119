@@ -143,6 +143,22 @@
       "organization_id": null
     },
     {
+      "name": "Gilbert Ray Cisneros",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gilbert Ray Cisneros\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James R. Walkinshaw",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James R. Walkinshaw\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pablo Jose Hern\u00e1ndez",
       "classification": "primary",
       "entity_type": "person",
@@ -194,7 +210,9 @@
       "E000297",
       "S001230",
       "K000404",
-      "V000136"
+      "V000136",
+      "C001123",
+      "W000831"
     ],
     "sponsor_bioguides": [
       "H001103"

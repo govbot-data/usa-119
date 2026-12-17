@@ -175,6 +175,14 @@
       "organization_id": null
     },
     {
+      "name": "Emanuel Cleaver",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emanuel Cleaver\"}",
+      "organization_id": null
+    },
+    {
       "name": "Zoe Lofgren",
       "classification": "primary",
       "entity_type": "person",
@@ -236,7 +244,8 @@
       "D000623",
       "S001205",
       "S001211",
-      "D000635"
+      "D000635",
+      "C001061"
     ],
     "sponsor_bioguides": [
       "L000397"

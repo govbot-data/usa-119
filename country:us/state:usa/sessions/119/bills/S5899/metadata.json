@@ -168,6 +168,14 @@
       "organization_id": null
     },
     {
+      "name": "Angela Alsobrooks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angela Alsobrooks\"}",
+      "organization_id": null
+    },
+    {
       "name": "Elizabeth A. Warren",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +215,8 @@
       "B001303",
       "S001203",
       "W000800",
-      "P000145"
+      "P000145",
+      "A000382"
     ],
     "sponsor_bioguides": [
       "W000817"
