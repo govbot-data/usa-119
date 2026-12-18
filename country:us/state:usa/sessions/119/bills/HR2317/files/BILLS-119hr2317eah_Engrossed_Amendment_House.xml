@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE amendment-doc PUBLIC "-//US Congress//DTDs/amend.dtd//EN" "amend.dtd">
+<amendment-doc amend-stage="proposed" amend-type="engrossed-amendment" amend-degree="first" key="H"> 
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 2317 EAH: </dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-12-16</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<engrossed-amendment-form>
+<distribution-code display="no"><?xm-replace_text {distribution code}?></distribution-code> 
+<congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session> 
+<current-chamber display="yes">In the House of Representatives, U. S.,</current-chamber> 
+<action> 
+<action-date date="20261216">December 16, 2026</action-date> 
+</action> 
+<legis-type display="yes">HOUSE AMENDMENT TO SENATE AMENDMENT:</legis-type></engrossed-amendment-form> 
+<engrossed-amendment-body> 
+<section section-type="resolved" id="H483024832"> <text>That the House agree to the amendment of the Senate to the bill (H.R. 2317) entitled <quote>An Act to provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.</quote>, with the following</text></section><amendment> <amendment-instruction line-numbers="off"><text>Strike section 915 (and redesignate the subsequent section accordingly).</text></amendment-instruction> </amendment></engrossed-amendment-body><attestation><attestation-group><attestor display="no">Kevin F. McCumber</attestor><role>Clerk.</role></attestation-group></attestation><endorsement></endorsement></amendment-doc> 
+
+
