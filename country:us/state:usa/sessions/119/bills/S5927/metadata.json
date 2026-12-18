@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5927",
-  "title": "A bill to amend title 17, United States Code, to clarify fair use exceptions relating to artificial intelligence training, and for other purposes.",
+  "title": "AI Fair Use Clarification Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 17, United States Code, to clarify fair use exceptions relating to artificial intelligence training, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5927"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5927is/xml/BILLS-119s5927is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5927is/pdf/BILLS-119s5927is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

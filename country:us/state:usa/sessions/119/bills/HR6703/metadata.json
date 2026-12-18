@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Lower Health Care Premiums for All Americans Act"
+      "title": "To ensure access to affordable health insurance."
     },
     {
       "note": "",
-      "title": "To ensure access to affordable health insurance."
+      "title": "Lower Health Care Premiums for All Americans Act"
     }
   ],
   "other_identifiers": [
@@ -149,7 +149,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349).",
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349). (text: CR H5956-5966)",
       "date": "2025-12-17T23:27:54+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -191,7 +191,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6523)",
       "date": "2026-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -230,6 +230,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:16:03Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- House actions: House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:53Z"
+      }
+    },
+    {
+      "description": "House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+      "date": "2026-12-17T04:15:30+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:53Z"
       }
     }
   ],
@@ -335,7 +355,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:03Z",
+    "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-17T12:18:17.788589Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:03Z"
   }

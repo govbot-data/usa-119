@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kim Schrier",
       "classification": "primary",
       "entity_type": "person",
@@ -137,7 +145,8 @@
       "R000599",
       "M001234",
       "D000635",
-      "C001136"
+      "C001136",
+      "N000147"
     ],
     "sponsor_bioguides": [
       "S001216"

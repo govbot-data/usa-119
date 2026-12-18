@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5915",
-  "title": "A bill to amend the Congressional Budget and Impoundment Control Act of 1974 by requiring a distribution analysis of a bill or resolution under certain circumstances, and for other purposes.",
+  "title": "FAIR Scoring Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Congressional Budget and Impoundment Control Act of 1974 by requiring a distribution analysis of a bill or resolution under certain circumstances, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Fiscal Analysis by Income and Race Scoring Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5915"
@@ -57,7 +66,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5915is/xml/BILLS-119s5915is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5915is/pdf/BILLS-119s5915is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

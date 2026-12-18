@@ -15,15 +15,15 @@
     },
     {
       "note": "",
+      "title": "Veterans Infrastructure and Transformation Act of 2026"
+    },
+    {
+      "note": "",
       "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     },
     {
       "note": "",
       "title": "Take Care of America's Veterans Act"
-    },
-    {
-      "note": "",
-      "title": "Veterans Infrastructure and Transformation Act of 2026"
     },
     {
       "note": "",
@@ -223,16 +223,6 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-11-11T19:46:12+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-11-27T21:22:16Z"
-      }
-    },
-    {
       "description": "Received in the Senate, read twice.",
       "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -282,6 +272,66 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:06:51Z"
+      }
+    },
+    {
+      "description": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment.",
+      "date": "2026-12-17T00:54:49+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 9237.",
+      "date": "2026-12-17T00:55:14+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+      "date": "2026-12-17T01:38:40+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+      "date": "2026-12-17T04:25:22+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-17T04:25:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
       }
     }
   ],
@@ -999,7 +1049,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:51Z",
+    "logs_latest_update": "2026-12-18T11:55:57Z",
     "text_extraction_latest_update": "2026-12-16T02:08:51.948627Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:51Z"
   }

@@ -419,6 +419,14 @@
       "organization_id": null
     },
     {
+      "name": "Veronica Escobar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Veronica Escobar\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bill Huizenga",
       "classification": "primary",
       "entity_type": "person",
@@ -520,7 +528,8 @@
       "S001201",
       "R000579",
       "G000604",
-      "K000389"
+      "K000389",
+      "E000299"
     ],
     "sponsor_bioguides": [
       "H001058"

@@ -89,6 +89,14 @@
       "organization_id": null
     },
     {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -138,7 +146,8 @@
       "D000399",
       "S001145",
       "F000477",
-      "R000305"
+      "R000305",
+      "N000147"
     ],
     "sponsor_bioguides": [
       "D000216"

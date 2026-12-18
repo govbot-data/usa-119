@@ -38,6 +38,68 @@
       "_processing": {
         "log_file_created": "2026-12-05T13:59:02Z"
       }
+    },
+    {
+      "description": "Considered by unanimous consent.",
+      "date": "2026-12-17T04:36:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
+    },
+    {
+      "description": "Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.",
+      "date": "2026-12-17T04:36:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
+    },
+    {
+      "description": "Committee on House Administration discharged.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On passage Passed without objection.",
+      "date": "2026-12-17T04:37:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
+    },
+    {
+      "description": "On passage Passed without objection.",
+      "date": "2026-12-17T04:37:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-17T04:37:25+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -68,6 +130,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres226eh/xml/BILLS-119hjres226eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres226eh/pdf/BILLS-119hjres226eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -112,7 +189,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:59:02Z",
+    "logs_latest_update": "2026-12-18T11:56:03Z",
     "text_extraction_latest_update": "2026-12-12T20:36:52.654188Z",
     "text_extraction_from_logs_update": "2026-12-05T13:59:02Z"
   }

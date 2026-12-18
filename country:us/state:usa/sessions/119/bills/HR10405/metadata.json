@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "J. Luis Correa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J. Luis Correa\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -176,7 +184,8 @@
       "C001059",
       "O000173",
       "S000168",
-      "D000230"
+      "D000230",
+      "C001110"
     ],
     "sponsor_bioguides": [
       "G000583"

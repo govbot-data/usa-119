@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
+      "title": "To prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes."
     },
     {
       "note": "",
@@ -19,7 +19,7 @@
     },
     {
       "note": "",
-      "title": "To prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes."
+      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -167,13 +167,45 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:15:59Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
       }
     }
   ],
@@ -363,7 +395,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:15:59Z",
+    "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-17T12:19:08.882871Z",
     "text_extraction_from_logs_update": "2026-12-17T12:15:59Z"
   }

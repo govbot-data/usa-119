@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Stop Antiabortion Disinformation Act"
+      "title": "To prohibit disinformation in the advertising of abortion services, and for other purposes."
     },
     {
       "note": "",
-      "title": "To prohibit disinformation in the advertising of abortion services, and for other purposes."
+      "title": "Stop Antiabortion Disinformation Act"
     }
   ],
   "other_identifiers": [
@@ -739,6 +739,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzanne Bonamici",
       "classification": "primary",
       "entity_type": "person",
@@ -870,7 +878,8 @@
       "R000305",
       "S001190",
       "B001281",
-      "D000623"
+      "D000623",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "B001278"

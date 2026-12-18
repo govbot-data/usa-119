@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11297",
-  "title": "To require the Federal Communications Commission to pause certain proposed rulemaking activities with respect to the E-Rate program, and for other purposes.",
+  "title": "E\u2013Rate Program Protection Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Federal Communications Commission to pause certain proposed rulemaking activities with respect to the E-Rate program, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11297"
@@ -99,7 +104,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11297ih/xml/BILLS-119hr11297ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11297ih/pdf/BILLS-119hr11297ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-09",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

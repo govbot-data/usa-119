@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 647",
-  "title": "Regional Leadership in Wildland Fire Research Act of 2025",
+  "title": "A bill to require the Secretary of Commerce to create regional wildland fire research centers, and for other purposes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Secretary of Commerce to create regional wildland fire research centers, and for other purposes."
+      "title": "Regional Leadership in Wildland Fire Research Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -69,6 +69,14 @@
       "organization_id": null
     },
     {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ben R. Luj\u00e1n",
       "classification": "primary",
       "entity_type": "person",
@@ -111,7 +119,8 @@
     "cosponsor_bioguides": [
       "S001198",
       "S001232",
-      "P000145"
+      "P000145",
+      "C001113"
     ],
     "sponsor_bioguides": [
       "L000570"

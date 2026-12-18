@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes."
+      "title": "Fernley Economic Development Act"
     },
     {
       "note": "",
@@ -19,15 +19,15 @@
     },
     {
       "note": "",
+      "title": "Northern Nevada Economic Development and Conservation Act of 2025"
+    },
+    {
+      "note": "",
       "title": "Elko Economic Development Act"
     },
     {
       "note": "",
-      "title": "Fernley Economic Development Act"
-    },
-    {
-      "note": "",
-      "title": "Northern Nevada Economic Development and Conservation Act of 2025"
+      "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -141,7 +141,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5586-5596)",
       "date": "2026-09-14T22:04:36+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -265,6 +265,26 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:40:11Z"
       }
+    },
+    {
+      "description": "Resolving differences -- House actions: House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
+      }
+    },
+    {
+      "description": "House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
+      "date": "2026-12-16T21:21:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -279,6 +299,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed Amendment House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2317eah/xml/BILLS-119hr2317eah.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2317eah/pdf/BILLS-119hr2317eah.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    },
     {
       "note": "Engrossed Amendment Senate",
       "links": [
@@ -418,7 +453,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:11Z",
+    "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-12T16:16:08.789028Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
   }

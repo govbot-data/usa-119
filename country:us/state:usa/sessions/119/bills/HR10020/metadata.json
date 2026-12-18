@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Maxwell Frost",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maxwell Frost\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "W000831",
       "L000397",
       "E000299",
-      "G000606"
+      "G000606",
+      "F000476"
     ],
     "sponsor_bioguides": [
       "D000624"

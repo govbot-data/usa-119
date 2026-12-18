@@ -11,15 +11,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
+    },
+    {
+      "note": "",
       "title": "To advance responsible policies."
     },
     {
       "note": "",
       "title": "Responsible Legislating Act"
-    },
-    {
-      "note": "",
-      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -219,6 +219,38 @@
       "_processing": {
         "log_file_created": "2026-12-05T13:58:58Z"
       }
+    },
+    {
+      "description": "DEBATE - The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
+      "date": "2026-12-17T04:38:42+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "POSTPONED CONSIDERATION OF VETO MESSAGE - The Chair announced that further consideration of the veto message and the bill, H.R. 185, is postponed until the legislative day of December 17, 2026; and that on that legislative day, the House shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. Agreed to without objection.",
+      "date": "2026-12-17T04:39:42+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Vetoed by President.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -363,7 +395,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:58:58Z",
+    "logs_latest_update": "2026-12-18T11:56:01Z",
     "text_extraction_latest_update": "2026-12-12T16:02:51.933607Z",
     "text_extraction_from_logs_update": "2026-12-05T13:58:58Z"
   }

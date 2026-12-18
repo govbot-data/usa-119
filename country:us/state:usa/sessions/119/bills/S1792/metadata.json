@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 1792",
-  "title": "AI Whistleblower Protection Act",
+  "title": "A bill to prohibit employment discrimination against whistleblowers reporting AI security vulnerabilities or AI violations, and for other purposes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit employment discrimination against whistleblowers reporting AI security vulnerabilities or AI violations, and for other purposes."
+      "title": "AI Whistleblower Protection Act"
     }
   ],
   "other_identifiers": [
@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chuck Grassley",
       "classification": "primary",
       "entity_type": "person",
@@ -212,7 +220,8 @@
       "D000563",
       "C001114",
       "K000377",
-      "S001150"
+      "S001150",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "G000386"

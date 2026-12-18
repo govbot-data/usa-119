@@ -65,13 +65,45 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6566-6567; text: CR S6566-6567)",
       "date": "2026-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:15:58Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-16T17:04:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-16T17:14:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
       }
     }
   ],
@@ -153,7 +185,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:15:58Z",
+    "logs_latest_update": "2026-12-18T11:56:00Z",
     "text_extraction_latest_update": "2026-12-17T12:18:13.271497Z",
     "text_extraction_from_logs_update": "2026-12-17T12:15:58Z"
   }

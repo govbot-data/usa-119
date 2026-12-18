@@ -109,6 +109,14 @@
       "organization_id": null
     },
     {
+      "name": "Peter Welch",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peter Welch\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andy Kim",
       "classification": "primary",
       "entity_type": "person",
@@ -156,7 +164,8 @@
       "M001111",
       "B001303",
       "S001150",
-      "G000555"
+      "G000555",
+      "W000800"
     ],
     "sponsor_bioguides": [
       "K000394"

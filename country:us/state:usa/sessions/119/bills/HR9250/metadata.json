@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 9250",
-  "title": "Great American Outdoors Act 250",
+  "title": "America the Beautiful Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -12,6 +12,10 @@
     {
       "note": "",
       "title": "To modernize and maintain the National Park Service, the United States Fish and Wildlife Service, the Bureau of Land Management, the Forest Service, and the Bureau of Indian Education in celebration of America's 250th anniversary."
+    },
+    {
+      "note": "",
+      "title": "Great American Outdoors Act 250"
     }
   ],
   "other_identifiers": [
@@ -72,6 +76,36 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:10Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-935, Part I.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
+      }
+    },
+    {
+      "description": "Committee on Agriculture discharged.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 817.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:00Z"
       }
     }
   ],
@@ -2213,6 +2247,54 @@
       "organization_id": null
     },
     {
+      "name": "Patrick Ryan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patrick Ryan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Donald Norcross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald Norcross\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Riley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Riley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emilia Strong Sykes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emilia Strong Sykes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bill Foster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bill Foster\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bruce Westerman",
       "classification": "primary",
       "entity_type": "person",
@@ -2223,6 +2305,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9250rh/xml/BILLS-119hr9250rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9250rh/pdf/BILLS-119hr9250rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -2519,7 +2616,13 @@
       "K000401",
       "J000298",
       "C001039",
-      "C001072"
+      "C001072",
+      "R000579",
+      "N000188",
+      "R000622",
+      "S001223",
+      "H001066",
+      "F000454"
     ],
     "sponsor_bioguides": [
       "W000821"
@@ -2532,7 +2635,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:10Z",
+    "logs_latest_update": "2026-12-18T11:56:00Z",
     "text_extraction_latest_update": "2026-12-12T16:04:23.597025Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
   }

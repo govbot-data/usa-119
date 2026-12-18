@@ -56,7 +56,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SRES 650",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "SRES 472",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

@@ -747,6 +747,30 @@
       "organization_id": null
     },
     {
+      "name": "Christian D. Menefee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christian D. Menefee\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kevin Mullin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Mullin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yvette D. Clarke\"}",
+      "organization_id": null
+    },
+    {
       "name": "Joaquin Castro",
       "classification": "primary",
       "entity_type": "person",
@@ -873,7 +897,10 @@
       "H001085",
       "T000482",
       "S001225",
-      "W000822"
+      "W000822",
+      "M001245",
+      "M001225",
+      "C001067"
     ],
     "sponsor_bioguides": [
       "C001091"

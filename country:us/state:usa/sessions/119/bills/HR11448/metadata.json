@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11448",
-  "title": "To authorize payments to the Alabama-Coushatta Tribe of Texas in accordance with the recommendation of the United States Court of Federal Claims, and for other purposes.",
+  "title": "Alabama-Coushatta Tribal Settlement Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To authorize payments to the Alabama-Coushatta Tribe of Texas in accordance with the recommendation of the United States Court of Federal Claims, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11448"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11448ih/xml/BILLS-119hr11448ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11448ih/pdf/BILLS-119hr11448ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

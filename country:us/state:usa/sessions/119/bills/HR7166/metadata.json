@@ -239,6 +239,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bonnie Watson Coleman",
       "classification": "primary",
       "entity_type": "person",
@@ -302,7 +310,8 @@
       "T000481",
       "D000096",
       "C001125",
-      "D000623"
+      "D000623",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "W000822"

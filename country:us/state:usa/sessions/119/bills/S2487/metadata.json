@@ -109,6 +109,22 @@
       "organization_id": null
     },
     {
+      "name": "Angela Alsobrooks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angela Alsobrooks\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy Baldwin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tammy Baldwin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andy Kim",
       "classification": "primary",
       "entity_type": "person",
@@ -162,7 +178,9 @@
       "R000608",
       "C001088",
       "F000479",
-      "P000145"
+      "P000145",
+      "A000382",
+      "B001230"
     ],
     "sponsor_bioguides": [
       "K000394"

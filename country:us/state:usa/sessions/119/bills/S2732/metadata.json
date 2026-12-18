@@ -51,6 +51,16 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:10Z"
       }
+    },
+    {
+      "description": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
+      }
     }
   ],
   "sponsorships": [
@@ -139,7 +149,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:10Z",
+    "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-12T15:57:30.921462Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:10Z"
   }

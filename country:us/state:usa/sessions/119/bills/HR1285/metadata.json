@@ -305,6 +305,14 @@
       "organization_id": null
     },
     {
+      "name": "Young Kim",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Young Kim\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Bost",
       "classification": "primary",
       "entity_type": "person",
@@ -386,7 +394,8 @@
       "G000583",
       "B001291",
       "L000562",
-      "D000530"
+      "D000530",
+      "K000397"
     ],
     "sponsor_bioguides": [
       "B001295"

@@ -154,6 +154,14 @@
       "organization_id": null
     },
     {
+      "name": "Ro Khanna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ro Khanna\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert Garcia",
       "classification": "primary",
       "entity_type": "person",
@@ -191,7 +199,8 @@
       "B001324",
       "S001231",
       "M001241",
-      "W000831"
+      "W000831",
+      "K000389"
     ],
     "sponsor_bioguides": [
       "G000598"

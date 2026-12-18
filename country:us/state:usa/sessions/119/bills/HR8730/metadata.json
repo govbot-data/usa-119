@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries."
+      "title": "To prohibit the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of motor vehicles and related software and hardware associated with foreign adversaries."
     },
     {
       "note": "",
-      "title": "To prohibit the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of motor vehicles and related software and hardware associated with foreign adversaries."
+      "title": "To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries."
     }
   ],
   "other_identifiers": [
@@ -79,7 +79,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6670-6676)",
       "date": "2026-12-09T21:20:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -152,6 +152,78 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:07:05Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Passed Senate with amendments by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Mr. Guthrie moved that the House suspend the rules and agree to the Senate amendments.",
+      "date": "2026-12-17T01:57:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendments to H.R. 8730.",
+      "date": "2026-12-17T01:57:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+      "date": "2026-12-17T02:07:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
       }
     }
   ],
@@ -1582,6 +1654,36 @@
   ],
   "versions": [
     {
+      "note": "Engrossed Amendment Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eas/xml/BILLS-119hr8730eas.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eas/pdf/BILLS-119hr8730eas.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    },
+    {
+      "note": "Placed on Calendar Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730pcs/xml/BILLS-119hr8730pcs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730pcs/pdf/BILLS-119hr8730pcs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in House",
       "links": [
         {
@@ -1613,6 +1715,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "SAMDT 7111",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7111",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "SAMDT 7081",
       "links": [
@@ -1837,7 +1950,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:07:05Z",
+    "logs_latest_update": "2026-12-18T11:55:57Z",
     "text_extraction_latest_update": "2026-12-16T02:08:50.609949Z",
     "text_extraction_from_logs_update": "2026-12-16T02:07:05Z"
   }

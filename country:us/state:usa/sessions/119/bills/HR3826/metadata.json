@@ -167,6 +167,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kim Schrier",
       "classification": "primary",
       "entity_type": "person",
@@ -227,7 +235,8 @@
       "W000795",
       "R000622",
       "R000305",
-      "M001238"
+      "M001238",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "S001216"

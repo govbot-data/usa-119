@@ -63,6 +63,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 11270",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 3146",
       "legislative_session": "118",
       "relation_type": "companion"

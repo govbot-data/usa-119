@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "RESPECT Act of 2025"
+      "title": "Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2025"
     },
     {
       "note": "",
@@ -19,11 +19,11 @@
     },
     {
       "note": "",
-      "title": "Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2025"
+      "title": "A bill to amend title 38, United States Code, to modify the applicability of the authority to reconsider decisions of the Secretary of Veterans Affairs or the Secretary of the Army to inter remains or honor the memory of a person in a national cemetery, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to modify the applicability of the authority to reconsider decisions of the Secretary of Veterans Affairs or the Secretary of the Army to inter remains or honor the memory of a person in a national cemetery, and for other purposes."
+      "title": "RESPECT Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -103,6 +103,28 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:16:06Z"
       }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -157,6 +179,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2807es/xml/BILLS-119s2807es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2807es/pdf/BILLS-119s2807es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -231,7 +268,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:06Z",
+    "logs_latest_update": "2026-12-18T11:55:58Z",
     "text_extraction_latest_update": "2026-12-17T12:19:50.802046Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:06Z"
   }

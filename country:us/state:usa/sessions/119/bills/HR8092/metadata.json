@@ -489,6 +489,14 @@
       "organization_id": null
     },
     {
+      "name": "Nikema Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nikema Williams\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy Downing",
       "classification": "primary",
       "entity_type": "person",
@@ -582,7 +590,8 @@
       "H001094",
       "C001117",
       "L000582",
-      "H001068"
+      "H001068",
+      "W000788"
     ],
     "sponsor_bioguides": [
       "D000634"

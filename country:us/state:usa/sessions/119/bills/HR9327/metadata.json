@@ -175,13 +175,23 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6567)",
       "date": "2026-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:16:01Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
       }
     }
   ],
@@ -268,6 +278,14 @@
       "note": "Enrolled Bill",
       "links": [
         {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9327enr/uslm/BILLS-119hr9327enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9327enr/uslm/BILLS-119hr9327enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9327enr/xml/BILLS-119hr9327enr.xml",
           "media_type": "text/xml"
         },
@@ -277,6 +295,21 @@
         }
       ],
       "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Received in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9327rds/xml/BILLS-119hr9327rds.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9327rds/pdf/BILLS-119hr9327rds.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-16",
       "classification": ""
     },
     {
@@ -381,7 +414,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:01Z",
+    "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-17T12:19:35.817663Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:01Z"
   }

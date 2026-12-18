@@ -243,6 +243,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher S. Murphy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher S. Murphy\"}",
+      "organization_id": null
+    },
+    {
       "name": "David H. McCormick",
       "classification": "primary",
       "entity_type": "person",
@@ -318,7 +326,8 @@
       "G000608",
       "W000779",
       "C001088",
-      "K000377"
+      "K000377",
+      "M001169"
     ],
     "sponsor_bioguides": [
       "M001243"

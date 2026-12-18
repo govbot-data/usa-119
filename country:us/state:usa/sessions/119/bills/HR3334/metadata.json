@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "HR 3334",
-  "title": "USCP Empowerment Act of 2025",
+  "title": "USCP Empowerment Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -12,6 +12,10 @@
     {
       "note": "",
       "title": "To authorize the United States Capitol Police to take action with respect to threats from unmanned aircraft systems, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "USCP Empowerment Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -73,6 +77,70 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:06Z"
       }
+    },
+    {
+      "description": "Mr. Steil moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-12-16T23:45:43+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules.",
+      "date": "2026-12-16T23:45:56+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3334.",
+      "date": "2026-12-16T23:45:57+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-12-16T23:59:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-12-16T23:59:41+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-16T23:59:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -119,6 +187,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/xml/BILLS-119hr3334eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/pdf/BILLS-119hr3334eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -177,7 +260,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:06Z",
+    "logs_latest_update": "2026-12-18T11:56:01Z",
     "text_extraction_latest_update": "2026-12-12T15:44:01.030229Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
   }

@@ -117,6 +117,14 @@
       "organization_id": null
     },
     {
+      "name": "David H. McCormick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David H. McCormick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marsha Blackburn",
       "classification": "primary",
       "entity_type": "person",
@@ -171,7 +179,8 @@
       "S001217",
       "H001089",
       "K000393",
-      "L000577"
+      "L000577",
+      "M001243"
     ],
     "sponsor_bioguides": [
       "B001243"

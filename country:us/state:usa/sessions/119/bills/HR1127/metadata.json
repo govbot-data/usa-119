@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Terri A. Sewell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terri A. Sewell\"}",
+      "organization_id": null
+    },
+    {
       "name": "David Kustoff",
       "classification": "primary",
       "entity_type": "person",
@@ -119,7 +127,8 @@
     "cosponsor_bioguides": [
       "B001315",
       "H001086",
-      "D000230"
+      "D000230",
+      "S001185"
     ],
     "sponsor_bioguides": [
       "K000392"

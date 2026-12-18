@@ -11,11 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Lewis and Clark Regional Water System Expansion Feasibility Study Act"
-    },
-    {
-      "note": "",
-      "title": "Western South Dakota Water Supply Project Feasibility Study Act"
+      "title": "Western Dakota Regional Water System Feasibility Study Act"
     },
     {
       "note": "",
@@ -23,11 +19,15 @@
     },
     {
       "note": "",
-      "title": "Dakota Mainstem Water Supply Project Feasibility Study Act"
+      "title": "Western South Dakota Water Supply Project Feasibility Study Act"
     },
     {
       "note": "",
-      "title": "Western Dakota Regional Water System Feasibility Study Act"
+      "title": "Lewis and Clark Regional Water System Expansion Feasibility Study Act"
+    },
+    {
+      "note": "",
+      "title": "Dakota Mainstem Water Supply Project Feasibility Study Act"
     }
   ],
   "other_identifiers": [
@@ -165,13 +165,45 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-11-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T21:22:30Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
       }
     }
   ],
@@ -281,7 +313,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:30Z",
+    "logs_latest_update": "2026-12-18T11:55:52Z",
     "text_extraction_latest_update": "2026-12-12T15:58:34.462008Z",
     "text_extraction_from_logs_update": "2026-11-27T21:22:30Z"
   }

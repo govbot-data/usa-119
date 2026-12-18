@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5919",
-  "title": "A bill to amend title 18, United States Code, to improve the reporting requirements of electronic communication service providers and remote computing services with respect to the prevention of sexual victimization of children, and for other purposes.",
+  "title": "SAFE Children Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 18, United States Code, to improve the reporting requirements of electronic communication service providers and remote computing services with respect to the prevention of sexual victimization of children, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Safeguarding Against the Forfeiture of Evidence for Children Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5919"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5919is/xml/BILLS-119s5919is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5919is/pdf/BILLS-119s5919is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -479,6 +479,14 @@
       "organization_id": null
     },
     {
+      "name": "Harold Rogers",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Harold Rogers\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert P. Bresnahan",
       "classification": "primary",
       "entity_type": "person",
@@ -572,7 +580,8 @@
       "C001110",
       "K000385",
       "C001112",
-      "H001072"
+      "H001072",
+      "R000395"
     ],
     "sponsor_bioguides": [
       "B001327"

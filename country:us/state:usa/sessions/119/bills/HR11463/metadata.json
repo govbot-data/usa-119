@@ -28,15 +28,15 @@
       }
     },
     {
-      "description": "Referred to the House Committee on Ways and Means.",
-      "date": "2026-12-15T05:00:00+00:00",
+      "description": "Referred to the House Committee on Homeland Security.",
+      "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-17T12:15:57Z"
+        "log_file_created": "2026-12-18T11:56:00Z"
       }
     }
   ],
@@ -77,7 +77,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:15:57Z",
+    "logs_latest_update": "2026-12-18T11:56:00Z",
     "text_extraction_latest_update": "2026-12-17T12:19:53.318207Z",
     "text_extraction_from_logs_update": "2026-12-17T12:15:57Z"
   }

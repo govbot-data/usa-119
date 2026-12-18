@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald S. Beyer",
       "classification": "primary",
       "entity_type": "person",
@@ -167,7 +175,8 @@
       "K000402",
       "P000034",
       "T000460",
-      "M001225"
+      "M001225",
+      "L000582"
     ],
     "sponsor_bioguides": [
       "B001292"

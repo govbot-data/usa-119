@@ -85,6 +85,14 @@
       "organization_id": null
     },
     {
+      "name": "Angela Alsobrooks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Angela Alsobrooks\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeff Merkley",
       "classification": "primary",
       "entity_type": "person",
@@ -129,7 +137,8 @@
       "H001042",
       "W000802",
       "W000800",
-      "S000033"
+      "S000033",
+      "A000382"
     ],
     "sponsor_bioguides": [
       "M001176"

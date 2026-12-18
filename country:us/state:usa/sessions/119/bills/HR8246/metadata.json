@@ -211,6 +211,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nikema Williams",
       "classification": "primary",
       "entity_type": "person",
@@ -270,7 +278,8 @@
       "C001067",
       "S000510",
       "F000110",
-      "C001072"
+      "C001072",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "W000788"

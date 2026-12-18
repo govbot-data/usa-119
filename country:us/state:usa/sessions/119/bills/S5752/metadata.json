@@ -53,6 +53,22 @@
       "organization_id": null
     },
     {
+      "name": "Eric S. Schmitt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric S. Schmitt\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -93,7 +109,9 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "C001047"
+      "C001047",
+      "S001227",
+      "S001150"
     ],
     "sponsor_bioguides": [
       "K000377"

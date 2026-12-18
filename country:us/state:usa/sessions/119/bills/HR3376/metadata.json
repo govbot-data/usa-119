@@ -777,6 +777,14 @@
       "organization_id": null
     },
     {
+      "name": "Madeleine Dean",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Madeleine Dean\"}",
+      "organization_id": null
+    },
+    {
       "name": "Bonnie Watson Coleman",
       "classification": "primary",
       "entity_type": "person",
@@ -785,7 +793,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 1729",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in House",
@@ -906,7 +920,8 @@
       "M001223",
       "D000635",
       "F000481",
-      "P000621"
+      "P000621",
+      "D000631"
     ],
     "sponsor_bioguides": [
       "W000822"

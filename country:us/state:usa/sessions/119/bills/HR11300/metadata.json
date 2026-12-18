@@ -63,6 +63,22 @@
       "organization_id": null
     },
     {
+      "name": "Tom Cole",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tom Cole\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Roger Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Roger Williams\"}",
+      "organization_id": null
+    },
+    {
       "name": "Craig A. Goldman",
       "classification": "primary",
       "entity_type": "person",
@@ -104,7 +120,9 @@
   "extras": {
     "cosponsor_bioguides": [
       "C001039",
-      "B000740"
+      "B000740",
+      "C001053",
+      "W000816"
     ],
     "sponsor_bioguides": [
       "G000601"

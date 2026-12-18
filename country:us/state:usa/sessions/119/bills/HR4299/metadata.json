@@ -551,6 +551,14 @@
       "organization_id": null
     },
     {
+      "name": "Robert F. Onder",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert F. Onder\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gregory F. Murphy",
       "classification": "primary",
       "entity_type": "person",
@@ -659,7 +667,8 @@
       "G000601",
       "R000619",
       "H001093",
-      "K000399"
+      "K000399",
+      "O000177"
     ],
     "sponsor_bioguides": [
       "M001210"

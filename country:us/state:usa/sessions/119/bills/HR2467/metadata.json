@@ -703,6 +703,14 @@
       "organization_id": null
     },
     {
+      "name": "Mark DeSaulnier",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark DeSaulnier\"}",
+      "organization_id": null
+    },
+    {
       "name": "Melanie A. Stansbury",
       "classification": "primary",
       "entity_type": "person",
@@ -840,7 +848,8 @@
       "K000385",
       "L000560",
       "V000136",
-      "L000607"
+      "L000607",
+      "D000623"
     ],
     "sponsor_bioguides": [
       "S001218"

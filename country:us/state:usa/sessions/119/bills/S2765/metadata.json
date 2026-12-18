@@ -65,7 +65,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6519-6520; text: CR S6520)",
       "date": "2026-12-15T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -191,7 +191,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:19Z",
+    "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-17T12:18:06.603324Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:19Z"
   }

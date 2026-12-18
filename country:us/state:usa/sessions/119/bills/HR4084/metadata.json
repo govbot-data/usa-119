@@ -463,6 +463,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robin L. Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -570,7 +578,8 @@
       "D000623",
       "C001125",
       "F000468",
-      "M001246"
+      "M001246",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "K000385"

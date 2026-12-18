@@ -265,6 +265,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "S 3321",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 1651",
       "legislative_session": "119",
       "relation_type": "companion"

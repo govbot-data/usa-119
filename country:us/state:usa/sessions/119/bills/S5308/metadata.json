@@ -149,6 +149,22 @@
       "organization_id": null
     },
     {
+      "name": "Sheldon Whitehouse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sheldon Whitehouse\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Van Hollen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Van Hollen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher A. Coons",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +223,9 @@
       "R000608",
       "S001181",
       "C001113",
-      "D000622"
+      "D000622",
+      "W000802",
+      "V000128"
     ],
     "sponsor_bioguides": [
       "C001088"

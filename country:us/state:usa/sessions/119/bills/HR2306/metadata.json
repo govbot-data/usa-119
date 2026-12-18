@@ -173,16 +173,6 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2025-12-09T21:22:16+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
       "description": "Received in the Senate.",
       "date": "2025-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -272,6 +262,56 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T22:40:10Z"
+      }
+    },
+    {
+      "description": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment.",
+      "date": "2026-12-16T22:01:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:56Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 2306.",
+      "date": "2026-12-16T22:01:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:56Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:56Z"
+      }
+    },
+    {
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "date": "2026-12-16T22:07:26+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:56Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-16T22:07:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:56Z"
       }
     }
   ],
@@ -499,7 +539,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:10Z",
+    "logs_latest_update": "2026-12-18T11:55:56Z",
     "text_extraction_latest_update": "2026-12-12T16:38:17.361179Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:10Z"
   }

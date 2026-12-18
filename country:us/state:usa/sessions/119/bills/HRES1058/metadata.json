@@ -938,6 +938,14 @@
       "organization_id": null
     },
     {
+      "name": "Donald Norcross",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Donald Norcross\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pramila Jayapal",
       "classification": "primary",
       "entity_type": "person",
@@ -1095,7 +1103,8 @@
       "K000389",
       "E000297",
       "R000599",
-      "H001094"
+      "H001094",
+      "N000188"
     ],
     "sponsor_bioguides": [
       "J000298"

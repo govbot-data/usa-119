@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Further Continuing Appropriations Act, 2027"
+      "title": "Legislative Branch Appropriations Act, 2027"
     },
     {
       "note": "",
@@ -23,15 +23,15 @@
     },
     {
       "note": "",
-      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "Legislative Branch Appropriations Act, 2027"
+      "title": "Further Continuing Appropriations Act, 2027"
     },
     {
       "note": "",
       "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants."
+    },
+    {
+      "note": "",
+      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -679,6 +679,21 @@
     },
     {
       "identifier": "HCONRES 128",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HRES 1689",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8469",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9010",
       "legislative_session": "119",
       "relation_type": "companion"
     }

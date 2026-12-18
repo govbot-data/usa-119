@@ -48,6 +48,14 @@
       "organization_id": null
     },
     {
+      "name": "Eric S. Schmitt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eric S. Schmitt\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alex Padilla",
       "classification": "primary",
       "entity_type": "person",
@@ -72,7 +80,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "B001305"
+      "B001305",
+      "S001227"
     ],
     "sponsor_bioguides": [
       "P000145"

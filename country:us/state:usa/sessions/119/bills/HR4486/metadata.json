@@ -295,6 +295,14 @@
       "organization_id": null
     },
     {
+      "name": "Sylvia R. Garcia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sylvia R. Garcia\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janelle S. Bynum",
       "classification": "primary",
       "entity_type": "person",
@@ -371,7 +379,8 @@
       "T000481",
       "M001225",
       "T000486",
-      "M001241"
+      "M001241",
+      "G000587"
     ],
     "sponsor_bioguides": [
       "B001326"

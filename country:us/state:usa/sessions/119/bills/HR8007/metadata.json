@@ -179,6 +179,14 @@
       "organization_id": null
     },
     {
+      "name": "Lance Gooden",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lance Gooden\"}",
+      "organization_id": null
+    },
+    {
       "name": "Russ Fulcher",
       "classification": "primary",
       "entity_type": "person",
@@ -240,7 +248,8 @@
       "F000482",
       "H001066",
       "T000468",
-      "D000230"
+      "D000230",
+      "G000589"
     ],
     "sponsor_bioguides": [
       "F000469"

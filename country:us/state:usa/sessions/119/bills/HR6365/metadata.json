@@ -237,6 +237,38 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:12Z"
       }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -439,7 +471,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:12Z",
+    "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-12T15:30:19.391053Z",
     "text_extraction_from_logs_update": "2026-11-27T21:22:12Z"
   }

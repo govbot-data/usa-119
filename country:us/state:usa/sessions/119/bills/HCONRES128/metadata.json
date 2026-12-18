@@ -132,6 +132,14 @@
       "note": "Enrolled Bill",
       "links": [
         {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres128enr/uslm/BILLS-119hconres128enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres128enr/uslm/BILLS-119hconres128enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres128enr/xml/BILLS-119hconres128enr.xml",
           "media_type": "text/xml"
         },
@@ -141,6 +149,21 @@
         }
       ],
       "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Received in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres128rds/xml/BILLS-119hconres128rds.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres128rds/pdf/BILLS-119hconres128rds.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
       "classification": ""
     },
     {

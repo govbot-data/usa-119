@@ -11,11 +11,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+      "title": "Institutional Grants for New Infrastructure, Technology, and Education for HBCU Excellence Act"
     },
     {
       "note": "",
       "title": "HBCU Sports Media and Connectivity Program"
+    },
+    {
+      "note": "",
+      "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "IGNITE HBCU Excellence Act"
     }
   ],
   "other_identifiers": [
@@ -441,7 +449,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364).",
+      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)",
       "date": "2026-12-16T01:39:13+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -470,6 +478,66 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T12:16:01Z"
+      }
+    },
+    {
+      "description": "Message on House action received in Senate and at desk: House amendments to Senate bill.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Motion by Senator Thune to concur in the House amendment to S. 4668 made in Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Cloture motion on the motion to concur in the House amendment to S. 4668 presented in Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Motion by Senator Thune to concur in the House amendment to S. 4668 with an amendment (SA 7115) made in Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
       }
     }
   ],
@@ -579,6 +647,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed Amendment House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668eah/xml/BILLS-119s4668eah.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668eah/pdf/BILLS-119s4668eah.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in Senate",
       "links": [
         {
@@ -625,6 +708,61 @@
     }
   ],
   "documents": [
+    {
+      "note": "SAMDT 7119",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7119",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SAMDT 7118",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7118",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SAMDT 7117",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7117",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SAMDT 7116",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7116",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SAMDT 7115",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7115",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "SAMDT 6836",
       "links": [
@@ -1496,7 +1634,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:01Z",
+    "logs_latest_update": "2026-12-18T11:56:01Z",
     "text_extraction_latest_update": "2026-12-17T12:19:33.375663Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:01Z"
   }

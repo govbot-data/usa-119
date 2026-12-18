@@ -647,6 +647,14 @@
       "organization_id": null
     },
     {
+      "name": "Yvette D. Clarke",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yvette D. Clarke\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -767,7 +775,8 @@
       "K000392",
       "C001103",
       "B001291",
-      "E000235"
+      "E000235",
+      "C001067"
     ],
     "sponsor_bioguides": [
       "J000302"

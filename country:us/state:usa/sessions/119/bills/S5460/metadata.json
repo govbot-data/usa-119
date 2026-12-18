@@ -157,6 +157,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeff Merkley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeff Merkley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Martin Heinrich",
       "classification": "primary",
       "entity_type": "person",
@@ -221,7 +229,8 @@
       "R000608",
       "W000800",
       "B001277",
-      "L000570"
+      "L000570",
+      "M001176"
     ],
     "sponsor_bioguides": [
       "H001046"

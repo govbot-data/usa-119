@@ -1041,6 +1041,22 @@
       "organization_id": null
     },
     {
+      "name": "Glenn Ivey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Glenn Ivey\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Takano",
       "classification": "primary",
       "entity_type": "person",
@@ -1209,7 +1225,9 @@
       "T000474",
       "K000009",
       "L000602",
-      "M001246"
+      "M001246",
+      "I000058",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "T000472"

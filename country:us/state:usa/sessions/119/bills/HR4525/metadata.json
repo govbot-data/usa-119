@@ -279,6 +279,14 @@
       "organization_id": null
     },
     {
+      "name": "Emily Randall",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emily Randall\"}",
+      "organization_id": null
+    },
+    {
       "name": "Deborah K. Ross",
       "classification": "primary",
       "entity_type": "person",
@@ -347,7 +355,8 @@
       "M001232",
       "C001119",
       "B001324",
-      "D000530"
+      "D000530",
+      "R000621"
     ],
     "sponsor_bioguides": [
       "R000305"

@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Wesley Bell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wesley Bell\"}",
+      "organization_id": null
+    },
+    {
       "name": "Emanuel Cleaver",
       "classification": "primary",
       "entity_type": "person",
@@ -147,7 +155,8 @@
       "R000617",
       "T000481",
       "W000822",
-      "N000147"
+      "N000147",
+      "B001324"
     ],
     "sponsor_bioguides": [
       "C001061"

@@ -249,6 +249,14 @@
       "organization_id": null
     },
     {
+      "name": "Terri A. Sewell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Terri A. Sewell\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -318,7 +326,8 @@
       "S001225",
       "V000136",
       "K000398",
-      "C001072"
+      "C001072",
+      "S001185"
     ],
     "sponsor_bioguides": [
       "J000302"

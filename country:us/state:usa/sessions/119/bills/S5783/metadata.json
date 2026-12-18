@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5783",
-  "title": "A bill to require the Administrator of the Drug Enforcement Administration to temporarily exempt buprenorphine from the Suspicious Orders Report System for the remainder of the opioid public health emergency.",
+  "title": "BUPE for Recovery Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Broadening Utilization of Proven and Effective Treatment for Recovery Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to require the Administrator of the Drug Enforcement Administration to temporarily exempt buprenorphine from the Suspicious Orders Report System for the remainder of the opioid public health emergency."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5783"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5783is/xml/BILLS-119s5783is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5783is/pdf/BILLS-119s5783is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-19",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -1591,6 +1591,14 @@
       "organization_id": null
     },
     {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
       "name": "Donald Norcross",
       "classification": "primary",
       "entity_type": "person",
@@ -1844,7 +1852,8 @@
       "G000606",
       "P000597",
       "K000009",
-      "M000312"
+      "M000312",
+      "D000629"
     ],
     "sponsor_bioguides": [
       "N000188"

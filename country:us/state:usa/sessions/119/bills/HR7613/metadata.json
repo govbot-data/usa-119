@@ -15,11 +15,11 @@
     },
     {
       "note": "",
-      "title": "To require certain aircraft to be equipped with collision mitigation technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes."
+      "title": "To require certain aircraft to be equipped and operating with collision prevention technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes."
     },
     {
       "note": "",
-      "title": "Rotorcraft Operations Transparency and Oversight Reform Act"
+      "title": "To require certain aircraft to be equipped with collision mitigation technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes."
     },
     {
       "note": "",
@@ -27,11 +27,11 @@
     },
     {
       "note": "",
-      "title": "To require certain aircraft to be equipped and operating with collision prevention technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes."
+      "title": "ALERT Act"
     },
     {
       "note": "",
-      "title": "ALERT Act"
+      "title": "Rotorcraft Operations Transparency and Oversight Reform Act"
     }
   ],
   "other_identifiers": [
@@ -219,16 +219,6 @@
       }
     },
     {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-04-14T23:59:36+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:09Z"
-      }
-    },
-    {
       "description": "The title of the measure was amended. Agreed to without objection.",
       "date": "2026-04-14T23:59:37+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -298,6 +288,66 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T22:40:11Z"
+      }
+    },
+    {
+      "description": "Mr. Graves moved that the House suspend the rules and agree to the Senate amendment.",
+      "date": "2026-12-16T22:48:31+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 7613.",
+      "date": "2026-12-16T22:48:45+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+      "date": "2026-12-16T23:14:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+      "date": "2026-12-17T03:42:05+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-17T03:42:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:52Z"
       }
     }
   ],
@@ -1252,7 +1302,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:11Z",
+    "logs_latest_update": "2026-12-18T11:55:52Z",
     "text_extraction_latest_update": "2026-12-12T15:38:57.902276Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
   }

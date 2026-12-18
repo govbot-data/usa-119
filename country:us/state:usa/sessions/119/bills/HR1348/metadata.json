@@ -239,6 +239,30 @@
       "organization_id": null
     },
     {
+      "name": "Andr\u00e9 Carson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andr\\u00e9 Carson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ritchie Torres",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ritchie Torres\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Salud O. Carbajal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Salud O. Carbajal\"}",
+      "organization_id": null
+    },
+    {
       "name": "Darren Soto",
       "classification": "primary",
       "entity_type": "person",
@@ -302,7 +326,10 @@
       "M000312",
       "A000370",
       "H001103",
-      "G000599"
+      "G000599",
+      "C001072",
+      "T000486",
+      "C001112"
     ],
     "sponsor_bioguides": [
       "S001200"

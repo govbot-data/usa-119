@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steven Horsford",
       "classification": "primary",
       "entity_type": "person",
@@ -119,7 +127,8 @@
     "cosponsor_bioguides": [
       "M001219",
       "J000305",
-      "W000831"
+      "W000831",
+      "H001094"
     ],
     "sponsor_bioguides": [
       "H001066"

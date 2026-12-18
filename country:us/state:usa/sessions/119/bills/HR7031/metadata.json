@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9\u20131\u20131 systems, and for other purposes."
+      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9-1-1 systems, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9-1-1 systems, and for other purposes."
+      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9\u20131\u20131 systems, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -183,13 +183,45 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T22:40:08Z"
+      }
+    },
+    {
+      "description": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:54Z"
       }
     }
   ],
@@ -304,7 +336,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:08Z",
+    "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-12T16:03:09.706716Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:08Z"
   }

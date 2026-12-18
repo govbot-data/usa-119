@@ -803,6 +803,14 @@
       "organization_id": null
     },
     {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gregory F. Murphy",
       "classification": "primary",
       "entity_type": "person",
@@ -957,7 +965,8 @@
       "M001229",
       "W000788",
       "C001121",
-      "H001072"
+      "H001072",
+      "M001241"
     ],
     "sponsor_bioguides": [
       "M001210"

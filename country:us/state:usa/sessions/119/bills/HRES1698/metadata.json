@@ -96,7 +96,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 211 (Roll no. 361).",
+      "description": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 211 (Roll no. 361). (text: CR H7189)",
       "date": "2026-12-15T22:09:21+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -146,6 +146,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1698eh/xml/BILLS-119hres1698eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1698eh/pdf/BILLS-119hres1698eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    },
     {
       "note": "Reported in House",
       "links": [
@@ -199,7 +214,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:04Z",
+    "logs_latest_update": "2026-12-18T11:55:52Z",
     "text_extraction_latest_update": "2026-12-17T12:19:45.700961Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:04Z"
   }

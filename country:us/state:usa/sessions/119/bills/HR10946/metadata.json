@@ -255,6 +255,14 @@
       "organization_id": null
     },
     {
+      "name": "Chellie Pingree",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chellie Pingree\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Takano",
       "classification": "primary",
       "entity_type": "person",
@@ -320,7 +328,8 @@
       "T000468",
       "B001300",
       "G000606",
-      "D000530"
+      "D000530",
+      "P000597"
     ],
     "sponsor_bioguides": [
       "T000472"

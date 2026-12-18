@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5914",
-  "title": "A bill to amend title XVIII of the Social Security Act to ensure transparency in the national coverage determination process under the Medicare program, and to improve access to items and services under Medicare local coverage determinations.",
+  "title": "Coverage Determination Efficiency Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title XVIII of the Social Security Act to ensure transparency in the national coverage determination process under the Medicare program, and to improve access to items and services under Medicare local coverage determinations."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5914"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5914is/xml/BILLS-119s5914is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5914is/pdf/BILLS-119s5914is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

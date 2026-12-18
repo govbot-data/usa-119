@@ -1,7 +1,7 @@
 {
   "legislative_session": "119",
   "identifier": "S 910",
-  "title": "Farm Ownership Improvement Act",
+  "title": "A bill to require the Secretary of Agriculture to establish a pilot program to implement a pre-qualification or pre-approval process for farmers and ranchers with respect to a direct farm ownership loan under the Consolidated Farm and Rural Development Act, and for other purposes.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Secretary of Agriculture to establish a pilot program to implement a pre-qualification or pre-approval process for farmers and ranchers with respect to a direct farm ownership loan under the Consolidated Farm and Rural Development Act, and for other purposes."
+      "title": "Farm Ownership Improvement Act"
     }
   ],
   "other_identifiers": [
@@ -58,6 +58,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Tina Smith\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jon Ossoff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jon Ossoff\"}",
       "organization_id": null
     },
     {
@@ -108,7 +116,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "H001061",
-      "S001203"
+      "S001203",
+      "O000174"
     ],
     "sponsor_bioguides": [
       "W000800"

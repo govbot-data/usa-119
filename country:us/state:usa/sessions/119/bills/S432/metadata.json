@@ -75,16 +75,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-11-16T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-11-27T21:22:11Z"
-      }
-    },
-    {
       "description": "Received in the House.",
       "date": "2026-11-17T19:11:47+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -178,6 +168,36 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T22:40:02Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 432 by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Senate agreed to the House amendment to S. 432 by Unanimous Consent.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:57Z"
       }
     }
   ],
@@ -285,7 +305,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:02Z",
+    "logs_latest_update": "2026-12-18T11:55:57Z",
     "text_extraction_latest_update": "2026-12-12T16:24:56.225907Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:02Z"
   }

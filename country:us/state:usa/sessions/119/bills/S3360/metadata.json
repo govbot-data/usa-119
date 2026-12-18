@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require a report on internet freedom in Iran."
+      "title": "Feasibility Review of Emerging Equipment for Digital Open Media Act"
     },
     {
       "note": "",
-      "title": "Feasibility Review of Emerging Equipment for Digital Open Media Act"
+      "title": "A bill to require a report on internet freedom in Iran."
     }
   ],
   "other_identifiers": [
@@ -103,6 +103,46 @@
       "organization_id": null
     },
     {
+      "name": "Richard Blumenthal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Richard Blumenthal\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam B. Schiff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam B. Schiff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cory Booker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cory Booker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -178,7 +218,12 @@
     "cosponsor_bioguides": [
       "M001243",
       "G000574",
-      "C001056"
+      "C001056",
+      "B001277",
+      "C001113",
+      "S001150",
+      "B001288",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "R000608"

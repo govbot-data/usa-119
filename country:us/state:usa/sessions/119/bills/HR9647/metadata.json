@@ -130,6 +130,14 @@
       "organization_id": null
     },
     {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzanne Bonamici",
       "classification": "primary",
       "entity_type": "person",
@@ -186,7 +194,8 @@
       "A000380",
       "G000587",
       "P000597",
-      "F000466"
+      "F000466",
+      "L000582"
     ],
     "sponsor_bioguides": [
       "B001278"

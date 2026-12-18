@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -155,7 +163,8 @@
       "O000019",
       "C001119",
       "V000138",
-      "B001326"
+      "B001326",
+      "M001241"
     ],
     "sponsor_bioguides": [
       "J000302"

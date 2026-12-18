@@ -38,6 +38,78 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:09Z"
       }
+    },
+    {
+      "description": "Ms. Lee (FL) moved to suspend the rules and pass.",
+      "date": "2026-12-16T18:32:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules.",
+      "date": "2026-12-16T18:32:19+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H.J. Res. 152.",
+      "date": "2026-12-16T18:32:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "date": "2026-12-16T19:03:55+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "Considered as unfinished business.",
+      "date": "2026-12-17T03:57:18+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "Failed of passage/not agreed to in House On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372).",
+      "date": "2026-12-17T04:01:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372).",
+      "date": "2026-12-17T04:01:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:55:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -154,6 +226,14 @@
       "organization_id": null
     },
     {
+      "name": "Tim Moore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Moore\"}",
+      "organization_id": null
+    },
+    {
       "name": "Laurel M. Lee",
       "classification": "primary",
       "entity_type": "person",
@@ -213,7 +293,8 @@
       "G000576",
       "P000622",
       "S001228",
-      "H001086"
+      "H001086",
+      "M001236"
     ],
     "sponsor_bioguides": [
       "L000597"
@@ -226,7 +307,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:09Z",
+    "logs_latest_update": "2026-12-18T11:55:58Z",
     "text_extraction_latest_update": "2026-12-12T19:27:52.102017Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
   }
