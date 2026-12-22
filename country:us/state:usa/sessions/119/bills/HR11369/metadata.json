@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11369",
-  "title": "To recognize the right of the People of Puerto Rico to call a status convention through which the people would exercise their natural right to self-determination, and to establish a mechanism for congressional consideration of such decision, and for other purposes.",
+  "title": "Puerto Rico Self-Determination Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To recognize the right of the People of Puerto Rico to call a status convention through which the people would exercise their natural right to self-determination, and to establish a mechanism for congressional consideration of such decision, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11369"
@@ -179,7 +184,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11369ih/xml/BILLS-119hr11369ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11369ih/pdf/BILLS-119hr11369ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

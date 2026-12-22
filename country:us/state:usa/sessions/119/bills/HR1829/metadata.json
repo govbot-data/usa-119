@@ -161,6 +161,28 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:06Z"
       }
+    },
+    {
+      "description": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
     }
   ],
   "sponsorships": [
@@ -186,6 +208,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Engrossed Amendment Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1829eas/xml/BILLS-119hr1829eas.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1829eas/pdf/BILLS-119hr1829eas.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -272,7 +309,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:06Z",
+    "logs_latest_update": "2026-12-22T13:17:25Z",
     "text_extraction_latest_update": "2026-12-12T16:00:40.703196Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
   }

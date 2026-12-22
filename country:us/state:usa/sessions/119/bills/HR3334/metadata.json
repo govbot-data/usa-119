@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To authorize the United States Capitol Police to take action with respect to threats from unmanned aircraft systems, and for other purposes."
+      "title": "USCP Empowerment Act of 2025"
     },
     {
       "note": "",
-      "title": "USCP Empowerment Act of 2025"
+      "title": "To authorize the United States Capitol Police to take action with respect to threats from unmanned aircraft systems, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -89,7 +89,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H7395-7398)",
       "date": "2026-12-16T23:45:56+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -121,7 +121,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7395-7396)",
       "date": "2026-12-16T23:59:41+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -140,6 +140,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:24Z"
       }
     }
   ],
@@ -187,6 +197,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Referred in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334rfs/xml/BILLS-119hr3334rfs.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334rfs/pdf/BILLS-119hr3334rfs.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    },
     {
       "note": "Engrossed in House",
       "links": [
@@ -260,7 +285,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:56:01Z",
+    "logs_latest_update": "2026-12-22T13:17:24Z",
     "text_extraction_latest_update": "2026-12-18T11:58:13.830502Z",
     "text_extraction_from_logs_update": "2026-12-18T11:56:01Z"
   }

@@ -1047,6 +1047,14 @@
       "organization_id": null
     },
     {
+      "name": "Brittany Pettersen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brittany Pettersen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gwen Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -1217,7 +1225,8 @@
       "T000491",
       "H001066",
       "S001190",
-      "L000601"
+      "L000601",
+      "P000620"
     ],
     "sponsor_bioguides": [
       "M001160"

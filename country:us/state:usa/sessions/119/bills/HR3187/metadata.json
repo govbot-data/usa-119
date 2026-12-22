@@ -216,13 +216,23 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-18T11:56:02Z"
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
       }
     }
   ],
@@ -358,7 +368,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:56:02Z",
+    "logs_latest_update": "2026-12-22T13:17:25Z",
     "text_extraction_latest_update": "2026-12-18T11:57:36.341658Z",
     "text_extraction_from_logs_update": "2026-12-18T11:56:02Z"
   }

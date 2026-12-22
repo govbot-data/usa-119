@@ -608,6 +608,38 @@
       "organization_id": null
     },
     {
+      "name": "Marsha Blackburn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marsha Blackburn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Hawley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Hawley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tim Sheehy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Sheehy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ruben Gallego",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ruben Gallego\"}",
+      "organization_id": null
+    },
+    {
       "name": "Katie Britt",
       "classification": "primary",
       "entity_type": "person",
@@ -702,7 +734,11 @@
       "W000805",
       "W000800",
       "W000437",
-      "W000802"
+      "W000802",
+      "B001243",
+      "H001089",
+      "S001232",
+      "G000574"
     ],
     "sponsor_bioguides": [
       "B001319"

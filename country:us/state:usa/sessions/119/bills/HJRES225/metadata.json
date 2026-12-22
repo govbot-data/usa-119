@@ -40,7 +40,7 @@
       }
     },
     {
-      "description": "Considered by unanimous consent.",
+      "description": "Considered by unanimous consent. (consideration: CR H7515)",
       "date": "2026-12-17T04:36:17+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -82,7 +82,7 @@
       }
     },
     {
-      "description": "On passage Passed without objection.",
+      "description": "On passage Passed without objection. (text: CR H7515)",
       "date": "2026-12-17T04:36:40+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -99,6 +99,38 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:53Z"
+      }
+    },
+    {
+      "description": "Received in the Senate, read twice.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:28Z"
+      }
+    },
+    {
+      "description": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:28Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:28Z"
       }
     }
   ],
@@ -189,7 +221,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:53Z",
+    "logs_latest_update": "2026-12-22T13:17:28Z",
     "text_extraction_latest_update": "2026-12-18T11:58:02.245843Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:53Z"
   }

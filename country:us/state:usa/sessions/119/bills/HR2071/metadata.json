@@ -15,11 +15,11 @@
     },
     {
       "note": "",
-      "title": "To prohibit Federal funds from being made available to international financial institutions for the purposes of financing foreign shrimp farms, and for other purposes."
+      "title": "To require the United States Executive Directors at the international financial institutions to oppose certain projects involving shrimp production."
     },
     {
       "note": "",
-      "title": "To require the United States Executive Directors at the international financial institutions to oppose certain projects involving shrimp production."
+      "title": "To prohibit Federal funds from being made available to international financial institutions for the purposes of financing foreign shrimp farms, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -194,6 +194,38 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
       }
     }
   ],
@@ -510,7 +542,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:15Z",
+    "logs_latest_update": "2026-12-22T13:17:25Z",
     "text_extraction_latest_update": "2026-12-12T15:34:09.974762Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
   }

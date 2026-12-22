@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Administrator of the Federal Aviation Administration to publish the list of medications that the Administrator has compiled for purposes of the medical certification of airmen and air traffic control specialists, and for other purposes."
+      "title": "Aviation Medication Transparency Act of 2025"
     },
     {
       "note": "",
-      "title": "Aviation Medication Transparency Act of 2025"
+      "title": "A bill to require the Administrator of the Federal Aviation Administration to publish the list of medications that the Administrator has compiled for purposes of the medical certification of airmen and air traffic control specialists, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -161,7 +161,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6695)",
       "date": "2026-12-10T00:08:46+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -192,6 +192,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T21:48:15Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
       }
     }
   ],
@@ -451,7 +463,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:03Z",
+    "logs_latest_update": "2026-12-22T13:17:31Z",
     "text_extraction_latest_update": "2026-12-12T16:35:55.424125Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:03Z"
   }

@@ -134,13 +134,35 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-12-09T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-11T22:40:07Z"
+      }
+    },
+    {
+      "description": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:30Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:30Z"
       }
     }
   ],
@@ -333,7 +355,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:40:07Z",
+    "logs_latest_update": "2026-12-22T13:17:30Z",
     "text_extraction_latest_update": "2026-12-12T17:07:28.585780Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:07Z"
   }

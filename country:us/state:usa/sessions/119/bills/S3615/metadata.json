@@ -53,6 +53,14 @@
       "organization_id": null
     },
     {
+      "name": "Tim Sheehy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Sheehy\"}",
+      "organization_id": null
+    },
+    {
       "name": "Amy Klobuchar",
       "classification": "primary",
       "entity_type": "person",
@@ -99,7 +107,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "M001242"
+      "M001242",
+      "S001232"
     ],
     "sponsor_bioguides": [
       "K000367"

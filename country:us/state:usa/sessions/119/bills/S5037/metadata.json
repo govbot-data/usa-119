@@ -117,6 +117,14 @@
       "organization_id": null
     },
     {
+      "name": "Raphael Warnock",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Raphael Warnock\"}",
+      "organization_id": null
+    },
+    {
       "name": "Andy Kim",
       "classification": "primary",
       "entity_type": "person",
@@ -165,7 +173,8 @@
       "B001303",
       "S001150",
       "G000555",
-      "W000800"
+      "W000800",
+      "W000790"
     ],
     "sponsor_bioguides": [
       "K000394"

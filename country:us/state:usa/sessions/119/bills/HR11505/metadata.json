@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11505",
-  "title": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes.",
+  "title": "FAIR Finance Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Fair Access to International Resources and Finance Act"
+    },
+    {
+      "note": "",
+      "title": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11505"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11505ih/xml/BILLS-119hr11505ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11505ih/pdf/BILLS-119hr11505ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

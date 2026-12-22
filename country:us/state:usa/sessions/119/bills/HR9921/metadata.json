@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nathaniel Moran",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "G000601",
       "B001307",
       "L000595",
-      "G000581"
+      "G000581",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "M001224"

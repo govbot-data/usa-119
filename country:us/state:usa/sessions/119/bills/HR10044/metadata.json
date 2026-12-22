@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Melanie A. Stansbury",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Melanie A. Stansbury\"}",
+      "organization_id": null
+    },
+    {
       "name": "Greg Casar",
       "classification": "primary",
       "entity_type": "person",
@@ -131,7 +139,8 @@
       "J000305",
       "K000389",
       "H001094",
-      "F000476"
+      "F000476",
+      "S001218"
     ],
     "sponsor_bioguides": [
       "C001131"

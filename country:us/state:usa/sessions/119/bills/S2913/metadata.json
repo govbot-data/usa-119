@@ -165,6 +165,14 @@
       "organization_id": null
     },
     {
+      "name": "Jon Ossoff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jon Ossoff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Angela Alsobrooks",
       "classification": "primary",
       "entity_type": "person",
@@ -219,7 +227,8 @@
       "R000122",
       "S001181",
       "B001288",
-      "K000394"
+      "K000394",
+      "O000174"
     ],
     "sponsor_bioguides": [
       "A000382"

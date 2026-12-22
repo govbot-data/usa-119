@@ -1455,6 +1455,22 @@
       "organization_id": null
     },
     {
+      "name": "Scott Franklin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Franklin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kristen McDonald Rivet",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kristen McDonald Rivet\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rick W. Allen",
       "classification": "primary",
       "entity_type": "person",
@@ -1676,7 +1692,9 @@
       "M001226",
       "V000133",
       "L000397",
-      "J000309"
+      "J000309",
+      "F000472",
+      "M001237"
     ],
     "sponsor_bioguides": [
       "A000372"

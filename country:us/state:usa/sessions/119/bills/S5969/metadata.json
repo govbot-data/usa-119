@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5969",
-  "title": "A bill to direct the Director of the National Science Foundation to carry out activities to support biotechnology workforce pathways and alignment with Federal research investments, and for other purposes.",
+  "title": "Biotechnology Workforce Alignment Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to direct the Director of the National Science Foundation to carry out activities to support biotechnology workforce pathways and alignment with Federal research investments, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5969"
@@ -65,7 +70,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5969is/xml/BILLS-119s5969is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5969is/pdf/BILLS-119s5969is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

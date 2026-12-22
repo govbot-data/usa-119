@@ -141,6 +141,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sheldon Whitehouse",
       "classification": "primary",
       "entity_type": "person",
@@ -198,7 +206,8 @@
       "M001111",
       "S001150",
       "C001088",
-      "S001208"
+      "S001208",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "W000802"

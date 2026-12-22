@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11225",
-  "title": "To amend title 18, United States Code, to prohibit unlawful access to information collected by automated license plate readers.",
+  "title": "_______ Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend title 18, United States Code, to prohibit unlawful access to information collected by automated license plate readers."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11225"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11225ih/xml/BILLS-119hr11225ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11225ih/pdf/BILLS-119hr11225ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-03",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

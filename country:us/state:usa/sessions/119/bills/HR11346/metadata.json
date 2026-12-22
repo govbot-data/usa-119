@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11346",
-  "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+  "title": "D.C. Violent Crime Accountability Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11346"
@@ -50,7 +55,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H7398-7400; text: CR H7398)",
       "date": "2026-12-17T00:00:56+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -80,7 +85,7 @@
       }
     },
     {
-      "description": "Considered as unfinished business.",
+      "description": "Considered as unfinished business. (consideration: CR H7511)",
       "date": "2026-12-17T04:05:31+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -123,7 +128,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11346ih/xml/BILLS-119hr11346ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11346ih/pdf/BILLS-119hr11346ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -149,7 +170,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:58Z",
+    "logs_latest_update": "2026-12-22T13:17:23Z",
     "text_extraction_latest_update": "2026-12-18T11:58:40.940456Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:58Z"
   }

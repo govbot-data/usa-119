@@ -11,19 +11,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fernley Economic Development Act"
-    },
-    {
-      "note": "",
-      "title": "Pershing County Economic Development and Conservation Act"
-    },
-    {
-      "note": "",
       "title": "Northern Nevada Economic Development and Conservation Act of 2025"
     },
     {
       "note": "",
       "title": "Elko Economic Development Act"
+    },
+    {
+      "note": "",
+      "title": "Fernley Economic Development Act"
+    },
+    {
+      "note": "",
+      "title": "Pershing County Economic Development and Conservation Act"
     },
     {
       "note": "",
@@ -285,6 +285,36 @@
       "_processing": {
         "log_file_created": "2026-12-18T11:55:51Z"
       }
+    },
+    {
+      "description": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:35Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- Senate actions: Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:35Z"
+      }
+    },
+    {
+      "description": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:35Z"
+      }
     }
   ],
   "sponsorships": [
@@ -453,7 +483,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:51Z",
+    "logs_latest_update": "2026-12-22T13:17:35Z",
     "text_extraction_latest_update": "2026-12-18T11:58:28.286290Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
   }

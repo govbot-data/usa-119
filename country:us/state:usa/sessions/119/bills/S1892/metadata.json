@@ -357,6 +357,22 @@
       "organization_id": null
     },
     {
+      "name": "Catherine Cortez Masto",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Cortez Masto\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cory Booker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cory Booker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lisa Murkowski",
       "classification": "primary",
       "entity_type": "person",
@@ -446,7 +462,9 @@
       "D000622",
       "F000479",
       "H000273",
-      "W000779"
+      "W000779",
+      "C001113",
+      "B001288"
     ],
     "sponsor_bioguides": [
       "M001153"

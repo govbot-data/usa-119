@@ -26,7 +26,7 @@
       }
     },
     {
-      "description": "Referred to the Committee on Commerce, Science, and Transportation.",
+      "description": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S6618)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -55,7 +55,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres1002is/xml/BILLS-119sres1002is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres1002is/pdf/BILLS-119sres1002is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -83,7 +99,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:59Z",
+    "logs_latest_update": "2026-12-22T13:17:33Z",
     "text_extraction_latest_update": "2026-12-18T11:58:27.825602Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:59Z"
   }

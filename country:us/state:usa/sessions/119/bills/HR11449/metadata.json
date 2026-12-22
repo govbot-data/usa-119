@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11449",
-  "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes.",
+  "title": "CTEP Reauthorization and Russian Nuclear Energy Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11449"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11449ih/xml/BILLS-119hr11449ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11449ih/pdf/BILLS-119hr11449ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

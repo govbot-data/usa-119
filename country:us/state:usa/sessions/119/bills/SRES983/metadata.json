@@ -34,6 +34,38 @@
       "_processing": {
         "log_file_created": "2026-12-05T13:58:52Z"
       }
+    },
+    {
+      "description": "Senate Committee on Armed Services discharged by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:26Z"
+      }
+    },
+    {
+      "description": "Agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:26Z"
+      }
+    },
+    {
+      "description": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -126,7 +158,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:58:52Z",
+    "logs_latest_update": "2026-12-22T13:17:26Z",
     "text_extraction_latest_update": "2026-12-12T17:22:35.826533Z",
     "text_extraction_from_logs_update": "2026-12-05T13:58:52Z"
   }

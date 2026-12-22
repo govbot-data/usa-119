@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11440",
-  "title": "To direct the Secretary of Labor to award grants to emerging artists to support their early development.",
+  "title": "CREATE Art Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Cultivating Resources for Emerging Artists to Thrive and Excel in Art Act"
+    },
+    {
+      "note": "",
+      "title": "To direct the Secretary of Labor to award grants to emerging artists to support their early development."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11440"
@@ -67,7 +76,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11440ih/xml/BILLS-119hr11440ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11440ih/pdf/BILLS-119hr11440ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

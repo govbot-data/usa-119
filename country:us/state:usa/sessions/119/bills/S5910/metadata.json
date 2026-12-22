@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5910",
-  "title": "A bill to amend chapter 131 of title 5, United States Code, to prohibit transactions involving certain financial instruments by Members of Congress.",
+  "title": "Preventing Elected Leaders from Owning Securities and Investments (PELOSI) Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend chapter 131 of title 5, United States Code, to prohibit transactions involving certain financial instruments by Members of Congress."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5910"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5910is/xml/BILLS-119s5910is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5910is/pdf/BILLS-119s5910is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

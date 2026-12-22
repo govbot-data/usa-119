@@ -110,7 +110,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 306).",
+      "description": "Passed House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 306). (text: CR H5680)",
       "date": "2026-09-16T02:22:06+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -181,6 +181,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T21:48:23Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:38Z"
       }
     }
   ],
@@ -365,7 +377,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T21:48:23Z",
+    "logs_latest_update": "2026-12-22T13:17:38Z",
     "text_extraction_latest_update": "2026-12-12T17:15:24.434339Z",
     "text_extraction_from_logs_update": "2026-12-10T21:48:23Z"
   }

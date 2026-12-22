@@ -495,6 +495,14 @@
       "organization_id": null
     },
     {
+      "name": "Sharice Davids",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharice Davids\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sean Casten",
       "classification": "primary",
       "entity_type": "person",
@@ -590,7 +598,8 @@
       "D000623",
       "M001237",
       "F000483",
-      "G000606"
+      "G000606",
+      "D000629"
     ],
     "sponsor_bioguides": [
       "C001117"

@@ -63,6 +63,26 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-939.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 820.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
+      }
     }
   ],
   "sponsorships": [
@@ -149,7 +169,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:13Z",
+    "logs_latest_update": "2026-12-22T13:17:34Z",
     "text_extraction_latest_update": "2026-12-12T19:10:25.399889Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
   }

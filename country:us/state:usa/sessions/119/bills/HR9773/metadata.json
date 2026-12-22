@@ -67,6 +67,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Barry Moore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Barry Moore\"}",
+      "organization_id": null
+    },
+    {
       "name": "Chip Roy",
       "classification": "primary",
       "entity_type": "person",
@@ -112,7 +120,9 @@
     }
   ],
   "extras": {
-    "cosponsor_bioguides": [],
+    "cosponsor_bioguides": [
+      "M001212"
+    ],
     "sponsor_bioguides": [
       "R000614"
     ]

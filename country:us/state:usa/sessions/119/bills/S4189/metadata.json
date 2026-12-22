@@ -303,6 +303,14 @@
       "organization_id": null
     },
     {
+      "name": "Jon Ossoff",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jon Ossoff\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jeanne Shaheen",
       "classification": "primary",
       "entity_type": "person",
@@ -391,7 +399,8 @@
       "B001288",
       "M001243",
       "S001208",
-      "W000805"
+      "W000805",
+      "O000174"
     ],
     "sponsor_bioguides": [
       "S001181"

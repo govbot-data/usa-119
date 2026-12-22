@@ -75,7 +75,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H7287-7290)",
       "date": "2026-12-16T20:28:35+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -107,7 +107,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7287-7288)",
       "date": "2026-12-16T20:43:39+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -129,13 +129,35 @@
       }
     },
     {
-      "description": "Received in the Senate.",
+      "description": "Received in the Senate, read twice.",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:55Z"
+      }
+    },
+    {
+      "description": "Passed Senate: Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Voice Vote.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:25Z"
       }
     }
   ],
@@ -622,7 +644,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:55Z",
+    "logs_latest_update": "2026-12-22T13:17:25Z",
     "text_extraction_latest_update": "2026-12-18T11:57:46.717501Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:55Z"
   }

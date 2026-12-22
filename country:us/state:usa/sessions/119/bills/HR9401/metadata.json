@@ -751,6 +751,14 @@
       "organization_id": null
     },
     {
+      "name": "Ted Lieu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ted Lieu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Cohen",
       "classification": "primary",
       "entity_type": "person",
@@ -884,7 +892,8 @@
       "S000168",
       "C001132",
       "S000522",
-      "K000388"
+      "K000388",
+      "L000582"
     ],
     "sponsor_bioguides": [
       "C001068"

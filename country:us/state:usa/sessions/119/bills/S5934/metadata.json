@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5934",
-  "title": "A bill to require the Assistant Secretary of Commerce for Communications and Information to carry out a grant and revolving loan program to provide funding for projects to increase the resiliency and energy efficiency of communications networks, and for other purposes.",
+  "title": "GREEN Communications Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Generating Resilient and Energy Efficient Network Communications Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to require the Assistant Secretary of Commerce for Communications and Information to carry out a grant and revolving loan program to provide funding for projects to increase the resiliency and energy efficiency of communications networks, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5934"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5934is/xml/BILLS-119s5934is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5934is/pdf/BILLS-119s5934is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

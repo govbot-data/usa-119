@@ -482,6 +482,14 @@
       "organization_id": null
     },
     {
+      "name": "Vicente Gonzalez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Vicente Gonzalez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janice D. Schakowsky",
       "classification": "primary",
       "entity_type": "person",
@@ -582,7 +590,8 @@
       "B001307",
       "C001110",
       "A000381",
-      "S001218"
+      "S001218",
+      "G000581"
     ],
     "sponsor_bioguides": [
       "S001145"

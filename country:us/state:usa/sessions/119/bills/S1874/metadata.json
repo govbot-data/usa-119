@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Title VIII Nursing Workforce Reauthorization Act of 2025"
+      "title": "A bill to amend the Public Health Service Act to reauthorize certain nursing workforce development programs, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to reauthorize certain nursing workforce development programs, and for other purposes."
+      "title": "Title VIII Nursing Workforce Reauthorization Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -74,6 +74,48 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:07Z"
+      }
+    },
+    {
+      "description": "The committee substitute withdrawn by Unanimous Consent.",
+      "date": "2026-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
+      }
+    },
+    {
+      "description": "Measure laid before Senate by unanimous consent.",
+      "date": "2026-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
+      }
+    },
+    {
+      "description": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
+      }
+    },
+    {
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
+      "date": "2026-12-19T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:34Z"
       }
     }
   ],
@@ -240,6 +282,21 @@
   ],
   "versions": [
     {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1874es/xml/BILLS-119s1874es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1874es/pdf/BILLS-119s1874es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-19",
+      "classification": ""
+    },
+    {
       "note": "Reported to Senate",
       "links": [
         {
@@ -270,7 +327,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "SAMDT 7144",
+      "links": [
+        {
+          "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/7144",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -314,7 +383,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:07Z",
+    "logs_latest_update": "2026-12-22T13:17:34Z",
     "text_extraction_latest_update": "2026-12-12T15:30:54.454399Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
   }

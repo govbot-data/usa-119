@@ -185,6 +185,16 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
       }
+    },
+    {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:30Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1569,7 +1579,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:18Z",
+    "logs_latest_update": "2026-12-22T13:17:30Z",
     "text_extraction_latest_update": "2026-12-12T17:29:36.731863Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
   }

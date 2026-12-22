@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5943",
-  "title": "A bill to extend and modify the Indo-Pacific Maritime Security Initiative.",
+  "title": "Building Indo-Pacific Partner Capacity on Asymmetric Experimentation Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to extend and modify the Indo-Pacific Maritime Security Initiative."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5943"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5943is/xml/BILLS-119s5943is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5943is/pdf/BILLS-119s5943is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -111,6 +111,14 @@
       "organization_id": null
     },
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steven Horsford",
       "classification": "primary",
       "entity_type": "person",
@@ -164,7 +172,8 @@
       "K000389",
       "D000629",
       "L000593",
-      "V000136"
+      "V000136",
+      "L000397"
     ],
     "sponsor_bioguides": [
       "H001066"

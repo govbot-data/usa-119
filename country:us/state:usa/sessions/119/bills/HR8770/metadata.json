@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes."
+      "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
     },
     {
       "note": "",
-      "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
+      "title": "To amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -139,7 +139,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4389-4390)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4389-4390)",
       "date": "2026-07-13T20:04:19+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -157,16 +157,6 @@
       "classification": [
         "passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-22T08:35:13Z"
-      }
-    },
-    {
-      "description": "Motion to reconsider laid on the table Agreed to without objection.",
-      "date": "2026-07-13T20:04:21+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:13Z"
@@ -193,7 +183,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6605-6606)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -232,6 +222,56 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:56Z"
+      }
+    },
+    {
+      "description": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment.",
+      "date": "2026-12-21T15:02:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 8770.",
+      "date": "2026-12-21T15:02:40+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "date": "2026-12-21T15:07:58+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-21T15:07:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
       }
     }
   ],
@@ -426,7 +466,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:56Z",
+    "logs_latest_update": "2026-12-22T13:17:27Z",
     "text_extraction_latest_update": "2026-12-18T11:58:46.854344Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:56Z"
   }

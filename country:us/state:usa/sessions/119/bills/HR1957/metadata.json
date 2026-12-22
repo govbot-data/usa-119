@@ -327,6 +327,14 @@
       "organization_id": null
     },
     {
+      "name": "Val T. Hoyle",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Val T. Hoyle\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mark Takano",
       "classification": "primary",
       "entity_type": "person",
@@ -396,7 +404,8 @@
       "M001246",
       "Q000023",
       "S001223",
-      "S001201"
+      "S001201",
+      "H001094"
     ],
     "sponsor_bioguides": [
       "T000472"

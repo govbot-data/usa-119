@@ -40,7 +40,7 @@
       }
     },
     {
-      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6602-6603; text: CR S6603)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -124,6 +124,21 @@
       ],
       "date": "2026-12-16",
       "classification": ""
+    },
+    {
+      "note": "Considered and Passed Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sjres222cps/xml/BILLS-119sjres222cps.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sjres222cps/pdf/BILLS-119sjres222cps.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -154,7 +169,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:59Z",
+    "logs_latest_update": "2026-12-22T13:17:27Z",
     "text_extraction_latest_update": "2026-12-18T11:57:34.415841Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:59Z"
   }

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11458",
-  "title": "To direct the Secretary of Defense to assess options to expand and enhance Arctic-focused meteorological, oceanographic, and ice-modeling capabilities to improve naval readiness, operational planning, and force posture in the Arctic region, and for other purposes.",
+  "title": "Polar Shield Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To direct the Secretary of Defense to assess options to expand and enhance Arctic-focused meteorological, oceanographic, and ice-modeling capabilities to improve naval readiness, operational planning, and force posture in the Arctic region, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11458"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11458ih/xml/BILLS-119hr11458ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11458ih/pdf/BILLS-119hr11458ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

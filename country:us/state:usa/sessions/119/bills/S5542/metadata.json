@@ -77,6 +77,14 @@
       "organization_id": null
     },
     {
+      "name": "Mark Kelly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Kelly\"}",
+      "organization_id": null
+    },
+    {
       "name": "Richard Blumenthal",
       "classification": "primary",
       "entity_type": "person",
@@ -126,7 +134,8 @@
       "S001181",
       "H001042",
       "R000608",
-      "G000555"
+      "G000555",
+      "K000377"
     ],
     "sponsor_bioguides": [
       "B001277"

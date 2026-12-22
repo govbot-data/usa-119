@@ -97,6 +97,14 @@
       "organization_id": null
     },
     {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
       "name": "Veronica Escobar",
       "classification": "primary",
       "entity_type": "person",
@@ -147,7 +155,8 @@
       "K000391",
       "V000138",
       "M001206",
-      "L000397"
+      "L000397",
+      "H001066"
     ],
     "sponsor_bioguides": [
       "E000299"

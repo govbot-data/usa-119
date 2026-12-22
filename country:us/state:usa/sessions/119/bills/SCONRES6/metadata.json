@@ -294,6 +294,14 @@
       "organization_id": null
     },
     {
+      "name": "Michael Bennet",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Bennet\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Crapo",
       "classification": "primary",
       "entity_type": "person",
@@ -391,7 +399,8 @@
       "W000779",
       "A000382",
       "F000463",
-      "B001305"
+      "B001305",
+      "B001267"
     ],
     "sponsor_bioguides": [
       "C000880"

@@ -157,6 +157,14 @@
       "organization_id": null
     },
     {
+      "name": "Martin Heinrich",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Martin Heinrich\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jacky Rosen",
       "classification": "primary",
       "entity_type": "person",
@@ -210,7 +218,8 @@
       "C000127",
       "T000476",
       "M001176",
-      "K000367"
+      "K000367",
+      "H001046"
     ],
     "sponsor_bioguides": [
       "R000608"

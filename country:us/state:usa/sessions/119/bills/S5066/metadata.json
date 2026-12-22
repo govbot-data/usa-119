@@ -11,19 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "CARE for Moms Act"
-    },
-    {
-      "note": "",
-      "title": "Access to Birth Control Act"
-    },
-    {
-      "note": "",
       "title": "Health Equity and Rare Disease Act"
-    },
-    {
-      "note": "",
-      "title": "Universal School Meals Program Act of 2026"
     },
     {
       "note": "",
@@ -31,31 +19,11 @@
     },
     {
       "note": "",
-      "title": "Advancing Culturally Competent and Equitable Supportive Services in Mental Health Act"
-    },
-    {
-      "note": "",
-      "title": "Senior Hunger Prevention Act"
-    },
-    {
-      "note": "",
       "title": "Community Access, Resources, and Empowerment for Moms Act"
     },
     {
       "note": "",
-      "title": "A bill to improve the health of minority individuals, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "Correcting Hurtful and Alienating Names in Government Expression Act"
-    },
-    {
-      "note": "",
-      "title": "HEARD Act"
-    },
-    {
-      "note": "",
-      "title": "Data To Save Moms Act"
+      "title": "Advancing Culturally Competent and Equitable Supportive Services in Mental Health Act"
     },
     {
       "note": "",
@@ -63,11 +31,43 @@
     },
     {
       "note": "",
-      "title": "Menstrual Equity For All Act"
+      "title": "Access to Birth Control Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to improve the health of minority individuals, and for other purposes."
     },
     {
       "note": "",
       "title": "Real Education and Access for Healthy Youth Act"
+    },
+    {
+      "note": "",
+      "title": "Data To Save Moms Act"
+    },
+    {
+      "note": "",
+      "title": "Senior Hunger Prevention Act"
+    },
+    {
+      "note": "",
+      "title": "Correcting Hurtful and Alienating Names in Government Expression Act"
+    },
+    {
+      "note": "",
+      "title": "CARE for Moms Act"
+    },
+    {
+      "note": "",
+      "title": "HEARD Act"
+    },
+    {
+      "note": "",
+      "title": "Universal School Meals Program Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Menstrual Equity For All Act"
     }
   ],
   "other_identifiers": [
@@ -359,6 +359,11 @@
     },
     {
       "identifier": "S 455",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11294",
       "legislative_session": "119",
       "relation_type": "companion"
     }

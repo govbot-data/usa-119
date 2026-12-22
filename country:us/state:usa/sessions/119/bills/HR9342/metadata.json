@@ -189,6 +189,16 @@
       "_processing": {
         "log_file_created": "2026-12-18T11:55:57Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:22Z"
+      }
     }
   ],
   "sponsorships": [
@@ -209,6 +219,21 @@
     }
   ],
   "versions": [
+    {
+      "note": "Received in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9342rds/xml/BILLS-119hr9342rds.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9342rds/pdf/BILLS-119hr9342rds.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    },
     {
       "note": "Engrossed in House",
       "links": [
@@ -303,7 +328,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:57Z",
+    "logs_latest_update": "2026-12-22T13:17:22Z",
     "text_extraction_latest_update": "2026-12-18T11:58:08.751120Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:57Z"
   }

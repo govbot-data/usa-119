@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Jake Auchincloss",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jake Auchincloss\"}",
+      "organization_id": null
+    },
+    {
       "name": "Blake D. Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
       "M001227",
       "F000450",
       "D000530",
-      "H001093"
+      "H001093",
+      "A000148"
     ],
     "sponsor_bioguides": [
       "M001213"

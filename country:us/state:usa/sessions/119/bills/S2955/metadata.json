@@ -269,6 +269,14 @@
       "organization_id": null
     },
     {
+      "name": "Jerry Moran",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jerry Moran\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jim Banks",
       "classification": "primary",
       "entity_type": "person",
@@ -342,7 +350,8 @@
       "L000577",
       "B001236",
       "S001184",
-      "Y000064"
+      "Y000064",
+      "M000934"
     ],
     "sponsor_bioguides": [
       "B001299"

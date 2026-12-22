@@ -98,6 +98,14 @@
       "organization_id": null
     },
     {
+      "name": "Gilbert Ray Cisneros",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gilbert Ray Cisneros\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sam T. Liccardo",
       "classification": "primary",
       "entity_type": "person",
@@ -128,7 +136,8 @@
       "N000191",
       "P000621",
       "K000400",
-      "A000148"
+      "A000148",
+      "C001123"
     ],
     "sponsor_bioguides": [
       "L000607"

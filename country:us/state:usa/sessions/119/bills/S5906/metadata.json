@@ -144,6 +144,14 @@
       "organization_id": null
     },
     {
+      "name": "Richard J. Durbin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Richard J. Durbin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tammy Duckworth",
       "classification": "primary",
       "entity_type": "person",
@@ -180,7 +188,8 @@
       "W000779",
       "B001303",
       "S001194",
-      "P000145"
+      "P000145",
+      "D000563"
     ],
     "sponsor_bioguides": [
       "D000622"

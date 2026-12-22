@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Guidance Out Of Darkness Act"
+      "title": "A bill to increase access to agency guidance documents."
     },
     {
       "note": "",
-      "title": "A bill to increase access to agency guidance documents."
+      "title": "Guidance Out Of Darkness Act"
     }
   ],
   "other_identifiers": [
@@ -181,7 +181,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7060-7061)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7060-7061)",
       "date": "2026-12-14T19:54:22+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -212,6 +212,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:06:47Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:27Z"
       }
     }
   ],
@@ -491,7 +503,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T12:16:03Z",
+    "logs_latest_update": "2026-12-22T13:17:27Z",
     "text_extraction_latest_update": "2026-12-17T12:17:59.949154Z",
     "text_extraction_from_logs_update": "2026-12-17T12:16:03Z"
   }

@@ -61,6 +61,14 @@
       "organization_id": null
     },
     {
+      "name": "Andy Kim",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andy Kim\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lisa Blunt Rochester",
       "classification": "primary",
       "entity_type": "person",
@@ -108,7 +116,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "K000377",
-      "M001176"
+      "M001176",
+      "K000394"
     ],
     "sponsor_bioguides": [
       "B001303"

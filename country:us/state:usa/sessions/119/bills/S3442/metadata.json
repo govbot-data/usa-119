@@ -205,6 +205,14 @@
       "organization_id": null
     },
     {
+      "name": "John F. Reed",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John F. Reed\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher S. Murphy",
       "classification": "primary",
       "entity_type": "person",
@@ -270,7 +278,8 @@
       "W000802",
       "B001288",
       "B001230",
-      "F000479"
+      "F000479",
+      "R000122"
     ],
     "sponsor_bioguides": [
       "M001169"

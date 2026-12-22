@@ -149,6 +149,14 @@
       "organization_id": null
     },
     {
+      "name": "Alex Padilla",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alex Padilla\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sheldon Whitehouse",
       "classification": "primary",
       "entity_type": "person",
@@ -207,7 +215,8 @@
       "S001203",
       "W000817",
       "H001042",
-      "W000800"
+      "W000800",
+      "P000145"
     ],
     "sponsor_bioguides": [
       "W000802"

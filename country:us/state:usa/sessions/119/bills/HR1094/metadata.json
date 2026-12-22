@@ -351,6 +351,14 @@
       "organization_id": null
     },
     {
+      "name": "Henry Cuellar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Henry Cuellar\"}",
+      "organization_id": null
+    },
+    {
       "name": "August Pfluger",
       "classification": "primary",
       "entity_type": "person",
@@ -449,7 +457,8 @@
       "G000585",
       "V000131",
       "B001298",
-      "T000468"
+      "T000468",
+      "C001063"
     ],
     "sponsor_bioguides": [
       "P000048"

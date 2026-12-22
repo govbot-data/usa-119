@@ -247,6 +247,30 @@
       "organization_id": null
     },
     {
+      "name": "Mark Kelly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Kelly\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John W. Hickenlooper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John W. Hickenlooper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Patty Murray",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patty Murray\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Crapo",
       "classification": "primary",
       "entity_type": "person",
@@ -310,7 +334,10 @@
       "C001113",
       "G000574",
       "S001181",
-      "R000608"
+      "R000608",
+      "K000377",
+      "H000273",
+      "M001111"
     ],
     "sponsor_bioguides": [
       "C000880"

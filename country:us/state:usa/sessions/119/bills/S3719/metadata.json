@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Elissa Slotkin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Elissa Slotkin\"}",
+      "organization_id": null
+    },
+    {
       "name": "Thomas Roland Tillis",
       "classification": "primary",
       "entity_type": "person",
@@ -112,7 +120,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001277",
-      "C001035"
+      "C001035",
+      "S001208"
     ],
     "sponsor_bioguides": [
       "T000476"

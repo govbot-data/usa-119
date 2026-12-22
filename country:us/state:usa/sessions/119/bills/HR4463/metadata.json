@@ -140,7 +140,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)",
       "date": "2026-06-02T19:05:05+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -243,6 +243,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T02:06:57Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:41Z"
       }
     }
   ],
@@ -441,7 +453,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T02:06:57Z",
+    "logs_latest_update": "2026-12-22T13:17:41Z",
     "text_extraction_latest_update": "2026-12-16T02:08:40.747431Z",
     "text_extraction_from_logs_update": "2026-12-16T02:06:57Z"
   }

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Preserve Access to Rapid Ambulance Emergency Medical Treatment Act of 2025"
+      "title": "To preserve access to emergency medical services."
     },
     {
       "note": "",
-      "title": "To preserve access to emergency medical services."
+      "title": "Preserve Access to Rapid Ambulance Emergency Medical Treatment Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -283,6 +283,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Bost",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Bost\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marie Gluesenkamp Perez",
       "classification": "primary",
       "entity_type": "person",
@@ -351,7 +359,8 @@
       "M001246",
       "V000135",
       "M001231",
-      "G000604"
+      "G000604",
+      "B001295"
     ],
     "sponsor_bioguides": [
       "G000600"

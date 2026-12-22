@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11372",
-  "title": "To expand the availability of investment funding and skilled workforce needed to deploy advanced nuclear technology and modernize the electrical grid, and for other purposes.",
+  "title": "Investment and Workforce for a Modernized Electrical Grid Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To expand the availability of investment funding and skilled workforce needed to deploy advanced nuclear technology and modernize the electrical grid, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11372"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11372ih/xml/BILLS-119hr11372ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11372ih/pdf/BILLS-119hr11372ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

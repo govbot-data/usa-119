@@ -71,6 +71,28 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:12Z"
       }
+    },
+    {
+      "description": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:23Z"
+      }
+    },
+    {
+      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -93,6 +115,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1787es/xml/BILLS-119s1787es.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1787es/pdf/BILLS-119s1787es.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -163,7 +200,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:12Z",
+    "logs_latest_update": "2026-12-22T13:17:23Z",
     "text_extraction_latest_update": "2026-12-12T15:36:27.334366Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
   }

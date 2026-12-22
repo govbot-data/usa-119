@@ -75,7 +75,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H7283-7287)",
       "date": "2026-12-16T20:07:18+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -105,7 +105,7 @@
       }
     },
     {
-      "description": "Considered as unfinished business.",
+      "description": "Considered as unfinished business. (consideration: CR H7507-7508)",
       "date": "2026-12-17T03:46:32+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -127,7 +127,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369).",
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369). (text: CR H7283-7285)",
       "date": "2026-12-17T03:49:54+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -146,6 +146,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Received in the Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:35Z"
       }
     }
   ],
@@ -471,7 +481,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:57Z",
+    "logs_latest_update": "2026-12-22T13:17:35Z",
     "text_extraction_latest_update": "2026-12-18T11:59:28.090798Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:57Z"
   }

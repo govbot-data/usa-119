@@ -213,6 +213,14 @@
       "organization_id": null
     },
     {
+      "name": "Lisa Blunt Rochester",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Blunt Rochester\"}",
+      "organization_id": null
+    },
+    {
       "name": "Richard J. Durbin",
       "classification": "primary",
       "entity_type": "person",
@@ -273,7 +281,8 @@
       "O000174",
       "P000595",
       "P000145",
-      "W000802"
+      "W000802",
+      "B001303"
     ],
     "sponsor_bioguides": [
       "D000563"

@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Mike Bost",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Bost\"}",
+      "organization_id": null
+    },
+    {
       "name": "Glenn Thompson",
       "classification": "primary",
       "entity_type": "person",
@@ -183,7 +191,8 @@
       "N000188",
       "N000191",
       "G000604",
-      "S001201"
+      "S001201",
+      "B001295"
     ],
     "sponsor_bioguides": [
       "T000467"

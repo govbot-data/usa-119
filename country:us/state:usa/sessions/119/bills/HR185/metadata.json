@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
+      "title": "To advance responsible policies."
     },
     {
       "note": "",
-      "title": "To advance responsible policies."
+      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes."
     },
     {
       "note": "",
@@ -123,7 +123,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
       "date": "2026-12-01T23:01:04+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -199,16 +199,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-12-03T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-05T13:58:58Z"
-      }
-    },
-    {
       "description": "Presented to President.",
       "date": "2026-12-04T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -221,13 +211,25 @@
       }
     },
     {
-      "description": "DEBATE - The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
-      "date": "2026-12-17T04:38:42+00:00",
+      "description": "Vetoed by President.",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T11:56:01Z"
+      }
+    },
+    {
+      "description": "The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
+      "date": "2026-12-17T04:38:46+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-18T11:56:01Z"
+        "log_file_created": "2026-12-22T13:17:31Z"
       }
     },
     {
@@ -241,15 +243,125 @@
       }
     },
     {
-      "description": "Vetoed by President.",
-      "date": "2026-12-16T05:00:00+00:00",
+      "description": "The Chair laid before the House the veto message from the President.",
+      "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding. (consideration: CR H8032-8040)",
+      "date": "2026-12-17T14:13:35+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "The previous question was ordered without objection.",
+      "date": "2026-12-17T15:22:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "The Chair directed the Clerk to notify the Senate of the action of the House.",
+      "date": "2026-12-17T15:47:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Veto message received in Senate. Ordered held at the desk.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Veto Message considered in Senate.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Became Public Law No: 119-164.",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
       "classification": [
-        "executive-veto"
+        "became-law"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-12-18T11:56:01Z"
+        "log_file_created": "2026-12-22T13:17:31Z"
       }
     }
   ],
@@ -371,7 +483,16 @@
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "US Public Law",
+      "citation": "119-164",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.congress.gov/119/plaws/publ164/PLAW-119publ164.pdf"
+    }
+  ],
   "sources": [
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml",
@@ -395,7 +516,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:56:01Z",
+    "logs_latest_update": "2026-12-22T13:17:31Z",
     "text_extraction_latest_update": "2026-12-18T11:58:41.492600Z",
     "text_extraction_from_logs_update": "2026-12-18T11:56:01Z"
   }

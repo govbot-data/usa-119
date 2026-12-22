@@ -135,6 +135,14 @@
       "organization_id": null
     },
     {
+      "name": "Vicente Gonzalez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Vicente Gonzalez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -185,7 +193,8 @@
       "O000173",
       "S000168",
       "D000230",
-      "C001110"
+      "C001110",
+      "G000581"
     ],
     "sponsor_bioguides": [
       "G000583"
