@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><bill xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>119 S 2273 ENR: To amend the Act of July 10, 1890, to modify certain provisions relating to the disposal of public land in the State of Wyoming for educational purposes.</dc:title>
+<dc:type>Senate Bill</dc:type><docNumber>2273</docNumber><citableAs>119 S 2273 ENR</citableAs>
+<citableAs>119s2273enr</citableAs>
+<citableAs>119 S. 2273 ENR</citableAs>
+<dc:creator>United States Senate</dc:creator><dc:publisher>United States Government Publishing Office</dc:publisher><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights><docStage>ENR</docStage>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-19</processedDate>
+<congress>119</congress><session>2</session><publicPrivate>public</publicPrivate>
+</meta>
+<preface><dc:type>S.</dc:type><docNumber>2273</docNumber>
+
+<congress style="-uslm-lc:I665502" value="119">One Hundred Nineteenth Congress of the United States of America</congress><session style="-uslm-lc:I665503" value="2">A T T  H  E S  E  C  O  N  D S  E  S  S  I  O  N</session>
+<enrolledDateline style="-uslm-lc:I665504">Begun and held at the City of Washington on Saturday, the third day of January, two thousand and twenty six</enrolledDateline>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize18" style="-uslm-lc:I665505">An Act</docTitle>
+<officialTitle class="centered fontsize8" style="-uslm-lc:I665511">To amend the Act of July 10, 1890, to modify certain provisions relating to the disposal of public land in the State of Wyoming for educational purposes.<?GPOvSpace 08?></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I650120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula>
+<section id="d1064e62" identifier="/us/bill/119/s/2273/s1" style="-uslm-lc:I650146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I650120">  This Act may be cited as the “<shortTitle role="act">Wyoming Education Trust Modernization Act</shortTitle>”.</content></section>
+<section id="d1064e72" identifier="/us/bill/119/s/2273/s2" role="instruction" style="-uslm-lc:I650141"><num class="bold" value="2">SEC. 2. </num><heading>DISPOSAL OF PUBLIC LAND IN THE STATE OF WYOMING FOR EDUCATIONAL PURPOSES.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="x6559f44a-fb77-11f1-ba97-25fe025bfd1b" style="-uslm-lc:I650120">  The Act of July 10, 1890 (<ref href="/us/stat/26/222/ch664">26 Stat. 222, chapter 664</ref>), <amendingAction type="amend">is amended</amendingAction>—</chapeau><paragraph class="firstIndent0 fontsize10" id="y6559f44b-fb77-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/s/2273/s2/1" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>in section 5, in the first sentence, by <amendingAction type="delete">striking</amendingAction> “<quotedText>interest of</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>earnings on</quotedText>”;</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y6559f44c-fb77-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/s/2273/s2/2" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>in section 7, by <amendingAction type="delete">striking</amendingAction> “<quotedText>interest of</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>earnings on</quotedText>”; and</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y655a1b5d-fb77-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/s/2273/s2/3" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><content>in section 8, in the first sentence, by <amendingAction type="delete">striking</amendingAction> “<quotedText>income thereof</quotedText>” and <amendingAction type="insert">inserting</amendingAction> “<quotedText>earnings on which</quotedText>”.</content></paragraph>
+</section>
+</main>
+<signatures>
+<signature><role style="-uslm-lc:I650114">Speaker of the House of Representatives.</role></signature>
+<signature><role style="-uslm-lc:I650114">Vice President of the United States and  President of the Senate.</role></signature>
+</signatures>
+</bill>

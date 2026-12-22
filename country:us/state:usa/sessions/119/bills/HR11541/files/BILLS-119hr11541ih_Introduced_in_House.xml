@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H1D5EB578C38247E2890E51C05861B160" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 11541 IH: Resilient Parks Act of 2026</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-12-17</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 11541</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20261217">December 17, 2026</action-date><action-desc><sponsor name-id="D000629">Ms. Davids of Kansas</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HII00">Committee on Natural Resources</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To amend certain Federal programs to support the health of native plant species, and for other purposes.</official-title></form><legis-body id="H4ACB7CD0236B44D6B0D340C8C3803C3D" style="OLC"> 
+<section id="HEA3D7D93D6CE4A9A80B161CC854A89E8" section-type="section-one"><enum>1.</enum><header>Short title</header><text display-inline="no-display-inline">This Act may be cited as the <quote><short-title>Resilient Parks Act of 2026</short-title></quote>.</text></section> <section id="HFC697D30B4B44E1CB525AD3DD065FF80"><enum>2.</enum><header>Species management in Federal programs</header> <subsection id="H7652C1901A3B4EFAB7F5ACC8B60A1166"><enum>(a)</enum><header>Land and Water Conservation Fund</header><text display-inline="yes-display-inline">Section 200305 of title 54, United States Code, is amended by adding at the end the following:</text> 
+<quoted-block style="OLC" id="H7112D7BA8A5844C7BE0E9991F211D9F9" display-inline="no-display-inline"> 
+<subsection id="H5A155C84A658496CBA4AA0FF9E3E6D34"><enum>(l)</enum><header>Certain activities considered development projects</header><text>For purposes of this section, the following activities are considered development projects:</text> <paragraph id="H8EE95A4BD41C485B8413DFED473FF9E6"><enum>(1)</enum><text>Management or removal of invasive species or encroaching woody species.</text></paragraph> 
+<paragraph id="H8E95EEEFACE7463B945DDD50A36A64DC"><enum>(2)</enum><text>Planting of native species of grasses or establishing or expanding pollinator habitats using native species.</text> </paragraph></subsection><after-quoted-block>.</after-quoted-block></quoted-block></subsection> <subsection id="HFEE438EF9F4D47638692B30B4F8545BD"><enum>(b)</enum><header>Outdoor Recreation Legacy Partnership</header><text>Section 156(b)(3)(F) of the EXPLORE Act (<external-xref legal-doc="usc" parsable-cite="usc/16/8464">16 U.S.C. 8464(b)(3)(F)</external-xref>) is amended by striking <quote>or habitat for fish or wildlife</quote> and inserting <quote>management of invasive species or encroaching woody species, planting of native species of grasses, or habitat for fish and wildlife (including pollinators)</quote>.</text> </subsection> 
+<subsection id="H12B0C0686ECD41838B66696075EB3667"><enum>(c)</enum><header>NPS River, Trails, and Conservation Assistance Program</header><text>For the purposes of section 200103 of title 54, United States Code, the following activities are considered activities related to outdoor recreation with respect to which the Secretary may perform the functions and activities of that section, including providing technical assistance and advice:</text> <paragraph id="HF2B741381D804E1EB06E2B65C1B210B5"><enum>(1)</enum><text>Management or removal of invasive species or encroaching woody species.</text></paragraph> 
+<paragraph id="HCEB52010CC724BD9A5A426251781AE05"><enum>(2)</enum><text>Planting of native species of grasses or establishing or expanding pollinator habitats using native species.</text> </paragraph></subsection></section> </legis-body></bill>
+
