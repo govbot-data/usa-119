@@ -167,6 +167,90 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:22:25Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-941.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 821.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "date": "2026-12-21T17:16:06+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H8138-8140)",
+      "date": "2026-12-21T17:16:21+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on S. 282.",
+      "date": "2026-12-21T17:16:22+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "date": "2026-12-21T17:28:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139)",
+      "date": "2026-12-21T17:28:47+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
+    },
+    {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "date": "2026-12-21T17:28:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:37Z"
+      }
     }
   ],
   "sponsorships": [
@@ -181,6 +265,44 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282enr/uslm/BILLS-119s282enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282enr/uslm/BILLS-119s282enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282enr/xml/BILLS-119s282enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282enr/pdf/BILLS-119s282enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Engrossed Amendment House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282eah/xml/BILLS-119s282eah.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282eah/pdf/BILLS-119s282eah.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    },
     {
       "note": "Referred in House",
       "links": [
@@ -252,7 +374,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:22:25Z",
+    "logs_latest_update": "2026-12-23T13:22:37Z",
     "text_extraction_latest_update": "2026-12-12T18:06:54.203690Z",
     "text_extraction_from_logs_update": "2026-11-27T21:22:25Z"
   }

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5918",
-  "title": "A bill to prohibit vulture firms from acquiring veterinary entities, and for other purposes.",
+  "title": "Pets Over Profits Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to prohibit vulture firms from acquiring veterinary entities, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5918"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5918is/xml/BILLS-119s5918is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5918is/pdf/BILLS-119s5918is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

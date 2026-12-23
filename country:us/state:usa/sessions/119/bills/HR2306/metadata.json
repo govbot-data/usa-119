@@ -265,7 +265,7 @@
       }
     },
     {
-      "description": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment.",
+      "description": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7302-7304)",
       "date": "2026-12-16T22:01:21+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -295,7 +295,7 @@
       }
     },
     {
-      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303)",
       "date": "2026-12-16T22:07:26+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -391,6 +391,29 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2306enr/uslm/BILLS-119hr2306enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2306enr/uslm/BILLS-119hr2306enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2306enr/xml/BILLS-119hr2306enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2306enr/pdf/BILLS-119hr2306enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed Amendment Senate",
       "links": [
@@ -539,7 +562,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:56Z",
+    "logs_latest_update": "2026-12-23T13:22:49Z",
     "text_extraction_latest_update": "2026-12-18T11:59:25.101895Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:56Z"
   }

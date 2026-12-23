@@ -194,6 +194,14 @@
       "organization_id": null
     },
     {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brian K. Fitzpatrick",
       "classification": "primary",
       "entity_type": "person",
@@ -252,7 +260,8 @@
       "D000629",
       "F000476",
       "M001238",
-      "T000487"
+      "T000487",
+      "H001066"
     ],
     "sponsor_bioguides": [
       "F000466"

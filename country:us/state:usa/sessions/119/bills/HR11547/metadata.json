@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11547",
-  "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+  "title": "Close the Campaign Cash-for-Contracts Loophole Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11547"
@@ -283,7 +288,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11547ih/xml/BILLS-119hr11547ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11547ih/pdf/BILLS-119hr11547ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

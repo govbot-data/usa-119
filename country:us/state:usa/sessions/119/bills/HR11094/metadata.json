@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Nikema Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nikema Williams\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -119,7 +127,8 @@
     "cosponsor_bioguides": [
       "S001231",
       "O000173",
-      "C001123"
+      "C001123",
+      "W000788"
     ],
     "sponsor_bioguides": [
       "C001080"

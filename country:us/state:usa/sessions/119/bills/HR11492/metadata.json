@@ -151,6 +151,30 @@
       "organization_id": null
     },
     {
+      "name": "Janelle S. Bynum",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Janelle S. Bynum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chellie Pingree",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chellie Pingree\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kim Schrier",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kim Schrier\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steven Horsford",
       "classification": "primary",
       "entity_type": "person",
@@ -203,7 +227,10 @@
       "G000559",
       "D000617",
       "O000173",
-      "H001094"
+      "H001094",
+      "B001326",
+      "P000597",
+      "S001216"
     ],
     "sponsor_bioguides": [
       "H001066"

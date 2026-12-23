@@ -11,15 +11,15 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Border Drone Threat Assessment Act"
-    },
-    {
-      "note": "",
       "title": "Military Construction Authorization Act for Fiscal Year 2027"
     },
     {
       "note": "",
       "title": "An original bill to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Border Drone Threat Assessment Act"
     }
   ],
   "other_identifiers": [
@@ -136,6 +136,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:21:09Z"
+      }
+    },
+    {
+      "description": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:41Z"
+      }
+    },
+    {
+      "description": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+      "date": "2026-12-20T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:41Z"
       }
     }
   ],
@@ -10102,7 +10122,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:09Z",
+    "logs_latest_update": "2026-12-23T13:22:41Z",
     "text_extraction_latest_update": "2026-12-12T20:27:33.205866Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
   }

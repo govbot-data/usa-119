@@ -1231,6 +1231,14 @@
       "organization_id": null
     },
     {
+      "name": "Grace Meng",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Grace Meng\"}",
+      "organization_id": null
+    },
+    {
       "name": "Becca Balint",
       "classification": "primary",
       "entity_type": "person",
@@ -1434,7 +1442,8 @@
       "G000599",
       "M001208",
       "M000687",
-      "P000617"
+      "P000617",
+      "M001188"
     ],
     "sponsor_bioguides": [
       "B001318"

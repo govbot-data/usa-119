@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Nutrition Counseling Aiding Recovery for Eating Disorders Act of 2025"
+      "title": "To amend title XVIII of the Social Security Act to provide coverage of medical nutrition therapy services for individuals with eating disorders under the Medicare program."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to provide coverage of medical nutrition therapy services for individuals with eating disorders under the Medicare program."
+      "title": "Nutrition Counseling Aiding Recovery for Eating Disorders Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -427,6 +427,38 @@
       "organization_id": null
     },
     {
+      "name": "Jonathan L. Jackson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jonathan L. Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jes\\u00fas G. \\\"Chuy\\\" Garc\\u00eda\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam Smith",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam Smith\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James R. Walkinshaw",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James R. Walkinshaw\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -519,7 +551,11 @@
       "M001214",
       "C001119",
       "N000002",
-      "M001241"
+      "M001241",
+      "J000309",
+      "G000586",
+      "S000510",
+      "W000831"
     ],
     "sponsor_bioguides": [
       "C001080"

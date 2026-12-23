@@ -543,6 +543,22 @@
       "organization_id": null
     },
     {
+      "name": "Mike Flood",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mike Flood\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark B. Messmer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark B. Messmer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brandon Gill",
       "classification": "primary",
       "entity_type": "person",
@@ -650,7 +666,9 @@
       "H001102",
       "S001229",
       "L000597",
-      "F000485"
+      "F000485",
+      "F000474",
+      "M001233"
     ],
     "sponsor_bioguides": [
       "G000603"

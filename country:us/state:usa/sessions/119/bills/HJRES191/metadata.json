@@ -50,6 +50,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tom Barrett",
       "classification": "primary",
       "entity_type": "person",
@@ -90,7 +98,8 @@
   ],
   "extras": {
     "cosponsor_bioguides": [
-      "K000389"
+      "K000389",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "B001321"

@@ -511,6 +511,14 @@
       "organization_id": null
     },
     {
+      "name": "Rick Larsen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rick Larsen\"}",
+      "organization_id": null
+    },
+    {
       "name": "Emanuel Cleaver",
       "classification": "primary",
       "entity_type": "person",
@@ -608,7 +616,8 @@
       "H001085",
       "S001228",
       "B001324",
-      "E000071"
+      "E000071",
+      "L000560"
     ],
     "sponsor_bioguides": [
       "C001061"

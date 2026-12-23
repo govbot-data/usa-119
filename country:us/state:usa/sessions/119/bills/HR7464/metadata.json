@@ -221,6 +221,14 @@
       "organization_id": null
     },
     {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
       "name": "Scott Franklin",
       "classification": "primary",
       "entity_type": "person",
@@ -296,7 +304,8 @@
       "H001099",
       "G000583",
       "C001066",
-      "K000398"
+      "K000398",
+      "M001238"
     ],
     "sponsor_bioguides": [
       "F000472"

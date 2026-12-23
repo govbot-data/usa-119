@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5953",
-  "title": "A bill to require frontier model developers to provide information to the Secretary of Commerce about national security capabilities and emerging threats, and for other purposes.",
+  "title": "Frontier Model Visibility Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to require frontier model developers to provide information to the Secretary of Commerce about national security capabilities and emerging threats, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5953"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5953is/xml/BILLS-119s5953is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5953is/pdf/BILLS-119s5953is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

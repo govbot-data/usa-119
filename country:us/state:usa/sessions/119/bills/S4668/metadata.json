@@ -11,7 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "IGNITE HBCU Excellence Act"
+      "title": "HBCU Sports Media and Connectivity Program"
+    },
+    {
+      "note": "",
+      "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
     },
     {
       "note": "",
@@ -19,11 +23,7 @@
     },
     {
       "note": "",
-      "title": "HBCU Sports Media and Connectivity Program"
-    },
-    {
-      "note": "",
-      "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+      "title": "IGNITE HBCU Excellence Act"
     }
   ],
   "other_identifiers": [
@@ -277,16 +277,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-10-05T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-06T13:29:19Z"
-      }
-    },
-    {
       "description": "Received in the House.",
       "date": "2026-10-05T20:32:12+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -491,7 +481,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6629-6630)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -501,7 +491,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate.",
+      "description": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. (CR S6629)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -511,7 +501,7 @@
       }
     },
     {
-      "description": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate.",
+      "description": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. (CR S6629)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -521,7 +511,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate.",
+      "description": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. (CR S6629)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -531,7 +521,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+      "description": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate. (CR S6629-6630)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -598,6 +588,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:26Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:49Z"
       }
     }
   ],
@@ -1716,7 +1716,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:26Z",
+    "logs_latest_update": "2026-12-23T13:22:49Z",
     "text_extraction_latest_update": "2026-12-22T13:19:33.150370Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
   }

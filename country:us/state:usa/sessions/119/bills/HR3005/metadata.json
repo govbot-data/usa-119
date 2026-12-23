@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Herbert C. Conaway",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Herbert C. Conaway\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sara Jacobs",
       "classification": "primary",
       "entity_type": "person",
@@ -140,7 +148,8 @@
       "C001055",
       "B001313",
       "P000597",
-      "L000599"
+      "L000599",
+      "C001136"
     ],
     "sponsor_bioguides": [
       "J000305"

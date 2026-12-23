@@ -1575,6 +1575,14 @@
       "organization_id": null
     },
     {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Grace Meng",
       "classification": "primary",
       "entity_type": "person",
@@ -1811,7 +1819,8 @@
       "M001214",
       "H001066",
       "M001217",
-      "C001110"
+      "C001110",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "M001188"

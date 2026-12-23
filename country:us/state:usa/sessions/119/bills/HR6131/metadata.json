@@ -551,6 +551,14 @@
       "organization_id": null
     },
     {
+      "name": "Christopher R. Deluzio",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher R. Deluzio\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -653,7 +661,8 @@
       "K000402",
       "S001218",
       "S001221",
-      "T000481"
+      "T000481",
+      "D000530"
     ],
     "sponsor_bioguides": [
       "C001080"

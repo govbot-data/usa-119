@@ -1055,6 +1055,14 @@
       "organization_id": null
     },
     {
+      "name": "Kim Schrier",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kim Schrier\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gwen Moore",
       "classification": "primary",
       "entity_type": "person",
@@ -1226,7 +1234,8 @@
       "H001066",
       "S001190",
       "L000601",
-      "P000620"
+      "P000620",
+      "S001216"
     ],
     "sponsor_bioguides": [
       "M001160"

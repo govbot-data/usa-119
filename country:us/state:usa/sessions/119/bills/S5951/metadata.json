@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5951",
-  "title": "A bill to amend title XIX of the Social Security Act to provide for a State option to provide qualifying community-based mobile crisis intervention services under the Medicaid program.",
+  "title": "RESPOND Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Reauthorizing and Equipping States to Provide Outreach and Needed behavioral health services Delivery Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend title XIX of the Social Security Act to provide for a State option to provide qualifying community-based mobile crisis intervention services under the Medicaid program."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5951"
@@ -73,7 +82,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5951is/xml/BILLS-119s5951is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5951is/pdf/BILLS-119s5951is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -175,6 +175,14 @@
       "organization_id": null
     },
     {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pramila Jayapal",
       "classification": "primary",
       "entity_type": "person",
@@ -236,7 +244,8 @@
       "F000476",
       "M001188",
       "L000590",
-      "G000606"
+      "G000606",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "J000298"

@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "STS Act"
+      "title": "To provide for the imposition of sanctions with respect to settlements in the West Bank and Gaza, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for the imposition of sanctions with respect to settlements in the West Bank and Gaza, and for other purposes."
+      "title": "STS Act"
     }
   ],
   "other_identifiers": [
@@ -779,6 +779,38 @@
       "organization_id": null
     },
     {
+      "name": "Sarah McBride",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sarah McBride\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ayanna Pressley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ayanna Pressley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabe Amo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Amo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Joaquin Castro",
       "classification": "primary",
       "entity_type": "person",
@@ -909,7 +941,11 @@
       "M001245",
       "M001225",
       "C001067",
-      "M001227"
+      "M001227",
+      "M001238",
+      "P000617",
+      "N000191",
+      "A000380"
     ],
     "sponsor_bioguides": [
       "C001091"

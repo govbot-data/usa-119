@@ -747,6 +747,14 @@
       "organization_id": null
     },
     {
+      "name": "Laura Friedman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Friedman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzanne Bonamici",
       "classification": "primary",
       "entity_type": "person",
@@ -879,7 +887,8 @@
       "S001190",
       "B001281",
       "D000623",
-      "R000621"
+      "R000621",
+      "F000483"
     ],
     "sponsor_bioguides": [
       "B001278"

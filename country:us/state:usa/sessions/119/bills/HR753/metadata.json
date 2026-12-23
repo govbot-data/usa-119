@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fire Information and Reaction Enhancement Act of 2025"
+      "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to maintain a program that improves wildfire forecasting and detection, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to maintain a program that improves wildfire forecasting and detection, and for other purposes."
+      "title": "Fire Information and Reaction Enhancement Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -195,6 +195,14 @@
       "organization_id": null
     },
     {
+      "name": "Andrea Salinas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrea Salinas\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -252,7 +260,8 @@
       "C001123",
       "C001055",
       "L000582",
-      "L000557"
+      "L000557",
+      "S001226"
     ],
     "sponsor_bioguides": [
       "C001080"

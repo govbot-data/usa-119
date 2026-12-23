@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
       "name": "Ted Lieu",
       "classification": "primary",
       "entity_type": "person",
@@ -119,7 +127,8 @@
     "cosponsor_bioguides": [
       "T000468",
       "N000147",
-      "G000583"
+      "G000583",
+      "H001066"
     ],
     "sponsor_bioguides": [
       "L000582"

@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Clay Fuller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clay Fuller\"}",
+      "organization_id": null
+    },
+    {
       "name": "Adrian Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
       "M001213",
       "J000311",
       "M001204",
-      "M001224"
+      "M001224",
+      "F000485"
     ],
     "sponsor_bioguides": [
       "S001172"

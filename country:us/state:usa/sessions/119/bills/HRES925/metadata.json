@@ -490,6 +490,22 @@
       "organization_id": null
     },
     {
+      "name": "Dave Min",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dave Min\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Herbert C. Conaway",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Herbert C. Conaway\"}",
+      "organization_id": null
+    },
+    {
       "name": "Janice D. Schakowsky",
       "classification": "primary",
       "entity_type": "person",
@@ -591,7 +607,9 @@
       "C001110",
       "A000381",
       "S001218",
-      "G000581"
+      "G000581",
+      "M001241",
+      "C001136"
     ],
     "sponsor_bioguides": [
       "S001145"

@@ -343,6 +343,14 @@
       "organization_id": null
     },
     {
+      "name": "Joe Neguse",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Neguse\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -425,7 +433,8 @@
       "M000312",
       "J000305",
       "B001328",
-      "D000635"
+      "D000635",
+      "N000191"
     ],
     "sponsor_bioguides": [
       "R000617"

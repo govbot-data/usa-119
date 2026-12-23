@@ -100,16 +100,6 @@
       }
     },
     {
-      "description": "Message on Senate action sent to the House.",
-      "date": "2026-11-16T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-11-27T21:22:24Z"
-      }
-    },
-    {
       "description": "Received in the House.",
       "date": "2026-11-17T19:11:48+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -206,7 +196,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "Measure laid before Senate by unanimous consent. (consideration: CR S6635)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -216,7 +206,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate.",
+      "description": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate. (CR S6635)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -226,7 +216,7 @@
       }
     },
     {
-      "description": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate.",
+      "description": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate. (CR S6635)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -236,7 +226,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate.",
+      "description": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate. (CR S6635)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -246,7 +236,7 @@
       }
     },
     {
-      "description": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
+      "description": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate. (CR S6635)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -304,6 +294,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:26Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -357,6 +357,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353enr/uslm/BILLS-119s1353enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353enr/uslm/BILLS-119s1353enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353enr/xml/BILLS-119s1353enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1353enr/pdf/BILLS-119s1353enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed in Senate",
       "links": [
@@ -563,7 +586,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:26Z",
+    "logs_latest_update": "2026-12-23T13:22:43Z",
     "text_extraction_latest_update": "2026-12-22T13:20:38.610672Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
   }

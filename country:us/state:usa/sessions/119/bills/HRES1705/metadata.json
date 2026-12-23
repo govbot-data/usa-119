@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HRES 1705",
-  "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
+  "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "resolution"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hres1705"
@@ -36,6 +41,70 @@
       "_processing": {
         "log_file_created": "2026-12-18T11:55:51Z"
       }
+    },
+    {
+      "description": "Mr. McCormick moved to suspend the rules and agree to the resolution, as amended.",
+      "date": "2026-12-21T15:50:07+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
+    },
+    {
+      "description": "Considered under suspension of the rules. (consideration: CR H8118-8119)",
+      "date": "2026-12-21T15:50:34+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
+    },
+    {
+      "description": "DEBATE - The House proceeded with forty minutes of debate on H. Res. 1705.",
+      "date": "2026-12-21T15:50:36+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
+    },
+    {
+      "description": "Agreed to in House: On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote.",
+      "date": "2026-12-21T16:00:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
+    },
+    {
+      "description": "On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote. (text: CR H8118)",
+      "date": "2026-12-21T16:00:02+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
+    },
+    {
+      "description": "The title of the measure was amended. Agreed to without objection.",
+      "date": "2026-12-21T16:00:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:53Z"
+      }
     }
   ],
   "sponsorships": [
@@ -50,6 +119,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Engrossed in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1705eh/xml/BILLS-119hres1705eh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1705eh/pdf/BILLS-119hres1705eh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -91,7 +175,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:51Z",
+    "logs_latest_update": "2026-12-23T13:22:53Z",
     "text_extraction_latest_update": "2026-12-18T11:59:01.795492Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
   }

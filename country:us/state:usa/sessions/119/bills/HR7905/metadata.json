@@ -655,6 +655,14 @@
       "organization_id": null
     },
     {
+      "name": "Eleanor Holmes Norton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eleanor Holmes Norton\"}",
+      "organization_id": null
+    },
+    {
       "name": "John Joyce",
       "classification": "primary",
       "entity_type": "person",
@@ -776,7 +784,8 @@
       "C001103",
       "B001291",
       "E000235",
-      "C001067"
+      "C001067",
+      "N000147"
     ],
     "sponsor_bioguides": [
       "J000302"

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5945",
-  "title": "A bill to extend the authorities for funding and management of the joint Department of Defense-Department of Veterans Affairs Medical Facility Demonstration Fund for the Captain James A. Lovell Health Care Center in Illinois, and for other purposes.",
+  "title": "Extension of Captain James A. Lovell Federal Health Care Center Authority Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to extend the authorities for funding and management of the joint Department of Defense-Department of Veterans Affairs Medical Facility Demonstration Fund for the Captain James A. Lovell Health Care Center in Illinois, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5945"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5945is/xml/BILLS-119s5945is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5945is/pdf/BILLS-119s5945is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

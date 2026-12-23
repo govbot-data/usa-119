@@ -112,6 +112,14 @@
       "organization_id": null
     },
     {
+      "name": "Juan Vargas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Juan Vargas\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marcy Kaptur",
       "classification": "primary",
       "entity_type": "person",
@@ -160,7 +168,8 @@
       "M001143",
       "L000273",
       "R000600",
-      "C001051"
+      "C001051",
+      "V000130"
     ],
     "sponsor_bioguides": [
       "K000009"

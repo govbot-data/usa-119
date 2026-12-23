@@ -11,15 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Take Care of America\u2019s Veterans Act"
-    },
-    {
-      "note": "",
-      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
-    },
-    {
-      "note": "",
       "title": "Veterans Infrastructure and Transformation Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Take Care of America's Veterans Act"
     },
     {
       "note": "",
@@ -27,7 +23,11 @@
     },
     {
       "note": "",
-      "title": "Take Care of America's Veterans Act"
+      "title": "Take Care of America\u2019s Veterans Act"
+    },
+    {
+      "note": "",
+      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     }
   ],
   "other_identifiers": [
@@ -201,7 +201,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On passage Passed by voice vote.",
+      "description": "Passed House: On passage Passed by voice vote.",
       "date": "2026-11-11T19:46:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -275,7 +275,7 @@
       }
     },
     {
-      "description": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment.",
+      "description": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7438-7494, H7513-7514)",
       "date": "2026-12-17T00:54:49+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -305,7 +305,7 @@
       }
     },
     {
-      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -315,7 +315,7 @@
       }
     },
     {
-      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)",
       "date": "2026-12-17T04:25:22+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -332,6 +332,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:57Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T13:22:47Z"
       }
     }
   ],
@@ -819,6 +831,29 @@
   ],
   "versions": [
     {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/uslm/BILLS-119hr9237enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/uslm/BILLS-119hr9237enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/xml/BILLS-119hr9237enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/pdf/BILLS-119hr9237enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Engrossed Amendment Senate",
       "links": [
         {
@@ -1049,7 +1084,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:57Z",
+    "logs_latest_update": "2026-12-23T13:22:47Z",
     "text_extraction_latest_update": "2026-12-18T11:58:41.154311Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:57Z"
   }

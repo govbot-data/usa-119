@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mike Carey",
       "classification": "primary",
       "entity_type": "person",
@@ -146,7 +154,8 @@
       "M001230",
       "T000488",
       "L000599",
-      "K000399"
+      "K000399",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "C001126"

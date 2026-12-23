@@ -267,6 +267,22 @@
       "organization_id": null
     },
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gabe Amo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Amo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert C. \"Bobby\" Scott",
       "classification": "primary",
       "entity_type": "person",
@@ -339,7 +355,9 @@
       "S001231",
       "L000562",
       "D000623",
-      "F000481"
+      "F000481",
+      "L000397",
+      "A000380"
     ],
     "sponsor_bioguides": [
       "S000185"

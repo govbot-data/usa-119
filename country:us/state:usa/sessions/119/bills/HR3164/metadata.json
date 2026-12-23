@@ -1219,6 +1219,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Riley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Riley\"}",
+      "organization_id": null
+    },
+    {
       "name": "Adrian Smith",
       "classification": "primary",
       "entity_type": "person",
@@ -1420,7 +1428,8 @@
       "O000019",
       "S001225",
       "S001218",
-      "B001315"
+      "B001315",
+      "R000622"
     ],
     "sponsor_bioguides": [
       "S001172"

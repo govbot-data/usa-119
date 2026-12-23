@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "North Rim Restoration Act of 2025"
+      "title": "To authorize direct emergency acquisition flexibilities for the National Park Service for the purpose of retaining, vetting, approving, and expediting contractor approval for the clearing, rebuilding, maintenance, and improvement of the Grand Canyon grounds that have been impacted by the Dragon Bravo Fire."
     },
     {
       "note": "",
-      "title": "To authorize direct emergency acquisition flexibilities for the National Park Service for the purpose of retaining, vetting, approving, and expediting contractor approval for the clearing, rebuilding, maintenance, and improvement of the Grand Canyon grounds that have been impacted by the Dragon Bravo Fire."
+      "title": "North Rim Restoration Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -245,7 +245,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Voice Vote.",
+      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -333,6 +333,29 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5729enr/uslm/BILLS-119hr5729enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5729enr/uslm/BILLS-119hr5729enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5729enr/xml/BILLS-119hr5729enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5729enr/pdf/BILLS-119hr5729enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Reported to Senate",
       "links": [
@@ -454,7 +477,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:56:03Z",
+    "logs_latest_update": "2026-12-23T13:22:34Z",
     "text_extraction_latest_update": "2026-12-18T11:58:38.047371Z",
     "text_extraction_from_logs_update": "2026-12-18T11:56:03Z"
   }

@@ -215,7 +215,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Voice Vote.",
+      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -253,6 +253,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4684enr/uslm/BILLS-119hr4684enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4684enr/uslm/BILLS-119hr4684enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4684enr/xml/BILLS-119hr4684enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4684enr/pdf/BILLS-119hr4684enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Referred in Senate",
       "links": [
@@ -362,7 +385,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T11:55:58Z",
+    "logs_latest_update": "2026-12-23T13:22:45Z",
     "text_extraction_latest_update": "2026-12-18T11:58:22.702271Z",
     "text_extraction_from_logs_update": "2026-12-18T11:55:58Z"
   }

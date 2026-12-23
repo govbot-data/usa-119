@@ -1087,6 +1087,14 @@
       "organization_id": null
     },
     {
+      "name": "Lori Trahan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lori Trahan\"}",
+      "organization_id": null
+    },
+    {
       "name": "John B. Larson",
       "classification": "primary",
       "entity_type": "person",
@@ -1267,7 +1275,8 @@
       "B001318",
       "T000488",
       "P000197",
-      "N000188"
+      "N000188",
+      "T000482"
     ],
     "sponsor_bioguides": [
       "L000557"

@@ -329,6 +329,14 @@
       "organization_id": null
     },
     {
+      "name": "Steven Horsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Horsford\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy E. Nehls",
       "classification": "primary",
       "entity_type": "person",
@@ -402,7 +410,8 @@
       "M001196",
       "L000599",
       "V000135",
-      "C001121"
+      "C001121",
+      "H001066"
     ],
     "sponsor_bioguides": [
       "N000026"

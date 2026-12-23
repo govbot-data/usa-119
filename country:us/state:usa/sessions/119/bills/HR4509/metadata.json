@@ -379,6 +379,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Amo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Amo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Greg Landsman",
       "classification": "primary",
       "entity_type": "person",
@@ -457,7 +465,8 @@
       "P000048",
       "W000814",
       "L000562",
-      "D000631"
+      "D000631",
+      "A000380"
     ],
     "sponsor_bioguides": [
       "L000601"

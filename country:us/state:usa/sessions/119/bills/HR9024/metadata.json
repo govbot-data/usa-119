@@ -191,6 +191,14 @@
       "organization_id": null
     },
     {
+      "name": "Zoe Lofgren",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Zoe Lofgren\"}",
+      "organization_id": null
+    },
+    {
       "name": "Judy Chu",
       "classification": "primary",
       "entity_type": "person",
@@ -254,7 +262,8 @@
       "L000562",
       "C001072",
       "M001188",
-      "J000298"
+      "J000298",
+      "L000397"
     ],
     "sponsor_bioguides": [
       "C001080"

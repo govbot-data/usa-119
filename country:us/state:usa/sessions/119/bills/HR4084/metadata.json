@@ -471,6 +471,14 @@
       "organization_id": null
     },
     {
+      "name": "Laura Friedman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laura Friedman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robin L. Kelly",
       "classification": "primary",
       "entity_type": "person",
@@ -579,7 +587,8 @@
       "C001125",
       "F000468",
       "M001246",
-      "R000621"
+      "R000621",
+      "F000483"
     ],
     "sponsor_bioguides": [
       "K000385"

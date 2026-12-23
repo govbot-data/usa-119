@@ -63,6 +63,14 @@
       "organization_id": null
     },
     {
+      "name": "Kelly Morrison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly Morrison\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marie Gluesenkamp Perez",
       "classification": "primary",
       "entity_type": "person",
@@ -130,7 +138,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "B001292",
-      "L000397"
+      "L000397",
+      "M001234"
     ],
     "sponsor_bioguides": [
       "G000600"

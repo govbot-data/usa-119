@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Headache Education, Access, Diagnosis, and Care Health Equity Act"
+      "title": "To direct the Secretary of Health and Human Services to carry out a National Headache Disorders Initiative, to establish an Advisory Council on Headache Disorders Research, Care, and Services, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Health and Human Services to carry out a National Headache Disorders Initiative, to establish an Advisory Council on Headache Disorders Research, Care, and Services, and for other purposes."
+      "title": "Headache Education, Access, Diagnosis, and Care Health Equity Act"
     }
   ],
   "other_identifiers": [
@@ -531,6 +531,14 @@
       "organization_id": null
     },
     {
+      "name": "Gabe Amo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabe Amo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lori Trahan",
       "classification": "primary",
       "entity_type": "person",
@@ -630,7 +638,8 @@
       "K000398",
       "V000138",
       "D000629",
-      "P000620"
+      "P000620",
+      "A000380"
     ],
     "sponsor_bioguides": [
       "T000482"

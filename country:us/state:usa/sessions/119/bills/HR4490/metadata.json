@@ -11,19 +11,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes"
-    },
-    {
-      "note": "",
       "title": "To amend the International Organizations Immunities Act to extend diplomatic privileges and immunities to certain additional international and regional organizations, and for other purposes."
     },
     {
       "note": "",
+      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes."
+    },
+    {
+      "note": "",
       "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
+    },
+    {
+      "note": "",
+      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes"
     }
   ],
   "other_identifiers": [
@@ -183,7 +183,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -279,6 +279,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 4319",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HR 3678",
       "legislative_session": "119",
       "relation_type": "companion"
@@ -290,6 +295,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4490enr/uslm/BILLS-119hr4490enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4490enr/uslm/BILLS-119hr4490enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4490enr/xml/BILLS-119hr4490enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4490enr/pdf/BILLS-119hr4490enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Referred in Senate",
       "links": [
@@ -382,7 +410,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:32Z",
+    "logs_latest_update": "2026-12-23T13:22:49Z",
     "text_extraction_latest_update": "2026-12-22T13:19:45.820232Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:32Z"
   }

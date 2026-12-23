@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11398",
-  "title": "To amend section 207 of title 18, United States Code, to prohibit certain former Federal officials from investing in or serving in a managerial role in an investment fund in which a foreign principal owns shares within a certain time period if such investment or managerial role is based on conversations between such former officials and such foreign principal while such former official was employed by the Federal Government, and for other purposes.",
+  "title": "PAID Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend section 207 of title 18, United States Code, to prohibit certain former Federal officials from investing in or serving in a managerial role in an investment fund in which a foreign principal owns shares within a certain time period if such investment or managerial role is based on conversations between such former officials and such foreign principal while such former official was employed by the Federal Government, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Political Appointee Illicit Dealings Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11398"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11398ih/xml/BILLS-119hr11398ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11398ih/pdf/BILLS-119hr11398ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -173,6 +173,14 @@
       "organization_id": null
     },
     {
+      "name": "James Comer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Comer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Tracey Mann",
       "classification": "primary",
       "entity_type": "person",
@@ -226,7 +234,8 @@
       "V000138",
       "B001315",
       "M001224",
-      "H001100"
+      "H001100",
+      "C001108"
     ],
     "sponsor_bioguides": [
       "M000871"

@@ -403,6 +403,14 @@
       "organization_id": null
     },
     {
+      "name": "Kelly Morrison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kelly Morrison\"}",
+      "organization_id": null
+    },
+    {
       "name": "Suzan K. DelBene",
       "classification": "primary",
       "entity_type": "person",
@@ -492,7 +500,8 @@
       "S001230",
       "C001131",
       "L000397",
-      "M001241"
+      "M001241",
+      "M001234"
     ],
     "sponsor_bioguides": [
       "D000617"

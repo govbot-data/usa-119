@@ -183,6 +183,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Glenn Grothman",
       "classification": "primary",
       "entity_type": "person",
@@ -250,7 +258,8 @@
       "D000634",
       "V000138",
       "H001090",
-      "C001125"
+      "C001125",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "G000576"

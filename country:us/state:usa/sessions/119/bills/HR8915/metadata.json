@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To protect intellectual property rights in the voice and visual likeness of individuals, and for other purposes."
+      "title": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026"
     },
     {
       "note": "",
-      "title": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026"
+      "title": "To protect intellectual property rights in the voice and visual likeness of individuals, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -307,6 +307,30 @@
       "organization_id": null
     },
     {
+      "name": "Daniel Meuser",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel Meuser\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adelita S. Grijalva",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adelita S. Grijalva\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lloyd Smucker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lloyd Smucker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Maria Elvira Salazar",
       "classification": "primary",
       "entity_type": "person",
@@ -394,7 +418,10 @@
       "C001131",
       "N000188",
       "B001278",
-      "P000622"
+      "P000622",
+      "M001204",
+      "G000606",
+      "S001199"
     ],
     "sponsor_bioguides": [
       "S000168"
