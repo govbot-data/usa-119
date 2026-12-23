@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><bill xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>119 HR 900 ENR: To direct the Director of the United States Geological Survey to establish a program to map zones that are at greater risk of sinkhole formation, and for other purposes.</dc:title>
+<dc:type>House Bill</dc:type><docNumber>900</docNumber><citableAs>119 HR 900 ENR</citableAs>
+<citableAs>119hr900enr</citableAs>
+<citableAs>119 H.R. 900 ENR</citableAs>
+<dc:creator>United States House of Representatives</dc:creator><dc:publisher>United States Government Publishing Office</dc:publisher><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights><docStage>ENR</docStage>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-22</processedDate>
+<congress>119</congress><session>2</session><publicPrivate>public</publicPrivate>
+</meta>
+<preface><dc:type>H. R.</dc:type><docNumber>900</docNumber>
+
+<congress style="-uslm-lc:I665502" value="119">One Hundred Nineteenth Congress of the United States of America</congress><session style="-uslm-lc:I665503" value="2">A T T  H  E S  E  C  O  N  D S  E  S  S  I  O  N</session>
+<enrolledDateline style="-uslm-lc:I665504">Begun and held at the City of Washington on Saturday, the third day of January, two thousand and twenty-six</enrolledDateline>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize18" style="-uslm-lc:I665505">An Act</docTitle>
+<officialTitle class="centered fontsize8" style="-uslm-lc:I665511">To direct the Director of the United States Geological Survey to establish a program to map zones that are at greater risk of sinkhole formation, and for other purposes.<?GPOvSpace 08?></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I650120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula>
+<section id="d9708e62" identifier="/us/bill/119/hr/900/s1" style="-uslm-lc:I650146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I650120">  This Act may be cited as the “<shortTitle role="act">Sinkhole Mapping Act of 2025</shortTitle>”.</content></section>
+<section id="d9708e72" identifier="/us/bill/119/hr/900/s2" style="-uslm-lc:I650141"><num class="bold" value="2">SEC. 2. </num><heading>SINKHOLE HAZARD IDENTIFICATION.</heading><subsection class="firstIndent0 fontsize10" id="y195f4a75-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/a" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="a">(a) </num><heading class="fontsize10"><inline class="smallCaps">In General</inline>.—</heading><chapeau>Subject to the availability of appropriations made in advance for such purpose, the Director of the United States Geological Survey shall establish a program to—</chapeau><paragraph class="firstIndent0 fontsize10" id="y195f4a76-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/a/1" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>study the short-term and long-term mechanisms that cause sinkholes, including extreme storm events, prolonged droughts causing shifts in water management practices, aquifer depletion, and other major changes in water use; and</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y195f4a77-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/a/2" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>develop maps that depict zones that are at greater risk of sinkhole formation.</content></paragraph>
+</subsection>
+<subsection class="firstIndent0 fontsize10" id="y195f4a78-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/b" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="b">(b) </num><heading class="fontsize10"><inline class="smallCaps">Use of Certain Data</inline>.—</heading><content>In developing maps under subsection (a)(2), the Director of the United States Geological Survey shall utilize 3D elevation data (as that term is defined in section 2 of the National Landslide Preparedness Act (<ref href="/us/usc/t43/s3101">43 U.S.C. 3101</ref>)) collected pursuant to section 5 of that Act (<ref href="/us/usc/t43/s3104">43 U.S.C. 3104</ref>).</content></subsection>
+<subsection class="firstIndent0 fontsize10" id="y195f4a79-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/c" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="c">(c) </num><heading class="fontsize10"><inline class="smallCaps">Review of Maps</inline>.—</heading><content>Once during each 5-year period, or more often as the Director of the United States Geological Survey determines is necessary, the Director shall assess the need to revise and update the maps developed under this section.</content></subsection>
+<subsection class="firstIndent0 fontsize10" id="y195f4a7a-fdd6-11f1-ba97-25fe025bfd1b" identifier="/us/bill/119/hr/900/s2/d" style="-uslm-lc:I650120"><num class="fontsize10" style="-uslm-lc:emspace2" value="d">(d) </num><heading class="fontsize10"><inline class="smallCaps">Website</inline>.—</heading><content>The Director of the United States Geological Survey shall establish and maintain a public website that displays the maps developed under this section and other relevant information critical for use by community planners and emergency managers.</content></subsection>
+</section>
+</main>
+<signatures>
+<signature><role style="-uslm-lc:I650114">Speaker of the House of Representatives.</role></signature>
+<signature><role style="-uslm-lc:I650114">Vice President of the United States and  President of the Senate.</role></signature>
+</signatures>
+</bill>
