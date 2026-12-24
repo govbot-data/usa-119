@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "TAS Act"
+      "title": "SECURE 2.0 Technical Corrections Act of 2026"
     },
     {
       "note": "",
@@ -19,11 +19,11 @@
     },
     {
       "note": "",
-      "title": "Recover COVID Unemployment Fraud in Banks Act"
+      "title": "TAS Act"
     },
     {
       "note": "",
-      "title": "SECURE 2.0 Technical Corrections Act of 2026"
+      "title": "Recover COVID Unemployment Fraud in Banks Act"
     }
   ],
   "other_identifiers": [
@@ -107,7 +107,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)",
       "date": "2026-12-15T00:08:13+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -181,6 +181,18 @@
       "_processing": {
         "log_file_created": "2026-12-18T11:56:02Z"
       }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:18Z"
+      }
     }
   ],
   "sponsorships": [
@@ -217,7 +229,103 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 5349",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4071",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7959",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7971",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8873",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4639",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4761",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4881",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9481",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5072",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5073",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5141",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5143",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5144",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5142",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5173",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5272",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5441",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10512",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Enrolled Bill",
@@ -317,7 +425,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:34Z",
+    "logs_latest_update": "2026-12-24T13:07:18Z",
     "text_extraction_latest_update": "2026-12-23T13:24:32.863655Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:34Z"
   }

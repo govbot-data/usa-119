@@ -157,7 +157,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H8072-8114)",
       "date": "2026-12-21T15:09:14+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -177,7 +177,7 @@
       }
     },
     {
-      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8072-8111)",
       "date": "2026-12-21T15:31:45+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -189,7 +189,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8072-8111)",
       "date": "2026-12-21T15:31:45+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -465,7 +465,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:42Z",
+    "logs_latest_update": "2026-12-24T13:07:26Z",
     "text_extraction_latest_update": "2026-12-23T13:25:29.765573Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:42Z"
   }

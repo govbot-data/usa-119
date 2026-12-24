@@ -139,7 +139,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377). (text: CR H7407-7436)",
       "date": "2026-12-17T04:18:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -203,6 +203,28 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:22Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:27Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -262,6 +284,26 @@
     },
     {
       "identifier": "HR 390",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1368",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7416",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8187",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9622",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -342,7 +384,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:22Z",
+    "logs_latest_update": "2026-12-24T13:07:27Z",
     "text_extraction_latest_update": "2026-12-22T13:20:31.175587Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:22Z"
   }

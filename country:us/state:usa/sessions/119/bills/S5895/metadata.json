@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5895",
-  "title": "A bill to amend the Department of Education Organization Act to improve the procedures used by the Office for Civil Rights of that Department, and for other purposes.",
+  "title": "Accountability for Discrimination in Education Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Department of Education Organization Act to improve the procedures used by the Office for Civil Rights of that Department, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5895"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5895is/xml/BILLS-119s5895is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5895is/pdf/BILLS-119s5895is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

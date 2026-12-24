@@ -11,7 +11,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "National Security, Department of State, and Related Programs Appropriations Act, 2027"
+      "title": "National Security, Department  of State, and Related Programs Appropriations Act, 2027"
     },
     {
       "note": "",
@@ -19,7 +19,7 @@
     },
     {
       "note": "",
-      "title": "National Security, Department  of State, and Related Programs Appropriations Act, 2027"
+      "title": "National Security, Department of State, and Related Programs Appropriations Act, 2027"
     },
     {
       "note": "",
@@ -478,6 +478,11 @@
     },
     {
       "identifier": "HRES 1423",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11143",
       "legislative_session": "119",
       "relation_type": "companion"
     }

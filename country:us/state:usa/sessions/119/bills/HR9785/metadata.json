@@ -15,11 +15,7 @@
     },
     {
       "note": "",
-      "title": "Lewis and Clark Regional Water System Expansion Feasibility Study Act"
-    },
-    {
-      "note": "",
-      "title": "Western Dakota Regional Water System Feasibility Study Act"
+      "title": "To direct the Secretary of the Interior to conduct studies to determine the feasibility of constructing projects to supply municipal, rural, and industrial water in certain parts of the Missouri River basin, and for other purposes."
     },
     {
       "note": "",
@@ -27,7 +23,11 @@
     },
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to conduct studies to determine the feasibility of constructing projects to supply municipal, rural, and industrial water in certain parts of the Missouri River basin, and for other purposes."
+      "title": "Lewis and Clark Regional Water System Expansion Feasibility Study Act"
+    },
+    {
+      "note": "",
+      "title": "Western Dakota Regional Water System Feasibility Study Act"
     }
   ],
   "other_identifiers": [
@@ -131,7 +131,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)",
       "date": "2026-11-17T22:28:32+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -204,6 +204,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:52Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:09Z"
       }
     }
   ],
@@ -351,7 +363,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:50Z",
+    "logs_latest_update": "2026-12-24T13:07:09Z",
     "text_extraction_latest_update": "2026-12-23T13:26:11.289789Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:50Z"
   }

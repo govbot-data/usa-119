@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To approve the location of a commemorative work for Thomas Paine, America's indispensable and unsung Founding Father."
+      "title": "To approve the location of a commemorative work for Thomas Paine, America\u2019s indispensable and unsung Founding Father."
     },
     {
       "note": "",
-      "title": "To approve the location of a commemorative work for Thomas Paine, America\u2019s indispensable and unsung Founding Father."
+      "title": "To approve the location of a commemorative work for Thomas Paine, America's indispensable and unsung Founding Father."
     }
   ],
   "other_identifiers": [
@@ -253,6 +253,16 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:28Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:20Z"
+      }
     }
   ],
   "sponsorships": [
@@ -274,6 +284,11 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "HR 2290",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
     {
       "identifier": "S 5866",
       "legislative_session": "119",
@@ -407,7 +422,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:28Z",
+    "logs_latest_update": "2026-12-24T13:07:20Z",
     "text_extraction_latest_update": "2026-12-22T13:22:06.824379Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:28Z"
   }

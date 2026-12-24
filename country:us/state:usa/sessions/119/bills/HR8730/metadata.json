@@ -217,7 +217,7 @@
       }
     },
     {
-      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380).",
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380). (consideration: CR H8040-8041)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -244,6 +244,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:22Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:26Z"
       }
     }
   ],
@@ -1993,7 +2005,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:53Z",
+    "logs_latest_update": "2026-12-24T13:07:26Z",
     "text_extraction_latest_update": "2026-12-23T13:25:11.934142Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:53Z"
   }

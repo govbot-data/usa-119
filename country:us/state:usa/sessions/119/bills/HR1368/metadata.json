@@ -155,6 +155,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 7273",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HR 2988",
       "legislative_session": "118",
       "relation_type": "companion"

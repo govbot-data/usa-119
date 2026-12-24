@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Judy Chu",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Judy Chu\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jill N. Tokuda",
       "classification": "primary",
       "entity_type": "person",
@@ -122,7 +130,8 @@
       "H001100",
       "B001324",
       "H001066",
-      "B001257"
+      "B001257",
+      "C001080"
     ],
     "sponsor_bioguides": [
       "T000487"

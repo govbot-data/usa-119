@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5947",
-  "title": "A bill to amend title 10, United States Code, to enable health care practice interoperability among military health care professionals of the United States and partner countries, and for other purposes.",
+  "title": "International Military Medical Exchange Authority Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 10, United States Code, to enable health care practice interoperability among military health care professionals of the United States and partner countries, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5947"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5947is/xml/BILLS-119s5947is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5947is/pdf/BILLS-119s5947is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

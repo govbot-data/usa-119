@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Fiscal Analysis by Income and Race Scoring Act"
+      "title": "A bill to amend the Congressional Budget and Impoundment Control Act of 1974 by requiring a distribution analysis of a bill or resolution under certain circumstances, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Congressional Budget and Impoundment Control Act of 1974 by requiring a distribution analysis of a bill or resolution under certain circumstances, and for other purposes."
+      "title": "Fiscal Analysis by Income and Race Scoring Act"
     }
   ],
   "other_identifiers": [
@@ -65,7 +65,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HR 11351",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5420",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced in Senate",

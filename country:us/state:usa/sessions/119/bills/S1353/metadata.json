@@ -152,7 +152,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365).",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501)",
       "date": "2026-12-17T03:32:01+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -303,6 +303,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-23T13:22:43Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:22Z"
       }
     }
   ],
@@ -586,7 +598,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:43Z",
+    "logs_latest_update": "2026-12-24T13:07:22Z",
     "text_extraction_latest_update": "2026-12-23T13:25:16.417222Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:43Z"
   }

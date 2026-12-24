@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11525",
-  "title": "To provide for the consideration of investment in energy storage systems by electric utilities as part of integrated resource planning, and for other purposes.",
+  "title": "S.T.O.R.A.G.E. Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Storage Technology for Operational Readiness And Generating Energy Act"
+    },
+    {
+      "note": "",
+      "title": "To provide for the consideration of investment in energy storage systems by electric utilities as part of integrated resource planning, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11525"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11525ih/xml/BILLS-119hr11525ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11525ih/pdf/BILLS-119hr11525ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

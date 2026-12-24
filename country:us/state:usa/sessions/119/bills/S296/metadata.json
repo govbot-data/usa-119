@@ -117,7 +117,7 @@
       }
     },
     {
-      "description": "Considered under suspension of the rules.",
+      "description": "Considered under suspension of the rules. (consideration: CR H8135-8137)",
       "date": "2026-12-21T16:53:22+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -137,7 +137,7 @@
       }
     },
     {
-      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8135)",
       "date": "2026-12-21T17:09:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -149,7 +149,7 @@
       }
     },
     {
-      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "description": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8135)",
       "date": "2026-12-21T17:09:43+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -197,6 +197,29 @@
     }
   ],
   "versions": [
+    {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296enr/uslm/BILLS-119s296enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296enr/uslm/BILLS-119s296enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296enr/xml/BILLS-119s296enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296enr/pdf/BILLS-119s296enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Engrossed in Senate",
       "links": [
@@ -255,7 +278,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:22Z",
+    "logs_latest_update": "2026-12-24T13:07:09Z",
     "text_extraction_latest_update": "2026-12-22T13:22:09.921791Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:22Z"
   }

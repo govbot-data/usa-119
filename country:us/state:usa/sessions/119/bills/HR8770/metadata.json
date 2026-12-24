@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
+      "title": "To amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes."
+      "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -225,7 +225,7 @@
       }
     },
     {
-      "description": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment.",
+      "description": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H8071-8072)",
       "date": "2026-12-21T15:02:08+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -245,7 +245,7 @@
       }
     },
     {
-      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "description": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H8071)",
       "date": "2026-12-21T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -255,7 +255,7 @@
       }
     },
     {
-      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "description": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H8071)",
       "date": "2026-12-21T15:07:58+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -272,6 +272,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:25Z"
       }
     }
   ],
@@ -466,7 +478,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:27Z",
+    "logs_latest_update": "2026-12-24T13:07:25Z",
     "text_extraction_latest_update": "2026-12-22T13:21:33.000715Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
   }

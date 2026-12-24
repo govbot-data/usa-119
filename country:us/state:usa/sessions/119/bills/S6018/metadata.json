@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6018",
-  "title": "A bill to amend the Internal Revenue Code of 1986 to authorize the National Taxpayer Advocate to appear as amicus curiae in Federal tax cases, and for other purposes.",
+  "title": "Taxpayer Advocate Participation Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to authorize the National Taxpayer Advocate to appear as amicus curiae in Federal tax cases, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6018"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6018is/xml/BILLS-119s6018is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6018is/pdf/BILLS-119s6018is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

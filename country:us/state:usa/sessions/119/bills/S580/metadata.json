@@ -15,11 +15,11 @@
     },
     {
       "note": "",
-      "title": "Combating CCP Labor Abuses Act of 2025"
+      "title": "A bill to require the Secretary of Commerce to provide training and guidance relating to violations of human rights, including such abuses perpetrated against Uyghur and other religious and ethnic minority groups by the Government of the People's Republic of China, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to require the Secretary of Commerce to provide training and guidance relating to violations of human rights, including such abuses perpetrated against Uyghur and other religious and ethnic minority groups by the Government of the People's Republic of China, and for other purposes."
+      "title": "Combating CCP Labor Abuses Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -171,7 +171,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 484",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9772",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Engrossed in Senate",

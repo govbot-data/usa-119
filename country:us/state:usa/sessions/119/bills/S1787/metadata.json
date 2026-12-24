@@ -93,6 +93,38 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:23Z"
       }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:10Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-21T15:00:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:10Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-21T15:11:59+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:10Z"
+      }
     }
   ],
   "sponsorships": [
@@ -113,7 +145,28 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 4542",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 636",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8601",
+      "legislative_session": "117",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1534",
+      "legislative_session": "118",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Engrossed in Senate",
@@ -200,7 +253,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:23Z",
+    "logs_latest_update": "2026-12-24T13:07:10Z",
     "text_extraction_latest_update": "2026-12-22T13:21:10.952375Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:23Z"
   }

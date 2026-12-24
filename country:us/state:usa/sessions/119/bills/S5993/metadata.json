@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5993",
-  "title": "A bill to amend title 38, United States Code, to authorize interstate tele-mental health services furnished by providers participating in the Veterans Community Care Program.",
+  "title": "Veterans Mental Health Continuity Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 38, United States Code, to authorize interstate tele-mental health services furnished by providers participating in the Veterans Community Care Program."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5993"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5993is/xml/BILLS-119s5993is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5993is/pdf/BILLS-119s5993is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

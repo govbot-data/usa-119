@@ -216,6 +216,14 @@
       "organization_id": null
     },
     {
+      "name": "Pramila Jayapal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pramila Jayapal\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rashida Tlaib",
       "classification": "primary",
       "entity_type": "person",
@@ -277,7 +285,8 @@
       "R000621",
       "S001145",
       "S001218",
-      "T000469"
+      "T000469",
+      "J000298"
     ],
     "sponsor_bioguides": [
       "T000481"

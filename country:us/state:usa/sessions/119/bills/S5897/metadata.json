@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5897",
-  "title": "A bill to amend title IV of the Social Security Act to expand foster parent and caregiver training and authorize new appropriations to support the obtainment of a driver's license.",
+  "title": "Foster Youth and Driving Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title IV of the Social Security Act to expand foster parent and caregiver training and authorize new appropriations to support the obtainment of a driver's license."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5897"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5897is/xml/BILLS-119s5897is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5897is/pdf/BILLS-119s5897is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

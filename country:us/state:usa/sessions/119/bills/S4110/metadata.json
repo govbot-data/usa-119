@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to revise and extend health workforce programs under title VII of the Public Health Service Act."
+      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act"
     },
     {
       "note": "",
-      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act"
+      "title": "A bill to revise and extend health workforce programs under title VII of the Public Health Service Act."
     }
   ],
   "other_identifiers": [
@@ -116,6 +116,38 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:29Z"
+      }
+    },
+    {
+      "description": "Message on Senate action sent to the House.",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:23Z"
+      }
+    },
+    {
+      "description": "Received in the House.",
+      "date": "2026-12-21T15:00:27+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:23Z"
+      }
+    },
+    {
+      "description": "Held at the desk.",
+      "date": "2026-12-21T15:12:15+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-24T13:07:23Z"
       }
     }
   ],
@@ -224,7 +256,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:29Z",
+    "logs_latest_update": "2026-12-24T13:07:23Z",
     "text_extraction_latest_update": "2026-12-22T13:21:59.158171Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:29Z"
   }

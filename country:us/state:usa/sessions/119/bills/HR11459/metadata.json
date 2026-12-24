@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11459",
-  "title": "To establish the Office of Global Competition Analysis, and for other purposes.",
+  "title": "STRIDE Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To establish the Office of Global Competition Analysis, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Global Strategic Technology, Research, Intelligence, Development, and Evaluation Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11459"
@@ -59,7 +68,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11459ih/xml/BILLS-119hr11459ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11459ih/pdf/BILLS-119hr11459ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-15",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
