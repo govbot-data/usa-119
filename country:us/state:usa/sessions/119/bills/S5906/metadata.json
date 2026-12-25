@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 5906",
-  "title": "A bill to restore, reaffirm, and reconcile environmental justice and civil rights, and for other purposes.",
+  "title": "Grijalva-McEachin Environmental Justice For All Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to restore, reaffirm, and reconcile environmental justice and civil rights, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Ra\u00fal M. Grijalva and A. Donald McEachin Environmental Justice For All Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5906"
@@ -161,7 +170,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5906is/xml/BILLS-119s5906is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5906is/pdf/BILLS-119s5906is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

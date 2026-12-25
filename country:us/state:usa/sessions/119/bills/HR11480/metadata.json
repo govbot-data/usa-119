@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11480",
-  "title": "To amend title XIX of the Social Security Act to make permanent the State option to extend protection against spousal impoverishment for recipients of home and community-based services under Medicaid.",
+  "title": "Protecting Married Seniors from Impoverishment Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend title XIX of the Social Security Act to make permanent the State option to extend protection against spousal impoverishment for recipients of home and community-based services under Medicaid."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11480"
@@ -67,7 +72,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11480ih/xml/BILLS-119hr11480ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11480ih/pdf/BILLS-119hr11480ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11415",
-  "title": "To amend title XIX of the Social Security Act to provide coverage of augmentative and alternative communication and assistive technology for individuals with severe disabilities under the Medicaid program, to establish Carlos Miguel Care Grants, to support family caregivers, and for other purposes.",
+  "title": "Carlos Miguel Communication, Safety, and Care Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend title XIX of the Social Security Act to provide coverage of augmentative and alternative communication and assistive technology for individuals with severe disabilities under the Medicaid program, to establish Carlos Miguel Care Grants, to support family caregivers, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11415"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11415ih/xml/BILLS-119hr11415ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11415ih/pdf/BILLS-119hr11415ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

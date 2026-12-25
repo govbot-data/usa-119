@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11545",
-  "title": "To direct the Assistant Secretary of Defense for Nuclear Deterrence, Chemical, and Biological Defense, Policy and Programs, the Deputy Administrator for Defense Nuclear Nonproliferation at the National Nuclear Security Administration, and the Under Secretary of State for Arms Control and International Security to jointly carry out a program for arms control and nuclear risk reduction, and for other purposes.",
+  "title": "Future Framework Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Future Framework for Nuclear Risk Reduction and Strategic Stability Act"
+    },
+    {
+      "note": "",
+      "title": "To direct the Assistant Secretary of Defense for Nuclear Deterrence, Chemical, and Biological Defense, Policy and Programs, the Deputy Administrator for Defense Nuclear Nonproliferation at the National Nuclear Security Administration, and the Under Secretary of State for Arms Control and International Security to jointly carry out a program for arms control and nuclear risk reduction, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11545"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11545ih/xml/BILLS-119hr11545ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11545ih/pdf/BILLS-119hr11545ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

@@ -11,15 +11,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
+    },
+    {
+      "note": "",
       "title": "To prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes."
     },
     {
       "note": "",
       "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026"
-    },
-    {
-      "note": "",
-      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -133,7 +133,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)",
       "date": "2026-12-14T20:51:52+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -206,6 +206,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:55:54Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-25T12:51:05Z"
       }
     }
   ],
@@ -433,7 +445,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:37Z",
+    "logs_latest_update": "2026-12-25T12:51:05Z",
     "text_extraction_latest_update": "2026-12-23T13:24:54.467084Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:37Z"
   }

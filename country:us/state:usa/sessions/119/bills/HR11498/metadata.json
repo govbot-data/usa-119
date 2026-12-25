@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11498",
-  "title": "To amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to annually conduct a survey to measure student experiences with discrimination at such institutions, and for other purposes.",
+  "title": "Creating Positive College Campus Racial Climates Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to annually conduct a survey to measure student experiences with discrimination at such institutions, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11498"
@@ -67,7 +72,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11498ih/xml/BILLS-119hr11498ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11498ih/pdf/BILLS-119hr11498ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

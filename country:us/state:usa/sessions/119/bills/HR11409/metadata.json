@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11409",
-  "title": "To require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+  "title": "China Wrongful Detention Accountability Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11409"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11409ih/xml/BILLS-119hr11409ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11409ih/pdf/BILLS-119hr11409ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-14",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

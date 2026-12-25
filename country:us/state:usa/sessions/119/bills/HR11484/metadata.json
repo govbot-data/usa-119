@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11484",
-  "title": "To require the Secretary of the Navy and the Commandant of the Coast Guard submit recurring maritime workforce and capacity plans, and for other purposes.",
+  "title": "Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Secretary of the Navy and the Commandant of the Coast Guard submit recurring maritime workforce and capacity plans, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11484"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11484ih/xml/BILLS-119hr11484ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11484ih/pdf/BILLS-119hr11484ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

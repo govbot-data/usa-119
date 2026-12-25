@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes."
+      "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025"
     },
     {
       "note": "",
-      "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025"
+      "title": "To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -149,7 +149,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "description": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6704)",
       "date": "2026-12-10T00:53:58+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -222,6 +222,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T11:56:02Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-25T12:51:10Z"
       }
     }
   ],
@@ -307,6 +319,21 @@
       "classification": ""
     },
     {
+      "note": "Received in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286rds/xml/BILLS-119hr3286rds.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286rds/pdf/BILLS-119hr3286rds.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    },
+    {
       "note": "Engrossed in House",
       "links": [
         {
@@ -383,7 +410,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:50Z",
+    "logs_latest_update": "2026-12-25T12:51:10Z",
     "text_extraction_latest_update": "2026-12-23T13:25:21.839793Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:50Z"
   }

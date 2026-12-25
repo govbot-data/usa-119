@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11512",
-  "title": "To establish a program for the Export-Import Bank of the United States to share risks associated with the provision of guarantees, insurance, or credit, or the participation in the extension of credit, and for other purposes.",
+  "title": "EXIM Risk-Sharing Program Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To establish a program for the Export-Import Bank of the United States to share risks associated with the provision of guarantees, insurance, or credit, or the participation in the extension of credit, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11512"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11512ih/xml/BILLS-119hr11512ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11512ih/pdf/BILLS-119hr11512ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

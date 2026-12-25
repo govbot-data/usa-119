@@ -247,7 +247,7 @@
       }
     },
     {
-      "description": "Considered by Senate (Message from the House considered). (consideration: CR S6637)",
+      "description": "Considered by Senate. (consideration: CR S6637)",
       "date": "2026-12-17T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -277,7 +277,7 @@
       }
     },
     {
-      "description": "Considered by Senate (Message from the House considered).",
+      "description": "Considered by Senate.",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -1339,7 +1339,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:31Z",
+    "logs_latest_update": "2026-12-25T12:51:17Z",
     "text_extraction_latest_update": "2026-12-22T13:22:27.926567Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
   }

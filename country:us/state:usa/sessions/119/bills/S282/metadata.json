@@ -281,6 +281,18 @@
       "_processing": {
         "log_file_created": "2026-12-24T13:07:24Z"
       }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-25T12:51:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -419,7 +431,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T13:07:24Z",
+    "logs_latest_update": "2026-12-25T12:51:05Z",
     "text_extraction_latest_update": "2026-12-24T13:09:15.044060Z",
     "text_extraction_from_logs_update": "2026-12-24T13:07:24Z"
   }

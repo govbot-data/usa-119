@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11488",
-  "title": "To amend the Public Health Service Act to authorize a grant program to provide surge capacity for providers faced with increased unmet need for contraceptive care.",
+  "title": "Strengthening Access to Contraceptive Care Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Public Health Service Act to authorize a grant program to provide surge capacity for providers faced with increased unmet need for contraceptive care."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11488"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11488ih/xml/BILLS-119hr11488ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11488ih/pdf/BILLS-119hr11488ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

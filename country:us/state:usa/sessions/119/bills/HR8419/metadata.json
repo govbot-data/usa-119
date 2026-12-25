@@ -100,7 +100,7 @@
       }
     },
     {
-      "description": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)",
+      "description": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)",
       "date": "2026-12-08T19:54:06+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -173,6 +173,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-23T13:22:43Z"
+      }
+    },
+    {
+      "description": "Presented to President.",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-25T12:51:12Z"
       }
     }
   ],
@@ -285,6 +297,29 @@
   "related_bills": [],
   "versions": [
     {
+      "note": "Enrolled Bill",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419enr/uslm/BILLS-119hr8419enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419enr/uslm/BILLS-119hr8419enr.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419enr/xml/BILLS-119hr8419enr.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419enr/pdf/BILLS-119hr8419enr.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Received in Senate",
       "links": [
         {
@@ -380,7 +415,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:43Z",
+    "logs_latest_update": "2026-12-25T12:51:12Z",
     "text_extraction_latest_update": "2026-12-23T13:26:15.628201Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:43Z"
   }
