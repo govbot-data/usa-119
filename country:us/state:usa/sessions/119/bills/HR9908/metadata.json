@@ -87,6 +87,14 @@
       "organization_id": null
     },
     {
+      "name": "Eugene Simon Vindman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Eugene Simon Vindman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Erin Houchin",
       "classification": "primary",
       "entity_type": "person",
@@ -137,7 +145,8 @@
       "T000467",
       "T000487",
       "M001227",
-      "S001229"
+      "S001229",
+      "V000138"
     ],
     "sponsor_bioguides": [
       "H001093"

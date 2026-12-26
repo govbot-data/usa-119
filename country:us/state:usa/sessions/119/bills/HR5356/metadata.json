@@ -567,6 +567,14 @@
       "organization_id": null
     },
     {
+      "name": "Maxine Dexter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maxine Dexter\"}",
+      "organization_id": null
+    },
+    {
       "name": "Danny K. Davis",
       "classification": "primary",
       "entity_type": "person",
@@ -671,7 +679,8 @@
       "G000606",
       "D000617",
       "C001130",
-      "G000553"
+      "G000553",
+      "D000635"
     ],
     "sponsor_bioguides": [
       "D000096"

@@ -362,6 +362,14 @@
       "organization_id": null
     },
     {
+      "name": "Valerie P. Foushee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Valerie P. Foushee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sara Jacobs",
       "classification": "primary",
       "entity_type": "person",
@@ -447,7 +455,8 @@
       "D000623",
       "M001220",
       "G000598",
-      "Q000023"
+      "Q000023",
+      "F000477"
     ],
     "sponsor_bioguides": [
       "J000305"

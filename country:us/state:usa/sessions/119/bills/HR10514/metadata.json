@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "William R. Keating",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William R. Keating\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gabe Amo",
       "classification": "primary",
       "entity_type": "person",
@@ -155,7 +163,8 @@
       "C001059",
       "M001223",
       "W000797",
-      "M001245"
+      "M001245",
+      "K000375"
     ],
     "sponsor_bioguides": [
       "A000380"

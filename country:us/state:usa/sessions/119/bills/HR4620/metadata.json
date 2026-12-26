@@ -658,6 +658,14 @@
       "organization_id": null
     },
     {
+      "name": "Mark B. Messmer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark B. Messmer\"}",
+      "organization_id": null
+    },
+    {
       "name": "Beth Van Duyne",
       "classification": "primary",
       "entity_type": "person",
@@ -780,7 +788,8 @@
       "D000594",
       "L000597",
       "F000485",
-      "F000474"
+      "F000474",
+      "M001233"
     ],
     "sponsor_bioguides": [
       "V000134"

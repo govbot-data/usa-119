@@ -183,6 +183,14 @@
       "organization_id": null
     },
     {
+      "name": "Derek Tran",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Derek Tran\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nanette Diaz Barrag\u00e1n",
       "classification": "primary",
       "entity_type": "person",
@@ -239,7 +247,8 @@
       "C001080",
       "G000606",
       "M001238",
-      "A000370"
+      "A000370",
+      "T000491"
     ],
     "sponsor_bioguides": [
       "B001300"

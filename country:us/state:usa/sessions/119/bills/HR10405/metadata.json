@@ -143,6 +143,14 @@
       "organization_id": null
     },
     {
+      "name": "Marie Gluesenkamp Perez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Marie Gluesenkamp Perez\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -194,7 +202,8 @@
       "S000168",
       "D000230",
       "C001110",
-      "G000581"
+      "G000581",
+      "G000600"
     ],
     "sponsor_bioguides": [
       "G000583"
