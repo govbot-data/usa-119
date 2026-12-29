@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><bill xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>119 HR 3100 ENR: To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations.</dc:title>
+<dc:type>House Bill</dc:type><docNumber>3100</docNumber><citableAs>119 HR 3100 ENR</citableAs>
+<citableAs>119hr3100enr</citableAs>
+<citableAs>119 H.R. 3100 ENR</citableAs>
+<dc:creator>United States House of Representatives</dc:creator><dc:publisher>United States Government Publishing Office</dc:publisher><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights><docStage>ENR</docStage>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-24</processedDate>
+<congress>119</congress><session>2</session><publicPrivate>public</publicPrivate>
+</meta>
+<preface><dc:type>H. R.</dc:type><docNumber>3100</docNumber>
+
+<congress style="-uslm-lc:I665502" value="119">One Hundred Nineteenth Congress of the United States of America</congress><session style="-uslm-lc:I665503" value="2">A T T  H  E S  E  C  O  N  D S  E  S  S  I  O  N</session>
+<enrolledDateline style="-uslm-lc:I665504">Begun and held at the City of Washington on Saturday, the third day of January, two thousand and twenty-six</enrolledDateline>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize18" style="-uslm-lc:I665505">An Act</docTitle>
+<officialTitle class="centered fontsize8" style="-uslm-lc:I665511">To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations.<?GPOvSpace 08?></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I650120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula>
+<section id="d7885e62" identifier="/us/bill/119/hr/3100/s1" style="-uslm-lc:I650146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I650120">  This Act may be cited as the “<shortTitle role="act">Comprehensive Health and Integrity in Licensing and Documentation Act of 2026</shortTitle>” or the “<shortTitle role="act">CHILD Act of 2026</shortTitle>”.</content></section>
+<section id="d7885e75" identifier="/us/bill/119/hr/3100/s2" role="instruction" style="-uslm-lc:I650141"><num class="bold" value="2">SEC. 2. </num><heading>DEFINING “COVERED INDIVIDUAL” FOR PURPOSES OF BACKGROUND CHECKS UNDER THE NATIONAL CHILD PROTECTION ACT OF 1993.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="x022b3c39-ff6a-11f1-8446-51ce37e468eb" style="-uslm-lc:I650120">  Section 5(9)(B) of the National Child Protection Act of 1993 (<ref href="/us/usc/t34/s40104/9/B">34 U.S.C. 40104(9)(B)</ref>) <amendingAction type="amend">is amended</amendingAction>—</chapeau><paragraph class="firstIndent0 fontsize10" id="y022b3c3a-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/1" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><chapeau>in clause (i)—</chapeau><subparagraph class="firstIndent0 fontsize10" id="y022b3c3b-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/1/A" style="-uslm-lc:I650124"><num class="fontsize10" style="-uslm-lc:emspace2" value="A">(A) </num><content>by <amendingAction type="insert">inserting</amendingAction> “<quotedText>, contracts with,</quotedText>” after “<quotedText>is employed by</quotedText>”;</content></subparagraph>
+<subparagraph class="firstIndent0 fontsize10" id="y022b3c3c-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/1/B" style="-uslm-lc:I650124"><num class="fontsize10" style="-uslm-lc:emspace2" value="B">(B) </num><content>by <amendingAction type="insert">inserting</amendingAction> “<quotedText>, contract with,</quotedText>” after “<quotedText>be employed by</quotedText>”; and</content></subparagraph>
+<subparagraph class="firstIndent0 fontsize10" id="y022b3c3d-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/1/C" style="-uslm-lc:I650124"><num class="fontsize10" style="-uslm-lc:emspace2" value="C">(C) </num><content>by <amendingAction type="delete">striking</amendingAction> “<quotedText>or</quotedText>” at the end;</content></subparagraph>
+</paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y022b3c3e-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/2" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>by <amendingAction type="redesignate">redesignating</amendingAction> clause (ii) as clause (iii);</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y022b3c3f-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/3" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><content>by <amendingAction type="insert">inserting</amendingAction> after clause (i) the following:<quotedContent><subsection class="indentUp2 firstIndent0 fontsize10" id="y022b6350-ff6a-11f1-8446-51ce37e468eb" style="-uslm-lc:I650126"><num class="fontsize10" style="-uslm-lc:emspace2" value="ii">“(ii) </num><content>is employed by or volunteers with, or seeks to be employed by or volunteer with, an entity that is under contract with a qualified entity;”</content></subsection>
+</quotedContent>;</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y022b8a61-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/4" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="4">(4) </num><content>in clause (iii), as so redesignated, by <amendingAction type="add">adding</amendingAction> “<quotedText>or</quotedText>” at the end; and</content></paragraph>
+<paragraph class="firstIndent0 fontsize10" id="y022b8a62-ff6a-11f1-8446-51ce37e468eb" identifier="/us/bill/119/hr/3100/s2/5" style="-uslm-lc:I650122"><num class="fontsize10" style="-uslm-lc:emspace2" value="5">(5) </num><content>by <amendingAction type="add">adding</amendingAction> at the end the following:<quotedContent><clause class="indentUp2 firstIndent0 fontsize10" id="y022b8a63-ff6a-11f1-8446-51ce37e468eb" style="-uslm-lc:I650126"><num class="fontsize10" style="-uslm-lc:emspace2" value="iv">“(iv) </num><content>is licensed or certified, or seeks to be licensed or certified, by a qualified entity;”</content></clause>
+</quotedContent>.</content></paragraph>
+</section>
+</main>
+<signatures>
+<signature><role style="-uslm-lc:I650114">Speaker of the House of Representatives.</role></signature>
+<signature><role style="-uslm-lc:I650114">Vice President of the United States and  President of the Senate.</role></signature>
+</signatures>
+</bill>
