@@ -1263,6 +1263,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dina Titus",
       "classification": "primary",
       "entity_type": "person",
@@ -1460,7 +1468,8 @@
       "E000296",
       "G000604",
       "T000486",
-      "T000474"
+      "T000474",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "T000468"

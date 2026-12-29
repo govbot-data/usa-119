@@ -11,15 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Dakota Mainstem Water Supply Project Feasibility Study Act"
-    },
-    {
-      "note": "",
-      "title": "Western South Dakota Water Supply Project Feasibility Study Act"
-    },
-    {
-      "note": "",
       "title": "To direct the Secretary of the Interior to conduct studies to determine the feasibility of constructing projects to supply municipal, rural, and industrial water in certain parts of the Missouri River basin, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Western Dakota Regional Water System Feasibility Study Act"
     },
     {
       "note": "",
@@ -27,7 +23,11 @@
     },
     {
       "note": "",
-      "title": "Western Dakota Regional Water System Feasibility Study Act"
+      "title": "Western South Dakota Water Supply Project Feasibility Study Act"
+    },
+    {
+      "note": "",
+      "title": "Dakota Mainstem Water Supply Project Feasibility Study Act"
     }
   ],
   "other_identifiers": [
@@ -229,7 +229,33 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 3723",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3725",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3736",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7288",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7331",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Enrolled Bill",

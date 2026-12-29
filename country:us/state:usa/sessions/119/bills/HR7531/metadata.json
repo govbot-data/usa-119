@@ -1303,6 +1303,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Rosa L. DeLauro",
       "classification": "primary",
       "entity_type": "person",
@@ -1505,7 +1513,8 @@
       "M001246",
       "B001326",
       "S001211",
-      "B001328"
+      "B001328",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "D000216"

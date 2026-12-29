@@ -181,7 +181,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Voice Vote.",
+      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S6727-6728)",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -210,6 +210,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-23T13:22:34Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T14:43:27Z"
       }
     }
   ],
@@ -542,7 +554,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:34Z",
+    "logs_latest_update": "2026-12-29T14:43:27Z",
     "text_extraction_latest_update": "2026-12-23T13:25:09.303328Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:34Z"
   }

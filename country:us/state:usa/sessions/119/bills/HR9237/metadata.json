@@ -11,10 +11,6 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
-    },
-    {
-      "note": "",
       "title": "Veterans Infrastructure and Transformation Act of 2026"
     },
     {
@@ -23,11 +19,15 @@
     },
     {
       "note": "",
+      "title": "Take Care of America's Veterans Act"
+    },
+    {
+      "note": "",
       "title": "Take Care of America\u2019s Veterans Act"
     },
     {
       "note": "",
-      "title": "Take Care of America's Veterans Act"
+      "title": "To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     }
   ],
   "other_identifiers": [
@@ -344,6 +344,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-23T13:22:47Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T14:43:30Z"
       }
     }
   ],
@@ -1089,7 +1101,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:47Z",
+    "logs_latest_update": "2026-12-29T14:43:30Z",
     "text_extraction_latest_update": "2026-12-23T13:25:33.267829Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:47Z"
   }

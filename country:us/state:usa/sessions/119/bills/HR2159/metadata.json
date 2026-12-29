@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Count the Crimes to Cut Act of 2025"
+      "title": "To direct the Attorney General of the United States to submit to the Congress a report on Federal criminal offenses, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Attorney General of the United States to submit to the Congress a report on Federal criminal offenses, and for other purposes."
+      "title": "Count the Crimes to Cut Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -205,7 +205,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6728)",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -281,12 +281,12 @@
   ],
   "related_bills": [
     {
-      "identifier": "S 3868",
+      "identifier": "S 3959",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "S 3959",
+      "identifier": "S 3868",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -458,7 +458,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T13:07:18Z",
+    "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-24T13:10:36.745400Z",
     "text_extraction_from_logs_update": "2026-12-24T13:07:18Z"
   }

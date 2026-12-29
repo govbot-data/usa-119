@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 5939",
-  "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
+  "title": "Solitary Confinement Reform Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s5939"
@@ -73,7 +78,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5939is/xml/BILLS-119s5939is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5939is/pdf/BILLS-119s5939is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [

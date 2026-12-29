@@ -85,7 +85,7 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Voice Vote.",
+      "description": "Passed Senate with an amendment by Voice Vote. (consideration: CR S6793-6794; text: CR S6793-6794)",
       "date": "2026-12-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -378,7 +378,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-23T13:22:51Z",
+    "logs_latest_update": "2026-12-29T14:43:21Z",
     "text_extraction_latest_update": "2026-12-23T13:25:42.698216Z",
     "text_extraction_from_logs_update": "2026-12-23T13:22:51Z"
   }

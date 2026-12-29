@@ -95,6 +95,14 @@
       "organization_id": null
     },
     {
+      "name": "Summer L. Lee",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Summer L. Lee\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jared Huffman",
       "classification": "primary",
       "entity_type": "person",
@@ -151,7 +159,8 @@
       "B001300",
       "G000606",
       "R000305",
-      "T000481"
+      "T000481",
+      "L000602"
     ],
     "sponsor_bioguides": [
       "H001068"

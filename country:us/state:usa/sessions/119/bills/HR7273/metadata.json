@@ -195,7 +195,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent.",
+      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6724)",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -306,6 +306,11 @@
       "identifier": "HR 9622",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11507",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -407,7 +412,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T13:07:27Z",
+    "logs_latest_update": "2026-12-29T14:43:30Z",
     "text_extraction_latest_update": "2026-12-24T13:09:48.445186Z",
     "text_extraction_from_logs_update": "2026-12-24T13:07:27Z"
   }

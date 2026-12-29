@@ -11,11 +11,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Saving Today\u2019s Acute-Care Resources Act"
+      "title": "To amend title XVIII of the Social Security Act to adjust long-term care hospital payment rates under the Medicare program."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to adjust long-term care hospital payment rates under the Medicare program."
+      "title": "Saving Today\u2019s Acute-Care Resources Act"
     }
   ],
   "other_identifiers": [
@@ -66,6 +66,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:18Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-971.",
+      "date": "2026-12-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T14:43:25Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 844.",
+      "date": "2026-12-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-29T14:43:25Z"
       }
     }
   ],
@@ -121,6 +141,21 @@
   ],
   "related_bills": [],
   "versions": [
+    {
+      "note": "Reported in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9468rh/xml/BILLS-119hr9468rh.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9468rh/pdf/BILLS-119hr9468rh.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-28",
+      "classification": ""
+    },
     {
       "note": "Introduced in House",
       "links": [
@@ -180,7 +215,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:18Z",
+    "logs_latest_update": "2026-12-29T14:43:25Z",
     "text_extraction_latest_update": "2026-12-12T17:20:37.363353Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
   }

@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6016",
-  "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to prohibit the listing for trading, accepting for clearing, or otherwise offering to the public by or through a registered entity of certain agreements, contracts, swaps, or transactions the settlement of which is based on the outcome or timing of a clinical investigation or covered submission, and for other purposes.",
+  "title": "No Betting on Patients Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to prohibit the listing for trading, accepting for clearing, or otherwise offering to the public by or through a registered entity of certain agreements, contracts, swaps, or transactions the settlement of which is based on the outcome or timing of a clinical investigation or covered submission, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6016"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6016is/xml/BILLS-119s6016is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6016is/pdf/BILLS-119s6016is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
