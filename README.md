@@ -26,6 +26,13 @@ The documents as the states sent them (PDFs and web pages), and the text read fr
   - All of them: `git fetch --depth 1 origin refs/govbot/files:refs/govbot/files`, then `git show refs/govbot/files:<path>`.
 - **An older repo** (no `.windycivi/layout`) keeps them on `main`, so the clone above already has them.
 
+**Known gaps (2026-12-30):**
+
+- **Senate roll-call times before 2026-10-26 were logged 12 hours early.** The scraper ignored AM/PM
+  (openstates-scrapers#5921). On 2026-12-30 the 191 early lines were removed and the corrected line of each roll call
+  kept. Those 191 show `first_seen` 2026-11-27, when the corrected time was first logged; the earlier lines (first
+  seen 2025-11-27 to 2026-10-03) are in git history.
+
 ---
 
 ## ⚙️ Where This Repo Fits
