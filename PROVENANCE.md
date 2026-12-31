@@ -7,9 +7,9 @@ reader can trace any bill, action or vote back to the scrape that produced it.
 
 | | |
 |---|---|
-| Bills (2026-12-30) | 21,054: HR 11,618 · S 6,088 · HRES 1,711 · SRES 1,013 · HJRES 231 · SJRES 222 · HCONRES 130 · SCONRES 41 |
-| Bills with roll-call votes | 573 (951 roll calls) |
-| Bill scraper | OpenStates' own, `openstates/scrapers:latest`, run daily on GitHub's runners through a proxy |
+| Bills (2026-12-31) | 21,054: HR 11,618 · S 6,088 · HRES 1,711 · SRES 1,013 · HJRES 231 · SJRES 222 · HCONRES 130 · SCONRES 41 |
+| Bills with roll-call votes | 573 (1,208 roll calls) |
+| Bill scraper | Since 2026-12-31: govbot's fix of OpenStates' scraper (see "Where this data comes from" in the README), image `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:005083830162e34fd11b7c334fdb311fce5ef7763bff77f23a2852cfc1d2c000`, run daily on govbot's home runner. Before that: OpenStates' own, `openstates/scrapers:latest`, on GitHub's runners through a proxy |
 | Sources | GPO's bill-status files ([BILLSTATUS](https://www.govinfo.gov/bulkdata/BILLSTATUS/119)) and bill texts on GovInfo; roll calls from senate.gov and clerk.house.gov |
 | Raw scrapes | [`govbot-openstates-scrapers/usa-119-scraper`](https://github.com/govbot-openstates-scrapers/usa-119-scraper), daily since 2025-11-27 |
 
@@ -39,16 +39,25 @@ reader can trace any bill, action or vote back to the scrape that produced it.
    The early lines were
    removed and each roll call's corrected line kept. Those 191 show `first_seen` 2026-11-27, when the corrected time
    was first logged; the early lines (first seen 2025-11-27 to 2026-10-03) are in git history.
+6. **2026-12-31, first run of govbot's fix**
+   ([`76e8ebdc`](https://github.com/govbot-data/usa-119/commit/76e8ebdc)): 257 roll calls added (Senate 165,
+   House 92), mostly votes on amendments, on 35 bills. Subjects are now on 5,338 bills, summaries on 5,706 and
+   policy area on 20,682. These lines show `first_seen` 2026-12-31T13:54:38Z, that run's time.
 
-## Things to know (2026-12-30)
+## Things to know (2026-12-31)
 
 - **`first_seen` is when a scrape first had the line**, not when the action or vote happened (that's in the line's
   own date).
-- **No subjects or summaries on any bill, and no policy area.** OpenStates' scraper reads an older layout of GPO's
-  bill-status files. A fix is being tested here; see "Where this data comes from" in the README once it runs.
-- **Amendment roll calls are missing.** OpenStates' scraper reads roll calls only from a bill's own actions, not from
-  its amendments'. On 2026-12-30 senate.gov listed 490 Senate roll calls on bills; OpenStates' scrape that day had 304 of them. About 100
-  of the House's 745 roll-call numbers are missing the same way. The fix being tested adds them.
+- **Subjects and summaries are only on bills that have them.** Congress's researchers (CRS) add subjects and
+  summaries some time after a bill is introduced, so many recent bills have none yet. Policy area is on almost
+  every bill.
+- **A few roll calls on bills are still missing.** Of the 490 Senate roll calls on bills that senate.gov listed on
+  2026-12-30, 9 are procedural motions (to recess, adjourn, table…) that GPO's bill-status files don't list on the
+  bill. 8 House roll-call numbers are missing too. When senate.gov fails to send a roll call, the scrape skips it
+  and picks it up a later night: on 2026-12-31, 10 Senate roll calls were skipped this way and aren't here yet.
+- **Substance lags for bills with no subjects or summaries yet** (about 13,000): their `substance.jsonl` still
+  says subjects and summaries are "stopped" until each bill is next rebuilt. Their `metadata.json` is right. A
+  rebuild of every bill after a settings change isn't built yet.
 - **Senate roll calls with no bill.** Nominations and similar votes aren't on any bill, so they aren't here.
 - **Vote classification is "passage" for every vote**, amendment and procedural votes included. The motion's own
   words are in `motion_text`.
