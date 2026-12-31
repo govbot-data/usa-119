@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Congressional oversight",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "Government studies and investigations",
+    "School administration",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -130,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:44:15.439315Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

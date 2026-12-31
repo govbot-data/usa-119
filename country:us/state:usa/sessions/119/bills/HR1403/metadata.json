@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Medicaid",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Leveraging Integrity and Verification of Eligibility for Beneficiaries Act or the LIVE Beneficiaries Act</strong></p><p>This bill requires state Medicaid programs to check the Social Security Administration's Death Master File on at least a quarterly basis to determine whether Medicaid enrollees are deceased.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -142,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:59:26.620968Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

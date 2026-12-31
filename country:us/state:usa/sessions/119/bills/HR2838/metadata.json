@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ending Intermittent Energy Subsidies Act of 2025</strong></p><p>This bill phases out and eliminates the ability to transfer federal tax credits for solar and wind investments and energy production.&nbsp;</p><p>Specifically, the bill phases out over five years the (1) clean electricity investment tax credit for investments in a facility that generates electricity using&nbsp;solar or wind energy, and (2) clean electricity production tax credit for electricity produced from  solar or wind energy.&nbsp;</p><p>Further, the bill eliminates the ability of a taxpayer to transfer to a third&nbsp;party in exchange for cash any portion of the clean electricity investment tax credit and clean electricity production tax credit attributable to solar or wind energy.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "F000482"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:42:37.299876Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative treatments",
+    "Drug therapy",
+    "Drug trafficking and controlled substances",
+    "Health personnel",
+    "State and local government operations",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Equal Access Act</strong></p> <p>This bill directs the Department of Veterans Affairs (VA) to authorize VA health care providers to (1) provide veterans with recommendations and opinions regarding participation in their state's marijuana programs, and (2) complete forms reflecting such recommendations and opinions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -145,7 +157,8 @@
     ],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:44:14.607494Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fire Weather Development Act of 2025</strong></p><p>This bill establishes programs and requirements related to wildfire forecasting, detection, and management, particularly with respect to communication and collaboration among officials and first responders.</p><p>For example, the National Oceanic and Atmospheric Administration (NOAA) must establish a program to improve fire forecasting and service delivery through collaboration between federal, state, and local entities. The program must seek to improve the understanding and prediction of wildfires, the assessment of fire weather, and the timeliness of related communications with state and local officials.</p><p>Under the program, NOAA may</p><ul><li>conduct research and development activities related to fire weather and environments,</li><li>contract with private entities to obtain airborne and space-based data to support fire prediction and monitoring, and</li><li>conduct pilot programs to test the use of unmanned aircraft systems (i.e., drones) for fire weather observations.</li></ul><p>The bill also establishes (1) an interagency committee to coordinate the development of wildfire forecasting and the delivery of related products and services to state and local officials; (2) a national advisory committee to offer recommendations on streamlining federal forecasting information, the management and activities of the interagency committee, and other topics; and (3) a fire weather testbed to enable engagement among governments and other stakeholders.</p><p>The bill exempts emergency wildfire suppression work performed by incident meteorologists of the National Weather Service from certain premium pay limitations.</p><p>Finally, the National Institute of Standards and Technology must publish recommendations for improving coordination of communications among first responders and fire management officials.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -159,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "C001137"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:28:16.010589Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

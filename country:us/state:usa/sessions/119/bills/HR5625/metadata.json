@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Government information and archives",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Cashless Bail Reporting Act</strong></p><p>This bill requires the Department of Justice to publish annually a list of state and local governments that permit individuals who are charged with certain criminal offenses that pose a clear threat to public safety and order to be released pending trial on personal recognizance or upon execution of an unsecured appearance bond.</p><p>Under the bill, the criminal offenses that pose a threat to public safety and order include criminal offenses involving a violent or sexual act (e.g., burglary, murder, or rape) and offenses that promote public disorder (e.g., looting or vandalism).</p><p>On August 25, 2025, President Donald Trump issued an&nbsp;executive order that required the Department of Justice to submit to the&nbsp;Assistant to the President for Homeland Security a list of state and local jurisdictions that have substantially eliminated cash bail as a potential condition for pretrial release for crimes that pose a clear threat to public safety and order, including offenses involving violent, sexual, or indecent acts, or burglary, looting, or vandalism.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -545,7 +554,8 @@
     ],
     "sponsor_bioguides": [
       "H001102"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -556,6 +566,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:41:54.179208Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

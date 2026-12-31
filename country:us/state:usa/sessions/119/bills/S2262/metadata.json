@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Agriculture",
+    "Land use and conservation",
+    "Public participation and lobbying"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>American Voices in Federal Lands Act</strong></p><p>This bill directs the Bureau of Land Management to modify its public comment system by (1) only considering public comments from U.S. citizens; and (2) deterring attempts at public involvement via artificial intelligence (AI), such as&nbsp;AI&nbsp;bots,&nbsp;by establishing and implementing a Completely Automated Public Turing Test to tell Computers and Humans Apart (CAPTCHA test).&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -206,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:25Z",
     "text_extraction_latest_update": "2026-12-12T19:52:57.280786Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

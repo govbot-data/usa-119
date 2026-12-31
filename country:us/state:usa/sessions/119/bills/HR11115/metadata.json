@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Alternative and renewable resources",
+    "Environmental Protection Agency (EPA)",
+    "Motor fuels",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Other Summary Version, House",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261214/ROYTX_303_xml.pdf\">draft bill text</a> that was made available by the House of Representatives.</em></p><p><strong>Corn Ethanol Mandate Elimination Act of 2026</strong></p><p>The bill eliminates the requirement under the Renewable Fuel Standard (RFS) program for transportation fuel sold or introduced into commerce in the United States to contain minimum volumes of total renewable fuel (e.g., corn ethanol).&nbsp;<br/>&nbsp;<br/>Under the RFS program, the Environmental Protection Agency sets standards each year for total renewable fuel, total advanced biofuel, cellulosic biofuel, and biomass-based diesel. The bill only applies to the standards for total renewable fuel.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:40Z",
     "text_extraction_latest_update": "2026-12-22T13:20:39.428721Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

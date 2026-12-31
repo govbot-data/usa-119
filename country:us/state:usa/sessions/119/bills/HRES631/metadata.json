@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes that the national debt is a threat to national security and that deficits are unsustainable, irresponsible, and dangerous. It also commits to (1) restoring regular order to the appropriations process, and (2) addressing the fiscal crisis faced by the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -166,7 +171,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +183,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:40:52.545948Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

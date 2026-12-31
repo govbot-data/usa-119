@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Health care costs and insurance",
+    "Home and outpatient care",
+    "Hospital care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -172,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:43:09.790308Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

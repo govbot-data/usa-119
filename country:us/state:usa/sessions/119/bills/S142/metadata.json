@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Wildland Firefighters Congressional Gold Medal Act</strong></p><p>This bill provides for the award of a Congressional Gold Medal to wildland firefighters in recognition of their strength, resiliency, sacrifice, and service to protect the forests, grasslands, and communities of the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -376,7 +386,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -387,6 +398,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:53:23.303157Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

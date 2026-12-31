@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Athletes",
+    "Colorado",
+    "Congressional tributes",
+    "Minnesota",
+    "New York State",
+    "Olympic games",
+    "Professional sports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Miracle on Ice Congressional Gold Medal Act</strong></p><p>This bill provides for the award of Congressional Gold Medals to the members of the 1980 U.S. Olympic men's ice hockey team in recognition of the team's achievement at the 1980 Winter Olympic Games.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -769,7 +782,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -780,6 +794,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:01:02.868648Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

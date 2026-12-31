@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution prohibits a proposed foreign military sale of certain defense articles and services to the United Arab Emirates.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -238,7 +243,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -249,6 +255,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:15:36.573359Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

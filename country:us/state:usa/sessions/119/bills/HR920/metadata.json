@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Drug trafficking and controlled substances"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Federal Initiative to Guarantee Health by Targeting Fentanyl Act</b></p> <p>This bill places fentanyl-related substances as a class into schedule I of the Controlled Substances Act. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act.</p> <p>Additionally, the bill prohibits the application of a mandatory minimum prison term for certain drug offenses involving fentanyl-related substances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +107,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:32:39.235406Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

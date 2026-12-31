@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Virginia",
+    "Water quality",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Virginia Wilderness Additions Act of 2025</strong></p><p>This bill&nbsp;adds approximately 1,000 acres in the George Washington and Jefferson&nbsp;National Forest  to the Rough Mountain Wilderness&nbsp;and&nbsp;designates approximately 4,600 acres in the forest as a potential wilderness area for incorporation into the Rich Hole Wilderness. The added acres and the designated acres are located in Bath County, Virginia.</p><p>The Forest Service may use motorized equipment and mechanized transport in the potential wilderness area until it is incorporated into the Rich Hole Wilderness in order to enhance natural ecosystems by implementing certain activities to improve water quality and aquatic passage<em></em>. In carrying out such water quality and aquatic passage improvement activities, the Forest Service must use the minimum tool or administrative practice that has the least amount of adverse impact on wilderness character and resources.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -229,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:59Z",
     "text_extraction_latest_update": "2026-12-18T11:59:09.430200Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Israel",
+    "Middle East",
+    "Terrorism"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +98,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:14Z",
     "text_extraction_latest_update": "2026-12-12T18:21:47.112895Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:14Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:14Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

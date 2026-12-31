@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Congressional elections",
+    "Elections, voting, political campaign regulation",
+    "Fraud offenses and financial crimes",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Voter Integrity Protection Act</b></p> <p>This bill imposes additional immigration-related penalties for non-U.S. nationals (<i>aliens</i> under federal law) who vote in an election for federal office.</p> <p> It shall be an aggravated felony for a non-U.S. national who is unlawfully present to violate an existing prohibition against a non-U.S. national voting in a federal election. (An aggravated felony conviction carries various immigration consequences, such as rendering the non-U.S. national inadmissible, deportable, and barred from establishing good moral character for naturalization.)</p> <p>A non-U.S. national who is unlawfully present and who knowingly violates the prohibition against voting in a federal election shall be deportable.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:03:33.198815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

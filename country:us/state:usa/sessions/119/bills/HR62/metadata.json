@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Georgia",
+    "Lawyers and legal services",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -112,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:12:23.811523Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

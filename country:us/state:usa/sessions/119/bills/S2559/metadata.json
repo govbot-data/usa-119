@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Summer Meals Reaching Every Area's Child Hunger Act of 2025 or the Summer Meals REACH Act of 2025 </strong></p><p>This bill permanently makes all children eligible to participate in the Summer Food Service Program. This includes requiring reimbursement to camps for meals served to all children.</p><p>This Department of Agriculture program provides free meals to children in low-income areas&nbsp;through eligible organizations, primarily&nbsp;when school is not in session. Specifically, the bill extends certain program modifications, which generally expanded the program and were authorized and implemented to respond to COVID-19.</p><p>For example, the bill permanently authorizes <em>non-congregate</em> meal distribution, which is meal distribution outside of the typically required group, or congregate, setting (e.g., grab-and-go meal service).</p><p>Further, the bill expands eligible service institutions by permanently allowing for on-site or off-site (i.e., remote) food&nbsp;service monitoring.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000394"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:42:22.033294Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

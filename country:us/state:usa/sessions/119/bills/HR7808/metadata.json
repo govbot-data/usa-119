@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Debt-to-GDP Transparency and Stabilization Act</strong></p><p>This bill requires the President's annual budget and congressional budget resolutions to include (1) the ratio of the public debt to the estimated gross domestic product (GDP), and (2) the ratio of the surplus or deficit to the estimated GDP.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -234,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "S001199"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T18:12:06.694530Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

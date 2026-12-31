@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Fruit and vegetables",
+    "Pennsylvania"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution supports the recognition of National Mushroom Day and honors Pennsylvania for its contributions to the national mushroom industry.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -143,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "F000479"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:43:57.361403Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

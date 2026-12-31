@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Congressional oversight",
+    "Endangered and threatened species",
+    "Environmental assessment, monitoring, research",
+    "Geography and mapping",
+    "Intergovernmental relations",
+    "Mammals",
+    "Marine Mammal Commission",
+    "Marine and inland water transportation",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -345,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -356,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T17:10:15.481178Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

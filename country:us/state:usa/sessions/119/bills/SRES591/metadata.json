@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Military history",
+    "Missouri"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -137,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:45:55.184718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

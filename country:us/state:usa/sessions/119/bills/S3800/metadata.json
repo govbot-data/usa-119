@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>ePermit Act</strong></p><p>This bill establishes requirements related to digitizing environmental reviews conducted under the National Environmental Policy Act of 1969 (NEPA).</p><p>The Council on Environmental Quality (CEQ) must develop, publish, and iteratively update data standards for the collection and curation of certain data related to environmental reviews. CEQ must also design, test, and build prototype tools for environmental reviews.</p><p>Additionally, CEQ must publish guidance to assist relevant agencies in implementing such standards as well as certain minimum functional requirements, such as data sharing that enables automated transfer of relevant data among federal agencies. Federal agencies responsible for environmental reviews or authorizations must implement the data standards and such minimum functional requirements.</p><p>To the maximum extent practicable, CEQ and such agencies must iteratively develop and maintain a unified interagency data system consisting of interconnected federal agency systems and shared services for environmental reviews and authorizations, including a common interactive, digital, cloud-based authorization portal.</p><p>Within a year,&nbsp;CEQ must oversee a pilot of shared services for environmental reviews and authorizations, including the portal. To the maximum extent practicable, CEQ must develop and implement the unified interagency data system by December 1, 2027.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:23:46.244359Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

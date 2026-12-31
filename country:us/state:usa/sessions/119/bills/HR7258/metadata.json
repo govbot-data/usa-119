@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Department of Energy",
+    "Emergency planning and evacuation",
+    "Energy storage, supplies, demand",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Federal-Indian relations",
+    "Infrastructure development",
+    "Intergovernmental relations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Energy Emergency Leadership Act</strong></p><p>This bill expands the list of functions that the Secretary of Energy must assign to assistant secretaries under the Department of Energy Organization Act to include energy emergency and energy security functions, such as responsibilities with respect to energy infrastructure and cybersecurity.</p><p>The Department of Energy must ensure that such functions are performed in coordination with relevant federal agencies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -318,7 +334,8 @@
     ],
     "sponsor_bioguides": [
       "L000597"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -329,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:48:02.170370Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

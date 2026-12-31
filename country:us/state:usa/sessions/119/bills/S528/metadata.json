@@ -6,24 +6,46 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Aquatic ecology",
+    "Environmental assessment, monitoring, research",
+    "Great Lakes",
+    "Hazardous wastes and toxic substances",
+    "Illinois",
+    "Indiana",
+    "Lakes and rivers",
+    "Marine pollution",
+    "Michigan",
+    "Minnesota",
+    "New York State",
+    "Ohio",
+    "Pennsylvania",
+    "Water quality",
+    "Wildlife conservation and habitat protection",
+    "Wisconsin"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "Great Lakes Restoration Initiative Act of 2026"
-    },
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Great Lakes Restoration Initiative Act of 2025 or the&nbsp;GLRI Act of 2025</strong></p><p>This bill reauthorizes through FY2031 the Great Lakes Restoration Initiative, which carries out programs and projects to protect and restore the Great Lakes.</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "A bill to reauthorize the Great Lakes Restoration Initiative, and for other purposes."
     },
     {
       "note": "",
-      "title": "Great Lakes Restoration Initiative Act of 2025"
+      "title": "GLRI Act of 2025"
     },
     {
       "note": "",
-      "title": "GLRI Act of 2025"
+      "title": "Great Lakes Restoration Initiative Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Great Lakes Restoration Initiative Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -325,7 +347,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -336,6 +359,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:18Z",
     "text_extraction_latest_update": "2026-12-12T19:57:56.029382Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

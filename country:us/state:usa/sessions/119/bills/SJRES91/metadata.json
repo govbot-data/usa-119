@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Mining",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the rule submitted by the Bureau of Land Management (BLM), issued on December 9, 2024, and related to the record of decision (ROD) for the program that leases, develops, produces, and transports oil and gas in and from the Coastal Plain program area within the Arctic National Wildlife Refuge.</p><p>The 2024 ROD that is being nullified by this resolution&nbsp;replaced the 2020 ROD that made all of the approximately 1.6 million acres of the program area available for oil and gas leasing. The 2024 ROD adopted Alternative D2 in the 2024 Coastal Plain Oil and Gas Leasing Program Final Supplemental Environmental Impact Statement, which made approximately&nbsp;1.2 million&nbsp;acres unavailable for leasing or exploration in order to protect and conserve resources and certain uses in these areas. However, the 2024 ROD requires the statutory minimum of 400,000 acres to be made available for oil and gas leasing in a specified lease sale, subject to certain stipulations and operating procedures. Under current&nbsp;law, those acres must be located in the areas with the highest potential for the discovery of hydrocarbons.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -163,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:19:13.355051Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

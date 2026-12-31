@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Homelessness and emergency shelter",
+    "Low- and moderate-income housing",
+    "Mental health",
+    "Public housing",
+    "Unemployment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -175,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:40:47.924820Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

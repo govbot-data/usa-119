@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Rural conditions and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Care in Rural America Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas. </p><p>Specifically, the bill reauthorizes grants for&nbsp;</p><ul><li>expanding the delivery of health care services in rural areas,&nbsp;</li><li>developing integrated health care networks (i.e., collaborative groups of local health care organizations) in rural areas, and&nbsp;</li><li>improving the quality of services provided by small health care providers in rural areas.</li></ul><p>Also, the bill requires HRSA to ensure that grant funds for expanding services or developing health care networks are used to (1) meet the health care needs of underserved populations, and (2) engage such populations in the planning and implementation of related activities.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -251,6 +260,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:41Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -440,7 +461,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -449,8 +471,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:41Z",
+    "logs_latest_update": "2026-12-31T13:57:51Z",
     "text_extraction_latest_update": "2026-12-22T13:22:03.922809Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

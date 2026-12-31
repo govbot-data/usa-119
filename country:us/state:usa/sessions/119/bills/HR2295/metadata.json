@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Weather Innovation for the Next Generation Act of 2025 or the WING Act of 2025</strong></p><p>This bill requires the National Weather Service (NWS) to carry out a program to develop and evaluate technologies to mitigate the impact of physical obstructions on weather radar. Under the bill,&nbsp;<em>obstructions</em> include wind turbines and buildings that disrupt or limit the effectiveness of weather radar systems.</p><p>The NWS must coordinate with the Oceanic and Atmospheric Research division of the National Oceanic and Atmospheric Administration in establishing the program.</p><p>In carrying out the program, the NWS must identify and test existing technologies and research and develop additional solutions to mitigate the impact of obstructed weather radar. The NWS must prioritize evaluating specified solutions, including multifunction phased array radar, the replacement of contaminated data with commercial data, and the installation of rain gauges.</p><p>The NWS must periodically report to Congress on the implementation of the program. Within five years of the bill\u2019s enactment, the NWS must provide a final recommendation on whether additional research, testing, and development is needed.</p><p>The program must terminate by September 30, 2030, or one year after publication of the final recommendation, whichever is earlier.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To research the impact of obstructions on radar detection and prediction capabilities, and for other purposes."
+      "title": "Weather Innovation for the Next Generation Act of 2025"
     },
     {
       "note": "",
-      "title": "Weather Innovation for the Next Generation Act of 2025"
+      "title": "To research the impact of obstructions on radar detection and prediction capabilities, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -166,7 +171,8 @@
     ],
     "sponsor_bioguides": [
       "F000446"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +183,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:35:50.810616Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

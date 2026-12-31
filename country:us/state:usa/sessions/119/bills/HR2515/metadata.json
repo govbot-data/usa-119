@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Tank Car Modernization Act of 2025</strong></p><p>This bill establishes new Federal Railroad Administration (FRA) pilot and grant programs to outfit tank railcars with onboard sensors capable of delivering real-time safety-related condition data while a train is in motion.</p><p>Specifically, the FRA must establish a grant program for freight railcar owners or operators to purchase and install (1) onboard freight railcar&nbsp;telematics systems (for wirelessly communicating a railcar's location and health), or (2) onboard freight railcar gateway devices (for collecting and exchanging data between railcar devices, including monitoring and&nbsp;telematics systems).</p><p>In selecting grant recipients, the FRA must prioritize installation of these systems or devices in newly built tank railcars and by the type of load carried, starting with tank cars in TIH/PIH (toxic or poison inhalation hazard) service.</p><p>In addition, the FRA must establish a pilot program to</p><ul><li>assist freight railcar owners and manufacturers in the development of onboard sensor technologies in order to add visibility to the safety of freight railcars, and</li><li>encourage development of freight railcar onboard sensors that communicate to the freight railcar onboard gateway devices to offer future capabilities of real-time visibility (e.g., wheel and wheel bearing temperature).</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:51:49.392168Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

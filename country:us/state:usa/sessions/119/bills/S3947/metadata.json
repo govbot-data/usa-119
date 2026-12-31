@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Electric power generation and transmission",
+    "Energy efficiency and conservation",
+    "Energy prices",
+    "Energy research",
+    "Energy storage, supplies, demand",
+    "Geography and mapping",
+    "Research and development"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -111,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "M001243"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -122,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:29:04.602933Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

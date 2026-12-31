@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>VetPAC Act of 2025</strong></p><p>This bill establishes the Veterans Health Administration Policy Advisory Commission for purposes of reviewing operations at the Veterans Health Administration and preparing reports with recommendations&nbsp;for Congress based on such review.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -295,7 +305,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +317,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:31:08.350461Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

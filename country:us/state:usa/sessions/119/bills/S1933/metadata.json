@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Informing Veterans on Education for Transitioning Servicemembers Act of 2025 or the Informing VETS Act</strong> <strong>of 2025</strong></p><p>This bill requires the Department of Veterans Affairs to regularly promote the Veteran Readiness and Employment program by sending a letter to each veteran entitled to the program. The letter must explain the educational benefits of the program and provide&nbsp;a side-by-side comparison of benefits between the program and Post-9/11 GI Bill educational assistance. Such comparison must also be made available online.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to direct the Secretary of Veterans Affairs to regularly promote programs under chapter 31 of such title."
+      "title": "Informing Veterans on Education for Transitioning Servicemembers Act of 2025"
     },
     {
       "note": "",
-      "title": "Informing Veterans on Education for Transitioning Servicemembers Act of 2025"
+      "title": "A bill to amend title 38, United States Code, to direct the Secretary of Veterans Affairs to regularly promote programs under chapter 31 of such title."
     }
   ],
   "other_identifiers": [
@@ -101,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:33:11.041460Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

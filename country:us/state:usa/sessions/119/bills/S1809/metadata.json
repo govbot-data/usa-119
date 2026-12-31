@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Digital media",
+    "Espionage and treason",
+    "Military facilities and property",
+    "Military operations and strategy"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Drone Espionage Act</strong></p><p>This bill makes it a federal crime under the Espionage Act to engage in certain activities related to obtaining, receiving, or transmitting video of national defense information. The term <em>national defense information</em> means information or other material that is related to national defense.</p><p>The Espionage Act prohibits certain activities related to obtaining, receiving, or transmitting national defense information that could harm the United States or aid a foreign nation. Under current law, the prohibitions only apply if national defense information is obtained, received, or transmitted by certain means,&nbsp;such as a sketch, photograph, photographic negative, blueprint, plan, map, model, instrument, appliance, document, writing, or note. Under current law,&nbsp;a violator is subject to criminal penalties\u2014a fine, a prison term of up to 10 years, or both.</p><p>This bill makes the criminal prohibitions under the Espionage Act applicable if national defense information is obtained, received, or transmitted by means of video. Under this bill, a violator is subject to the same penalties as under existing law\u2014a fine, a prison term of up to 10 years, or both.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -278,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -289,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:37:14.279284Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

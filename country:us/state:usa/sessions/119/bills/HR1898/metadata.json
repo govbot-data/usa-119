@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Military Helicopter Training Safety Act of 2025</strong></p><p>This bill requires the Department of Defense (DOD) to report on the feasibility of installing a traffic alert and collision avoidance system in each military rotary-wing aircraft. Additionally, DOD must also report on the feasibility of installing automatic dependent surveillance-broadcast IN (ADS-B IN) capability in each military rotary-wing aircraft. (ADS-B IN generally provides operators of properly equipped aircraft with weather and traffic position information.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:46:32.939291Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

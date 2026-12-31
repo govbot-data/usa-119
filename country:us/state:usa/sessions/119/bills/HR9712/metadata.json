@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mamas First Act</strong></p><p>This bill requires state Medicaid programs to cover services furnished by&nbsp;doulas, midwives, and lactation support providers, including prenatal, delivery, and postpartum services, in a variety of settings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -213,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "M001160"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -224,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:55:02.828882Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

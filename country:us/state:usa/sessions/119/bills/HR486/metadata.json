@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Young Americans Financial Literacy Act</strong></p><p>This bill requires the Consumer Financial Protection Bureau to award competitive grants to eligible&nbsp;institutions for the establishment of financial literacy education programs for young people and families.</p><p>An&nbsp;<em>eligible institution</em> is a partnership among two or more of the following:</p><ul><li>an institution of higher education;</li><li>a state or local government agency specializing in financial education;</li><li>a nonprofit agency, organization, or association;</li><li>a financial institution; or</li><li>another small organization.</li></ul><p>Authorized grant funded activities shall include</p><ul><li>developing and implementing comprehensive, research based, financial-literacy education programs for young people;</li><li>developing and supporting the delivery of professional development programs in financial literacy education;</li><li>developing educational programs to reduce student loan default rates; and</li><li>conducting ongoing research and evaluation of financial literacy education programs.</li></ul><p>The&nbsp;grant program&nbsp;shall terminate&nbsp;after FY2029.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -550,7 +555,8 @@
     ],
     "sponsor_bioguides": [
       "C001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -561,6 +567,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:13:07.141278Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

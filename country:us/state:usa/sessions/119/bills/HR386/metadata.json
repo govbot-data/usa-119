@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Currency",
+    "International monetary system and foreign exchange"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Chinese Currency Accountability Act of 2025</strong></p><p>This bill requires the United States to oppose, absent specified conditions, any increase in the weight of Chinese currency (i.e., the renminbi) in the basket of currencies (currently, a set of five currencies, each with different weightings) used to determine the value of Special Drawing Rights. Special Drawing Rights are international reserve assets created by the International Monetary Fund (IMF) to supplement member countries' official foreign exchange reserves.</p><p>Specifically, the Department of the Treasury must instruct certain U.S. officials at the IMF to oppose any such increase unless Treasury has certified that China is in compliance with certain standards and international agreements, including that (1) China is in compliance with all general obligations of members of the IMF,  (2) China has not been found to have manipulated its currency in the preceding 12 months, and (3) China&nbsp;adheres to the rules and principles of the Paris Club and the Organisation for Economic Co-operation and Development (OECD) Arrangement on Officially Supported Export Credits.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -203,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -214,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:33:48.576119Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

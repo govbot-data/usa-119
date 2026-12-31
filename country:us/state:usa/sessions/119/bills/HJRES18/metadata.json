@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental regulatory procedures",
+    "Metals",
+    "Water quality"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -90,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000609"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:35:51.894760Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

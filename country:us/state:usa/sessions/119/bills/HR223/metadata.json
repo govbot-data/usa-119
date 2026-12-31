@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Due process and equal protection",
+    "Executive agency funding and structure",
+    "Firearms and explosives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preventing Unjust Red Flag Laws Act of 2025</strong></p><p>This bill prohibits the use of federal funds to implement or enforce red flag laws. The term <em>red flag law</em> means a risk-based, temporary, and preemptive protective order that authorizes the removal of a firearm without due process.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:30.897048Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

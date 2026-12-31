@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitchell Williams Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000403"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:33:04.776455Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Universal Prekindergarten and Early Childhood Education Act of </strong><strong>2025</strong></p><p>This bill authorizes a grant program for states to establish or expand full-day prekindergarten programs that (1) permit each three- or four-year old child in the state to be voluntarily enrolled by the child's parent, regardless of income, in the program at the public school in which the child would be enrolled for kindergarten; (2) run the length of the regular school year; and (3) are taught by teachers who possess equivalent or similar qualifications to those of teachers of other grades in the school.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:34.707038Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

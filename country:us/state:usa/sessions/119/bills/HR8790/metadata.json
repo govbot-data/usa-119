@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Electric power generation and transmission",
+    "Energy research",
+    "Geography and mapping",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Technology transfer and commercialization",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Next-Generation Geothermal Research and Development Act</strong></p><p>This bill directs the Department of Energy (DOE) to support the development of next-generation geothermal systems, such as closed-loop geothermal systems in supercritical conditions. Specifically, the bill expands the Energy Independence and Security Act of 2007 to modify and establish geothermal energy programs, such as programs concerning research and development, grants, and data management.</p><p>DOE must support a program of research, development, demonstration, and commercial application for next-generation geothermal systems. DOE may administer grants for carrying out certain focus areas of the program. DOE must also ensure that at least one Frontier Observatory for Research in Geothermal Energy (FORGE) field research site has the capabilities to include next-generation geothermal testing.</p><p>Additionally, DOE must provide grants for (1) the continuation and expansion of research, development, demonstration, testing, and commercial application activities applicable to FORGE sites; and (2) the establishment of a next-generation geothermal systems center of excellence.</p><p>DOE must also provide grants to accelerate the development, testing, and implementation of innovative technologies to improve the commercial-readiness of geothermal energy projects using next-generation geothermal systems.</p><p>DOE must expand its&nbsp;repository of geothermal drilling information to include publicly available subsurface data, including data reported as part of fossil fuel and mining operations. DOE must also periodically update the repository to improve its functionality and usability.</p><p>The bill authorizes the Department of the Interior to commission the drilling of supercritical geothermal exploration boreholes in certain areas to provide control points for deep heat mapping and geothermal development.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -280,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "H001101"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T16:45:39.489628Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Blood and blood diseases",
+    "Health care coverage and access",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Neurological disorders"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Alzheimer's Screening and Prevention Act or the ASAP Act</strong></p><p>This bill provides for Medicare coverage of blood tests to screen for the early stages of Alzheimer\u2019s disease&nbsp;or related dementias. Specifically, the bill provides for coverage of genomic sequencing blood or blood product tests, or other equivalent tests, that are approved by the Food and Drug Administration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -647,7 +658,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -658,6 +670,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:39:53.298824Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

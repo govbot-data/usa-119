@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Education programs funding",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001233"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:44:06.449552Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

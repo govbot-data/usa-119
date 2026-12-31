@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution commemorates June 19, 2025, as Juneteenth National Independence Day to recognize and observe the end of slavery in the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -415,7 +424,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -426,6 +436,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:14:31.611563Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

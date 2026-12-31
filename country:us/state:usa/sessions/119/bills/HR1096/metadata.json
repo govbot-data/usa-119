@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Medicaid",
+    "Medicare",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Helping Out Patients for Emotional and Mental Wellbeing Act or the HOPE and Mental Wellbeing Act of 2025</strong></p><p>This bill provides for coverage under Medicare and Medicaid of three primary care visits per year without cost-sharing. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Helping Out Patients for Emotional and Mental Wellbeing Act"
+      "title": "To amend title XVIII of the Social Security Act to require coverage of 3 primary care visits without cost sharing each year under the Medicare program."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to require coverage of 3 primary care visits without cost sharing each year under the Medicare program."
+      "title": "Helping Out Patients for Emotional and Mental Wellbeing Act"
     }
   ],
   "other_identifiers": [
@@ -166,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:37:30.885124Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

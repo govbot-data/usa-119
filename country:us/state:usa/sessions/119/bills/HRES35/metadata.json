@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Higher education",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the 112th anniversary of the founding of Delta Sigma Theta Sorority, Incorporated.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -170,7 +179,8 @@
     ],
     "sponsor_bioguides": [
       "L000602"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +191,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:47:16.824645Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

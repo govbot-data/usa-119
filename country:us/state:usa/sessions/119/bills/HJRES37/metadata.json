@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Citizenship and naturalization",
+    "Congressional districts and representation",
+    "Constitution and constitutional amendments",
+    "House of Representatives",
+    "Political representation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution proposes a constitutional amendment to require that the seats in the House of Representatives be divided among the states based on their share of U.S. citizens rather than their share of the total U.S. population.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:54:40.567632Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

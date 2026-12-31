@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Secretary General Jens Stoltenberg Congressional Gold Medal Act</strong></p><p>This bill provides for the award of a Congressional Gold Medal to Jens Stoltenberg in recognition of his contributions to the security, unity, and defense of the North Atlantic Treaty Organization.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -227,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:34:30.480218Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

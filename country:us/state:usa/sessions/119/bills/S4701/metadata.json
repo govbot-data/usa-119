@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Freedom to Travel for Health Care Act of </strong><strong>2026</strong></p><p>This bill prohibits anyone from interfering with a person's ability to access out-of-state reproductive health care. (<em>Reproductive health care </em>is defined as medical, surgical, counseling, or referral services and care related to pregnancy, including the prevention or termination of a pregnancy, and other reproductive care.)</p><p>Specifically, the bill prohibits anyone from restricting, discriminating against, or otherwise disadvantaging anyone who receives, provides, or assists with out-of-state reproductive health care that is legal in the state in which it is provided.</p><p>The bill allows the Department of Justice to bring a civil action and establishes a private right of action for violations. The bill specifically waives any applicable governmental immunity and preempts any contravening state laws.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -403,7 +408,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -414,6 +420,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T20:36:14.397214Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

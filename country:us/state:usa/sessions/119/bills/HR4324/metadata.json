@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>One Subject at a Time Act</strong></p><p>This bill requires each bill or joint resolution to include no more than one subject and the subject to be clearly and descriptively expressed in the measure's title.</p><p>Further, an appropriations bill may not contain any general legislation or change to existing law that is not germane to the subject of such bill.</p><p>The bill voids an entire law or joint resolution that has a title which addresses two or more unrelated subjects.&nbsp;For noncompliant provisions of a law or joint resolution, the bill voids the specific noncompliant provisions.&nbsp;For example, this includes appropriation provisions that are outside of&nbsp;the relevant subcommittee's jurisdiction.&nbsp;</p><p>Additionally, a person (individual or entity) who is aggrieved by the enforcement, or the attempted enforcement, of a law that passed without complying with this bill's requirements may sue the United States for appropriate relief.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:36:28.334501Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

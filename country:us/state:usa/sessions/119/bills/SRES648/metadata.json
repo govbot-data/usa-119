@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Kuwait",
+    "Middle East",
+    "Military personnel and dependents",
+    "National Guard and reserves"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution honors the sacrifice of Master Sergeant Nicole M. Amor of the U.S. Army Reserve and extends sympathy and support to her family and all others affected by the attack at Port&nbsp;Shuaiba, Kuwait, on March 1, 2026.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -159,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:28:49.355461Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

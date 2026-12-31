@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Currency",
+    "Economic performance and conditions",
+    "Financial crises and stabilization",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tailoring and Indexing Enhanced Regulations Act of 2025 or the TIER Act of 2025</strong></p><p>This bill increases the dollar asset thresholds for various fees, reporting requirements, and regulatory supervision applicable to certain financial companies and banks.</p><p>For&nbsp;example, the bill increases the asset threshold above which</p><ul><li>bank holding companies and savings and loan companies must pay certain Federal Reserve Board assessments;</li><li>financial holding companies need board approval to acquire a company;</li><li>bank holding companies must report on the company\u2019s financial condition to the Financial Stability Oversight Council; and</li><li>bank holding companies may be subject to increased supervision if, among other things, they are found to pose a grave threat to U.S. financial stability.</li></ul><p>Periodically, the Federal Reserve Board must increase statutory thresholds and thresholds established by rule to reflect increases in the gross domestic product.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -235,7 +247,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -246,6 +259,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:14:54.054030Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

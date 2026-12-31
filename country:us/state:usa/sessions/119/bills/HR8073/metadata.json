@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protection and Advocacy for Student Success Act</strong></p><p>This bill directs the Department of Education to award grants for protection and advocacy systems to protect and advocate the rights of students with disabilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "D000623"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:07:50.881312Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Health personnel",
+    "Health promotion and preventive care",
+    "Mental health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -190,7 +195,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:54:02.234747Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

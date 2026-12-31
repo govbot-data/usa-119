@@ -6,7 +6,10 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management",
+    "Law enforcement officers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -145,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:06:57.123832Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Hindering Oppressive Nations from Obtaining Revenue Act or HONOR Act</strong></p><p>This bill prohibits a taxpayer from claiming the foreign tax credit (FTC) for taxes paid, accrued, or deemed paid to Russia.</p><p>Under current law, a taxpayer may claim the FTC for income, war profits, and excess profits taxes (or taxes imposed in lieu of these taxes) paid, accrued, or deemed paid to a foreign country (and certain U.S. possessions), subject to limitations.</p><p>However, under current law, a taxpayer may not claim the FTC for taxes paid to a foreign country if (1) the United States does not recognize the country\u2019s government, (2) the United States severs or does not conduct diplomatic relations with the country, or (3) the country is designated by the Department of State as supporting international terrorist acts. (Currently, the FTC is disallowed for taxes paid, accrued, or deemed paid to Iran, North Korea, Sudan, and Syria.)</p><p>Under the bill, a taxpayer may not claim the FTC for taxes paid, accrued, or deemed paid to Russia beginning 30 days after the date of enactment and until normal U.S. trade relations with Russia are restored (pursuant to requirements established by the Suspending Normal Trade Relations with Russia and Belarus Act).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "S001190"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:02:07.403165Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

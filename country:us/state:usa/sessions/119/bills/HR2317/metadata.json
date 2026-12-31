@@ -6,8 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Congressional oversight",
+    "Economic development",
+    "Floods and storm protection",
+    "Geography and mapping",
+    "Government buildings, facilities, and property",
+    "Housing and community development funding",
+    "Indian lands and resources rights",
+    "Lakes and rivers",
+    "Land transfers",
+    "Land use and conservation",
+    "Nevada",
+    "Parks, recreation areas, trails",
+    "Water resources funding",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Northern Nevada Economic Development and Conservation Act of 2025</strong></p><p>This bill&nbsp;provides for the designation, conveyance, exchange, sale, or disposal of certain&nbsp;federal lands in Nevada.</p><p>Specifically, the bill provides for the transfer of ownership of federal lands&nbsp;from the Forest Service and the Bureau of Land Management&nbsp;to the State of Nevada, counties (Douglas,&nbsp;Clark, Pershing, and Elko Counties), cities (Carson City, City of Elko, the City of Fernley, and the City of Sparks), the Incline Village General Improvement District, and the Truckee River Flood Management Authority for&nbsp;economic development, recreation, or certain&nbsp;public purposes.</p><p>It also designates specified parcels of federal land as wilderness and as components of the National Wilderness Preservation System.</p><p>The bill also releases the reversionary interest of the United States in the Jean Prison site, thereby allowing the State of Nevada to use the land for purposes unrelated to the prison.</p><p>It also allows the Department of the Interior and the Forest Service to establish a federal complex for specified Bureau of Land Management, Forest Service, U.S. Fish and Wildlife Service, Bureau of Reclamation, and Bureau of Indian Affairs offices or headquarters in Nevada&nbsp;on certain federal lands.</p><p>Additionally, the bill&nbsp;takes land into trust for the Washoe Tribe of Nevada and California.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Northern Nevada Economic Development and Conservation Act of 2026</strong></p><p>This bill&nbsp;provides for the designation, conveyance, exchange, sale, or disposal of certain&nbsp;federal lands in Nevada.&nbsp;Additionally, federal land in Utah must be conveyed upon request to the city of St. George or the Washington County Water Conservancy District.</p><p>Specifically, the bill provides for the transfer of federal lands in Nevada to the State of Nevada, counties (Douglas, Clark,&nbsp;Pershing, Elko, Storey, and Washoe&nbsp;Counties), cities (Carson City, City of Elko, the City of Fernley, the City of Sparks, the City of Reno, and the City of North Las Vegas), the&nbsp;Washoe&nbsp;County School District, the Incline Village General Improvement District, the Gerlach General Improvement District, the Truckee River Flood Management Authority, and the University of Nevada, Reno for&nbsp;economic development, recreation, or certain&nbsp;public purposes.&nbsp;The bill also releases the reversionary interest of the United States in the Jean Prison site. It also takes land into trust for the Washoe Tribe&nbsp;of Nevada and California, the&nbsp;Lovelock Paiute Tribe, Pyramid Lake Paiute Tribe, and Reno-Sparks Indian Colony.</p><p>It also designates federal land in Nevada as wilderness&nbsp;areas or national conservation areas.</p><p>The bill establishes the Federal Land Commission to simplify and expedite the processes for the exchange, sale, and conveyance of federal land and land in western states.</p><p>It also directs the Department of the Interior to annually provide western states with a&nbsp;list of applicable resource management plans that have not been revised in the last 10 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,7 +40,7 @@
     },
     {
       "note": "",
-      "title": "Pershing County Economic Development and Conservation Act"
+      "title": "Elko Economic Development Act"
     },
     {
       "note": "",
@@ -23,11 +48,11 @@
     },
     {
       "note": "",
-      "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes."
+      "title": "Pershing County Economic Development and Conservation Act"
     },
     {
       "note": "",
-      "title": "Elko Economic Development Act"
+      "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -525,7 +550,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -536,6 +562,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:25Z",
     "text_extraction_latest_update": "2026-12-29T14:45:09.871300Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:25Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:25Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

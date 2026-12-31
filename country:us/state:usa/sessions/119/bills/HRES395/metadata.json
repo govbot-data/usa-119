@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes law enforcement agencies and officers for their tireless work to protect us and make our communities safer. It also condemns calls to defund, disband, dismantle, or abolish the police.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:45:10.693502Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

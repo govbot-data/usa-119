@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rosie the Riveter Commemorative Coin Act</strong></p><p>This bill directs the Department of the Treasury to mint and issue coins in recognition and celebration of the women who contributed to the U.S. home front during World War II. All sales of coins issued under this bill must include a surcharge to be paid to the Rosie the Riveter Trust to support the National Park Service in maintaining and repairing the Rosie the Riveter WWII Home Front National Historical Park.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1611,7 +1616,8 @@
     ],
     "sponsor_bioguides": [
       "G000559"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1622,6 +1628,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:01:47.882692Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

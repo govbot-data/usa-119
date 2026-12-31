@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Security First Act</strong></p><p>This bill reauthorizes the Operation Stonegarden program from FY2025 through FY2028 and addresses other border security issues. (Operation Stonegarden provides grants to enhance the border security capabilities of state, local, and tribal governments.)</p><p>From FY2025 through FY2028, the money from unreported monetary instruments seized from individuals crossing the U.S.-Mexico border and transferred into the Department of the Treasury general fund shall be made available without further appropriation to the Department of Homeland Security (DHS) to fund Operation Stonegarden.</p><p>DHS must report to Congress on (1) DHS hiring practices from 2018 to 2024, and (2) whether certain criminal gangs and Mexican drug cartels meet the criteria to be designated as foreign terrorist organizations. DHS must also periodically report to Congress about the technology needed to secure the U.S.-Mexico land border.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -245,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "G000594"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -256,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:28:46.416729Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Consumer affairs",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -296,7 +302,8 @@
     ],
     "sponsor_bioguides": [
       "M001226"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -307,6 +314,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T15:55:48.761135Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

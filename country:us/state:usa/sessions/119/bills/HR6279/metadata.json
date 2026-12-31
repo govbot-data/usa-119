@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Urban Canal Modernization Act</strong></p><p>This bill expands the Bureau of Reclamation's responsibility under the Omnibus Public Land Management Act of 2009 to address aging irrigation and water resources infrastructure in western states to include additional work for urban canals of concern.</p><p>Specifically, the bill directs Reclamation or the operating entity of a transferred work (i.e., infrastructure owned by Reclamation, but maintained by a nonfederal entity) to carry out any necessary extraordinary operation and maintenance work for urban canals of concern, which are certain transferred works the failure of which would result in loss of life&nbsp;and&nbsp;property in the vicinity of the canal.</p><p>Reclamation must also provide federal funds to transferred works on a nonreimbursable basis sufficient to cover 35% of the cost of extraordinary operation and maintenance work for (1) urban canals of concern, and (2) certain project facilities which are in proximity to urbanized areas and which could pose a risk to public safety or&nbsp;property if the facilities failed.</p><p>The bill further specifies that any reimbursable funds provided under the bill must be considered a nonfederal source of funds for purposes of federal grant cost-sharing requirements.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "S001148"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:14:59.545404Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>BAH Restoration Act</strong></p><p>This bill increases the monthly amount of the basic housing allowance for members of the uniformed services inside the United States.</p><p>Specifically, the monthly amount of allowance for a member must be the amount of the monthly cost of adequate housing in the area, as determined by the Department of Defense, for members of the uniformed services serving in the same pay grade and same dependency status as the member. (Currently, the allowance is based on the difference between this amount and a percentage of the national average monthly cost of housing for members with the same pay grade and dependency status.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -429,7 +434,8 @@
     ],
     "sponsor_bioguides": [
       "S001159"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -440,6 +446,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:38:35.077867Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

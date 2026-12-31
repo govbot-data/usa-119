@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Congressional oversight",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Performance measurement",
+    "Teaching, teachers, curricula"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -87,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:48:41.018428Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

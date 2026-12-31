@@ -6,7 +6,9 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -148,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:32:06.553012Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

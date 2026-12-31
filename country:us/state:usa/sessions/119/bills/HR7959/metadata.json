@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Congressional oversight",
+    "Department of the Treasury",
+    "Executive agency funding and structure",
+    "Government studies and investigations",
+    "Interest, dividends, interest rates",
+    "Internal Revenue Service (IRS)",
+    "Judicial review and appeals",
+    "Legal fees and court costs",
+    "Right of privacy",
+    "Specialized courts",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>IRS Whistleblower Program Improvement Act</strong></p><p>This bill modifies provisions of the Internal Revenue Code relating to whistleblower awards and protections.</p><p>Specifically, the bill</p><ul><li>revises the standard for review of whistleblower awards in the Tax Court to require a<em> de novo</em> review (rather than the current&nbsp;abuse of discretion review) based on the administrative record established at the time of the whistleblower award determination and any new or previously unavailable evidence,</li><li>allows whistleblowers anonymity in proceedings before the Tax Court&nbsp;(unless a societal interest in disclosing a whistleblower's identity outweighs potential harm to the whistleblower),</li><li>modifies the Internal Revenue Service (IRS) whistleblower report to require inclusion of a list and description of up to 10 of the top tax avoidance schemes disclosed by whistleblowers, and</li><li>requires payment of interest on mandatory whistleblower awards if the IRS fails to provide timely notice to a whistleblower of an award&nbsp;recommendation.</li></ul><p>The bill also allows payments of the attorney fees of whistleblowers to be deducted when calculating adjusted gross income for tax purposes&nbsp;regardless of whether the whistleblower award was paid through the mandatory or the discretionary whistleblower award program. (Under current law, the deduction is limited to attorney fees paid in connection with mandatory awards.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -347,7 +365,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -358,6 +377,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:36:23.302177Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

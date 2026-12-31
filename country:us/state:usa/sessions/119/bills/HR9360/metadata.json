@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional operations and organization",
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Advisory Committee on the Records of Congress Sunset Act</strong></p><p>This bill eliminates the Advisory Committee on the Records of Congress 60 days after the bill's enactment.</p><p>Under the bill, the Center for Legislative Archives of the National Archives and Records Administration (NARA) must provide an annual report on the management and preservation of the records of Congress during the previous year to NARA, the Senate, and the House of Representatives.</p><p>The Archivist, the Secretary of the Senate, and the Clerk of the House of Representatives must regularly meet to review the management and preservation of the records of Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -277,7 +286,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001211"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:42Z",
     "text_extraction_latest_update": "2026-12-12T16:42:55.053272Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:42Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:42Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

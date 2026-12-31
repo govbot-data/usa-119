@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental health",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Health promotion and preventive care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Climate and Health Protection Act</strong></p><p>This bill provides statutory authority for the Climate and Health Program within the Centers for Disease Control and Prevention. This program supports the efforts of state, tribal, local, and territorial public health agencies to prepare for the health impacts of climate&nbsp;change.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -294,7 +307,8 @@
     ],
     "sponsor_bioguides": [
       "U000040"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -305,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:50:36.882406Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,8 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Buy American requirements",
+    "Cardiovascular and respiratory health",
+    "Congressional oversight",
+    "Emergency medical services and trauma care",
+    "Health personnel",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Infectious and parasitic diseases",
+    "Manufacturing",
+    "Product safety and quality",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "State and local government operations",
+    "Supply chain",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Domestic Security Using Production Partnerships and Lessons from Yesterday Act of 2025 or the Domestic SUPPLY Act of 2025</strong></p><p>This bill establishes a program and sets out other requirements to promote domestic manufacturing of personal protective equipment (PPE) to address&nbsp;infectious diseases and other public health emergencies.</p><p>Specifically, the Department of Health and Human Services (HHS) must establish a program to enter into purchasing agreements with eligible domestic manufacturers for PPE&nbsp;to prepare for and respond to public health emergencies. To be eligible, manufacturers must be majority owned and operated&nbsp;by U.S. citizens and must manufacture a majority of their contracted products domestically, with 100% of products manufactured domestically by 2028. HHS must coordinate with the Department of Defense and the Department of Homeland Security on this program.</p><p>In addition, the federal government must only procure, subject to limited exceptions, clothing or equipment that is produced domestically to prevent the transmission of an infectious disease. If using federal funds, states or localities must also procure such items&nbsp;domestically.</p><p>Further, the bill requires HHS to submit to Congress a report about changes to federal requirements for PPE since&nbsp;the beginning of the&nbsp;COVID-19 pandemic and the impact of those changes on health care workers who cared for patients in 2020 and 2021.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000568"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:03:22.612589Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

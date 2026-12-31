@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Computers and information technology",
+    "Currency",
+    "Digital media",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Anti-CBDC Surveillance State Act&nbsp; </strong></p><p>This bill prohibits a Federal Reserve bank from offering products or services directly to an individual, maintaining an account on behalf of an individual, or issuing a central bank digital currency (i.e., a digital dollar). Further, the Board of Governors of the Federal Reserve System is prohibited from using a central bank digital currency to implement monetary policy or from testing, studying, creating, or implementing a central bank digital currency, with exceptions as provided by the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1585,7 +1596,8 @@
     ],
     "sponsor_bioguides": [
       "E000294"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1596,6 +1608,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:30Z",
     "text_extraction_latest_update": "2026-12-22T13:20:23.038664Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

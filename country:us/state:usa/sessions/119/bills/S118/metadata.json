@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Charitable contributions",
+    "Elections, voting, political campaign regulation",
+    "Fraud offenses and financial crimes",
+    "Government ethics and transparency, public corruption",
+    "Presidents and presidential powers, Vice Presidents",
+    "Social work, volunteer service, charitable organizations",
+    "Tax-exempt organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Inaugural Committee Transparency Act of 2025</strong></p><p>This bill requires the presidential inaugural committee to disclose to the Federal Election Commission, by 90 days after the presidential inaugural ceremony, any disbursement made in an amount equal to or greater than $200 and the purpose of each disbursement. The committee must also disclose the name and address of the person to whom the disbursement was made, the date of the disbursement, and the total amount and purpose of the disbursement.</p><p>The bill prohibits (1) an inaugural committee from soliciting or receiving a donation from a foreign national, in addition to the current ban on a committee accepting such a donation; (2) a person from making a donation to an inaugural committee in the name of another; (3) a foreign national from making a donation or making a promise to make a donation to such a committee; or (4) converting a donation to an inaugural committee to personal use.</p><p>The committee must disburse any remaining donated funds not later than 90 days after the inaugural ceremony to tax-exempt charitable organizations, but may request an extension of such 90-day period.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:19:33.128283Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

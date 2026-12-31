@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Higher education",
+    "Social work, volunteer service, charitable organizations",
+    "Women's education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution congratulates and commends Zeta Phi Beta Sorority Inc. on 105 years of scholarship, service, sisterhood, and finer womanhood.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -245,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -256,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:54:04.977815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

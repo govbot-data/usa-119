@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Crime victims",
+    "Criminal justice information and records",
+    "Data collection, sharing, protection",
+    "Department of Commerce",
+    "Employee performance",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Marine and coastal resources, fisheries",
+    "Personnel records"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Oceanic and Atmospheric Administration Sexual Harassment and Assault Prevention Improvements Act of 2025</strong></p><p>This bill expands requirements for addressing sexual harassment and sexual assault involving personnel of the National Oceanic and Atmospheric Administration (NOAA).</p><p>The bill specifies that NOAA's sexual harassment prevention and response policy applies to personnel such as observers, at-sea monitors, and voting members and staff of regional fishery management councils.</p><p>The bill removes the requirement that certain acts, such as assault, intimidation, and sexual harassment of an observer or a data collector, be forcible in nature&nbsp;to be unlawful.</p><p>The bill also requires NOAA's Office of Marine and Aviation Operations to establish a policy for reporting to the Coast Guard the names of NOAA personnel involved in a&nbsp;sexual&nbsp;harassment or sexual assault claim. Specifically, such reports must identify employees or contractors who are the subject of such claim, the time and date of&nbsp;the incident, and the location of the vessel when the incident&nbsp;occurred.</p><p>The bill prohibits a person convicted of certain sexual offenses&nbsp;from enlisting with or being commissioned by NOAA.</p><p>Additionally, the bill directs NOAA to update its&nbsp;policies to develop a restricted reporting system that allows employees and other personnel to confidentially report sexual harassment or assault and receive services without triggering an investigation.</p><p>Finally, the bill also expands reporting requirements on sexual harassment, sexual assault, and equal employment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -318,7 +334,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -329,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:40Z",
     "text_extraction_latest_update": "2026-12-12T15:41:20.335962Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Congressional oversight",
+    "Government information and archives",
+    "Intelligence activities, surveillance, classified information",
+    "Spacecraft and satellites"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -108,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:52:29.745136Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

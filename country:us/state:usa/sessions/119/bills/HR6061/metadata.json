@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural prices, subsidies, credit",
+    "Argentina",
+    "Currency",
+    "Foreign loans and debt",
+    "International monetary system and foreign exchange",
+    "Latin America",
+    "Trade adjustment assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Farmers First Act</strong></p><p>This bill prohibits the use of the Exchange Stabilization Fund (ESF) to provide financial support to Argentina and provides one-time economic&nbsp;assistance payments to certain crop producers. (The ESF is an emergency reserve fund of the Department of the Treasury, originally used for the purpose of maintaining the fixed dollar exchange rate.&nbsp;In October 2025, Treasury announced U.S. financial support for Argentina, including a $20 billion currency swap line financed through the&nbsp;ESF.)</p><p>Specifically, the bill prohibits the use of the ESF to provide&nbsp;direct or indirect financial support to Argentina, including through the establishment of currency swap lines, the purchase of pesos or sovereign debt of Argentina, or the extension of any credit instrument. This prohibition terminates on December 10, 2027.</p><p>Any financial contract or instrument that was entered into before the bill's enactment and violates the prohibition must be sold or terminated&nbsp;within seven days of the bill's enactment.</p><p>Treasury must allocate to the Department of Agriculture (USDA) the proceeds from the sale or termination of financial contracts or instruments pursuant to the bill. USDA must then use the allocated proceeds to make one-time economic assistance payments to producers of each crop adversely impacted by loss of export markets during the 2025 marketing year for such crop, as determined by USDA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -192,7 +205,8 @@
     ],
     "sponsor_bioguides": [
       "M001232"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:23:44.640116Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

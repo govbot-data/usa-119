@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Higher education",
+    "School administration",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fair College Admissions for Students Act</strong></p><p>This bill prohibits an institution of higher education (IHE) that participates in federal student&nbsp;aid programs from giving preferential treatment in the admissions process to applicants based on their relationships to donors or alumni of the IHE.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -122,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:37:51.500081Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

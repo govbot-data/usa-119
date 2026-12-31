@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +97,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:57Z",
     "text_extraction_latest_update": "2026-12-12T15:30:33.127810Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:57Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:57Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

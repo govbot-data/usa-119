@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Consumer credit",
+    "Credit and credit markets",
+    "Debt collection",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Credit Access and Inclusion Act of 2025</strong></p><p>This bill allows for the reporting of certain positive consumer-credit information (such as the on-time payment of rent or utilities)&nbsp;to consumer reporting agencies.</p><p>Specifically, a person or the Department of Housing and Urban Development may report information related to a consumer's performance in making payments either under a lease agreement for a dwelling or pursuant to a contract for a utility or telecommunications service. However, information about a consumer's usage of any utility or telecommunications service may be reported only to the extent that the information relates to payment by the consumer for such service or other terms of the provision of that service. Furthermore, an energy&nbsp;utility firm may not report a consumer's outstanding balance as late if the firm and the consumer have entered into a payment plan and the consumer is meeting the obligations of that plan.</p><p>Specified provisions that&nbsp;establish&nbsp;civil liability&nbsp;with respect to&nbsp;furnishers of information to consumer reporting agencies shall not apply to any violation of the bill.</p><p>The Government Accountability Office must report on the consumer impact of such reporting.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:27:32.210456Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

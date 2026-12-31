@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Business investment and capital",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Economic development",
+    "Europe",
+    "Executive agency funding and structure",
+    "Financial services and investments",
+    "Foreign aid and international relief",
+    "Government corporations and government-sponsored enterprises",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Performance measurement",
+    "Public-private cooperation",
+    "Russia",
+    "Securities",
+    "Strategic materials and reserves",
+    "Trade agreements and negotiations",
+    "U.S. International Development Finance Corporation",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +129,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:37:06.720211Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

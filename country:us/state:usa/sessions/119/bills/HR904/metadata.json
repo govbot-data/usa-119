@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Government trust funds",
+    "Income tax exclusion",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Tax on Social Security </strong></p><p>This bill excludes Social Security and Tier I railroad retirement benefits from gross income for purposes of federal income taxes. The bill also provides funds to cover reductions in transfers to the Social Security, Medicare, and Railroad Retirement trust funds resulting from the enactment of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:08:38.679292Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

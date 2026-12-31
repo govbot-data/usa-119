@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Elementary and secondary education",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution thanks the teachers of the United States and promotes the teaching profession by encouraging students, parents, school administrators, and public officials to recognize National Teacher Appreciation Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -263,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:49:40.379173Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

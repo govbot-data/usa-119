@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Agriculture",
+    "House Committee on Foreign Affairs",
+    "House Committee on Natural Resources",
+    "House Committee on Science, Space, and Technology",
+    "House of Representatives",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution elects Members to the Committees on Agriculture; Foreign Affairs; Natural Resources; and Science, Space, and Technology.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +125,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000371"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:18:03.036193Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

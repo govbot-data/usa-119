@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "Elections, voting, political campaign regulation",
+    "Right of privacy",
+    "Tax-exempt organizations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -143,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:49:55.913057Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

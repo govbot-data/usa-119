@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Advanced Coursework Equity Act</b></p> <p>This bill directs the Department of Education to establish three grant programs to increase enrollment and performance of underrepresented students in advanced courses and programs. Local educational agencies receiving grants or subgrants must use such funds for certain activities, such as conducting community engagement, expanding enrollment of underrepresented students in advanced courses, and providing direct services (e.g., tutoring) to underrepresented students.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "C001091"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:15:41.577682Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

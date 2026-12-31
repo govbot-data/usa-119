@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Hospital care",
+    "Medicare"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -172,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:24:39.251222Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

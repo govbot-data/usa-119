@@ -6,7 +6,54 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Adoption and foster care",
+    "Adult day care",
+    "Advisory bodies",
+    "Aging",
+    "Child care and development",
+    "Child health",
+    "Congressional operations and organization",
+    "Economic development",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Energy assistance for the poor and aged",
+    "Family planning and birth control",
+    "Food assistance and relief",
+    "Government studies and investigations",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Higher education",
+    "Homelessness and emergency shelter",
+    "Housing and community development funding",
+    "Housing finance and home ownership",
+    "Housing for the elderly and disabled",
+    "Immigrant health and welfare",
+    "Income tax credits",
+    "Indian social and development programs",
+    "Lawyers and legal services",
+    "Legislative rules and procedure",
+    "Low- and moderate-income housing",
+    "Medicare",
+    "Migrant, seasonal, agricultural labor",
+    "Minority health",
+    "National and community service",
+    "Nutrition and diet",
+    "Performance measurement",
+    "Poverty and welfare assistance",
+    "Public housing",
+    "Refugees, asylum, displaced persons",
+    "Rural conditions and development",
+    "Social work, volunteer service, charitable organizations",
+    "Student aid and college costs",
+    "Telecommunication rates and fees",
+    "Wages and earnings",
+    "Women's health",
+    "Youth employment and child labor"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +160,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:41:41.440995Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

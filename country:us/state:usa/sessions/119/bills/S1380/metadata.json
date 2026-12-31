@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Health personnel",
+    "Higher education",
+    "Rural conditions and development",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Specialty Physicians Advancing Rural Care Act or the SPARC Act</strong></p><p>This bill establishes student loan repayment programs to support the provision of specialty medical care in rural areas.</p><p>The Health Resources and Services Administration (HRSA) must carry out such a program for specialty medicine physicians (i.e., practicing in an area other than primary care) who provide care in rural communities with shortages of such physicians. Physicians must agree to a period of obligated service and, for each year of such service, HRSA must pay one-sixth of the principal payment and interest on eligible loans up to a maximum cap of $250,000. Additionally, HRSA may carry out a similar loan repayment program for nonphysician specialty health care providers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to authorize a loan repayment program to encourage specialty medicine physicians to serve in rural communities experiencing a shortage of specialty medicine physicians, and for other purposes."
+      "title": "Specialty Physicians Advancing Rural Care Act"
     },
     {
       "note": "",
-      "title": "Specialty Physicians Advancing Rural Care Act"
+      "title": "A bill to amend the Public Health Service Act to authorize a loan repayment program to encourage specialty medicine physicians to serve in rural communities experiencing a shortage of specialty medicine physicians, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -153,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:22:14.354626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

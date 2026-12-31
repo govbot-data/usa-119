@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill waives certain requirements for U.S. nationals applying for citizenship. </p> <p>Currently, individuals born in an outlying possession (i.e., American Samoa or Swains Island) are U.S. nationals but do not automatically acquire citizenship through birth in an outlying possession.</p> <p>Under this bill, a U.S. national who otherwise qualifies may become a citizen upon establishing residence and physical presence in a U.S. outlying possession. Currently, U.S. nationals must become a resident of a state to qualify for naturalization.</p> <p>The bill also waives certain naturalization requirements, including those related to English language proficiency and participation in a public ceremony, for individuals who have continuously resided in an outlying possession or state from birth to the approval of a naturalization application. </p> <p>Furthermore, upon meeting other requirements, this bill allows a child born abroad of a U.S. citizen parent to acquire citizenship by establishing presence and residency in an outlying possession, where currently such a child must be lawfully present in the United States to acquire citizenship through this method.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000600"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T19:01:46.799749Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

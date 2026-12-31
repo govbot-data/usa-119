@@ -6,7 +6,35 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Afghanistan",
+    "Africa",
+    "Asia",
+    "Belarus",
+    "China",
+    "Congressional oversight",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Due process and equal protection",
+    "Eritrea",
+    "Europe",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Human rights",
+    "International organizations and cooperation",
+    "Iran",
+    "Latin America",
+    "Middle East",
+    "Presidents and presidential powers, Vice Presidents",
+    "Rule of law and government transparency",
+    "Russia",
+    "Sanctions",
+    "Syria",
+    "Trade restrictions",
+    "Travel and tourism",
+    "Venezuela"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -163,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:27.510372Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

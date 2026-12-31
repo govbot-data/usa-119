@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Land transfers",
+    "Wisconsin"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill directs the Forest Service to release its reversionary interest in approximately 31.83 acres in the Black River State Forest if the State of Wisconsin offers to exchange those acres for approximately 37.27 acres of land owned by Deli, Inc., a sphagnum moss production business located in&nbsp;Millston, Wisconsin. The Forest Service's reversionary interest requires the state forest land to be used for public purposes.&nbsp;</p><p>After the release, the Forest Service must provide a quitclaim&nbsp;deed of the release as expeditiously as practicable.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -333,7 +342,8 @@
     ],
     "sponsor_bioguides": [
       "J000293"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -344,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:06Z",
     "text_extraction_latest_update": "2026-12-25T12:52:55.263381Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

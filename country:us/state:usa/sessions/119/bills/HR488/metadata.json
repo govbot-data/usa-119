@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Drug trafficking and controlled substances",
+    "Firearms and explosives",
+    "Fraud offenses and financial crimes",
+    "Human trafficking",
+    "Intellectual property",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Organized crime",
+    "Right of privacy",
+    "Smuggling and trafficking"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Combating Cartels on Social Media Act of 2025</strong></p><p>This bill requires&nbsp;the Departments of Homeland Security, Justice, and State to combat the use of social media by transnational criminal organizations to recruit individuals in the United States for illicit activities.&nbsp;</p><p>Specifically, the departments must&nbsp;jointly assess and implement a strategy to combat the use of social media platforms, messaging services, and other interactive digital platforms by these organizations to recruit individuals to engage in or support unlawful activities in the United States, Mexico, or otherwise near a U.S. international border.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:30:50.797965Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

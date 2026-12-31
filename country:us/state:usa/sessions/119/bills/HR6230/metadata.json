@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal officials",
+    "Foreign and international banking",
+    "Foreign property",
+    "Human rights",
+    "Immigration status and procedures",
+    "Iran",
+    "Middle East",
+    "Sanctions",
+    "Syria",
+    "Terrorism",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tehran Incitement to Violence Act</strong></p><p>This bill requires the Department of State to periodically determine if individuals and entities specified by the bill are subject to existing sanctions, such as those with the purpose of preventing terrorist activity, human rights abuses, and corruption, as well as sanctions aimed specifically at activity in Iran.</p><p>The State Department must submit such determinations not later than 90 days after enactment of this bill and every 180 days thereafter for a period not to exceed six years.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -253,7 +270,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -264,6 +282,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:33:12.622467Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

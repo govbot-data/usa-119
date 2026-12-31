@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional operations and organization",
+    "Senate",
+    "Senate Committee on Environment and Public Works"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -113,7 +117,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:43:26.444758Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Drug safety, medical device, and laboratory regulation",
+    "Food and Drug Administration (FDA)",
+    "Prescription drugs",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:58:27.926713Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

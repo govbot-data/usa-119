@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Motor carriers",
+    "Motor vehicles",
+    "Roads and highways",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Trailer Safety Improvement Act</strong></p><p>This bill requires that state highway safety programs address trailer safety equipment, preventive maintenance, and other aspects of the proper and safe usage of light- and medium-duty trailers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -136,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:44:38.209579Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural practices and innovations",
+    "Commemorative events and holidays",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates May 29, 2025, as Mental Health Awareness in Agriculture Day to raise awareness around mental health in the agricultural industry and reduce the stigma associated with mental illness.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -271,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:35:42.318581Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

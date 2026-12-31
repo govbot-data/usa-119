@@ -6,16 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Child Care and Development Block Grant Act of 1990 to sustain sanctions against noncompliant State under such Act."
+      "title": "No Waivers for Fraud Act"
     },
     {
       "note": "",
-      "title": "No Waivers for Fraud Act"
+      "title": "To amend the Child Care and Development Block Grant Act of 1990 to sustain sanctions against noncompliant State under such Act."
     }
   ],
   "other_identifiers": [
@@ -171,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:19:12.721781Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

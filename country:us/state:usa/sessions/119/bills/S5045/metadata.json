@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Environmental Protection Agency (EPA)",
+    "Fires",
+    "Forests, forestry, trees",
+    "Intergovernmental relations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -271,7 +278,8 @@
     ],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +290,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:17Z",
     "text_extraction_latest_update": "2026-12-12T20:15:55.178715Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

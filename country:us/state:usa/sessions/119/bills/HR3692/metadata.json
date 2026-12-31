@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Marine and coastal resources, fisheries",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill reauthorizes through FY2031 the Young Fishermen\u2019s Development Grant Program, which supports local and regional training, education, outreach, and technical assistance initiatives for young fishermen.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To reauthorize the Young Fishermen\u2019s Development Act."
+      "title": "To reauthorize the Young Fishermen's Development Act."
     },
     {
       "note": "",
-      "title": "To reauthorize the Young Fishermen's Development Act."
+      "title": "To reauthorize the Young Fishermen\u2019s Development Act."
     }
   ],
   "other_identifiers": [
@@ -363,7 +372,8 @@
     ],
     "sponsor_bioguides": [
       "M001196"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -374,6 +384,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:35:08.762782Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

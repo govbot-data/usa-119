@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Religion"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution calls on elected officials, faith leaders, and civil society leaders to condemn and counter acts of anti-Semitism.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -289,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "W000797"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:32:11.975243Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

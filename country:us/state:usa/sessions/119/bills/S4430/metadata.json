@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>White House Safety and Security Act of 2026</strong></p><p>This bill provides appropriations to the President for the East Wing Modernization Project and extends certain customs user fees.</p><p>Specifically, the bill appropriates $400 million to the President for design, construction, and other appropriate expenses to complete the East Wing Modernization Project, including a secure State Ballroom and visitor screening facility and any other related national security facility. The funding provided by the bill remains available until January 20, 2029.</p><p>The bill also extends certain customs user fees through March 31, 2032. (Under current law, the fees are authorized through December 31, 2031).&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "G000359"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:08:40.080472Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Desire for Streetcars Act</strong></p><p>This bill prohibits funds provided under certain Department of Transportation programs from being used for the procurement, operation, or maintenance of a streetcar.</p><p>Specifically, this prohibition applies to the</p><ul><li>Surface Transportation Block Grant Program, </li><li>Congestion Mitigation and Air Quality Improvement Program,&nbsp;</li><li>Urbanized Area Formula Grants Program, and</li><li>Fixed&nbsp;Guideway Capital Investment Grants Program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T19:32:49.340180Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

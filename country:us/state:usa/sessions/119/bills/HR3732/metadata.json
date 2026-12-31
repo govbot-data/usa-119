@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025</strong></p><p>This bill provides civil and criminal liability protections for the donation of pet food and pet supplies&nbsp;to nonprofit organizations (e.g., animal shelters), states, or local governments.</p><p>Specifically, the bill&nbsp;limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are&nbsp;donated in good faith&nbsp;for the ultimate&nbsp;distribution to pets, service animals, or emotional support animals.</p><p>Further, the bill limits liability for nonprofit organizations, states, or local governments arising from&nbsp;donated items received&nbsp;in good faith for the ultimate&nbsp;distribution to pets, service animals, or emotional support animals.</p><p>These liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.</p><p>In addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -249,7 +254,8 @@
     ],
     "sponsor_bioguides": [
       "R000606"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -260,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:40:02.894233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Water resources funding",
+    "Water storage",
+    "Water use and supply",
+    "Watersheds"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -161,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "G000574"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:54Z",
     "text_extraction_latest_update": "2026-12-12T17:58:33.018728Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:54Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:54Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

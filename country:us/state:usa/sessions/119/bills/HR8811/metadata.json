@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Moms Matter Act</strong></p><p>This bill establishes two grant programs to address maternal mental health conditions and substance use disorders, with a focus on demographic groups with elevated rates of adverse maternal health outcomes.</p><p>First, the Substance Abuse and Mental Health Services Administration must award grants for maternal behavioral health services and education and training for health care providers about maternal mental health conditions and substance use disorders in pregnancy. Eligible grantees include (1) state, tribal, and local governments; (2) health care providers; and (3) organizations that serve pregnant and postpartum individuals.</p><p>Second, the Department of Health and Human Services may award grants to grow and diversify the maternal mental and behavioral health workforce by establishing or expanding schools and training programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -565,7 +570,8 @@
     ],
     "sponsor_bioguides": [
       "C001067"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -576,6 +582,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:46:42.379000Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

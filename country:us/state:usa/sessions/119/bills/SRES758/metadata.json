@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Department of Veterans Affairs",
+    "Emergency medical services and trauma care",
+    "Health promotion and preventive care",
+    "Mental health",
+    "Military medicine",
+    "Military personnel and dependents",
+    "Neurological disorders",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates June 2026 as National Post-Traumatic Stress Awareness Month and&nbsp;June 27, 2026, as National Post-Traumatic Stress Awareness Day.</p><p>The resolution supports (1) the education of members of the Armed Forces, veterans, their families, and the public about post-traumatic stress; and (2) efforts by the Department of Veterans Affairs and the Department of Defense to foster cultural change around the issue of post-traumatic stress.</p><p>The resolution also encourages the leadership of the Armed Forces to support treatment of members of the Armed Forces who suffer from post-traumatic stress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -198,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:50:50.411334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

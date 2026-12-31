@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal district courts",
+    "Idaho",
+    "Judges"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill increases from two to three the total number of U.S. district court judgeships for the District of Idaho. The President must appoint, with the advice and consent of the Senate, one additional judge for that judicial district.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -103,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:31:59.080899Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

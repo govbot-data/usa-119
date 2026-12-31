@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Customs enforcement",
+    "Fraud offenses and financial crimes",
+    "Intelligence activities, surveillance, classified information"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for the designation of June 11, 2026, as Anti-Illicit Trade Awareness Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:29:49.506255Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

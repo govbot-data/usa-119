@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Emergency communications systems",
+    "Mental health",
+    "Sex, gender, sexual orientation discrimination"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1707,7 +1711,8 @@
     ],
     "sponsor_bioguides": [
       "K000391"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1718,6 +1723,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:30:49.579041Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

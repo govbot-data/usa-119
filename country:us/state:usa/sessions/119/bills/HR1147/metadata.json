@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Disability and health-based discrimination",
+    "Disability assistance",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Veterans' loans, housing, homeless programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Accessibility Advisory Committee Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to establish the Veterans Advisory Committee on Equal Access to address the accessibility of the VA for individuals with disabilities. Prior to establishing the advisory committee, the VA must take action to abolish or consolidate advisory committees that are currently inactive.</p><p>The bill also extends certain loan fee rates through June 23, 2034, under the VA's home loan program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -221,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -232,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:23:08.810468Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

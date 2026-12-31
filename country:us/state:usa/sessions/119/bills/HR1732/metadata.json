@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Fraud offenses and financial crimes",
+    "User charges and fees",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Governing Unaccredited Representatives Defrauding VA Benefits Act or the GUARD VA Benefits Act</strong></p> <p>This bill imposes fines on individuals for soliciting, contracting for, charging, or receiving any unauthorized fee or compensation with respect to the preparation, presentation, or prosecution of any claim for Department of Veterans Affairs benefits. The attempted commission of such offenses is also punishable by fine.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to reinstate penalties for persons charging veterans unauthorized fees relating to claims for benefits under the laws administered by the Secretary of Veterans Affairs, and for other purposes."
+      "title": "Governing Unaccredited Representatives Defrauding VA Benefits Act"
     },
     {
       "note": "",
-      "title": "Governing Unaccredited Representatives Defrauding VA Benefits Act"
+      "title": "To amend title 38, United States Code, to reinstate penalties for persons charging veterans unauthorized fees relating to claims for benefits under the laws administered by the Secretary of Veterans Affairs, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1357,7 +1367,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1368,6 +1379,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:26:54.229200Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

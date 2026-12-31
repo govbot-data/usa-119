@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Military history",
+    "Military personnel and dependents",
+    "Museums, exhibitions, cultural centers",
+    "Racial and ethnic relations",
+    "Smithsonian Institution",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Buffalo Soldiers Congressional Gold Medal Act of 2025</strong></p><p>This bill provides for a Congressional Gold Medal to be awarded to the Buffalo Soldier regiments (six all-Black cavalry and infantry regiments authorized by Congress in 1866 to serve in the Armed Forces) in recognition of their vital service to the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -357,7 +370,8 @@
     ],
     "sponsor_bioguides": [
       "S001159"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -368,6 +382,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:44:53.558964Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

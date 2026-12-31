@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Electric power generation and transmission",
+    "Fires",
+    "Forests, forestry, trees",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fire Safe Electrical Corridors Act of 2025</strong></p><p>This bill allows the Forest Service and the Bureau of Land Management (BLM) to expedite the removal of trees or other vegetation near electrical lines on their lands under certain circumstances. Specifically, the Forest Service and the BLM may include in special use permits or easements provided to electrical utilities permission to cut, remove, and sell trees or other vegetation near electrical lines on such lands without a separate timber sale if the cutting or removal is consistent with (1) any applicable land and resource management plan, and (2) other applicable environmental laws.</p><p>A special use permit or easement that includes permission for cutting and removal of trees or vegetation must include a&nbsp;requirement that, if the applicable electrical utility sells any portion of the material removed under the permit or easement, the utility must provide to the Forest Service&nbsp;or the BLM any proceeds received from the sale, less any transportation costs incurred in the sale.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -237,7 +247,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -248,6 +259,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:18:23.022094Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

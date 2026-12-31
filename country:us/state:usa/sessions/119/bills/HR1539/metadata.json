@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Consumer affairs",
+    "Drug safety, medical device, and laboratory regulation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medical Device Electronic Labeling Act</strong></p><p>This bill expands the permitted use of electronic labeling of medical devices to allow directions for use and warning labels for all medical devices to be provided electronically, rather than physically (i.e., affixed to or accompanying the device or its container).&nbsp;</p><p>(Under current law, direction and warning labels may be provided electronically only for (1) prescription devices intended for use in health care facilities or by health care professionals, and (2) in vitro diagnostic devices intended for use in blood establishments or by health care professionals.)</p><p>Under the bill, direction and warning labels may be provided solely electronically for all medical devices so long as (1) the electronic label is readily accessible to the device\u2019s intended users, (2) intended users may request a paper label at no additional cost, and (3) the label affixed to the device or its packaging contains all information required under current laws and regulations.&nbsp;</p><p>The Food and Drug Administration may issue regulations establishing additional requirements or exceptions to these provisions.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:56:45.863467Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Safe Operations of Shared Airspace Act of 2025</strong></p><p>This bill addresses aviation safety, such as through increasing&nbsp;requirements for aircraft tracking,&nbsp;communication, and coordination with the military. The bill also addresses&nbsp;Federal Aviation Administration (FAA) workforce issues.</p><p>For example, the bill revises and increases requirements for using&nbsp;Automatic Dependent Surveillance-Broadcast&nbsp;(ADS-B) equipment, which transmits information (e.g., location and weather information) between aircraft and air traffic control.</p><p>Under the bill, aircraft must generally operate with ADS-B In (receiving) equipment. The FAA must issue performance requirements for the equipment to provide safety-enhancing capabilities (e.g., facilitating aircraft collision avoidance) for flight crews.</p><p>Further, current FAA regulations allow aircraft performing a sensitive government mission to be excepted from requirements for using ADS-B Out (broadcasting)&nbsp;equipment. This bill limits which flights may be considered sensitive government missions (e.g., not training flights).</p><p>The FAA must also (1) establish an office to coordinate airspace usage of military aircraft, (2) review the safety of certain&nbsp;flight operations and routes around airports, and (3) enter into memoranda of understanding with military agencies for safety information sharing.</p><p>The FAA must&nbsp;conduct a Transport Airplane Risk Assessment Methodology analysis for any transport airplane accidents in the United States that result in a fatality.</p><p>The bill also addresses FAA workforce issues, such as by</p><ul><li>excluding the FAA workforce from a federal hiring freeze, deferred resignation program, voluntary furlough, or reduction in force;</li><li>supporting the recruitment and training of air traffic controllers; and</li><li>requiring strict adherence to federal conflict of interest requirements.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "C000127"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:48:57.298553Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

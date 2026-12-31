@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Historic sites and heritage areas",
+    "Military history",
+    "Parks, recreation areas, trails",
+    "U.S. history",
+    "Virginia",
+    "West Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -131,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "J000312"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:42Z",
     "text_extraction_latest_update": "2026-12-12T15:46:45.895533Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:42Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:42Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bringing Assistance for Rural Needs During Shutdowns Act</strong></p><p>This bill&nbsp;requires Farm Service Agency (FSA) officers and employees to continue to work during a government shutdown.</p><p>As background, under an exception in the Antideficiency Act, an employee whose duties involve the safety of human life or the protection of property may be required to work during a government shutdown (i.e., lapse in appropriations).</p><p>Under this bill, any services by an FSA officer or employee are deemed to be for an emergency involving the safety of human life or the protection of property. Thus, if a lapse in FSA appropriations occurs, FSA officers and employees may be required to continue working.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:49:54.212006Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

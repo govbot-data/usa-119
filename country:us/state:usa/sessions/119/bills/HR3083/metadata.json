@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Consent is Key Act</b></p> <p>This bill directs the Department of Justice to increase a state's allocation of funds under the Sexual Assault Services Program if the state has in effect a law that authorizes civil damages and equitable relief against a person who engages in the nonconsensual removal of a sexual protection barrier (e.g., a condom). </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -182,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:48:15.876654Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

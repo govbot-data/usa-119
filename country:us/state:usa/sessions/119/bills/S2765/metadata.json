@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional operations and organization",
+    "Government information and archives"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -182,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-18T11:57:30.884277Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

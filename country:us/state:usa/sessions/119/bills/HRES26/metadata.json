@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Department of Justice",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution deems certain conduct of members of antifa as domestic terrorism and designates antifa as a domestic terrorist organization.</p> <p>The resolution calls on the Department of Justice to (1) prosecute crimes of domestic terrorism by antifa, and (2) use all available tools and resources to combat the spread of such terrorism by antifa.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -128,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "G000596"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:49:21.827981Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

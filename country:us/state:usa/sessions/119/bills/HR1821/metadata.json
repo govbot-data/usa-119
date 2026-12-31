@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Help Ensure Legal Detainers Act or the HELD Act</strong></p><p>This bill prohibits the use of federal funds by a state or local subdivision that has in effect a law, policy, or procedure that prevents or impedes</p><ul><li>a timely response to a request from U.S. Immigration and Customs Enforcement&nbsp;(ICE)  for information about an alien in state or local custody, including the alien's estimated release date; or</li><li>compliance with a request from ICE to hold an alien for up to 48 hours so that ICE may assume custody.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -104,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:32:38.253448Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Licensing and registrations",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Commercial Remote Sensing Amendment Act of 2025</strong></p><p>This bill makes certain changes related to the licensing of private remote sensing space systems. (Under current regulations,&nbsp;<em>remote sensing</em> refers to the collection of data by instruments in Earth's orbit, such as satellites, that can be processed into imagery of Earth's surface; <em>private remote sensing space systems</em> refer to remote sensing instruments not owned by the U.S. government.)</p><p>The bill decreases from 120 to 60 days the amount of time in which the National Oceanic and Atmospheric Administration must review and act on an application for a license to operate a private remote sensing space system.</p><p>Further, the bill expands annual reporting on the licensing of private remote sensing space systems to include a list of all applications, organized by tier, as well as the rationale for each tier categorization. (Currently, each license is categorized into one of three tiers based on whether the system produces or is capable of producing data that is already available from other entities). Additionally, the report must include all terms, conditions, or restrictions placed on licensees.</p><p>The bill also reinstates this annual reporting requirement, which expired on September 30, 2020, through September 30, 2030.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "L000491"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:24:09.120452Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

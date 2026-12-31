@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Lending for All Act </strong></p><p>This bill&nbsp;adds classes of individuals protected&nbsp;under the Equal Credit Opportunity Act.</p><p>With respect to credit transactions, the bill adds sexual orientation, gender identity, and an applicant's location based on zip code or census tract as classes protected against discrimination. (Currently, discrimination is prohibited on the basis of race, color, religion, national origin, sex, marital status, age, or because an applicant receives public assistance.)</p><p>The bill establishes criminal penalties for violations of prohibited credit discrimination.</p><p>The Consumer Financial Protection Bureau is required to review loan applications for compliance with specified consumer laws and to establish an Office of Fair Lending Testing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:35:18.777797Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

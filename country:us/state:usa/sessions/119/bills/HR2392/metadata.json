@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Civil actions and liability",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Currency",
+    "Digital media",
+    "Financial services and investments",
+    "Fraud offenses and financial crimes",
+    "Government studies and investigations",
+    "Judicial procedure and administration",
+    "Securities",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Stablecoin Transparency and Accountability for a Better Ledger Economy Act of 2025"
+      "title": "To provide for the regulation of payment stablecoins, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for the regulation of payment stablecoins, and for other purposes."
+      "title": "Stablecoin Transparency and Accountability for a Better Ledger Economy Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -314,7 +330,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -325,6 +342,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:36:19.022506Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

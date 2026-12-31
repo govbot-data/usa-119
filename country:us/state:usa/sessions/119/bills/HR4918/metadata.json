@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Advancing Gun Safety Technology Act</strong></p><p>This bill authorizes the National Institute of Justice to establish a pilot program to make grants to small business concerns for the development of gun safety technology.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "D000623"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:18:31.936481Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

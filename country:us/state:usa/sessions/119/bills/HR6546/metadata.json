@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Licensing and registrations",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Merger Process Review Act</strong></p><p>This bill requires the appropriate Office of the Inspector General (OIG) that serves the Federal Reserve Board, the Office of the Comptroller of the Currency, the Federal Deposit Insurance Corporation, and the National Credit Union Administration to periodically review the merger applications received by that regulator.&nbsp;</p><p>Specifically, every three years, the appropriate OIG must examine that regulator\u2019s merger approval procedures, including timeliness and efficiency, and report on its findings and recommendations. The regulator must then submit a plan to implement the appropriate recommendations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -181,7 +195,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:14:39.298840Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

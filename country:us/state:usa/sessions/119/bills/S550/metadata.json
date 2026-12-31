@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug trafficking and controlled substances",
+    "Health programs administration and funding",
+    "Health technology, devices, supplies",
+    "Medical tests and diagnostic methods"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland. The court must render judgement without regard to the statute of limitations or any delay-based defense. This jurisdiction expires unless such a claim is filed within one year.</p> All other claims, including any future claims, of the tribe to land in Illinois are extinguished."
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland. The court must render judgement without regard to the statute of limitations or any delay-based defense. This jurisdiction expires unless such a claim is filed within one year.</p><p>All other claims, including any future claims, of the tribe to land in Illinois are extinguished.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -392,7 +406,8 @@
     ],
     "sponsor_bioguides": [
       "M001190"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -403,6 +418,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:11Z",
     "text_extraction_latest_update": "2026-12-12T18:31:29.204211Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

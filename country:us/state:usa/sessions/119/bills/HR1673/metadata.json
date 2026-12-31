@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Pennsylvania",
+    "Postal service"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -208,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -219,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:32:33.917258Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Enhancing K-12 Cybersecurity Act</b></p> <p>This bill establishes resources and a program to address cybersecurity of elementary and secondary schools.</p> <p>First, the bill directs the Cybersecurity and Infrastructure Security Agency (CISA) to establish an information exchange to disseminate information, best practices, training, and resources to improve cybersecurity in elementary and secondary schools.</p> <p>In addition, CISA must establish a registry to track cyber incidents affecting information technology systems that are owned or managed by schools and educational agencies. Schools and educational agencies may voluntarily submit information to the registry.</p> <p>Finally, the bill requires CISA to establish a program to address cybersecurity threats to school information systems.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -120,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-13T06:34:52Z",
     "text_extraction_latest_update": "2026-12-12T17:03:14.605471Z",
-    "text_extraction_from_logs_update": "2026-08-13T06:34:52Z"
+    "text_extraction_from_logs_update": "2026-08-13T06:34:52Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

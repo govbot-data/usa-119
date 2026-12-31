@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Securing Our Propane Supply Act</strong></p><p>This bill requires the Department of Energy (DOE) to study and evaluate methods of&nbsp;addressing disruptions to propane supplies, which are used to heat homes. Specifically, DOE must study the feasibility and effectiveness of establishing a national strategic propane reserve that is separate from the Strategic Petroleum Reserve. If the study recommends the establishment of&nbsp;a reserve, then DOE must develop an implementation plan. The plan must include the most practicable method for establishing the reserve.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:30:32.974121Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

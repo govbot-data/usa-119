@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Foreign language and bilingual programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes that Tamil Americans enhance the rich diversity of&nbsp;the United States&nbsp;and supports the designation of Tamil Language and Heritage Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -308,7 +316,8 @@
     ],
     "sponsor_bioguides": [
       "K000391"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -319,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:41:40.193390Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

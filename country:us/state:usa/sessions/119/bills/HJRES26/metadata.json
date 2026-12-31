@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the Environmental Protection Agency (EPA) rule titled <em>Greenhouse Gas Emissions Standards for Heavy-Duty Vehicles\u2014Phase 3</em> and published on April 22, 2024. Heavy-duty vehicles&nbsp;generally include vocational vehicles (such as public utility trucks and school buses) and tractors (such as cabs on tractor-trailer trucks).</p><p>Among other requirements, the rule phases in standards to reduce greenhouse gas emissions from certain heavy-duty vehicles. The phased-in standards replace previous standards that were established under the EPA's <em>Greenhouse Gas Emissions and Fuel Efficiency Standards for Medium- and Heavy-Duty Engines and Vehicles\u2014Phase 2</em> rule with more stringent standards.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:15:56.348443Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

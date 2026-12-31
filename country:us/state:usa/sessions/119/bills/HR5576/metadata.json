@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Electric power generation and transmission",
+    "Intergovernmental relations",
+    "Land use and conservation",
+    "Mining",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Enhancing Geothermal Production on Federal Lands Act</strong></p><p>This bill exempts certain projects and activities related to geothermal development on federal land from environmental review requirements.</p><p>Specifically, the bill exempts certain geothermal exploration projects with limited impact on federal land from environmental review under the National Environmental Policy Act of 1969 (NEPA). <em>Geothermal exploration projects </em>are those that involve&nbsp;the drilling of geothermal exploratory wells, such as temperature gradient wells, monitoring wells, or calibration wells, and that are limited in size, duration, and other aspects in accordance with specified criteria.</p><p>The bill also exempts from&nbsp;NEPA&nbsp;the following activities related to the exploration, development, or production of geothermal resources: (1) geotechnical investigations; (2) off-road travel in certain existing rights-of-way; and (3) the construction, maintenance, realignment, and repair of access roads within such rights-of-way.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,7 +226,8 @@
     ],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +238,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:53Z",
     "text_extraction_latest_update": "2026-12-12T17:07:08.561375Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:53Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:53Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

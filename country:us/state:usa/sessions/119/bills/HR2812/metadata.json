@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Youth Lead Act</strong></p><p>This bill reauthorizes through FY2030 National Institute of Food and Agriculture&nbsp;grants to the Girl Scouts of the USA, the Boy Scouts of America, the National 4\u2013H Council, and the National FFA Organization. These grants must be used to establish pilot projects to expand the programs carried out by the organizations in rural areas and small towns.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:21:01.128327Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

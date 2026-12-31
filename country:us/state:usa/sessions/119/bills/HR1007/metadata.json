@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "First Amendment rights",
+    "Higher education",
+    "Religion"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Antisemitism Awareness Act of 2025</strong></p><p>This bill provides statutory authority for the requirement that the Department of Education\u2019s Office for Civil Rights take into consideration the International Holocaust Remembrance Alliance's (IHRA's) working definition of antisemitism when reviewing or investigating complaints of discrimination based on race, color, or national origin in programs or activities that receive federal financial assistance.&nbsp;According to the IHRA's working definition, <em>antisemitism</em> is a certain perception of Jews, which may be expressed as hatred toward Jews.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -897,7 +906,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -908,6 +918,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:35:02.940169Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

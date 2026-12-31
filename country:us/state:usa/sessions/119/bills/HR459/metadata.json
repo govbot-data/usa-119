@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securing Taxpayer Assistance during Natural Disasters Act or the STAND Act</strong></p><p>This bill prohibits the Department of State and the U.S. Agency for International Development from obligating or expending federal funds for bilateral, multilateral, or humanitarian non-defense foreign assistance within the first 60 days following a presidentially declared major disaster. The prohibition may be waived if a joint resolution of Congress providing for such a waiver is enacted into law.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:38:06.245537Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "First Amendment rights",
+    "Internet, web applications, social media",
+    "Political movements and philosophies"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Curtailing Online Limitations that Lead Unconstitutionally to Democracy's Erosion Act or the COLLUDE Act</b></p> <p>This bill limits federal liability protection, sometimes referred to as Section 230 protection, that generally precludes providers and users of an interactive computer service (e.g., a social media company) from being held legally responsible for content provided by a third party.</p> <p>Specifically, the bill removes the protection if a provider restricts access to or availability of content containing political speech because of a governmental request unless the request serves a legitimate law enforcement or national security purpose.</p> <p>In addition, the bill changes legal procedures for applying the protection. Currently, the protection serves as broad immunity that typically allows the early dismissal of lawsuits, thereby preempting lawsuits and statutes that impose liability for third-party content. This bill makes the protection an affirmative defense, which means the provider or user must prove that the protection applies before the lawsuit may be dismissed.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Communications Act of 1934 to address governmental interference in content moderation decisions by providers of interactive computer services, and for other purposes."
+      "title": "Curtailing Online Limitations that Lead Unconstitutionally to Democracy's Erosion Act"
     },
     {
       "note": "",
-      "title": "Curtailing Online Limitations that Lead Unconstitutionally to Democracy's Erosion Act"
+      "title": "A bill to amend the Communications Act of 1934 to address governmental interference in content moderation decisions by providers of interactive computer services, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -136,7 +146,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:16Z",
     "text_extraction_latest_update": "2026-12-12T15:58:03.246241Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:16Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:16Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

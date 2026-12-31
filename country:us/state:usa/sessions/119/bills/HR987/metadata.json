@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Access to Banking Act </strong></p><p>This bill places restrictions on certain banks, credit unions, and payment card networks if they refuse to do business with a person who complies with the law. Restrictions include prohibiting the use of electronic funds transfer systems and lending programs, termination of an institution's depository insurance, and specified civil penalties.</p><p>Banks and other specified financial institutions are allowed to deny financial services to a person only if the denial is justified by a documented failure of that person to meet quantitative, impartial, risk-based standards established in advance by the institution. This justification may not be based upon reputational risks to the institution.</p><p>The bill establishes the right for a person to bring a civil action for a violation of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1455,7 +1460,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1466,6 +1472,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:54:59.446519Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

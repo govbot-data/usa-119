@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Health promotion and preventive care",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -129,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "D000530"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:31:44.162825Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

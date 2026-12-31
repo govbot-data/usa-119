@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Employee hiring",
+    "Family relationships",
+    "Family services",
+    "Government employee pay, benefits, personnel management",
+    "Health programs administration and funding",
+    "Mental health",
+    "Social work, volunteer service, charitable organizations",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -193,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:32:52.245226Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

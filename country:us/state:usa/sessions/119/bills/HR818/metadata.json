@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Economic performance and conditions",
+    "Public contracts and procurement",
+    "Small business",
+    "Veterans' organizations and recognition",
+    "Women in business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Small Business Procurement and Utilization Reform Act of 2025 or the SPUR Act</strong></p><p>This bill requires federal agencies to include on their annual scorecard for small business contracting the number of small businesses that receive a prime contract for the first time and are&nbsp;owned and controlled by service-disabled veterans, qualified HUBZone small business concerns, small business concerns owned and controlled by socially and economically disadvantaged individuals, or small business concerns owned and controlled by women.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -269,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:40:49.936637Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

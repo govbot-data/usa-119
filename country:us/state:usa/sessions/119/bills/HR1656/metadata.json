@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Federal preemption",
+    "Government information and archives",
+    "Government trust funds",
+    "Inflation and prices",
+    "Lawyers and legal services",
+    "Legal fees and court costs",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -284,7 +296,8 @@
     ],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -295,6 +308,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:21:16.435018Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

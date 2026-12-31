@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Livestock",
+    "Meat"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution supports the designation of May 2026 as National Beef Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -173,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:47:45.082676Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

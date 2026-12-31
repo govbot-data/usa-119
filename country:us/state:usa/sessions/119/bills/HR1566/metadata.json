@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Business records",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Motor vehicles",
+    "Research and development",
+    "Retail and wholesale trades",
+    "Right of privacy",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -529,7 +542,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -540,6 +554,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:07:09.769242Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

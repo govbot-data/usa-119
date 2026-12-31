@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Federal Adjustment of Income Rates Act or the FAIR Act</strong></p><p>This bill modifies pay rates for federal employees in 2026. Specifically, the bill increases rates under the statutory pay systems and for prevailing rate employees by 3.3% and increases locality pay by 1%.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -247,7 +254,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:04:36.537044Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

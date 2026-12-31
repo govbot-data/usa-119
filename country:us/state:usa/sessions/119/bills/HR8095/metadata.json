@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Medicaid Continuity for Children in Foster Care Act of 2026</strong></p><p>This bill allows states to receive federal Medicaid payment for services provided to foster care children in qualified residential treatment programs (i.e., programs with trauma-informed treatment models that address the needs of children with serious emotional or behavioral disorders or disturbances).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:19:09.654391Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

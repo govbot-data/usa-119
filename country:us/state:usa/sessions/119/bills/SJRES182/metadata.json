@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Education",
+    "Government lending and loan guarantees",
+    "Student aid and college costs"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -431,7 +436,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -442,6 +448,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T19:41:47.214635Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

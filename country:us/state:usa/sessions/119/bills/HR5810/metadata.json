@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Supervisor Education Act of 2025</strong></p><p>This bill expands the training requirements for federal government supervisors.</p><p>Specifically, the head of each agency, in consultation with the Office of Personnel Management (OPM), must establish programs (1) for supervisors to have individual development plans that include training on how to foster performance goals and objectives for employees, (2) to train supervisors on employee rights and prohibited personnel practices, and (3) to provide guidance and advice to new or underperforming supervisors.</p><p>Supervisors must complete the training under this bill not later than one year after the individual is appointed to the position of supervisor and every three years thereafter.</p><p>The OPM must issue (1) regulations to implement these training requirements, and (2) guidance to agencies about the competencies supervisors are expected to meet to effectively manage the performance of employees. Agencies must assess supervisors in accordance with this guidance.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -217,7 +225,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:19:36.468936Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

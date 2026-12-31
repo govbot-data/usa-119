@@ -7,19 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Dignity for Immigrants while Guarding our Nation to Ignite and Deliver the American Dream Act of 2025 or as the DIGNIDAD (Dignity) Act of 2025</strong></p><p>This bill addresses various immigration-related issues, including by requiring higher pay for U.S. Border Patrol agents, deferring the removal of eligible individuals without lawful immigration status, and implementing a mandatory electronic employment eligibility verification system patterned off the E-Verify system.&nbsp;</p><p>The bill establishes several programs for individuals present in the United States without lawful status, including a path to lawful permanent resident status for qualified individuals, including those with deferred action for childhood arrival (DACA) status. In addition, the bill establishes the Dignity Program, which defers the removal of eligible individuals without lawful immigration status on a seven-year, renewable basis, provided individuals meet employment or education requirements, pay restitution, and satisfy other conditions.&nbsp;</p><p>The bill also makes various changes to penalties and processes applicable to individuals entering the United States, for example by</p><ul><li>increasing the maximum criminal penalty for individuals previously removed or denied admission to the United States who attempt to reenter,</li><li>authorizing&nbsp;the use of DNA testing to verify family relationships of immigrants, and</li><li>establishing campuses at the border to process asylees.</li></ul><p>The Department of Homeland Security (DHS) must create, and U.S. employers must use, a nationwide electronic employment eligibility verification system.</p><p>Furthermore, DHS may grant relatives of U.S. citizens relief from removal.</p><p>The bill also increases the per country percentage ceiling for family-sponsored and employment-based visas.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Dream Act"
-    },
-    {
-      "note": "",
-      "title": "Legal Workforce Act"
-    },
-    {
-      "note": "",
       "title": "To secure the border and reform the immigration laws."
+    },
+    {
+      "note": "",
+      "title": "Dignity for Immigrants while Guarding our Nation to Ignite and Deliver the American Dream Act of 2025"
     },
     {
       "note": "",
@@ -27,7 +28,11 @@
     },
     {
       "note": "",
-      "title": "Dignity for Immigrants while Guarding our Nation to Ignite and Deliver the American Dream Act of 2025"
+      "title": "Legal Workforce Act"
+    },
+    {
+      "note": "",
+      "title": "Dream Act"
     }
   ],
   "other_identifiers": [
@@ -637,7 +642,8 @@
     ],
     "sponsor_bioguides": [
       "S000168"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -648,6 +654,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:08:52.948710Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

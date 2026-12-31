@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer credit",
+    "Firearms and explosives",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No SmartPay for Anti-2A Companies Act</strong></p><p>This bill prohibits the General Services Administration from awarding a contract under the SmartPay Program for the procurement of a commercial payment system that uses a payment processing agency that has implemented a merchant category code for gun retailers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:06:24.010721Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

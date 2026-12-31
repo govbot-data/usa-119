@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military operations and strategy",
+    "Military personnel and dependents",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates the week of September 21 through September 27, 2025, as Gold Star Families Remembrance Week and recognizes the sacrifices made by veterans' families and the families of members of the Armed Forces who made the ultimate sacrifice in order to defend freedom and protect the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -98,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:01:00.001528Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

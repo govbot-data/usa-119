@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care coverage and access",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -148,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:50:52.806292Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

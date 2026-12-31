@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires the Department of the Treasury to suspend the production of pennies and nickels for 10 years, except for numismatic (currency)&nbsp;collection purposes. Pennies and nickels must continue to be accepted as legal tender.</p><p>The Government Accountability Office must study and report on the effects of the bill and whether production should remain suspended, permanently end, or be reinstated.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001183"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:51:55.503927Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

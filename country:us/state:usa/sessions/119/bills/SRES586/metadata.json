@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates January 2026&nbsp;as National Stalking Awareness Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -170,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T19:54:25.634896Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Health personnel",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -233,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-18T11:59:19.457311Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Colorado",
+    "Crime victims",
+    "Racial and ethnic relations",
+    "Religion"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T20:29:51.975301Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

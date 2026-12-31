@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill increases the business tax credit for paid family and medical leave to up to 50% (from 25%) of the wages paid by an eligible employer to a qualifying employee while the employee is on family and medical leave.</p><p>Under current law, an eligible employer may claim a tax credit (through 2025) for between 12.5% and 25% of the wages paid to a qualified employee while the employee is on family and medical leave. The percentage of wages allowed as a tax credit increases proportionally, depending on what percentage of an employee\u2019s normal wages is paid to the employee while the employee is on family and medical leave.</p><p>The bill increases the tax credit to between 25% and 50% of the wages paid to an employee while the employee is on family and medical leave, depending on what percentage of an employee\u2019s normal wages is paid to the employee while the employee is on family and medical leave.</p><p>Under current law and the bill, an employer must pay at least 50% of the employee's normal wages while the employee is on leave to qualify for the tax credit.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:36:09.470904Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

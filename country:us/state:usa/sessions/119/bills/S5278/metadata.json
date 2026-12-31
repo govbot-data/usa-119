@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Guaranteeing Honest Ownership in Secondary Ticketing Act</strong></p><p>This bill prohibits event ticket resellers from selling, offering for sale, or advertising for sale an event ticket unless the reseller has actual possession of the ticket. Actual possession includes&nbsp;physical or virtual possession of an event ticket issued by a ticket issuer.</p><p>The bill provides for enforcement by the Federal Trade Commission and state attorneys general.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T16:17:01.173502Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

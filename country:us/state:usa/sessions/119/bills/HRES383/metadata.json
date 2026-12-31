@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Emergency planning and evacuation",
+    "Fires",
+    "Natural disasters"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports (1) the goals of Wildfire Preparedness Week; and (2) resources and educational initiatives that communicate how affected communities can take preventative measures such as instituting early warning systems and reducing unplanned human ignitions, as well as how to safely and efficiently evacuate people and their animals.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -316,7 +326,8 @@
     ],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -327,6 +338,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:01:45.849188Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

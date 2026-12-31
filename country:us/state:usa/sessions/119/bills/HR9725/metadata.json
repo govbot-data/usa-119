@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Employment and training programs",
+    "Employment discrimination and employee rights",
+    "Executive agency funding and structure",
+    "Government Accountability Office (GAO)",
+    "Government ethics and transparency, public corruption",
+    "Government studies and investigations",
+    "Law enforcement administration and funding",
+    "Office of Management and Budget (OMB)"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -131,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T15:35:01.456415Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

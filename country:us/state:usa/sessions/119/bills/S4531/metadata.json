@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Student Aid Fraud Oversight and Accountability Act of 2026</strong></p><p>This bill requires the Department of Education (ED) to prioritize the review of institutions of higher education (IHEs) that disburse federal student aid without verifying the identity of a student whose Free Application for Federal Student Aid (FAFSA) presents a reasonable suspicion of identity fraud.</p><p>Specifically, the bill requires ED to identify each IHE that disburses, on or after October 1, 2026, federal financial aid for an award year to any student whose FAFSA presents a reasonable suspicion of identity fraud, as determined by ED's identity fraud detection system. However, the bill excludes from this identification any&nbsp;IHE that demonstrates to ED, for each student and before disbursing federal financial aid, that the IHE&nbsp;(1) verifies the student's identity in person or by live video, (2) notifies ED of the identify verification, and&nbsp;(3) maintains a record of such identity verification.</p><p>ED may use identification information to inform program reviews, audits, investigations, and other oversight activities related to federal student aid.</p><p>(On April 26, 2026, ED began implementing a real-time identity fraud detection process within the FAFSA form that places applicants into one of four risk categories. High-risk applicants must confirm their identity by presenting documentation during the online application process, including via a live camera process. Applicants who are rejected via this automated process must then have their identity verified in person by IHEs.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:19:15.718684Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

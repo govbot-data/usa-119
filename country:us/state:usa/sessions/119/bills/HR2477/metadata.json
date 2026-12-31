@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Portable Ultrasound Reimbursement Equity Act of 2025</strong></p><p>This bill provides for Medicare coverage of ultrasound tests performed&nbsp;at a beneficiary's home. The Centers for Medicare &amp; Medicaid Services must provide for separate payments for portable ultrasound services in the same manner and to the same extent as for portable X-ray services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -474,7 +479,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -485,6 +491,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:42:35.538587Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

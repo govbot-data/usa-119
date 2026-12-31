@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong></strong>This bill directs the National Institute of Food and Agriculture to establish a grant program within its Beginning Farmer and Rancher Development Program for eligible educational institutions to develop and carry out agriculture workforce training programs. Eligible institutions include U.S. land-grant universities, non-land-grant colleges of agriculture, junior or community colleges with agriculture programs, and area career and technical education schools with agriculture programs.</p><p>The grants must be used to develop and carry out agriculture workforce training programs to (1) promote the growth of the agriculture industry, (2) foster competitiveness within the industry, and (3) improve the training and retention of workers in the industry.</p><p>An<em> agriculture workforce training program </em>is a program developed by an eligible institution in collaboration with a targeted industry partner through which the industry partner provides training to enrolled students. This may include training through internships, apprenticeships, experience-based curricula, and educational programs and workshops.</p><p>The program must be implemented by January 31, 2026.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -103,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:44:42.322328Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

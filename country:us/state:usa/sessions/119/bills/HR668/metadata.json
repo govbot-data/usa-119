@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Medicare",
+    "Performance measurement",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Coordinating Care for Senior Veterans and Wounded Warriors Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to implement a three-year pilot program to coordinate, navigate, and manage care and benefits for veterans who are enrolled in both the Medicare program and the VA health care system.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:33:30.224870Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

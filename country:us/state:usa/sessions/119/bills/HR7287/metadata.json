@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government information and archives",
+    "Iowa",
+    "Minnesota",
+    "Public-private cooperation",
+    "Rural conditions and development",
+    "South Dakota",
+    "Water resources funding",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -143,7 +154,8 @@
     ],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +166,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T19:25:29.154608Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

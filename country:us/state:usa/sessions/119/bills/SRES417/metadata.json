@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Health care coverage and access",
+    "Health technology, devices, supplies"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates the week of September 14, 2025, as Telehealth Awareness Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -128,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:42:53.517606Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

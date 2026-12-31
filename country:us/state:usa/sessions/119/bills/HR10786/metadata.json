@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Citizenship and naturalization",
+    "Civics education",
+    "Higher education",
+    "School administration"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001222"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:45Z",
     "text_extraction_latest_update": "2026-12-12T17:07:06.239083Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:45Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:45Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

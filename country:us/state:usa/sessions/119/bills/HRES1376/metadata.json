@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes Lavender Growers Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -82,7 +87,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000460"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +99,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:57:20.525003Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

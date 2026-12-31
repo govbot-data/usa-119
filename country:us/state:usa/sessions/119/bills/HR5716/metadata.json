@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Agricultural Relief Maintained during Shutdowns And Federal Emergencies Act or the FARM SAFE Act</strong></p><p>This bill requires the Department of Agriculture (USDA) to continue activities related to agricultural disaster assistance programs during a lapse in appropriations (i.e., government shutdown).</p><p>Specifically, the bill provides&nbsp;that any USDA employee necessary to carry out an agricultural disaster assistance program (1) must be treated as an excepted employee who is required to perform work during a lapse in appropriations, and (2) may not be removed under a reduction in force.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -186,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "M001232"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -197,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:03:26.167455Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

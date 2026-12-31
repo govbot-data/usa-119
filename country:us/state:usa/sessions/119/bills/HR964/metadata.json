@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Rosa Parks Day Act</b></p> <p>This bill designates Rosa Parks Day as a federal holiday.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -729,7 +739,8 @@
     ],
     "sponsor_bioguides": [
       "S001185"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -740,6 +751,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T19:28:10.717802Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Gambling",
+    "Health programs administration and funding",
+    "Medical research",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:39:14.074937Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

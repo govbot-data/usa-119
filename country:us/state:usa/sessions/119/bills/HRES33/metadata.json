@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Commemorative events and holidays",
+    "North Korea",
+    "Racial and ethnic relations",
+    "South Korea",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the goals and ideals of Korean American Day and honors the 122nd anniversary of the arrival of the first Korean immigrants to the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -762,7 +774,8 @@
     ],
     "sponsor_bioguides": [
       "G000585"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -773,6 +786,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:06:36.143863Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

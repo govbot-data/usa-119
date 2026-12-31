@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>HHS Reproductive and Sexual Health Ombuds Act of 2025</strong></p><p>This bill creates a position within the Department of Health and Human Services to support access to reproductive and sexual health services (including services relating to pregnancy and abortion) that are evidence-based and medically accurate.</p><p>Functions of the position include (1) educating the public about medication abortions and other sexual and reproductive health services, (2) collecting and analyzing data about consumer access to and health insurance coverage for those services, and (3) coordinating with the Federal Trade Commission on issues related to consumer protection and data privacy for those services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -135,7 +140,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:35:59.575291Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

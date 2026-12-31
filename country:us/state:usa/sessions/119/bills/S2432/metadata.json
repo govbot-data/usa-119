@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -234,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "S001150"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:15Z",
     "text_extraction_latest_update": "2026-12-12T17:43:15.887350Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:15Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

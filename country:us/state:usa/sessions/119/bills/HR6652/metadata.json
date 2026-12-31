@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health facilities and institutions",
+    "Prescription drugs",
+    "Telephone and wireless communication",
+    "Veterans' medical care",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -244,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "K000404"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:56Z",
     "text_extraction_latest_update": "2026-12-12T20:13:09.824322Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:56Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>United States-Israel Defense Partnership Act of 2025</strong></p><p>This bill requires or authorizes certain actions to increase defense-related cooperation between the United States and Israel.</p><p>Specifically, the bill requires the Department of Defense (DOD) to</p><ul><li>establish a cooperative program, with the concurrence of Israel's Ministry of Defense (MOD),&nbsp;to develop and deploy advanced technologies for countering unmanned systems that threaten the United States and Israel;</li><li>establish in Israel an office&nbsp;of the Defense Innovation Unit (an organization that&nbsp;focuses on rapidly fielding and scaling commercial technology across the U.S. military); and</li><li>seek to engage Israel's MOD on the ascension of Israel into the national technology and industrial base (currently&nbsp;defined in law as the persons and organizations engaged in research, development, production, integration, services, or information technology activities conducted within the United States, the United Kingdom, Australia, New Zealand, and Canada).</li></ul><p>The bill authorizes&nbsp;DOD, upon request of Israel's MOD, to jointly conduct research, development, test, and evaluation (RDT&amp;E) of emerging technologies such as artificial intelligence and robotics&nbsp;to meet defense challenges.</p><p>Additionally, the bill extends the authority for DOD to (1)&nbsp;carry out&nbsp;RDT&amp;E on a joint basis with Israel to establish anti-tunnel and counter unmanned aerial systems capabilities through 2028, and (2)&nbsp;transfer defense articles intended for use as reserve stocks for Israel through January 1, 2029.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1698,7 +1703,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1709,6 +1715,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:42:11.408489Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

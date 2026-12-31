@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Government trust funds",
+    "Idaho",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Interest, dividends, interest rates",
+    "Nevada",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -172,7 +181,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-12-12T17:13:42.231165Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

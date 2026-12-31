@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Housing and community development funding",
+    "Housing for the elderly and disabled",
+    "Lighting, heating, cooling",
+    "Low- and moderate-income housing",
+    "Performance measurement",
+    "Public housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Housing Temperature Safety Act of 2025</strong></p><p>This bill establishes a pilot program through which the Department of Housing and Urban Development must award grants to public housing agencies and owners of certain federally assisted rental housing to install  temperature sensors for purposes of ensuring that units comply with temperature-related requirements.</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "T000486"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:38:49.284504Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

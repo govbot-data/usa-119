@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Veterans Affairs",
+    "Internet, web applications, social media",
+    "Performance measurement",
+    "Research administration and funding",
+    "Research and development",
+    "Right of privacy",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +113,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001210"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:33:46.532076Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

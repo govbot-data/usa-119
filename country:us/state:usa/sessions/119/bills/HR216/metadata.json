@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Fraud offenses and financial crimes"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securities Enforcement Clarity Act of 2025 or the SEC Act of 2025</strong></p><p>This bill specifies when separate occurrences of securities law violations must be considered as a single violation for purposes of calculating penalties. Specifically, separate occurrences must be counted as a single violation when the acts in question are the result of (1) a common or a substantially overlapping cause, (2) the same misstatement or omission, or (3) a continuing failure to comply.</p><p>The bill applies to various violations of securities law, including those involving the registration, offer, and sale of securities; and the conduct of brokers, dealers, and investment advisers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S000250"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:44:57.801292Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

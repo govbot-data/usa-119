@@ -6,8 +6,40 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adult education and literacy",
+    "Child safety and welfare",
+    "Community life and organization",
+    "Congressional oversight",
+    "Crime prevention",
+    "Crime victims",
+    "Crimes against children",
+    "Data collection, sharing, protection",
+    "Domestic violence and child abuse",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Human trafficking",
+    "Intergovernmental relations",
+    "Performance measurement",
+    "Sanctions",
+    "Smuggling and trafficking",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025</strong><br/>&nbsp;<br/>This bill reauthorizes programs and activities that combat international trafficking; establishes a new program to help victims of trafficking; and updates various elements of the federal framework to combat international trafficking.</p><p>Specifically, this bill reauthorizes through FY2029 programs and activities at various federal departments and agencies to combat international trafficking and reduce the prevalence of modern slavery. The bill also reauthorizes International Megan\u2019s Law through FY2029.&nbsp;Among its provisions, the law requires sex offenders to provide certain information about their intended travel outside of the United States.</p><p>Additionally, the bill authorizes the Department of Health and Human Services to carry out a new program&nbsp;to help victims of trafficking integrate or reintegrate into society.</p><p>The bill requires the Department of State's Trafficking in Persons Report to include information about trafficking in persons for the purposes of organ removal.&nbsp;</p><p>With respect to country rankings for anti-trafficking efforts, the bill narrows the types of countries that are listed on the Tier 2 Watch List and increases the length of time a country may remain on the Tier 2 Watch List after being downgraded to the lowest ranking and then reinstated to the watch list.&nbsp;(The Tier 2 Watch List refers to countries that are making efforts to meet international standards for combatting human trafficking but still have a significant number of severe trafficking cases.)<br/>&nbsp;<br/>Finally, the bill requires counter-trafficking strategies, activities, and efforts to be further incorporated into U.S. foreign assistance.&nbsp;</p>"
+    },
+    {
+      "note": "Other Summary Version, House",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261214/August%2030,%202025%20HR%201144.Submit%20for%20July%202026%20Floor%20(2).pdf\">draft bill text </a>that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025</strong></p><p>This bill reauthorizes international&nbsp;antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking. It also allows certain humanitarian organizations to continue to receive U.S. assistance in&nbsp;countries&nbsp;for which assistance is otherwise restricted because of a failure to meet&nbsp;minimum standards for the elimination of human trafficking.&nbsp;</p><p>Specifically, the bill reauthorizes through FY2030 funding for</p><ul><li>the Department of State, including for the Office to Monitor and Combat Trafficking in Persons and for programs to end modern slavery;</li><li>the Department of Health and Human Services (HHS), including for the National Human Trafficking Hotline; and</li><li>the&nbsp;Department of Justice for&nbsp;grants to support trafficking victims inside the United States, including housing assistance grants.</li></ul><p>The bill also reauthorizes through FY2030&nbsp;International Megan's Law, which requires sex offenders to provide certain information about their intended travel outside the United States.</p><p>The bill authorizes HHS to carry out a new program to help trafficking victims integrate or reintegrate into society.</p><p>Finally, for countries that do not meet the minimum standards for the elimination of human trafficking, this bill&nbsp;prohibits withholding any foreign assistance that is provided directly to nongovernmental organizations, international organizations, or private sector partners for specified purposes (e.g., humanitarian assistance or global health security). (Currently, federal law sets minimum standards for the elimination of human trafficking and restricts foreign assistance for governments that fail to meet these standards.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -472,7 +504,8 @@
     ],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -483,6 +516,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:35Z",
     "text_extraction_latest_update": "2026-12-22T13:22:43.342384Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:35Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:35Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

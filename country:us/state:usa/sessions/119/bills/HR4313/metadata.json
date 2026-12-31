@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Hospital care",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Hospital Inpatient Services Modernization Act</strong></p><p>This bill extends the Acute Hospital Care at Home Program under Medicare and requires an additional study regarding the program. The program allows hospitals to treat certain patients from emergency departments or inpatient hospital beds at home.</p><p>Specifically, the bill extends the program through FY2030 and requires the Centers for Medicare &amp; Medicaid Services to conduct a study of the program with respect to several metrics, including the quality of care, incurred costs, types of services, and demographics of patients under the program compared to inpatient settings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -354,7 +364,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -365,6 +376,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:14:58.617828Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

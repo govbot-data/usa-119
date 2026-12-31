@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Albert Pike Statue Removal Act</strong></p><p>This bill directs the National Park Service to remove the statue of Albert Pike near Judiciary Square in the District of Columbia.</p><p>The Department of the Interior may donate the statue to a museum or other similar entity, as determined appropriate by Interior to ensure its preservation and interpretation in an indoor setting. The recipient of the statue may not store, display, or exhibit the statue outdoors. If the statue is stored, displayed, or exhibited outside, ownership of the statue will revert back to the federal government.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:44:24.177134Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

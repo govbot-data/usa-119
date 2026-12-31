@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Voter Eligibility Verification Act of 2025</strong></p><p>This bill requires the Department of Homeland Security to respond within 15 days of receiving a request from certain state officials for the immigration status of an individual on a list of potential voters.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -243,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -254,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:48:15.345435Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

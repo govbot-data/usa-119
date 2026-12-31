@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Human rights",
+    "Religion"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -204,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:11:36.022519Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

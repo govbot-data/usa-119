@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Cuba",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Foreign aid and international relief",
+    "Human rights",
+    "Iran",
+    "Latin America",
+    "Middle East",
+    "Rule of law and government transparency",
+    "Russia",
+    "Sovereignty, recognition, national governance and status",
+    "Venezuela"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -131,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "M001217"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:46:30.162220Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

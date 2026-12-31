@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Criminal procedure and sentencing",
+    "Law enforcement officers",
+    "Presidents and presidential powers, Vice Presidents",
+    "U.S. Capitol",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution disapproves of pardons for individuals who were found guilty of assaulting U.S. Capitol Police officers.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1331,7 +1343,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1342,6 +1355,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:19Z",
     "text_extraction_latest_update": "2026-12-12T18:20:41.292997Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:19Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:19Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

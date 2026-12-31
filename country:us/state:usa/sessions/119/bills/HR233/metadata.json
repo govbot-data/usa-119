@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Education programs funding",
+    "Higher education",
+    "Research and development",
+    "Research ethics"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Higher Education Loses Payments for Painful Experiments, Tests and Studies Act or the HELP PETS Act</strong></p><p>This bill prohibits an institution of higher education (IHE) from receiving federal funds if the IHE conducts or funds painful research on dogs or cats. <em>Painful research</em> refers to any research, biomedical training, experimentation, or biological testing classified in specified pain categories by the Department of Agriculture.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Higher Education Loses Payments for Painful Experiments, Tests and Studies Act"
+      "title": "To prohibit the availability of Federal funds to institutions of higher education that conduct painful biomedical research on dogs and cats."
     },
     {
       "note": "",
-      "title": "To prohibit the availability of Federal funds to institutions of higher education that conduct painful biomedical research on dogs and cats."
+      "title": "Higher Education Loses Payments for Painful Experiments, Tests and Studies Act"
     }
   ],
   "other_identifiers": [
@@ -109,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:41:13.077248Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

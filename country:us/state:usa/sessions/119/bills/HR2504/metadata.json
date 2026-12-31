@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "Canada",
+    "China",
+    "Competitiveness, trade promotion, trade deficits",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Energy storage, supplies, demand",
+    "Europe",
+    "International organizations and cooperation",
+    "Japan",
+    "Nuclear power",
+    "Russia",
+    "South Korea",
+    "Technology transfer and commercialization",
+    "United Kingdom"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -169,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "K000375"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:21:13.269228Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

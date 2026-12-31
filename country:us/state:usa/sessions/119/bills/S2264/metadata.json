@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Department of Veterans Affairs",
+    "Emergency planning and evacuation",
+    "Federal Emergency Management Agency (FEMA)"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -138,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:57:00.759504Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

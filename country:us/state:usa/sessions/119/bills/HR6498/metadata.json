@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Student aid and college costs",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Student Financial Clarity Act of 2025</strong></p><p>This bill requires certain actions to provide consumers (e.g., enrolled and prospective students) with additional financial information on institutions of higher education (IHEs)&nbsp;that participate in federal student aid programs.</p><p>Specifically, the Department of Education (ED) must update its College Scorecard website with additional information, including detailed data (e.g., costs, financial aid, student debt and repayment, and earnings) for each program of study at each IHE.&nbsp;(The College Scorecard is a comparison tool for information on school sizes, settings, graduation rates, average costs, and salary ranges per field of study.)</p><p>Additionally, ED must establish a Universal Net Price Calculator on a dedicated ED website and annually update the data. Among&nbsp;other elements,&nbsp;this calculator must (1) allow an individual to select and compare multiple IHEs and programs of study, (2) provide the individual with net price estimates for each selected IHE and each selected program of study, and (3) provide access to information in an electronic and downloadable format.</p><p>Each IHE must make publicly available on its website either the net price calculator developed by ED or the IHE's own calculator (if it includes, at a&nbsp;minimum, the same data elements of ED's calculator).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -204,7 +217,8 @@
     ],
     "sponsor_bioguides": [
       "G000558"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +229,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:51:57.656077Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

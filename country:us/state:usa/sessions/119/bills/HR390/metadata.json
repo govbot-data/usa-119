@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Aviation and airports",
+    "China",
+    "Emergency planning and evacuation",
+    "Fires",
+    "Intergovernmental relations",
+    "Public contracts and procurement",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Advanced Capabilities for Emergency Response Operations Act or the ACERO Act</strong></p><p>This bill provides statutory authority for the Advanced Capabilities for Emergency Response Operations (ACERO) project. The ACERO project conducts research and development activities regarding aerial response to wildfires using uncrewed aircraft systems (UAS) and other advanced aviation technologies. It is administered by the National Aeronautics and Space Administration (NASA).&nbsp;</p><p>The bill directs the ACERO project to address airspace management and deconfliction during wildfire response efforts, including through real-time information sharing among response teams and the development of a platform to provide situational awareness of aerial assets. The bill also directs the ACERO project to establish a multiagency concept of operations to facilitate the coordination of aerial wildfire response among federal, state, and local government agencies. NASA must consult with other federal agencies and departments to avoid duplication of these efforts.&nbsp;</p><p>NASA generally may not procure UAS manufactured or assembled by specified foreign entities, including entities domiciled in or controlled by China, for use by the ACERO project.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To utilize the Advanced Capabilities for Emergency Response to Operations project of NASA to improve aerial responses to wildfires, and for other purposes"
-    },
-    {
-      "note": "",
-      "title": "To utilize the Advanced Capabilities for Emergency Response to Operations project of NASA to improve aerial responses to wildfires, and for other purposes."
+      "title": "Advanced Capabilities for Emergency Response Operations Act"
     },
     {
       "note": "",
@@ -23,7 +33,11 @@
     },
     {
       "note": "",
-      "title": "Advanced Capabilities for Emergency Response Operations Act"
+      "title": "To utilize the Advanced Capabilities for Emergency Response to Operations project of NASA to improve aerial responses to wildfires, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "To utilize the Advanced Capabilities for Emergency Response to Operations project of NASA to improve aerial responses to wildfires, and for other purposes"
     }
   ],
   "other_identifiers": [
@@ -368,7 +382,8 @@
     ],
     "sponsor_bioguides": [
       "F000480"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -379,6 +394,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:28:36.543346Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

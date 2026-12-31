@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Student aid and college costs",
+    "Veterans' education, employment, rehabilitation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:48:09.552531Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

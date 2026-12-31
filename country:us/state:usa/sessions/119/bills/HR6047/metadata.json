@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Housing finance and home ownership",
+    "User charges and fees",
+    "Veterans' loans, housing, homeless programs",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026</strong></p><p>This bill expands specified benefits programs for veterans and their survivors and establishes a supplemental monthly allowance for certain disabled veterans.</p><p>The bill establishes a supplemental monthly allowance of $833.33 for veterans who are already eligible for a monthly aid and attendance allowance due to service-connected disabilities or traumatic brain injury.</p><p>The bill increases the rate of dependency and indemnity compensation (DIC) by an additional 1% the&nbsp;next time DIC is adjusted for cost of living and an additional 0.5% the&nbsp;following adjustment. DIC is a monthly payment made to eligible survivors of (1) certain veterans who died due to a service-connected condition; (2) service members killed in the line of duty; or (3) veterans who were totally disabled by a service-connected disability for a certain period.</p><p>The bill expands eligibility for loans under the Department of Veterans Affairs (VA) home loan program to certain members of the reserve components and National Guard by expanding what qualifies as active duty. The bill includes annual training duty as qualifying active duty and grants eligibility for VA loan guarantees after 14 days of active-duty service (with an additional fee).</p><p>Under the VA home loan program, the bill extends certain loan fee rates through September 30, 2036, and increases the fees for certain refinancing loans and loan assumptions.</p><p>The bill extends the limitation on pension amounts for certain hospitalized or institutionalized veterans through September 30, 2036.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2025"
+      "title": "To amend title 38, United States Code, to direct the Secretary of Veterans Affairs to increase the dollar amounts for the payment of certain disability compensation and dependency and indemnity compensation under the laws administered by the Secretary."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to direct the Secretary of Veterans Affairs to increase the dollar amounts for the payment of certain disability compensation and dependency and indemnity compensation under the laws administered by the Secretary."
+      "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -532,7 +543,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -543,6 +555,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:49:41.594334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Employment and training programs",
+    "Government corporations and government-sponsored enterprises",
+    "Government employee pay, benefits, personnel management",
+    "Higher education",
+    "Intellectual property",
+    "Licensing and registrations",
+    "Public contracts and procurement",
+    "School athletics",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to support the athletic programs of the United States Merchant Marine Academy."
+      "title": "USMMA Athletics Act of 2025"
     },
     {
       "note": "",
-      "title": "USMMA Athletics Act of 2025"
+      "title": "A bill to support the athletic programs of the United States Merchant Marine Academy."
     }
   ],
   "other_identifiers": [
@@ -244,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-12T07:38:37Z",
     "text_extraction_latest_update": "2026-12-12T15:45:19.335352Z",
-    "text_extraction_from_logs_update": "2026-08-12T07:38:37Z"
+    "text_extraction_from_logs_update": "2026-08-12T07:38:37Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

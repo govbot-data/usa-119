@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crime victims",
+    "Criminal procedure and sentencing",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Justice for Rape Survivors Act</strong></p><p>This bill&nbsp;establishes a 30-year statutory mandatory minimum prison term for the following federal sexual abuse offenses:&nbsp;</p><ul><li>causing another person to engage in a sexual act by using force against that person or by threatening or placing that person in fear,</li><li>engaging in or attempting to engage in a sexual act with another person by rendering the other person unconscious or intoxicated,</li><li>causing or attempting to cause another person to engage in a sexual act by threatening or placing that person in fear,</li><li>engaging or attempting to engage in a sexual act if the other person is incapacitated, and</li><li>engaging or attempting to engage in a sexual act without the other person's consent.&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "L000596"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:13:01.277553Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

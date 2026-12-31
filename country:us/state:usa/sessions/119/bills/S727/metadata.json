@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>U.S. Customs and Border Protection Officer Retirement Technical Corrections Act</strong></p><p>This bill modifies the calculation of retirement benefits for certain U.S. Customs and Border Protection (CBP) officers.</p><p>Under current law, effective July 6, 2008, CBP officers are entitled to an enhanced retirement benefit, subject to certain mandatory retirement requirements. CBP officers who were employed as of July 6, 2008, are entitled to a transitional enhanced retirement benefit without the corresponding mandatory retirement requirements (i.e., proportional annuity).</p><p>The bill specifies that CBP officers who received a tentative offer of employment before July 6, 2008, and who started work on or after that date, are entitled to this proportional annuity. The Office of Personnel Management must correct annuity calculations for these officers, including retroactively, based on a list compiled by the Department of Homeland Security (DHS). DHS may also retroactively waive mandatory retirement requirements for these officers so that they may receive the proportional annuity.</p><p>The Government Accountability Office must report on CBP's policies and procedures related to enhanced retirement benefits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -247,7 +257,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +269,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:30:54.310598Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

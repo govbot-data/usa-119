@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Halting the Epidemic of Addiction and Loss Act of 2025</strong></p><p>This bill requires that, when the Department of Health and Human Services (HHS) issues new regulations or guidance on grant programs addressing opioid use disorders, references to an opioid overdose reversal drug (e.g., naloxone) must broadly include any opioid overdose reversal drug approved by the Food and Drug Administration.</p><p>Within one year after the bill\u2019s enactment,&nbsp;HHS must update all references accordingly in regulations or guidance issued prior to the bill\u2019s enactment that are applicable to State Opioid Response Grants, Tribal Opioid Response Grants, or certain other grants relating to substance use disorder prevention.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:02:58.423626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

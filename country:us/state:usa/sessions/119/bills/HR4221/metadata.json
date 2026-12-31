@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Undetectable Firearms Modernization Act</strong></p><p>This bill strengthens the detectability standard for firearms under federal firearms laws. &nbsp;</p><p>Current law requires firearms to be detectable by walk-through metal detectors after the removal of grips, stocks, and magazines. Specifically, firearms must be as detectable as a <em>security exemplar</em> (i.e., a piece of stainless steel that is 3.7 ounces and in a shape resembling a handgun). There are exceptions, including for firearms manufactured for or sold to U.S. military or intelligence agencies.</p><p>This bill requires firearms to contain detectable material after the removal of all parts other than major components. It defines<em> detectable material</em> as material that produces a magnetic field equivalent to that produced by 3.7 ounces of stainless steel. The bill also revises and broadens the exceptions to include firearms (1) received by, in the possession of, or under the control of the United States; or (2) produced pursuant to a contract with the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:12:29.006861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

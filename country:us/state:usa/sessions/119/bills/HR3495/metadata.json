@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Labor standards",
+    "Self-employed"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Direct Seller and Real Estate Agent Harmonization Act</strong></p><p>This bill excludes a real estate agent or a direct seller of consumer products from the definition of an <em>employee</em> for the purpose of applying the Fair Labor Standards Act of 1938 (FLSA). Workers who are considered employees under the FLSA must be paid the&nbsp;minimum wage and are generally eligible to receive overtime compensation for hours worked in excess of a 40-hour workweek.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -632,7 +640,8 @@
     ],
     "sponsor_bioguides": [
       "K000401"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -643,6 +652,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:59:06Z",
     "text_extraction_latest_update": "2026-12-12T16:04:19.699160Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:59:06Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:59:06Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

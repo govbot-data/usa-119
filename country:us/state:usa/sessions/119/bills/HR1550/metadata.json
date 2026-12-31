@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Military history",
+    "New York State",
+    "Parks, recreation areas, trails",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening America\u2019s Turning Point Act</strong></p><p>This bill renames the Saratoga National Historical Park, located in Stillwater, New York, as Saratoga National Battlefield Park.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Strengthening America\u2019s Turning Point Act</strong></p><p>This act renames the Saratoga National Historical Park, located in Stillwater, New York, as Saratoga National Battlefield Park.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -391,7 +407,8 @@
     ],
     "sponsor_bioguides": [
       "S001196"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -402,6 +419,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:32Z",
     "text_extraction_latest_update": "2026-12-12T15:31:48.031484Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

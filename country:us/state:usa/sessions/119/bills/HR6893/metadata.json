@@ -6,8 +6,45 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Air quality",
+    "Aquaculture",
+    "Aquatic ecology",
+    "Atmospheric science and weather",
+    "Chesapeake Bay",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Delaware",
+    "Department of Commerce",
+    "Education programs funding",
+    "Educational technology and distance education",
+    "Elementary and secondary education",
+    "Environmental assessment, monitoring, research",
+    "Environmental education",
+    "Executive agency funding and structure",
+    "Fishes",
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Marine and coastal resources, fisheries",
+    "Maryland",
+    "New York State",
+    "Parks, recreation areas, trails",
+    "Pennsylvania",
+    "Research administration and funding",
+    "Teaching, teachers, curricula",
+    "Virginia",
+    "Water quality",
+    "Water resources funding",
+    "Watersheds",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Chesapeake Bay Watershed Advancement for Training, Education, Restoration, and Science (WATERS) Act</strong></p><p>This bill reauthorizes the National Oceanic and Atmospheric Administration's Chesapeake Bay Office and modifies&nbsp;requirements concerning the office and its activities, such as new consultation requirements. (The office partners with the&nbsp;Chesapeake Bay Program&nbsp;to improve the health of the Chesapeake Bay.)</p><p>The bill also provides statutory authority for&nbsp;the office's&nbsp;Chesapeake Bay watershed education and training program for elementary and secondary schools.</p><p>Further, the bill authorizes the office to establish a program to support coordinated management, protection, characterization, and restoration of priority Chesapeake Bay habitats and living resources.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -370,7 +407,8 @@
     ],
     "sponsor_bioguides": [
       "S000185"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -381,6 +419,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:40Z",
     "text_extraction_latest_update": "2026-12-12T16:12:44.071413Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

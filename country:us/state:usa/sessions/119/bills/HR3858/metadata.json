@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Hunting and fishing",
+    "Marine and coastal resources, fisheries",
+    "Marine and inland water transportation",
+    "Motor fuels",
+    "Outdoor recreation",
+    "Sales and excise taxes",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -384,7 +393,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -395,6 +405,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:05:07.725829Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

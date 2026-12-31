@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Middle East",
+    "Military personnel and dependents",
+    "National Guard and reserves",
+    "Syria",
+    "Terrorism"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -110,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:48:02.548373Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

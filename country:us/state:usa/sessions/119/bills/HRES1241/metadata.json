@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This resolution requests that the President submit certain information to Congress related to the reported duplication and sharing of Numerical Identification System information, death records, and other personally identifiable information held by&nbsp;the Social Security Administration  by an individual acting for the Department of Government Efficiency.&nbsp;The resolution also requests information on reported statements by this individual regarding expectations of receiving a presidential pardon if these activities were deemed to be illegal."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -236,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "L000557"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:53:08.747805Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

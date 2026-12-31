@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strength in Diversity Act of </strong><strong>2025</strong></p><p>This bill establishes a program through which the Department of Education must award planning and implementation grants to specified educational agencies (e.g., local educational agencies) to improve diversity and reduce or eliminate racial or socioeconomic isolation in publicly funded early childhood education programs, public elementary schools, or public secondary schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -368,7 +373,8 @@
     ],
     "sponsor_bioguides": [
       "S000185"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -379,6 +385,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:46:56.304104Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

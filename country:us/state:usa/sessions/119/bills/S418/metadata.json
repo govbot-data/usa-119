@@ -6,8 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Europe",
+    "Government information and archives",
+    "Higher education",
+    "Iran",
+    "Middle East",
+    "Military procurement, research, weapons development",
+    "North Korea",
+    "Public contracts and procurement",
+    "Research administration and funding",
+    "Russia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Defending Defense Research from Chinese Communist Party Espionage Act of 2025</strong></p><p>This bill generally prohibits contracts between certain foreign entities and institutions of higher education that are conducting research funded by the Department of Defense (DOD), and it imposes a post-employment restriction&nbsp;on principal investigators of certain DOD-funded research projects.</p><p>Beginning on January 1, 2027, the bill generally prohibits institutions of higher education that conduct DOD-funded research from entering into contracts with North Korea, China, Russia, or Iran or a foreign entity of concern (e.g., an academic institution of China that meets certain criteria). DOD is prohibited from providing funds to such institutions unless the institution receives a waiver.</p><p>Institutions seeking to contract with the listed countries or entities, and those with existing contracts, must submit waiver requests to DOD.&nbsp;Waivers&nbsp;are valid for one year. Institutions with contracts that are longer than one year may apply to renew the waiver for an additional one-year period. </p><p>The bill also generally imposes a post-employment restriction on individuals who serve as principal investigators of certain defense research projects, unless DOD waives the restriction. Specifically,&nbsp;for the 10 years following their employment as a principal investigator, an individual may not seek or accept employment or conduct any activity for which a foreign entity of concern provides&nbsp;compensation. This applies to principal investigators of projects that are (1) operated by an institution of higher education; (2) funded by DOD; and (3) involve a critical or emerging technology, as determined by DOD.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:18:24.583194Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

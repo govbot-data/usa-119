@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Lawyers and legal services",
+    "New York State",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Accountability for Lawless Violence In our Neighborhoods Act"
+      "title": "To prohibit Federal funds from being awarded or otherwise made available to the Manhattan District Attorney's Office."
     },
     {
       "note": "",
-      "title": "To prohibit Federal funds from being awarded or otherwise made available to the Manhattan District Attorney's Office."
+      "title": "Accountability for Lawless Violence In our Neighborhoods Act"
     }
   ],
   "other_identifiers": [
@@ -121,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:27:20.340873Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

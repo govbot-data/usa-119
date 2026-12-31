@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Government employee pay, benefits, personnel management",
+    "Transportation costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Relocation Payment Improvement Act</strong></p><p>This bill permanently authorizes all federal agencies to pay employees' relocation expenses using lump-sum&nbsp;payments rather than reimbursements for expenses incurred.&nbsp;</p><p>Under current law, several federal agencies currently participate in a pilot program that allows the agencies to pay relocation expenses using lump-sum payments rather than reimbursements. This bill expands the program by permanently authorizing all federal agencies to pay employees who relocate in the interest of the government a one-time, lump-sum relocation payment instead of any payment otherwise authorized or required for such purposes.</p><p>The bill directs the General Services Administration to issue regulations to implement this bill, including regulations establishing (1) when agencies may authorize a one-time, lump sum payment under this bill or the payments otherwise authorized or required by law; (2) how agencies will calculate the lump-sum amount; and (3) the process for employees to dispute and appeal agency decisions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -225,7 +234,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000311"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -236,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T18:57:12.274726Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

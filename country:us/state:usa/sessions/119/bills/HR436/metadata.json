@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "International organizations and cooperation",
+    "Russia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits using federal funds to support or facilitate (1) Russia's participation in a Group of Seven (G-7) proceeding, or (2) a reconstituted Group of Eight (G-8) that includes Russia. (The G-7 is an informal group consisting of seven of the world's largest advanced economies. In 2014, the G-8 became the G-7 when Russia 's membership was suspended following Russia's annexation of the Crimea region of Ukraine.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -240,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "K000375"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:58:48.202341Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

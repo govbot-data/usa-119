@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Gift Shop Tax Act</strong></p><p>This bill allows each U.S. state, the District of Columbia, American Samoa, Guam, the Northern&nbsp;Mariana Islands, Puerto Rico, and the U.S. Virgin Islands (or a political subdivision of the state or territory)&nbsp;to impose a sales tax on any purchase made in&nbsp;person or online at&nbsp;a gift shop located on federal property.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:25:14.043594Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

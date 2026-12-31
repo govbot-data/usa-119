@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Public contracts and procurement",
+    "Rule of law and government transparency",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Transparency and Predictability in Small Business Opportunities Act</strong></p><p>This bill requires the Small Business Administration (SBA) to issue rules for disclosing information about federal contract solicitations for which small businesses were eligible and that were issued and cancelled.</p><p>Under the rules for&nbsp;such a solicitation, an agency must provide&nbsp;(1) a justification for the cancellation,&nbsp;(2) information about any plans to reissue the solicitation and any associated&nbsp;time frames,&nbsp;and (3) information about any plans to include the requirements of the solicitation in another contract or task order of the agency.</p><p>Additionally, for such solicitations that an agency does not intend to reissue, the SBA must provide procedures for the agency to refer a small business that prepared a bid for such covered solicitation to the&nbsp;Office of Small and Disadvantaged Business Utilization for assistance in identifying similar contracting opportunities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -305,7 +315,8 @@
     ],
     "sponsor_bioguides": [
       "L000606"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -316,6 +327,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:31:37.413849Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

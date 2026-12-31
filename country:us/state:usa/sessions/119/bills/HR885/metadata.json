@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Drug Cartel Terrorist Designation Act</strong></p><p>This bill directs the Department of State to designate four specified drug cartels as foreign terrorist organizations. (Among other things, such a designation allows the Department of the Treasury to require U.S. financial institutions to block transactions involving the organization.)</p><p>The four specified cartels in the bill are the Gulf Cartel, the Cartel Del Noreste, the Cartel de Sinaloa, and the Cartel de Jalisco Nueva Generacion.</p><p>The bill also requires the State Department to submit a detailed report on those four cartels and any other cartels it may identify. Based on this report, the State Department must designate as a foreign terrorist organization any such identified cartel (or faction thereof) that meets certain criteria for designation as a foreign terrorist organization.</p><p>The bill specifies that it may not be construed to expand eligibility for asylum.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -351,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -362,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:42:45.279367Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

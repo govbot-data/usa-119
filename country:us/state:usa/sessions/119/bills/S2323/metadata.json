@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Preschool education",
+    "Teaching, teachers, curricula",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Head start Education And Development Workforce Advancement and Yield Act or the HEADWAY Act</strong></p><p>This bill allows some teachers in Early Head Start programs to teach while in the process of earning their Child Development Associate (CDA) credential and completing training.</p><p>Currently, the Department of Health and Human Services (HHS) must ensure that all teachers providing direct services to children and families in Early Head Start centers (1) have a minimum of a CDA credential and have been trained in early childhood development, and (2) have been trained in early childhood development with a focus on infant and toddler development.</p><p>The bill revises this requirement by requiring at least one teacher per classroom (instead of all teachers) to have a CDA credential and training. In particular, the bill requires HHS to ensure that (1) each additional teacher providing direct services to children and families is in the process of earning a CDA credential and completing training, and (2) the Early Head Start agency provides a mentor to oversee the progress and guide the work of a teacher who is in the process of earning a CDA credential and completing training.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Head Start Act to permit some teachers in Early Head Start programs to teach while earning a child development associate credential."
+      "title": "Head start Education And Development Workforce Advancement and Yield Act"
     },
     {
       "note": "",
-      "title": "Head start Education And Development Workforce Advancement and Yield Act"
+      "title": "A bill to amend the Head Start Act to permit some teachers in Early Head Start programs to teach while earning a child development associate credential."
     }
   ],
   "other_identifiers": [
@@ -135,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "W000790"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:08:30.280283Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

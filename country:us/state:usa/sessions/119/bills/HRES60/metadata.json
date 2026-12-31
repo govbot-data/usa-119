@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government buildings, facilities, and property",
+    "Minority employment",
+    "Veterans' organizations and recognition",
+    "Women's employment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the naming of new or undedicated Department of Veterans Affairs facilities after women veterans and minority veterans to reflect the diversity of all who have served in the Armed Forces.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -155,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:13:27.092757Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alabama",
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -415,7 +425,8 @@
     ],
     "sponsor_bioguides": [
       "F000481"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -426,6 +437,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:08Z",
     "text_extraction_latest_update": "2026-12-29T14:46:17.320485Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:08Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:08Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>TRICARE Fairness for National Guard and Reserve Retirees Act</b></p> <p>This bill aligns eligibility for TRICARE health coverage with the age at which personnel of the Retired Reserve (former National Guard and Reserve members) begin receiving retired pay. Specifically, personnel of the Retired Reserve who are not yet age 60 but are receiving their retirement pay may purchase TRICARE health coverage for retired military personnel, rather than the presently allowed TRICARE Retired Reserve.</p> <p> Under current law, Reserve Component personnel may retire below age 60, but not below 50, based on active duty performance.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:35:03.488713Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the medical center of the Department of Veterans Affairs in Northport, New York, as the Navy (SEAL) Lieutenant Michael P. Murphy VA Medical Center.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -229,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:42:29.389894Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

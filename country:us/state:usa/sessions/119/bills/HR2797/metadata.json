@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional districts and representation",
+    "Congressional leadership",
+    "Congressional operations and organization",
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "House of Representatives",
+    "Political representation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -108,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "S001215"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:45:06.460172Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

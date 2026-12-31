@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Adoption and foster care",
+    "Education programs funding",
+    "Employment and training programs",
+    "Vocational and technical education",
+    "Youth employment and child labor"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -228,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "M001222"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -239,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:11:56.420835Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

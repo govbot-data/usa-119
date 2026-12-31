@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Business records",
+    "Government information and archives",
+    "Licensing and registrations",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill provides statutory authority for certain requirements related to registration statements submitted to the Securities and Exchange Commission (SEC).</p><p>First, the bill allows under statute an emerging growth company to submit profit and loss statements from the previous two years, rather than the previous three years as is required of other reporting companies. In addition, the bill allows under statute any issuer of securities to submit a draft registration statement to the SEC for confidential review prior to a public filing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -274,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -285,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:04:27.981320Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Department of Justice",
+    "Federal officials"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Federal Prisons Accountability Act of 2025&nbsp;</strong></p><p>This bill modifies the appointment procedures and term of service for the Director of the Bureau of Prisons.</p><p>Currently, the director is appointed by the Attorney General. This bill requires the director to be appointed by the President and confirmed by the Senate.</p><p>The bill also limits the director to a single term of 10 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "M000355"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:12:03.230771Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

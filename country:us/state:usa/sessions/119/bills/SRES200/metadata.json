@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Commemorative events and holidays",
+    "Crime victims",
+    "Crimes against women",
+    "Missing persons",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses support for the designation of May 5, 2025, as the National Day of Awareness for Missing and Murdered Indigenous Women and Girls.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -322,7 +334,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -333,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:51:55.807224Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

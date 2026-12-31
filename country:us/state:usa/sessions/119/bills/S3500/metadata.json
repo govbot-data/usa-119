@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Licensing and registrations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -129,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:35:42.871074Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

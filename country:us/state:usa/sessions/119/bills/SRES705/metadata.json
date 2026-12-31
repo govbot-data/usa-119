@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Charitable contributions",
+    "Military history",
+    "Military personnel and dependents"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -110,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:22:17.780760Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

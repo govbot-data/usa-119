@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This resolution provides for the consideration of three measures.&nbsp;<br/><br/>Specifically, it provides for the consideration&nbsp;of H.J. Res. 20, nullifying the rule submitted by the Department of Energy relating to<em> Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters</em>; H.J. Res. 35, nullifying the rule submitted by the Environmental Protection Agency relating to <em>Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance, Including Netting and Exemptions</em>; and H.Con.Res. 14,&nbsp;establishing the congressional budget for FY2025 and setting forth budgetary levels for FY2026 through FY2034.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,7 +228,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:59:12.298626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

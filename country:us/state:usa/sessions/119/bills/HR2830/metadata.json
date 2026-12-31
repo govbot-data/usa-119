@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Public Safety Officer Concussion and Traumatic Brain Injury Health Act of 2025</strong></p><p>This bill requires the Centers for Disease Control and Prevention (CDC) to collect and disseminate information about concussions and traumatic brain injuries among public safety officers, including information relating to diagnosis, treatment, and prevention.</p><p>The CDC must put the information it collects on its website. The CDC must also disseminate the information to medical and public health professionals, public safety employers and employee representatives, and other stakeholders.</p><p>In implementing the bill, the CDC may support public and private efforts to identify and create guidelines, protocols, and evidence-based practices for treating concussions and traumatic brain injuries in public safety officers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:25:52.277414Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

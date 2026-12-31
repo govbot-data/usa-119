@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Data collection, sharing, protection",
+    "Health information and medical records",
+    "Higher education",
+    "School administration",
+    "Special education",
+    "Student records"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Respond, Innovate, Succeed, and Empower Act or the RISE Act</strong></p><p>This bill&nbsp;requires institutions of higher education (IHEs) participating in federal student aid programs to take certain actions to support students with disabilities, such as adopting policies that allow students to use existing documentation for disability accommodations.</p><p>Specifically, the bill requires IHEs to accept certain existing records as documentation sufficient to establish a student's disability when seeking accommodations. An existing record includes (1) documentation used by the student in high school, such as an individualized education program, a Section 504 plan, or a plan from a private high school; (2) a record or evaluation from a relevant licensed professional; (3) a plan or record of disability from another IHE; and (4) documentation of a disability due to military service.</p><p>Additionally, IHEs must (1) make the process for determining eligibility for accommodations transparent; and (2) disseminate information to students, parents, and faculty in an accessible format, including during any student orientation and on a public website.</p><p>IHEs must report key data related to their undergraduate and graduate students with disabilities, including the number of students accessing or receiving reasonable accommodations or modifications.</p><p>The bill also authorizes funding through FY2031 for the National Center for Information and Technical Support for&nbsp;Postsecondary Students with Disabilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Respond, Innovate, Succeed, and Empower Act"
+      "title": "A bill to amend the Higher Education Act of 1965 to provide students with disabilities and their families with access to critical information needed to select the right college and succeed once enrolled."
     },
     {
       "note": "",
-      "title": "A bill to amend the Higher Education Act of 1965 to provide students with disabilities and their families with access to critical information needed to select the right college and succeed once enrolled."
+      "title": "Respond, Innovate, Succeed, and Empower Act"
     }
   ],
   "other_identifiers": [
@@ -317,7 +329,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -328,6 +341,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-12-12T18:12:07.666704Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

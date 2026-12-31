@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Hawaii",
+    "Higher education",
+    "School athletics"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -98,7 +103,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:57:26.722965Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Congressional oversight",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "Government studies and investigations",
+    "School administration",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Focus on Learning Act</strong></p><p>This bill requires certain federal actions to address the use of mobile devices in elementary and secondary schools.</p><p>First, the bill directs the Office of the Surgeon General, in consultation with the Department of Health and Human Services (HHS), to study and report on the use of mobile devices in elementary and secondary schools nationwide. Among other elements, this study must include the impact of mobile device use on student learning and academic achievement, student educational outcomes, and student mental health.</p><p>Second, the Department of Education, in consultation with HHS, must establish a pilot program to award grants to local educational agencies (LEAs) to enable participating schools served by such LEAs to purchase secure containers and install lockers in order to create a school environment free of mobile devices.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "W000821"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:27:33.947591Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

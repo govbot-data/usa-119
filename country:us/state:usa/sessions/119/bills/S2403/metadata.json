@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employee benefits and pensions",
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Retire through Ownership Act</strong></p><p>This bill allows the fiduciary of an Employee Stock Ownership Plan (ESOP) to rely on a valuation provided by an independent valuation expert or business appraiser in determining the fair market value&nbsp;of the plan's&nbsp;assets if the assets are not securities for which there is a generally recognized market&nbsp;and the expert or appraiser follows specified methodologies.&nbsp;</p><p>In general,&nbsp;ESOPs are defined contribution pension plans where employees accrue shares of their employers' stock in individual accounts as part of their compensation. After separating from employment or retiring, employees receive the cash value of their shares.</p><p>Under the bill, an independent expert or appraiser must adhere to the methodology established under the Internal Revenue Service Ruling 59-60, which prescribes the factors a professional business appraiser should consider in forming a valuation of the stock&nbsp;for a closely held business.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Retire through Ownership Act</strong></p><p>This act allows the fiduciary of an Employee Stock Ownership Plan (ESOP) to rely on a valuation provided by an independent valuation expert or business appraiser in determining the fair market value&nbsp;of the plan's&nbsp;assets if the assets are not securities for which there is a generally recognized market and the expert or appraiser follows specified methodologies.&nbsp;</p><p>In general,&nbsp;ESOPs are defined contribution pension plans where employees accrue shares of their employers' stock in individual accounts as part of their compensation. After separating from employment or retiring, employees receive the cash value of their shares.</p><p>Under the act, an independent expert or appraiser must adhere to the methodology established under the Internal Revenue Service Ruling 59-60, which prescribes the factors a professional business appraiser should consider in forming a valuation of the stock&nbsp;for a closely held business.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -384,7 +397,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -395,6 +409,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-17T09:51:38Z",
     "text_extraction_latest_update": "2026-12-12T16:53:04.859866Z",
-    "text_extraction_from_logs_update": "2026-10-17T09:51:38Z"
+    "text_extraction_from_logs_update": "2026-10-17T09:51:38Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

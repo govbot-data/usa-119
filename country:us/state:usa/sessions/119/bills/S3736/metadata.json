@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Environmental assessment, monitoring, research",
+    "Iowa",
+    "Minnesota",
+    "Nebraska",
+    "South Dakota",
+    "Water resources funding",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Dakota Mainstem Water Supply Project Feasibility Study Act</strong></p><p>This bill directs the Bureau of Reclamation to study the feasibility of constructing the Dakota Mainstem Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Dakota Mainstem Regional Water System service area in South Dakota, Iowa, Nebraska, and Minnesota.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T16:12:52.171884Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

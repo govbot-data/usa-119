@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fairness in Vineyard Data Act</strong></p><p>This bill requires the National Agricultural Statistics Service (NASS) to conduct a survey, within one year of the bill's enactment, on grape production in each state and publish the data on the NASS website.&nbsp;In each of the following four years, NASS must make publicly available on the website data from the five states with the highest grape production in the preceding year.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:21:27.747269Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

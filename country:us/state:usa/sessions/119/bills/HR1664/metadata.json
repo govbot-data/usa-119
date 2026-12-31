@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Broadcasting, cable, digital technologies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Digital media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Deploying American Blockchains Act of 2025</strong></p><p>This bill requires the Department of Commerce to support the leadership of the United States in the use of blockchain technology and other distributed ledger technology, tokens, and tokenization. Generally, blockchain technology is a distributed digital ledger that uses cryptography to share verified information across a network of computers. Tokens refer to the transferrable, digital representation of information recorded on blockchain technology and tokenization is the process of creating a token.</p><p>Specifically, Commerce must advise the President on policies related&nbsp;to the deployment and use of blockchain technology and other distributed ledger technology, applications built on blockchain technology or other distributed ledger technology, tokens, and tokenization. Commerce also must establish advisory committees to support the adoption of blockchain technology to facilitate the development of best practices with respect to blockchain technology, applications built on blockchain technology, tokens, and tokenization.</p><p>Commerce must report annually on the activities under this bill and provide any recommendations for additional legislation to strengthen U.S. competitiveness with respect to blockchain technology.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -282,7 +295,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -293,6 +307,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:08:41.731670Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

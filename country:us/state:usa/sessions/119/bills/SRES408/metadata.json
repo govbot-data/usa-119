@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution recognizes September 20, 2025, as National LGBTQ+ Servicemembers and Veterans Day and celebrates the contributions of lesbian, gay, bisexual, transgender, and queer servicemembers and veterans who have served in the Armed Forces.</p><p>Additionally, the resolution (1) regrets the harm done to such servicemembers and veterans under policies that discriminate based on sexual orientation and gender identity, and (2) urges the Department of Veterans Affairs and Department of Defense to ensure transgender veterans and servicemembers and their families have access to a full range of health care.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -251,7 +256,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -262,6 +268,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:10:15.473831Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

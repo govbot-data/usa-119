@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill provides for the relief of Sindy Gualdina Rodriguez-Fernandez."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -95,6 +100,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:40Z",
     "text_extraction_latest_update": "2026-12-12T15:52:43.913589Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

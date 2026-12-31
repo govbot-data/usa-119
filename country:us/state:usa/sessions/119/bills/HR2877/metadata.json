@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Colorado",
+    "Congressional oversight",
+    "Geography and mapping",
+    "Idaho",
+    "Land transfers",
+    "Land use and conservation",
+    "Montana",
+    "New Mexico",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Continental Divide National Scenic Trail Completion Act</strong></p><p>This bill directs the Department of Agriculture (USDA) and the Department of the Interior to seek to complete the Continental Divide National Scenic Trail no later than 10 years after the enactment of this bill.</p><p>USDA and Interior must&nbsp;establish a joint Forest Service and Bureau of Land Management trail completion team to work in coordination with the administrator of the trail to facilitate its completion and optimization.</p><p>USDA must complete a comprehensive development plan for the trail within three years.</p><p>USDA and Interior must also seek to enter into agreements with volunteer and nonprofit organizations to facilitate the completion and administration of the trail.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:34:55.053798Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

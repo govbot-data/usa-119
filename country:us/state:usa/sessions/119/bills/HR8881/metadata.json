@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>SBA Artificial Intelligence Utilization Act of 2026</strong></p><p>This bill requires the Small Business Administration (SBA) to annually report on the SBA's&nbsp;use of artificial intelligence and machine learning.</p><p>The report must include information about&nbsp;(1) the benefits and risks posed by the SBA's use of artificial intelligence and machine learning; and (2)&nbsp;measures that the SBA can take to identify, evaluate, and manage such benefits and risks, including explanations of how the SBA can retain human involvement in decisions informed by the&nbsp;use of artificial intelligence or machine learning.</p><p>Additionally, not later than 30 days after submitting each report, the SBA must brief the&nbsp;House Committee on Small Business and the Senate Committee on Small Business and Entrepreneurship about the report.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -281,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "F000475"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:54:43.033471Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

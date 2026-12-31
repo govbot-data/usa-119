@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Computers and information technology",
+    "Educational facilities and institutions",
+    "Educational guidance",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Artificial Intelligence Wisdom for Innovative Small Enterprises Act or the AI\u2013WISE Act</strong></p><p>This bill requires the Small Business Administration (SBA) to establish and maintain educational resources and modules on artificial intelligence tools.</p><p>These resources and modules for small businesses must include information about how artificial intelligence models work and how to identify, evaluate, and manage the risks of artificial intelligence.&nbsp;The resources and modules must be published on an existing SBA learning platform.</p><p>The SBA also must establish an advisory working group to advise the SBA about relevant information for inclusion in the resources and modules.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -319,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "S001221"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -330,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:33:25.799116Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

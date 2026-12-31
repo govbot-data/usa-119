@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Atmospheric science and weather",
+    "Emergency communications systems",
+    "Geography and mapping",
+    "Research and development",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -135,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:43:52.093746Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

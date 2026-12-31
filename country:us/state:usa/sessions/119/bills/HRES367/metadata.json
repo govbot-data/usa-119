@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Motor vehicles",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of a Motorcycle Safety Awareness Month. It also recognizes the contribution of motorcycles to transportation.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -174,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:40:27.668001Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Museums, exhibitions, cultural centers",
+    "Nebraska",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>North Platte Canteen Congressional Gold Medal Act</strong></p><p>This bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,6 +190,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:37Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:08Z"
       }
     }
   ],
@@ -956,7 +978,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -965,8 +988,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:37Z",
+    "logs_latest_update": "2026-12-31T13:58:08Z",
     "text_extraction_latest_update": "2026-12-22T13:22:03.280185Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

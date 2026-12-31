@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Donald J. Trump $250 Bill Act</strong></p><p>This bill requires the Department of the Treasury to print paper currency&nbsp;in the denomination of $250 featuring a portrait of President Donald Trump.</p><p>Under current law, U.S. currency may only feature the portrait of a deceased person. The bill creates an exception for individuals who are or were President of the United States.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -234,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:47:00.873181Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

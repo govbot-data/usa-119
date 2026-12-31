@@ -6,16 +6,50 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Alcoholic beverages",
+    "Aviation and airports",
+    "Civil actions and liability",
+    "Community life and organization",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Ecology",
+    "Environmental Protection Agency (EPA)",
+    "Environmental education",
+    "Environmental health",
+    "Environmental regulatory procedures",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Hazardous wastes and toxic substances",
+    "Higher education",
+    "Intergovernmental relations",
+    "Low- and moderate-income housing",
+    "Manufacturing",
+    "Marine pollution",
+    "Poverty and welfare assistance",
+    "Product safety and quality",
+    "Racial and ethnic relations",
+    "Railroads",
+    "Retail and wholesale trades",
+    "Soil pollution",
+    "Solid waste and recycling",
+    "State and local government operations",
+    "Trade restrictions",
+    "Water quality"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Research for Environmental Uses and Sustainable Economies Act of 2025"
+      "title": "A bill to require the Administrator of the Environmental Protection Agency to prepare a report on reuse and refill systems, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to require the Administrator of the Environmental Protection Agency to prepare a report on reuse and refill systems, and for other purposes."
+      "title": "Research for Environmental Uses and Sustainable Economies Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -221,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -232,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:44:14.738937Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Kentucky",
+    "Land transfers",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill directs the Department of the Interior to remove all deed restrictions from approximately 3.62 acres located at 2956 Park Avenue, on the Paducah Memorial Army Reserve Center in&nbsp;Paducah, Kentucky. The restrictions include easements, exceptions, reservations, terms, conditions, and covenants described in the quitclaim deed that was executed on April 27, 2012. The deed conveyed land from Interior to the City of&nbsp;Paducah, Kentucky.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act directs the Department of the Interior to remove all deed restrictions from approximately 3.62 acres located at 2956 Park Avenue, on the Paducah Memorial Army Reserve Center in&nbsp;Paducah, Kentucky. The restrictions include easements, exceptions, reservations, terms, conditions, and covenants described in the quitclaim deed that was executed on April 27, 2012. The deed conveyed land from Interior to the City of&nbsp;Paducah, Kentucky.</p><p>The act conditions the removal of the restrictions upon (1) the city transferring the acres to the Oscar Cross Boys &amp; Girls Club of Paducah, (2) the club offering the right of first refusal to Interior if it decides to sell the acres, and (3) any new use or development on the acres being compatible with public use or recreation purposes.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -448,7 +461,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001108"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -459,6 +473,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-22T10:39:32Z",
     "text_extraction_latest_update": "2026-12-12T16:20:06.295491Z",
-    "text_extraction_from_logs_update": "2026-09-22T10:39:32Z"
+    "text_extraction_from_logs_update": "2026-09-22T10:39:32Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

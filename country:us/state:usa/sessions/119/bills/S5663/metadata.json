@@ -6,13 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Educational facilities and institutions",
+    "Higher education",
+    "Research administration and funding",
+    "Research and development",
+    "Research ethics"
+  ],
   "abstracts": [],
   "other_titles": [
-    {
-      "note": "",
-      "title": "A bill to establish a program at the National Science Foundation to fund research awards to reproduce federally funded research."
-    },
     {
       "note": "",
       "title": "Promoting Reproducibility and Oversight of Federal Research Act"
@@ -20,6 +22,10 @@
     {
       "note": "",
       "title": "Promoting Replication and Oversight of Federal Research Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to establish a program at the National Science Foundation to fund research awards to reproduce federally funded research."
     }
   ],
   "other_identifiers": [
@@ -140,7 +146,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:17Z",
     "text_extraction_latest_update": "2026-12-12T19:23:32.285352Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

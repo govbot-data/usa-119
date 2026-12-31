@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Employee leave",
+    "Military personnel and dependents",
+    "Right of privacy",
+    "Sex and reproductive health",
+    "Transportation costs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -820,7 +827,8 @@
     ],
     "sponsor_bioguides": [
       "S001207"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -831,6 +839,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:55:52.849566Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

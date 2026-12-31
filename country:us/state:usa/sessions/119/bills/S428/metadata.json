@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Congressional oversight",
+    "Department of Commerce",
+    "Executive agency funding and structure",
+    "International scientific cooperation",
+    "Space flight and exploration",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Situational Awareness of Flying Elements in Orbit Act or the SAFE Orbit Act</strong></p><p>This bill provides statutory authority for the Traffic Coordination System for Space, which is being developed by the Office of Space Commerce to provide space situational awareness data and services to space operators. (<em>Space situational awareness</em> means an understanding of the space operational environment and the identification, tracking, and prediction of the behavior of space objects and debris.)</p><p>As an initial matter, the bill provides for the elevation of the Office of Space Commerce to a standalone bureau within the Department of Commerce. (The office currently sits within the National Oceanic and Atmospheric Administration.)</p><p>The bill authorizes the bureau to acquire location tracking data, positional and orbit determination information, conjunction data messages, and other data, analytics, information, and services deemed necessary to avoid collisions in space. The bureau must disseminate this information at no charge (1) through a public database of space situational awareness information and services, including space traffic coordination; and (2) through the provision of basic situational awareness services to satellite operators. The bill also sets forth certain requirements for the collection and dissemination of such information, including that, to the extent practicable, the provision of service to satellite operators may not compete with private situational awareness products.</p><p>Finally, the bill provides immunity for the United States government from any suit for a cause of action arising from the provision or receipt of space situational awareness services or information.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -229,7 +242,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +254,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:20:21.472325Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

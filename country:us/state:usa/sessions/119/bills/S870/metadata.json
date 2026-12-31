@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Aging",
+    "Congressional oversight",
+    "Home and outpatient care",
+    "Housing for the elderly and disabled",
+    "Indian social and development programs",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Enhancing Native Elders' Longevity, Dignity, Empowerment, and Respect Act or the Native ELDER Act</strong></p><p>This bill establishes a tribal advisory committee, revises certain grants, and requires reporting related to older (i.e., aged 60 or older)&nbsp;American Indians, Alaska Natives, and Native Hawaiians.&nbsp;</p><p>Specifically, the bill directs the Administration on Aging (AOA) to establish a tribal advisory committee to provide advice and guidance on matters relating to older Native Americans.</p><p>Additionally, the bill specifies that the technical assistance and training programs provided to grant recipients (e.g., tribal organizations providing supportive services) may include topics such as program management, data development and use, basic business skills, grant development, program and service innovations, and staff training and certification.</p><p>The bill directs the AOA, when making grants to tribal organizations to provide supportive services for older Native Americans, to prioritize organizations that will use these grants for necessary home modifications that will facilitate the ability of older Native Americans to remain at home.</p><p>The&nbsp;AOA must also report to Congress on (1) the feasibility of modeling the Native American Caregiver Support Program after the Program of Comprehensive Assistance for Family Caregivers, (2) the level of need for in-home services that include accessible home modifications for older Native Americans, and (3) the barriers to Indian tribes accessing programs for older Native Americans. This report must be made publicly available.</p><p>The Department of Labor must report to Congress on how recipients of funding under the Senior Community Service Employment Program&nbsp;are serving older Native Americans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Enhancing Native Elders' Longevity, Dignity, Empowerment, and Respect Act"
+      "title": "A bill to amend the Older Americans Act of 1965 to enhance the longevity, dignity, empowerment, and respect of older individuals who are Native Americans, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Older Americans Act of 1965 to enhance the longevity, dignity, empowerment, and respect of older individuals who are Native Americans, and for other purposes."
+      "title": "Enhancing Native Elders' Longevity, Dignity, Empowerment, and Respect Act"
     }
   ],
   "other_identifiers": [
@@ -101,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:41:35.474677Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

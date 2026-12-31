@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that paraprofessionals and education support staff should receive a living wage, have access to affordable health care and health care benefits, and have access to other specified employment benefits and working conditions.</p><p>Additionally, in recognition of the importance of collective bargaining in maintaining good working conditions, employers of paraprofessionals and education support staff should engage in good faith negotiations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -613,7 +618,8 @@
     ],
     "sponsor_bioguides": [
       "H001081"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -624,6 +630,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:26:45.710798Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

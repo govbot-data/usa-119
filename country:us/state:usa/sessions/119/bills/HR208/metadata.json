@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget deficits and national debt",
+    "Budget process",
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Budget, No Pay Act </strong></p><p>This bill withholds the salaries of Members of a chamber of Congress that has not agreed to a budget resolution for the next fiscal year&nbsp;by April 15, as required by the Congressional Budget Act of 1974.</p><p>Salaries are withheld from April 16 until the earlier of (1) the day on which the chamber of Congress agrees to a budget resolution for the next fiscal year, or (2) the last day of the Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:01:50.287077Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

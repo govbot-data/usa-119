@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Improving Retirement Security for Family Caregivers Act of 2026</strong></p><p>This bill allows certain qualified family caregivers to make additional&nbsp;contributions to a Roth Individual Retirement Account (Roth IRA).</p><p>Under current law, the maximum amount that an individual may contribute to a Roth IRA may not exceed the lesser of (1) the maximum annual contribution limit, which is adjusted annually for inflation; or (2) taxable compensation for the tax year.</p><p>The bill allows qualified family caregivers to contribute to&nbsp;a Roth IRA until the&nbsp;maximum annual contribution limit is reached, even if their taxable compensation is lower than the contribution limit. Thus, under the bill, qualified family caregivers may contribute up to $7,500 (or up to $8,600 for individuals who are age 50 or older) to a Roth IRA in 2026.</p><p>A&nbsp;<em>qualified family caregiver</em> is an unemployed or severely underemployed adult who provides 500 hours or more during one tax year of in-home care, monitoring, management, supervision, or treatment of&nbsp;an adult with special needs or a child.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:46:10.537408Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

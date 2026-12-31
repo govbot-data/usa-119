@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Intergovernmental relations",
+    "Outdoor recreation",
+    "Water quality",
+    "Water resources funding",
+    "Wetlands"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -110,7 +116,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:45:08.723869Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

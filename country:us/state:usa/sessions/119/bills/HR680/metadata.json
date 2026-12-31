@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Marriage and family status",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Caring for Survivors Act of 2025</strong></p><p>This bill increases the monthly rate of dependency and indemnity compensation payable to surviving spouses through the Department of Veterans Affairs (VA).</p><p>Dependency and indemnity compensation is a monthly payment made to eligible survivors (i.e., spouses, parents, or children) of (1) certain veterans who died as a result of a service-connected condition; (2) service members killed while on active military duty or active or inactive duty for training; or (3) veterans who did not die from a service-connected condition, but were totally disabled by a service-connected disability for a certain period of time.</p><p>The bill also (1) reduces, from 10 years to 5 years, the period of time that certain veterans must have been rated totally disabled due to a service-connected disability in order for a survivor to qualify for benefits; and (2) specifies the amount that is payable to survivors of veterans who were rated totally disabled for a period of less than 10 years before their death.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "H001081"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:38:44.977994Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

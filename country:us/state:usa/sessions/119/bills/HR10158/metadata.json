@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Europe",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intellectual property",
+    "Iran",
+    "Manufacturing",
+    "Middle East",
+    "Motor vehicles",
+    "North Korea",
+    "Russia",
+    "Technology transfer and commercialization",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -179,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T20:38:24.129385Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

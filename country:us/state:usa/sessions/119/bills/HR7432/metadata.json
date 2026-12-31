@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adoption and foster care",
+    "Child safety and welfare",
+    "Congressional oversight",
+    "Housing and community development funding",
+    "Low- and moderate-income housing",
+    "Public housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Foster Youth Housing Opportunity Act</strong></p><p>This bill expands states' permissible uses of federal funds under the John H. Chafee Foster Care Program for Successful Transition to Adulthood (Chafee program) to include supportive housing services.</p><p>The Chafee program is administered by the Department of Health and Human Services (HHS) Children's Bureau and provides funding to support youth and young adults who are in, or were formerly in, foster care with their transition to adulthood. The program is funded through formula grants awarded to child welfare agencies in states, certain territories, and participating tribes.</p><p>The bill allows states to use such funds to provide supportive services (e.g., financial counseling)&nbsp;for youth up to the age of 26 who are&nbsp;seeking to obtain or retain housing and who have experienced foster care and receive assistance under the Department of Housing and Urban Development (HUD) Section 8 Family Unification Program. </p><p>Additionally, HHS and HUD must jointly develop and issue guidance to state public child welfare agencies and public housing authorities to improve alignment and coordination of housing supportive services.</p><p>HHS, in consultation with HUD, also must report information about&nbsp;foster youth who are receiving federal housing assistance and the outcomes for such youth, including the extent to which such youth are able to access stable housing and the rates of homelessness. The&nbsp;report&nbsp;must include findings from any evaluations of state programs and recommendations for improving coordination between public child welfare agencies and federal housing programs.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><strong>Fostering the Future Act</strong></p><p>This bill expands states' permissible uses of federal funds under the John H. Chafee Foster Care Program for Successful Transition to Adulthood (Chafee program), including for supportive housing services, education and training vouchers, and workforce development opportunities.&nbsp;The&nbsp;Chafee program is administered by the Department of Health and Human Services (HHS) Children's Bureau and provides funding to support youth and young adults who are in, or were formerly in, foster care with the transition to adulthood.</p><p>Specifically, the bill increases from $5,000 to $12,000 the maximum amount for education and training vouchers. It also specifically allows these vouchers to be used for community college, postsecondary vocational institutions, apprenticeship programs, general equivalency degrees, or certain remedial education or short-term training programs.</p><p>The bill&nbsp;authorizes states to provide supportive services (e.g., financial counseling) for certain youth up to the age of 26 who are seeking to obtain or retain housing.</p><p>Additionally,&nbsp;HHS and the Department of Housing and Urban Development must issue joint&nbsp;guidance to state child welfare agencies and public housing authorities to improve coordination of housing supportive services.</p><p>Further, states must certify that their processes (1) consider certain legal issues affecting housing, education, employment, and family connections of current and former foster youth; and (2) provide eligible youth with information about&nbsp;available services through the&nbsp;Maternal, Infant, and Early Childhood Home Visiting Program.</p><p>The bill&nbsp;also authorizes states to provide tailored case management for youth who are or will be&nbsp;parents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend section 477 of the Social Security Act to improve coordination with Federal housing assistance programs for youth who have experienced foster care."
+      "title": "Foster Youth Housing Opportunity Act"
     },
     {
       "note": "",
-      "title": "Foster Youth Housing Opportunity Act"
+      "title": "To amend section 477 of the Social Security Act to improve coordination with Federal housing assistance programs for youth who have experienced foster care."
     },
     {
       "note": "",
@@ -450,7 +466,8 @@
     ],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -461,6 +478,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:15:58Z",
     "text_extraction_latest_update": "2026-12-17T12:18:09.023678Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:15:58Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:15:58Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

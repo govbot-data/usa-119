@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Land transfers",
+    "Minnesota"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Lake Winnibigoshish Land Exchange Act of 2025</strong></p><p>This bill directs the Forest Service to exchange specified land along the shoreline of Lake&nbsp;Winnibigoshish (commonly known as Lake Winnie) in the Chippewa National Forest in Minnesota for specified land owned by Big Winnie Land and Timber, LLC (BWLT), if BWLT offers to make the exchange. The land acquired by the Forest Service must be added to and managed as part of Chippewa National Forest.&nbsp;</p><p>The bill outlines requirements and conditions for the exchange. For example, the Forest Service must reserve an easement for road access to certain land in the forest. The bill also conditions the exchange on the satisfactory completion of a Phase I Environmental Site Assessment by BWLT&nbsp;before the nonfederal land is accepted in the exchange.</p><p>In addition, the exchange must&nbsp;be for equal value or the values must be equalized by a cash payment, subject to an exception.</p><p>Finally, the bill directs&nbsp;BWLT to pay all closing costs associated with the exchange.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -347,7 +357,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -358,6 +369,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:11Z",
     "text_extraction_latest_update": "2026-12-24T13:09:19.892443Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:11Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:11Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

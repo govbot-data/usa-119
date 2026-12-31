@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Adoption and foster care",
+    "Commemorative events and holidays",
+    "Congressional tributes"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -374,7 +378,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -385,6 +390,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:57:56.639785Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Poverty and welfare assistance",
+    "State and local finance",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Preventing Waste, Fraud, and Abuse in TANF Act</strong></p><p>This bill limits how and when states may use Temporary Assistance for Needy Families (TANF) funds and establishes an eligibility threshold for all TANF-funded assistance and services.</p><p>Currently, each state sets its own eligibility threshold for TANF-funded cash assistance. The bill establishes an upper limit on eligibility applicable to all assistance and services (including non-cash benefits) funded by TANF family assistance grants. Under this provision, only families with income under 200% of the federal poverty guidelines may receive TANF-funded assistance and services.</p><p>Further, the bill generally requires states to obligate TANF funds by the end of the fiscal year after they are paid and to spend funds by the end of the second fiscal year after they are paid. However, states may reserve a specified portion of their TANF funds for future use. (There is currently no requirement to use&nbsp;TANF funds within a specified period.)</p><p>The bill also explicitly requires states to use federal TANF funds to supplement, not replace, state and local funding for TANF-supported programs. (Current law requires states to spend a specified minimum amount on TANF-eligible activities and populations, known as the <em>maintenance of effort</em> requirement.)</p><p>States must also take specified steps to track and report on improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients). Within one year of enactment, HHS must submit to Congress a plan to reduce or eliminate improper payments made by states under the TANF program within 10 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -370,7 +382,8 @@
     ],
     "sponsor_bioguides": [
       "C001126"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -381,6 +394,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:51:40.670839Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

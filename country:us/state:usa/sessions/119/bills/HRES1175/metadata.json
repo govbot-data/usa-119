@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "This resolution provides for the consideration of the bill (H.R. 8035) to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through October 20, 2027, and for other purposes."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -169,7 +177,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001189"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:58:40.407857Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

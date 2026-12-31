@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child health",
+    "Sex, gender, sexual orientation discrimination",
+    "Surgery and anesthesia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Protecting Resources Of Taxpayers to Eliminate Childhood Transgender Surgeries Act of 2025"
+      "title": "To prohibit Federal funds from being used to provide certain gender transition procedures to minors."
     },
     {
       "note": "",
-      "title": "To prohibit Federal funds from being used to provide certain gender transition procedures to minors."
+      "title": "Protecting Resources Of Taxpayers to Eliminate Childhood Transgender Surgeries Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -445,7 +449,8 @@
     ],
     "sponsor_bioguides": [
       "M001218"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -456,6 +461,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:54:34.224787Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

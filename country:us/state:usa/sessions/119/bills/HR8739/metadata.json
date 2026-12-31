@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Government lending and loan guarantees",
+    "Hazardous wastes and toxic substances",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Pollution liability"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000558"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:04:28.659513Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

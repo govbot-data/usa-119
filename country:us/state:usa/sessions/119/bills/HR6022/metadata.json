@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sgt. Walter F. Hartnett IV Green Star Veterans Service Act</strong></p><p>This bill requires the Department of Veterans Affairs to design and designate the Green Star Service Flag to identify next of kin of veterans who died of suicide on or after September 11, 2001. An individual who is next of kin of such a veteran may display the flag.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "B001327"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:00:40.269333Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

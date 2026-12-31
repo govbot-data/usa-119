@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This resolution provides for the consideration of&nbsp;S.J. Res. 13 and S.J. Res. 31, which nullify specified agency rules, and certain resolutions related to establishing budgetary levels for&nbsp;FY2025 through FY2034.&nbsp;</p><p>The resolution waives all points of order against the consideration of&nbsp;S.J. Res. 13, which nullifies the final rule issued by the Department of the Treasury\u2019s Office of the Comptroller of the Currency titled <em>Business Combinations Under the Bank Merger Act</em>, and S.J. Res. 31, which nullifies the Environmental Protection Agency rule titled <em>Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act.</em></p><p>The resolution also waives a House rule requiring a two-thirds vote to consider a report&nbsp;from the Committee on Rules on the same day it is presented to the House with respect to any resolution reported through the legislative day of May 23, 2025, relating to Title II of&nbsp;H.Con. Res. 14.&nbsp;Title II&nbsp;sets forth instructions to House and Senate committees to develop legislation related to budgetary levels for&nbsp;FY2025&nbsp;through FY2034.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -210,7 +218,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -221,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:12:12.245095Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

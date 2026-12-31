@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution congratulates the Jewish War Veterans of the United States on the 129th anniversary of its founding and recognizes the organization for its dedication to the welfare of veterans, the Jewish community, and the nation.</p><p>The resolution also affirms the importance of the Jewish War Veterans\u2019 ongoing work in ensuring the sacrifices of veterans and lessons of history are never forgotten.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000034"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:20:48.681888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

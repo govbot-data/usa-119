@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Data collection, sharing, protection",
+    "Government studies and investigations",
+    "Law enforcement officers",
+    "Mental health",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Law Enforcement Officer Safety and Wellness Through Data Act of 2025</strong></p><p>This bill requires the Department of Justice to report on (1) targeted attacks on law enforcement officers, (2) the feasibility of incorporating such attacks into existing crime reporting systems, and (3) the mental health resources that are available to law enforcement officers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -582,7 +593,8 @@
     ],
     "sponsor_bioguides": [
       "M001236"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -593,6 +605,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:41:46.883718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

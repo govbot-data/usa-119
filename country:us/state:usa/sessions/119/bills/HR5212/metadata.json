@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment and training programs",
+    "Higher education",
+    "Minority and disadvantaged businesses",
+    "Public-private cooperation",
+    "Small business"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -100,7 +106,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001221"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:34:12.243280Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Defund Government-Sponsored Propaganda Act</strong></p><p>This bill prohibits federal funding of the Public Broadcasting Service (PBS), National Public Radio (NPR), and any successor organization to PBS or NPR. The prohibition extends to the payment of dues to or the purchase of programming from PBS or NPR by a public broadcast station using federal funds.&nbsp;</p><p>The bill also directs the Corporation for Public Broadcasting to transfer to the Department of the Treasury for the purpose of reducing the public debt an amount equal to certain funding that would have otherwise been provided to PBS or NPR in FY2025-FY2027.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:33:53.220171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

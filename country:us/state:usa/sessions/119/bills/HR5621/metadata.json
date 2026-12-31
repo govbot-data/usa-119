@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Physical Therapist Workforce and Patient Access Act of 2025</strong></p><p>This bill expands certain health professional programs and Medicare covered services to include physical therapists.</p><p>Specifically, the bill expands the National Health Service Corps to include physical therapists and provides for the designation of specific health professional target areas for physical therapists under the program. The bill also expands covered services of rural health clinics and federally qualified health centers under Medicare to include physical therapy services.</p><p>The bill increases funds for FY2025 for the corps and requires a certain amount of funds to be used for student loan repayments for participating physical therapists in the National Health Service Corps Loan Repayment Program.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -405,7 +410,8 @@
     ],
     "sponsor_bioguides": [
       "D000197"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -416,6 +422,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:07:30.348406Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

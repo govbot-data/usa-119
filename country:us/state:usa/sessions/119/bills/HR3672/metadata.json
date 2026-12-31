@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Securities Research Modernization Act</strong></p><p>This bill allows a securities broker or dealer to publish or distribute a research report on a proposed public offering by any issuer without it being considered an offer to sell securities for purposes of registration requirements. Currently, only reports published or distributed regarding a proposed public offering by an emerging growth company fall under this exception.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:32:08.984906Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

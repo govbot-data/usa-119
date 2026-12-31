@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Community life and organization",
+    "Congressional tributes",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates the week of October 5-October 11, 2025, as National Community Policing Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -146,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:25:12.684676Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

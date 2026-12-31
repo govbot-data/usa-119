@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional oversight",
+    "Employee hiring",
+    "Law enforcement administration and funding",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Project Safe Neighborhoods Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 the Project Safe Neighborhoods grant program within the Department of Justice.</p><p>The bill also allows funds under the program to be used for</p><ul><li>hiring crime analysts to assist with violent crime reduction efforts;</li><li>the cost of overtime for law enforcement officers, prosecutors, and law enforcement assistants who assist with the program;</li><li>purchasing, implementing, and using technology to assist with violent crime reduction efforts; and</li><li>supporting multijurisdictional task forces.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -152,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:46:35.454096Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pay Less at the Pump Act of 2026</strong></p><p>This bill eliminates the excise tax on domestic crude oil and imported petroleum products (known as the petroleum Superfund tax rate) beginning on January 1, 2026. The bill also eliminates the authority for advances to the Hazardous Substance Superfund from the General Fund of the U.S. Treasury.</p><p>Under current law, the petroleum Superfund tax rate imposed is 27 cents per barrel (in 2026 and indexed annually for inflation). Amounts collected from this tax are deposited into the Hazardous Substance Superfund, which finances the remediation of certain environmentally contaminated sites. &nbsp;</p><p>Further, under current law, the authority for advances to be appropriated to the Hazardous Substance Superfund extends through 2032.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "C001126"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:00:50.214474Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

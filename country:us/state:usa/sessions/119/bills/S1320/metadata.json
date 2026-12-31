@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Medical research",
+    "Military medicine",
+    "Research administration and funding",
+    "Veterans' medical care",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Servicewomen and Veterans Menopause Research Act</strong></p><p>This bill requires the Department of Defense (DOD) to coordinate with the Department of Veterans Affairs (VA) to evaluate and report on research related to menopause,&nbsp;perimenopause, or mid-life women\u2019s health among members and former members of the uniformed services (i.e., Army, Navy, Air Force, Marine Corps, Space Force, Coast Guard, the commissioned corps of the Public Health Service, and the commissioned corps of the National Oceanic and Atmospheric Administration).</p><p>Such evaluation must also examine (1) any gaps in knowledge and research on menopause treatments and the relation of service in the uniformed services to&nbsp;perimenopause and menopause, (2) the availability and uptake of professional training resources for DOD- or VA-employed providers relating to mid-life women\u2019s health, and (3) the availability of and uptake of treatments for women in the uniformed services or veterans who are experiencing perimenopause or menopause. The report must include a strategic plan that resolves the gaps in knowledge and research.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -260,7 +272,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -271,6 +284,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:08:11.064096Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fire Information and Reaction Enhancement Act of 2025 or the FIRE Act of 2025</strong></p><p>This bill establishes certain programs to improve wildfire forecasting and detection within the National Oceanic and Atmospheric Administration (NOAA).</p><p>Specifically, NOAA is directed to establish one or more weather research testbeds with industry and academic partners. (Testbeds are collaborative spaces where researchers and forecasters work together to integrate new observation systems into models, test and streamline data assimilation methods, and otherwise improve weather products and services for the benefit of the public.)</p><p>Further, NOAA is directed to establish an additional program to develop and extend accurate wildfire forecasts and warnings in order to reduce injury, loss of life, and property damage. Through this program, NOAA may develop, test, and deploy satellite detection, fuel moisture and danger assessments, and atmosphere and fire modeling, among other tools.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to maintain a program that improves wildfire forecasting and detection, and for other purposes."
+      "title": "Fire Information and Reaction Enhancement Act of 2025"
     },
     {
       "note": "",
-      "title": "Fire Information and Reaction Enhancement Act of 2025"
+      "title": "To direct the Administrator of the National Oceanic and Atmospheric Administration to maintain a program that improves wildfire forecasting and detection, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -265,7 +270,8 @@
     ],
     "sponsor_bioguides": [
       "C001080"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -276,6 +282,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:13:35.981171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

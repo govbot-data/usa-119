@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Monuments and memorials",
+    "New York State",
+    "Parks, recreation areas, trails",
+    "Public-private cooperation"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act</strong></p><p>This bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario.</p><p>Under the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access.</p><p>Interior may also enter into cooperative agreements for the provision of interpretive and educational resources in the park.</p><p>Interior must complete a general management plan for the park within a specified period.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,6 +222,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:24Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -331,7 +354,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -340,8 +364,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:24Z",
+    "logs_latest_update": "2026-12-31T13:58:01Z",
     "text_extraction_latest_update": "2026-12-22T13:19:57.838902Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

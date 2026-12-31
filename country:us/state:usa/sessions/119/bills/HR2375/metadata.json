@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Atlantic Ocean",
+    "Marine and coastal resources, fisheries",
+    "Regional and metropolitan planning",
+    "Rhode Island"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -125,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "M001223"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:36:47.490368Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

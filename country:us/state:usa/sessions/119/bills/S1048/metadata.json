@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong></strong><strong>Connecting Small Businesses with Career and Technical Education Graduates Act</strong></p><p>This bill includes within the responsibilities of Small Business Development Centers and Women's Business Centers the provision of assistance to small businesses in hiring graduates from career and technical education programs and to graduates of such programs in starting small businesses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:16:44.204719Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

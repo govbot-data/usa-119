@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accidents",
+    "Commemorative events and holidays",
+    "Roads and highways",
+    "State and local government operations",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for the goals and ideals of a National Move Over Law Day. It also urges national, state, and regional incident management organizations to spread awareness and promote the existence of, and adherence to, state move over laws.</p><p><em>Move over laws</em> generally require motorists to move at least one lane over when an emergency or rescue activity is taking place, including&nbsp;on the shoulder or side of the roadway, or, if the motorist is unable to do so safely, to slow down and pass the scene with caution.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -110,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:57:18.855442Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Medicaid Bump Act</b></p> <p>This bill increases the Medicaid federal matching rate, also known as the Federal Medical Assistance Percentage (FMAP), for behavioral health expenses that exceed prior levels (i.e., as of March 31, 2019). The Centers for Medicare &amp; Medicaid Services must specify which services are eligible for the increased FMAP. States must use funds to supplement state funding for programs in effect as of April 1, 2021, and to increase the capacity, efficiency, and quality of services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "T000469"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:30:24.430546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

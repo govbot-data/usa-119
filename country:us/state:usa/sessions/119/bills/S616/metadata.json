@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Federally chartered organizations",
+    "Lawyers and legal services"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Foundation of the Federal Bar Association Charter Amendments Act of 2025</strong></p><p>This bill revises the federal charter for the Foundation of the Federal Bar Association to shift authority from the charter to the bylaws.</p><p>Specifically, it makes the following changes:</p><ul><li>removes the requirement for&nbsp;the foundation to be incorporated and domiciled in the District of Columbia;</li><li>requires the board of directors to decide, and specify in the bylaws, the location of the principal office;</li><li>specifies that the bylaws\u2014not the charter\u2014must provide for the terms of membership, the responsibilities of the board of directors, and the election of officers;</li><li>prohibits a director or officer, in his or her corporate capacity, from contributing to, supporting, or participating in political activities;</li><li>allows income and assets of the corporation to be used to reasonably compensate or reimburse expenses of an officer, director, or member; to award a grant to the Federal Bar Association chapter of an officer, director, or member; and to reasonably compensate employees;</li><li>expands a prohibition on loans for directors and officers to include members and employees; and</li><li>specifies that on dissolution or final liquidation, any remaining assets must be distributed as provided by the board of directors instead of deposited in the Treasury.</li></ul>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Foundation of the Federal Bar Association Charter Amendments Act of 2025</strong></p><p>This act revises the federal charter for the Foundation of the Federal Bar Association to shift authority from the charter to the bylaws.</p><p>Specifically, it makes the following changes:</p><ul><li>removes the requirement for&nbsp;the foundation to be incorporated and domiciled in the District of Columbia;</li><li>requires the board of directors to decide, and specify in the bylaws, the location of the principal office;</li><li>specifies that the bylaws\u2014not the charter\u2014must provide for the terms of membership, the responsibilities of the board of directors, and the election of officers;</li><li>prohibits a director or officer, in his or her corporate capacity, from contributing to, supporting, or participating in political activities;</li><li>allows income and assets of the corporation to be used to reasonably compensate or reimburse expenses of an officer, director, or member; to award a grant to the Federal Bar Association chapter of an officer, director, or member; and to reasonably compensate employees;</li><li>expands a prohibition on loans for directors and officers to include members and employees; and</li><li>specifies that on dissolution or final liquidation, any remaining assets must be distributed as provided by the board of directors instead of deposited in the Treasury.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -323,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -334,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:28:15.607309Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

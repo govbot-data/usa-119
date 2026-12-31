@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government trust funds",
+    "Roads and highways",
+    "Transportation programs funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Highway Funding Transferability Improvement Act</strong></p><p>This bill increases the amount of federal highway program funds that a state may reallocate annually between designated programs.&nbsp;</p><p>Specifically, for the following programs, the bill allows a state to reallocate up to 75%&nbsp;(currently, 50%)&nbsp;of the annual funding for each program to any of the other programs:</p><ul><li>National Highway Performance Program;</li><li>Surface Transportation Block Grant Program;</li><li>Highway Safety Improvement Program;</li><li>Congestion Mitigation and Air Quality Improvement Program;</li><li>National Highway Freight Program;</li><li>Carbon Reduction Program; and</li><li>Promoting Resilient Operations for Transformative, Efficient, and Cost-Saving Transportation Formula Program (also known as the PROTECT Formula Program).</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -113,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:56:26.998958Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

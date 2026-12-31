@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6005",
-  "title": "A bill to amend the Federal Land Policy and Management Act of 1976 to modify certain provisions relating to liability for vegetation management, facility inspection, and operation and maintenance activities relating to electric transmission and distribution facility rights-of-way.",
+  "title": "Forest Protection and Electric Reliability Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Federal Land Policy and Management Act of 1976 to modify certain provisions relating to liability for vegetation management, facility inspection, and operation and maintenance activities relating to electric transmission and distribution facility rights-of-way."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6005"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6005is/xml/BILLS-119s6005is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6005is/pdf/BILLS-119s6005is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +98,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:57Z",
     "text_extraction_latest_update": "2026-12-18T11:57:38.710102Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:57Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:57Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

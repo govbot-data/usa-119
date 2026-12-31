@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Crimes against property",
+    "Criminal procedure and sentencing",
+    "Department of Homeland Security",
+    "Executive agency funding and structure",
+    "Internet, web applications, social media",
+    "Organized crime",
+    "Retail and wholesale trades",
+    "Supply chain"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Combating Organized Retail Crime Act<br/></strong></p><p>This bill expands federal enforcement of criminal offenses related to organized retail and supply chain crime. The term <em>organized retail and supply chain crime</em> includes criminal offenses involving the interstate transportation of stolen property, the sale or receipt of stolen goods, or theft from an interstate or foreign shipment&nbsp;that is committed by, in coordination with, or at the instruction of an organization.</p><p>First, with respect to criminal offenses involving the interstate transportation of stolen property or the sale or receipt of stolen goods, the bill broadens the scope of conduct that qualifies as offenses by allowing prosecutions to be based on the aggregate value of stolen items over a 12-month period. Additionally, the bill makes the offenses predicate offenses (i.e., underlying offenses) for prosecutions under the federal money laundering statute and authorizes the criminal forfeiture of any property obtained from the proceeds of an offense.</p><p>Second, with respect to criminal offenses involving theft from an interstate or foreign shipment, the bill also makes an offense an underlying offense for prosecution under the federal money laundering statute and authorizes the criminal forfeiture of any associated&nbsp;property.</p><p>Third, the bill expands the federal money laundering statute to include offenses involving general-use prepaid cards, gift certificates, or store&nbsp;gift cards.</p><p>Finally, the bill temporarily establishes a center&nbsp;within the Department of Homeland Security to coordinate federal law enforcement activities related to organized retail and supply chain crime.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -535,7 +550,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -546,6 +562,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:33:17.195148Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

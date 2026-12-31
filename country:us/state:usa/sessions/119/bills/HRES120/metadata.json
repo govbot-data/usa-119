@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns Azerbaijan for its treatment of Dr. Gubad Ibadoghlu, practice of wrongful detention,&nbsp;and&nbsp;suppression of academic freedom. The resolution also calls for Dr. Ibadoghlu's immediate and unconditional release and for the Department of State to prioritize his well-being and release in all engagements with Azerbaijan.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -632,7 +637,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -643,6 +649,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:55Z",
     "text_extraction_latest_update": "2026-12-12T18:48:59.153218Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:55Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:55Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

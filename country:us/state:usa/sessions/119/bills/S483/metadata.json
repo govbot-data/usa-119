@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Drug safety, medical device, and laboratory regulation",
+    "Internet, web applications, social media",
+    "Marketing and advertising",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -112,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "K000383"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:29:07.293296Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Advisory bodies",
+    "Census and government statistics",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Higher education",
+    "Labor market",
+    "Student aid and college costs",
+    "Student records",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>College Transparency Act</strong></p><p>This bill requires the National Center for Education Statistics (NCES) to establish a secure and privacy-protected data system that contains information about postsecondary students.</p><p>Specifically, the data system must</p><ul><li>evaluate student enrollment patterns, progression, completion, and postcollegiate outcomes, and higher education costs and financial aid;</li><li>provide complete and customizable information for students and families making decisions about postsecondary education;</li><li>reduce the requirements for reporting by institutions of higher education; and</li><li>periodically match with other federal systems of data.</li></ul><p>The bill also establishes a postsecondary student data system advisory committee.</p><p>The Department of Education (ED) and&nbsp;NCES must (1)&nbsp;provide dedicated and adequate staffing at ED to implement the bill's requirements, and (2) report to Congress&nbsp;on a quarterly basis&nbsp;regarding the progress of implementing the bill's requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -474,7 +490,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -485,6 +502,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:40Z",
     "text_extraction_latest_update": "2026-12-22T13:21:29.920238Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

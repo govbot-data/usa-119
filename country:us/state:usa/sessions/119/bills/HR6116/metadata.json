@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safe Hydration is an American Right in Energy Development Act of 2025</strong></p><p>This bill requires hydraulic fracturing operations to test for and report on&nbsp;underground sources of drinking water that are contaminated by&nbsp;such operations. Hydraulic fracturing, or fracking, is a process to extract underground resources such as oil or gas from a geologic formation by injecting water, a propping agent (e.g., sand), and chemical additives into a well under enough pressure to fracture the geological formation.</p><p>Specifically, this bill modifies&nbsp;requirements governing state underground injection control programs. In order to obtain primary enforcement responsibility for&nbsp;such&nbsp;programs, states must prohibit the underground injection of fluids or propping agents pursuant to hydraulic fracturing operations related to oil, gas, or geothermal production activities unless the hydraulic fracturing operations agree to test for and report on contamination of drinking water.</p><p>Hydraulic fracturing operations are exempted from those testing and reporting requirements if there is no accessible underground source of drinking water within a radius of one mile of the site where the operations occur.</p><p>The Environmental&nbsp;Protection Agency&nbsp;must establish and maintain a publicly accessible and searchable database of the testing results.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -270,7 +275,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +287,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:31:22.198900Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

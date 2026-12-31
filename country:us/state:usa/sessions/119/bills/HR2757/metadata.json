@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Audiology Access Improvement Act of 2025</strong></p><p>This bill provides for Medicare coverage of certain audiology services. Specifically, the bill expands coverage to include diagnostic and treatment services that are furnished by audiologists and that would otherwise be covered if provided by a physician, including incidental services, regardless of whether such services are provided pursuant to a referral from, or under the supervision of, a physician or other health care practitioner.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -447,7 +452,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -458,6 +464,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:24:58.661338Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

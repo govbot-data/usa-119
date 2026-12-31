@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Put School Counselors Where They're Needed Act</b></p> <p>This bill directs the Department of Education to implement a demonstration project providing competitive, four-year grants to at least 10 secondary schools that have a four-year adjusted cohort graduation rate of 60% or lower, for the provision of additional school counselors and counselor resources.</p> <p>The additional school counselors must primarily serve students identified as being at risk of not graduating in four years.</p> <p>Grantees that demonstrate progress in improving their graduation rates&nbsp;shall be&nbsp;eligible for subsequent grants. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "S001156"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:46:25.837696Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

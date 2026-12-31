@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crime victims",
+    "Government trust funds"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Crime Victims Fund Stabilization Act of 2025</strong></p><p>This bill adds a new source of revenue for the Crime Victims Fund (CVF). Specifically, the bill requires certain civil monetary penalties collected from settlements and judgments in cases involving fraud and false claims against the federal government to be deposited into the CVF through FY2029.&nbsp;</p><p>The CVF supports federal, state, and local programs and activities to compensate and assist victims of crimes. Currently, the CVF is funded by deposits from a variety of sources, including federal criminal fines, penalties, and assessments; forfeited bail bonds; and certain other gifts, donations, and bequests.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -3178,7 +3186,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -3189,6 +3198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:23:55.671457Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

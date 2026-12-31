@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Motor vehicles",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses support for the designation of May 2025 as Motorcycle Safety Awareness Month. It also recognizes the contribution of motorcycles to transportation.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -138,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:48:23.267154Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

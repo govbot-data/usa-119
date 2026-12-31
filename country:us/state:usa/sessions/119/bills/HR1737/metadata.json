@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Government buildings, facilities, and property",
+    "Government studies and investigations",
+    "Virgin Islands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires the National Telecommunications and Information Administration to submit a report to Congress that assesses the feasibility, value, cost, and security implications&nbsp;of a submarine fiber optic cable to connect the contiguous United States, the U.S. Virgin Islands, Ghana, and Nigeria.&nbsp;The report must include, among other topics, an assessment of the potential establishment of a data center and high-security cloud services facility in the U.S. Virgin Islands for certain national security communications.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -282,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "P000610"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -293,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:39:09.104697Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

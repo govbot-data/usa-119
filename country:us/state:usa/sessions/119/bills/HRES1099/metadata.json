@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Iran",
+    "Middle East",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution states that the House of Representatives declares it is the policy of the United States that Iran continues to be the largest state sponsor of terrorism.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -200,7 +209,8 @@
     ],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +221,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:58:06.805560Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

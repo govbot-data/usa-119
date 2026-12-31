@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Income tax rates",
+    "Tax administration and collection, taxpayers",
+    "U.S. territories and protectorates",
+    "Virgin Islands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Territorial Tax Parity and Fairness Act </strong></p><p>This bill excepts individuals who are bona fide residents of the Virgin Islands from including in gross income for U.S. federal tax purposes subpart F income received from certain corporations if such income may be sourced to the Virgin Islands.</p><p>Under current law, a U.S. shareholder of a controlled foreign corporation generally is required to include in gross income their pro rata share of dividends, interest, rent, royalties, and certain other types of income of the controlled foreign corporation (collectively known as subpart F income). A U.S. shareholder is a U.S. person (citizen, resident, domestic partnership or corporation, trust, or estate) that owns a certain percentage of stock in the controlled foreign corporation.</p><p>However, under current law, the definition of a U.S. person does not include individuals who are bona fide residents of the U.S. territories of Puerto Rico, Guam, America Samoa, and the Northern&nbsp;Mariana Islands who receive subpart F income from controlled foreign corporations that meets certain requirements for being sourced to the territory or being connected to or derived from a trade or business in the territory.</p><p>This bill expands the exceptions from the definition of a U.S. person for purposes of the subpart F income tax rules, to include individuals who are bona fide residents of the Virgin Islands and receive subpart F income from a controlled foreign corporation organized under the laws of the Virgin Islands if the subpart F income may be sourced to the Virgin Islands.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000610"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:22:36.715589Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

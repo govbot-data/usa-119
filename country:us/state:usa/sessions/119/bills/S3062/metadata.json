@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Computers and information technology",
+    "Criminal procedure and sentencing",
+    "Data collection, sharing, protection",
+    "Department of Justice",
+    "Internet, web applications, social media",
+    "Pornography",
+    "Sex offenses",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Guidelines for User Age-verification and Responsible Dialogue Act of 2026 or the GUARD Act</strong></p><p>This bill establishes requirements for and limitations on entities that provide publicly available&nbsp;artificial intelligence (AI) chatbots, including AI companions.</p><p>Under the bill, an&nbsp;<em>AI chatbot</em> is an application or program that simulates human conversation by generating responses to user prompts. An <em>AI companion</em> is a type of AI chatbot that simulates a sustained interpersonal relationship or emotional interaction with the user.</p><p>The bill makes it a federal crime to provide an AI&nbsp;chatbot&nbsp;that exposes minors to sexual content or encourages minors to commit suicide or carry out nonsuicidal self-injury, unlawful physical or sexual violence, or homicide. A violation is subject to a criminal fine of up to $250,000 per offense.</p><p>Additionally, the bill prohibits minors from accessing AI companions. Under the bill, an entity that provides an AI chatbot must require each individual who accesses an AI companion to set up a user account and must also verify that the user is an adult. A violation is subject to a civil penalty of up to $250,000 per violation.</p><p>Finally, the bill requires an AI chatbot that is publicly available&nbsp;to disclose that the AI chatbot is not a human and is not a licensed professional (e.g. doctor, lawyer, or therapist). A violation is subject to a civil penalty of up to $250,000 per violation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +33,11 @@
     },
     {
       "note": "",
-      "title": "Guidelines for User Age-verification and Responsible Dialogue Act of 2026"
+      "title": "A bill to require artificial intelligence chatbots to implement age verification measures and make certain disclosures, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to require artificial intelligence chatbots to implement age verification measures and make certain disclosures, and for other purposes."
+      "title": "Guidelines for User Age-verification and Responsible Dialogue Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -327,7 +345,8 @@
     ],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -338,6 +357,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:12:59.256017Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

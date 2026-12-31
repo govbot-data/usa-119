@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Colorado",
+    "Dams and canals",
+    "Geography and mapping",
+    "Land transfers",
+    "Water storage"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Crystal Reservoir Conveyance Act</strong></p><p>This bill directs the Forest Service to convey specified property and water rights in&nbsp;Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.</p><p>The property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir.</p><p>The conveyance must (1) convey fee simple title to the land; (2) be subject to existing valid rights and easements; and (3) be completed at no cost to the city, except for costs related to necessary surveys.</p><p>The conveyance must also be subject to a reversionary interest whereby if the land is used in a manner that violates the conveyance, the land shall revert to the United States, subject to the discretion of the Forest Service.&nbsp;</p><p>In addition to holding the land open to the public for recreational purposes, the city must assume responsibly for Full Moon Dam and must not conduct unneeded development or commercial operations, nor alter Crystal Reservoir in a manner that would harm wetlands located upstream, subject to certain conditions.&nbsp;</p><p>After the completion of this conveyance, the Forest Service&nbsp;must recognize a perpetual easement for the site known as Red Mountain Ditch for use by the city&nbsp;for specified activities related to Crystal Reservoir.&nbsp;</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Crystal Reservoir Conveyance Act</strong></p><p>This bill directs the Forest Service to convey specified property and water rights in&nbsp;Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.</p><p>The property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir.</p><p>The conveyance must (1) convey fee simple title to the land; (2) be subject to existing valid rights and easements; and (3) be completed at no cost to the city, except for costs related to necessary surveys.</p><p>The conveyance must also be subject to a reversionary interest whereby if the land is used in a manner that violates the conveyance, the land shall revert to the United States, subject to the discretion of the Forest Service.&nbsp;</p><p>In addition to holding the land open to the public for recreational purposes, the city must assume responsibility for Full Moon Dam and must not conduct unneeded development or commercial operations, nor alter Crystal Reservoir in a manner that would harm wetlands located upstream, subject to certain conditions.&nbsp;</p><p>After the completion of this conveyance, the Forest Service&nbsp;must recognize a perpetual easement for the site known as Red Mountain Ditch for use by the city&nbsp;for specified activities related to Crystal Reservoir.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,6 +226,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:25Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:55Z"
+      }
     }
   ],
   "sponsorships": [
@@ -326,7 +353,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -335,8 +363,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:25Z",
+    "logs_latest_update": "2026-12-31T13:57:55Z",
     "text_extraction_latest_update": "2026-12-22T13:21:02.230681Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:25Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:25Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

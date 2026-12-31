@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disability and paralysis",
+    "Disability assistance",
+    "Marriage and family status",
+    "Poverty and welfare assistance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -101,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:42:29.713370Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

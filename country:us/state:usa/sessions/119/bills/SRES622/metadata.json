@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural education",
+    "Alaska",
+    "Commemorative events and holidays",
+    "Elementary and secondary education",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution supports the designation of February 21-28, 2026, as National FFA (Future Farmers of America) Week.</p><p>It also celebrates the 50th anniversary of the chartering of Alaska as a State FFA Association of the National FFA Organization.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -566,7 +577,8 @@
     ],
     "sponsor_bioguides": [
       "Y000064"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -577,6 +589,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:05:31.539030Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

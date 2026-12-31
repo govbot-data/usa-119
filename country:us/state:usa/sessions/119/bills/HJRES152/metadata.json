@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Citizenship and naturalization",
+    "Constitution and constitutional amendments",
+    "Elections, voting, political campaign regulation",
+    "State and local government operations",
+    "Voting rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution proposes a constitutional amendment specifying that only U.S. citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -298,7 +309,8 @@
     ],
     "sponsor_bioguides": [
       "L000597"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -309,6 +321,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:22Z",
     "text_extraction_latest_update": "2026-12-22T13:20:08.708989Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:22Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:22Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

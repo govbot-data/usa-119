@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Criminal investigation, prosecution, interrogation",
+    "Fraud offenses and financial crimes",
+    "Small Business Administration"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -281,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:51:32.922951Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

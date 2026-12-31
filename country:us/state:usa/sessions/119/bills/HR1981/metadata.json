@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Housing and community development funding",
+    "Housing industry and standards",
+    "Indian social and development programs",
+    "Landlord and tenant",
+    "Public housing",
+    "Veterans' loans, housing, homeless programs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -168,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "C001061"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -179,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:47:53.139071Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

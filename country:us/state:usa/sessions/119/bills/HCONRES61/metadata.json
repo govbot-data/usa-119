@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Latin America",
+    "Military operations and strategy",
+    "Presidents and presidential powers, Vice Presidents",
+    "Terrorism",
+    "War and emergency powers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities with any presidentially designated terrorist organization in the Western Hemisphere unless a declaration of war or authorization to use military force for such purpose&nbsp;has been enacted.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -560,7 +571,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -571,6 +583,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:36:39.904895Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Government information and archives",
+    "Office of Management and Budget (OMB)",
+    "Political representation",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -380,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "F000246"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -391,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:36:59.862334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

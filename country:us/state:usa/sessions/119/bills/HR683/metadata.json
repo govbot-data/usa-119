@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Military medicine",
+    "Military personnel and dependents",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Combat Veterans Pre-Enrollment Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to establish a program to carry out all activities necessary to permit certain members of the Armed Forces to elect to enroll in the VA health care system on the date of separation of such members from active service. Specifically, the program is for those who served on active duty in a theater of combat operations during a period of war after the Persian Gulf War or in combat against a hostile force during a period of hostilities after November 11, 1998.</p><p>The VA must, in conjunction with the Department of Defense (DOD) and Department of Homeland Security, establish a mechanism to permit a member of the Armed Forces to elect to pre-enroll in the VA health care system during the 180-day period preceding the date of separation of the member from active service.</p><p>The VA-DOD Joint Executive Committee must brief Congress on the efforts to implement such a mechanism under the program.</p><p>The Government Accountability Office must report on the program and include recommendations with respect to methods to improve the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -208,7 +220,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -219,6 +232,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:02:46.783532Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

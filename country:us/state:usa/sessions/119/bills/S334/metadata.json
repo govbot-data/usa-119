@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>American Values Act</strong></p><p>This bill expands restrictions on using U.S. foreign assistance to pay for or promote abortions, involuntary sterilizations, or other related activities.</p><p>Specifically, the bill expands existing prohibitions, including prohibitions against using foreign assistance to pay for abortions or involuntary sterilization for family planning, to apply to all assistance provided under the Foreign Assistance Act of 1961 (FAA). (Currently, these prohibitions apply to only certain parts of the FAA.)</p><p>Furthermore, assistance provided under the FAA may not be made available to (1) pay for lobbying for or against abortion, or (2) any organization that supports a program of coercive abortion or involuntary sterilization. (These prohibitions have typically been in appropriations acts, but the bill would make the prohibitions a permanent part of the FAA.)</p><p>The bill also makes permanent a prohibition against using funds made available to the Peace Corps to pay for abortions except&nbsp;when the pregnancy is the result of rape or&nbsp;incest or when the life of the mother would be endangered if the fetus were carried to term.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,7 +219,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T20:00:51.096086Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

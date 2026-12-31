@@ -6,16 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Higher education",
+    "Military education and training"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Maintaining Academy Culture and Assuring Retention of Tradition, Honor, and Unity of the Republic Act"
+      "title": "To amend the mission statement of the United States Military Academy to include the phrase \"Duty, Honor, Country\"."
     },
     {
       "note": "",
-      "title": "To amend the mission statement of the United States Military Academy to include the phrase \"Duty, Honor, Country\"."
+      "title": "Maintaining Academy Culture and Assuring Retention of Tradition, Honor, and Unity of the Republic Act"
     }
   ],
   "other_identifiers": [
@@ -109,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T19:41:41.276380Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

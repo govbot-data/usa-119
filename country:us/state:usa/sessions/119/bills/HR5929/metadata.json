@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Defense",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Licensing and registrations",
+    "Metals",
+    "Mining",
+    "Supply chain"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Critical Minerals Supply Chain Resiliency Act of 2026</strong></p><p>This bill makes certain actions taken by the Department of Defense to&nbsp;secure strategic and critical materials for energy infrastructure (e.g.,&nbsp;critical minerals) eligible for an expedited environmental review. Specifically, the bill includes those actions within the scope of <em>covered projects </em>under the Fixing America's Surface Transportation (FAST) Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Critical Minerals Supply Chain Resiliency Act"
+      "title": "To adjust the treatment of certain actions under Presidential Determination 2022-11 for Federal permitting improvement, and for other purposes."
     },
     {
       "note": "",
-      "title": "To adjust the treatment of certain actions under Presidential Determination 2022-11 for Federal permitting improvement, and for other purposes."
+      "title": "Critical Minerals Supply Chain Resiliency Act"
     }
   ],
   "other_identifiers": [
@@ -215,7 +228,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:02:11.718450Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Land transfers",
+    "Public-private cooperation",
+    "Research and development",
+    "Space flight and exploration"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Space Exploration Research Act</strong></p><p>This bill explicitly authorizes the National Aeronautics and Space Administration (NASA) to lease its properties to states and localities, universities, and nonprofit organizations to conduct space research and training. (Under current law, NASA is authorized to lease property to individuals and entities subject to specified conditions.)</p><p>Under the bill, NASA may use existing authorities to lease property under its jurisdiction to (1) the state in which the property is located or a subdivision thereof, (2) a nonprofit organization founded for educational or scientific purposes, or (3) an institution of higher education. NASA may also enter into agreements to lease back such property.</p><p>Construction and operations on leased property must serve a space-related purpose relevant to NASA\u2019s mission. NASA may provide administrative, instructional, and other appropriate support to lessees.</p><p>NASA must report annually to Congress on the relevance, value, and other quantifiable benefits of the lease agreements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:47:48.435170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

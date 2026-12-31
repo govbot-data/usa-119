@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Epstein Files Transparency Act</strong></p><p>This bill requires the Department of Justice (DOJ) to publish (in a searchable and downloadable format) all&nbsp;unclassified records, documents, communications, and investigative materials in DOJ's possession that relate to the investigation and prosecution of Jeffrey Epstein.</p><p>This includes (1) materials&nbsp;that relate to Ghislaine Maxwell, (2) flight logs and travel records, and (3) individuals named or referenced (including government officials) in connection with the investigation and prosecution of Jeffrey Epstein.</p><p>DOJ is permitted to withhold certain information such as the personal information of victims and materials that would jeopardize an active federal investigation.</p><p>Additionally, not later than 15 days after the required publication, DOJ must report to Congress (1) a list of each category of records, documents, communications, and materials&nbsp;released or withheld; (2) a summary of the redactions made; and (3) a list of each government official, public figure, or foreign dignitary named or referenced in the published materials.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -331,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -342,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:40:21.474264Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

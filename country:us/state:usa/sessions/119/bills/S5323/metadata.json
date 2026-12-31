@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Diplomacy, foreign officials, Americans abroad",
+    "Government buildings, facilities, and property",
+    "Kosovo"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -107,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "S000148"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T17:36:45.708439Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

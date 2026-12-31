@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Colorado",
+    "Pipelines",
+    "Water resources funding",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Finish the Arkansas Valley Conduit Act</strong></p><p>This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -281,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:07Z",
     "text_extraction_latest_update": "2026-12-25T12:53:00.120282Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:07Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:07Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

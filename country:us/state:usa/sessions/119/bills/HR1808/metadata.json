@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Marine and coastal resources, fisheries",
+    "State and local finance",
+    "Water resources funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -276,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "P000597"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -287,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:55:23.476285Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

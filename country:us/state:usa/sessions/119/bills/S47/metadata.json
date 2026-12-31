@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Employment discrimination and employee rights",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Higher education",
+    "Medicaid",
+    "Medical education",
+    "Medical ethics",
+    "Medical research",
+    "Medicare",
+    "Religion",
+    "Sex and reproductive health",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:38:32.689378Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

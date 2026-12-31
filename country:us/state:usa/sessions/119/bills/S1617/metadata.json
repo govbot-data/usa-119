@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>&nbsp;Linking Access to Spur Technology for Agriculture Connectivity in Rural Environments Act of 2025 or the LAST ACRE Act of 2025</strong></p><p>This bill requires the Department of Agriculture (USDA) to make grants and loans to facilitate broadband and wireless connectivity projects on active agricultural land.</p><p>To be eligible for support, projects must involve (1) the provision of broadband service to structures and devices, including tractors, irrigation systems, and drones; (2) the provision of wireless connectivity to facilitate data transmission between structures and devices; or (3) activities that support the construction of wireless infrastructure. Projects must involve agricultural land that is used for the active production of agricultural commodities or livestock and that lacks broadband service at specified minimum speeds.</p><p>To apply for funding, a broadband or wireless connectivity provider must submit an initial bid to USDA relating to a project on eligible agricultural land. The application must include information on the provider\u2019s engagement with the relevant farmer or rancher and a description of how the grant or loan assistance would be used to establish connectivity on the land.&nbsp;Once an initial bid is received, USDA must allow other providers that operate on or near the relevant land to submit competing bids.</p><p>Separately, the bill requires USDA to include in certain surveys of U.S. farmers questions related to whether and how respondents use broadband service at farm sites.</p><p>Finally, the bill repeals two USDA loan and grant programs that support innovative broadband projects and middle mile broadband infrastructure, respectively.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Linking Access to Spur Technology for Agriculture Connectivity in Rural Environments Act of 2025"
+      "title": "A bill to amend the Rural Electrification Act of 1936 to establish a last acre program, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Rural Electrification Act of 1936 to establish a last acre program, and for other purposes."
+      "title": "Linking Access to Spur Technology for Agriculture Connectivity in Rural Environments Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:36:03.272435Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

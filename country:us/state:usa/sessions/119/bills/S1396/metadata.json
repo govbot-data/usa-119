@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Content Origin Protection and Integrity from Edited and Deepfaked Media Act of 2025</strong></p><p>This bill requires certain tools used to create or modify digital content, including artificial intelligence (AI), to allow users to embed in such content information documenting its origin and history. This is known as <em>content provenance information</em>. The bill also prohibits the removal or alteration of content provenance information in certain circumstances.</p><p>Specifically, tools used for the primary purpose of creating or significantly modifying content via algorithms, or  creating or substantially modifying digital representations of copyrighted work, must allow users to include content provenance information in the resulting digital content.</p><p>Further, the bill prohibits certain large websites and applications (e.g., social media applications) from removing, altering, tampering with, or disabling content provenance information; and it prohibits any individual or entity from taking such actions in furtherance of an unfair or deceptive act in commerce.</p><p>Finally, the bill prohibits certain commercial uses of digital representations of copyrighted work that has associated content provenance information without the consent of the work\u2019s owner. Specifically, such representations may not be used to (1) train a system that uses AI or an algorithm, or (2) create algorithmically generated or modified content.</p><p>The bill provides for enforcement by the Federal Trade Commission and state attorneys general (or other authorized state officials). Owners of digital representations of copyrighted content with associated content provenance information may also bring suit to enforce violations related to their content.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "C000127"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:10:59.808988Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

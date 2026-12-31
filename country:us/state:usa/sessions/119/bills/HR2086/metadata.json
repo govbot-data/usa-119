@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Employee hiring",
+    "Employee leave",
+    "Employment discrimination and employee rights",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Labor-management relations",
+    "Law enforcement officers",
+    "Transportation safety and security",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Rights for the Transportation Security Administration Workforce Act"
+      "title": "To enhance the security operations of the Transportation Security Administration and stability of the transportation security workforce by applying the personnel system under title 5, United States Code, to employees of the Transportation Security Administration, and for other purposes."
     },
     {
       "note": "",
-      "title": "To enhance the security operations of the Transportation Security Administration and stability of the transportation security workforce by applying the personnel system under title 5, United States Code, to employees of the Transportation Security Administration, and for other purposes."
+      "title": "Rights for the Transportation Security Administration Workforce Act"
     }
   ],
   "other_identifiers": [
@@ -1829,7 +1842,8 @@
     ],
     "sponsor_bioguides": [
       "T000193"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1840,6 +1854,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:13:14.001249Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

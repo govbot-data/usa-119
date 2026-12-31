@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Broadband Buildout Accountability Act</strong></p> <p>This bill makes actions or decisions of the National Telecommunications and Information Administration concerning the Broadband Equity, Access, and Deployment Program subject to the Freedom of Information Act, which governs the release of federal documents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -156,7 +161,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -167,6 +173,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:32:56.048602Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

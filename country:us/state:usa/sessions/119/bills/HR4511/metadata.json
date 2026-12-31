@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Uncheck the Box Act</strong></p><p>This bill places restrictions on recurring political contributions or donations.</p><p>Specifically, the bill prohibits any person from soliciting a recurring contribution or donation for a political committee, an independent expenditure, or an electioneering communication by any method that does not require the affirmative consent of the contributor or donor. In addition, the bill prohibits a political committee, a person funding an independent expenditure, or a person funding an electioneering communication from accepting a recurring contribution or donation unless the contributor or donor gave affirmative consent. This affirmative consent cannot be a passive action by the contributor or donor, such as failing to uncheck a prechecked box.</p><p>Further, any person who accepts a recurring contribution or donation must (1) provide a receipt for the initial contribution or donation and for each recurrence that clearly and conspicuously discloses all material terms, (2) provide all information needed to cancel the recurring contribution or donation in each communication with the contributor or donor, and (3) immediately cancel recurring contributions or donations upon request of the contributor or donor.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "L000593"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:08:25.963811Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

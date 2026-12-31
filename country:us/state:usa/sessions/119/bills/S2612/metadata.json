@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aging",
+    "Congressional oversight",
+    "Health promotion and preventive care",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stopping Addiction and Falls for the Elderly Act or the SAFE Act</strong></p><p>This bill incorporates risk assessments and prevention services for falls into annual wellness visits and initial preventive physical exams under Medicare, as well as associated services provided by physical therapists and occupational therapists.<br/></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -134,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "J000312"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:37:54.436312Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

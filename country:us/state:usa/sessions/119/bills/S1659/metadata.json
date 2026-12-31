@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bankruptcy",
+    "Financial services and investments",
+    "Specialized courts",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Bankruptcy Administration Improvement Act of 2025</strong></p><p>This bill makes several changes to the administration of bankruptcy cases, particularly by increasing certain fees, extending the sunset date of various fees, and extending the term of specified bankruptcy judgeships.</p><p>The bill increases the fees paid to the trustee in Chapter 7 (liquidation) cases.</p><p>The bill extends for an additional five years the fees paid quarterly to the U.S. trustee in Chapter 11 (reorganization) cases. The bill also increases the fee percentage for cases with large disbursements, subject to limitations.&nbsp;</p><p>Finally, temporary bankruptcy judgeships in various districts are extended for an additional five years.</p><p><strong></strong></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:46:15.068778Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

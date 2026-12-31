@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Customs enforcement",
+    "Drug trafficking and controlled substances",
+    "Health technology, devices, supplies",
+    "Jurisdiction and venue",
+    "Manufacturing",
+    "Retail and wholesale trades",
+    "U.S. Sentencing Commission"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Preventing Rogue Equipment for Synthetic Substances Act"
+      "title": "A bill to amend the Controlled Substances Act to prevent the importation of illicit pill press machines with the intent to counterfeit substances, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Controlled Substances Act to prevent the importation of illicit pill press machines with the intent to counterfeit substances, and for other purposes."
+      "title": "Preventing Rogue Equipment for Synthetic Substances Act"
     }
   ],
   "other_identifiers": [
@@ -143,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:49:32.735667Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

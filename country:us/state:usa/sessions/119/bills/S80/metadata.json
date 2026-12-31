@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Executive agency funding and structure",
+    "Fraud offenses and financial crimes",
+    "Government information and archives"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -91,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:18:59.247084Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

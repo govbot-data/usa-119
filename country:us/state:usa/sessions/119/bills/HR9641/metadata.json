@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health facilities and institutions",
+    "Long-term, rehabilitative, and terminal care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Essential Caregivers Act of 2026</strong></p><p>This bill requires certain nursing and long-term care facilities to ensure residents have access to their designated essential caregivers during periods of restricted visitation.</p><p>Specifically, the bill requires Medicare skilled nursing facilities, long-term care hospitals, and inpatient rehabilitation facilities, as well as Medicaid nursing facilities and intermediate care facilities for individuals with intellectual disabilities, to allow residents to designate two essential caregivers and to allow these caregivers in-person access to residents even when visitation is otherwise restricted.&nbsp;</p><p>Facilities may limit access of essential caregivers only in accordance with guidance from the Centers for Medicare &amp; Medicaid Services, as specified. Essential caregivers must agree to follow all safety protocols established by the facility, which may be no more restrictive than the protocols for staff.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1121,7 +1129,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1132,6 +1141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T16:04:50.953216Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

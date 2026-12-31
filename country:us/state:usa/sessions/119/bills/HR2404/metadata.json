@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Remote Opioid Monitoring Act of 2025</strong></p><p>This bill requires the Government Accountability Office (GAO)&nbsp;to report on the use of remote monitoring of individuals who are prescribed opioids, including the efficacy and prevalence of remote monitoring with respect to these individuals. GAO must also recommend ways to improve the availability, access, and coverage of remote monitoring for these individuals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "B001306"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:32:11.800339Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

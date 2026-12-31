@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill increases the authorization of appropriations for the Dairy Business Innovation&nbsp;(DBI) Initiatives<strong> </strong>for each fiscal year.&nbsp;The bill also requires that there be a minimum of four regionally-located DBI&nbsp;Initiatives, instead of the currently required three.</p><p>Under the Agricultural Marketing Service, the DBI Initiatives support dairy businesses in the development, production, marketing, and distribution of dairy products. The current program includes four DBI Initiatives selected to&nbsp;provide direct technical assistance and subawards to dairy businesses, including for niche dairy products and dairy products derived from cow milk, sheep milk, and goat milk.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "V000135"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:36:45.171684Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

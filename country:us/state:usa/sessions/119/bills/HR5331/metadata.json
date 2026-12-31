@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Auto Bailout Accident Victims Recovery Act of 2025</strong></p><p>This bill allows the plaintiffs of a 2015 lawsuit against the federal government relating to the 2009 General Motors bankruptcy to collect compensation from the government. The government must make lump-sum payments in specified amounts. (The lawsuit centered on the inability of the plaintiffs to seek relief from General Motors after the bankruptcy for injuries or deaths that occurred from defective vehicles before the bankruptcy.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "M001212"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:40:03.511254Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

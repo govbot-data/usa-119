@@ -6,7 +6,10 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -195,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -206,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-16T02:06:59Z",
     "text_extraction_latest_update": "2026-12-16T02:09:22.442426Z",
-    "text_extraction_from_logs_update": "2026-12-16T02:06:59Z"
+    "text_extraction_from_logs_update": "2026-12-16T02:06:59Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

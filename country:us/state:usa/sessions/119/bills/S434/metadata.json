@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Environmental assessment, monitoring, research",
+    "Public-private cooperation",
+    "Space flight and exploration",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Space Commerce Advisory Committee Act</strong></p><p>This bill requires the Office of Space Commerce to establish a Commercial Space Activity Advisory Committee to provide information and recommendations on nongovernmental space activities and promoting a robust and innovative commercial space sector.&nbsp;</p><p>Among other duties, the committee is directed to identify challenges to the U.S. commercial space sector and to review best practices for commercial space entities with respect to avoiding harmful contamination of the Moon and other celestial bodies and adverse impacts to the Earth\u2019s environment from extraterrestrial matter.&nbsp;</p><p>The committee must be comprised of representatives from varying fields with significant experience in the commercial space industry. The committee must terminate ten years after it is established.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -280,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-12T07:38:36Z",
     "text_extraction_latest_update": "2026-12-12T18:24:54.050246Z",
-    "text_extraction_from_logs_update": "2026-08-12T07:38:36Z"
+    "text_extraction_from_logs_update": "2026-08-12T07:38:36Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

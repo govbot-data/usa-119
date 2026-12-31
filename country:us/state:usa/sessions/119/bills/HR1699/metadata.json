@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Military medicine",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Secretary of Defense to carry out a pilot program under which a TRICARE Prime beneficiary may access obstetrical and gynecological care without a referral, and for other purposes."
+      "title": "TRICARE OBGYN Treatment and Access without Lags in Care Act"
     },
     {
       "note": "",
-      "title": "TRICARE OBGYN Treatment and Access without Lags in Care Act"
+      "title": "To direct the Secretary of Defense to carry out a pilot program under which a TRICARE Prime beneficiary may access obstetrical and gynecological care without a referral, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -238,7 +245,8 @@
     ],
     "sponsor_bioguides": [
       "H001066"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -249,6 +257,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:36:27.976350Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

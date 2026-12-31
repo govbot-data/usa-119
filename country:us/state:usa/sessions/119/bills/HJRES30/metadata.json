@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the Environmental Protection Agency&nbsp;rule titled <em>Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020</em> and published on October 11, 2024. The rule establishes an emission reduction and reclamation program for the management of hydrofluorocarbons, which are greenhouse gases. The rule also establishes alternative Resource Conservation and Recovery Act standards for certain ignitable spent refrigerants being recycled for reuse.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:19:42.959156Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

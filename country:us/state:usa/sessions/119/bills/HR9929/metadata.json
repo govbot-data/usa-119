@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 4640 Cass Street in San Diego, California, as the \"Mary Wilding Memorial Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -400,7 +405,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -411,6 +417,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:12Z",
     "text_extraction_latest_update": "2026-12-12T16:09:31.080301Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

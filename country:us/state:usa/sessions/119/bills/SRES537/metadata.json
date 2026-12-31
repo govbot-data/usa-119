@@ -6,8 +6,22 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Crime victims",
+    "District of Columbia",
+    "First responders and emergency personnel",
+    "Military personnel and dependents",
+    "National Guard and reserves",
+    "Violent crime",
+    "West Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution honors the service and sacrifice of U.S. Army Specialist Sarah Beckstrom and U.S. Air Force Staff Sergeant Andrew Wolfe as members of the West Virginia National Guard and extends sympathy, gratitude, and support for their families in the wake of the attack on November 26, 2025, in Washington, DC.</p><p>The resolution also honors the bravery of&nbsp;the other National Guard members on the scene, expresses gratitude for the action of first responders and National Guard members, and condemns&nbsp;the attack.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -110,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:42:11.571960Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

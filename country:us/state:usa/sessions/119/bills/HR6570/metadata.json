@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Federal Deposit Insurance Corporation (FDIC)",
+    "Government Accountability Office (GAO)",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Merger Agreement Approvals Clarity and Predictability Act</strong></p><p>This bill requires the Government Accountability Office to study and report on the use of commitments and conditions by federal financial regulatory agencies in the context of insured depository institution merger applications. The report must evaluate relevant quantifiable metrics and review whether the use of such commitments and conditions align with statutory requirements.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -172,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:03:37.448192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

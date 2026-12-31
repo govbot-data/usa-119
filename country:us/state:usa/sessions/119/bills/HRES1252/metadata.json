@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for police officers and other law enforcement personnel.</p> <p>The resolution further recognizes</p> <ul> <li> law enforcement officers across the United States in the pursuit of preserving safe and secure communities;</li> <li>the need to ensure that such officers have the equipment, training, and resources necessary to protect their health and safety while they are protecting the public; and</li> <li>the law enforcement community for acts of sacrifice and heroism.</li> </ul> <p>The resolution expresses condolences and appreciation to the loved ones of each law enforcement officer who has made the ultimate sacrifice in the line of duty.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1332,7 +1340,8 @@
     ],
     "sponsor_bioguides": [
       "G000591"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1343,6 +1352,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:43:58.851930Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

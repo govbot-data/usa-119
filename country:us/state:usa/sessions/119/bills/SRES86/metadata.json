@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Diplomacy, foreign officials, Americans abroad",
+    "International organizations and cooperation",
+    "Sovereignty, recognition, national governance and status",
+    "Taiwan",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -278,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -289,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:54:06.150693Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

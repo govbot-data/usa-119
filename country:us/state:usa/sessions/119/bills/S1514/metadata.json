@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Washington State"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Quinault Indian Nation Land Transfer Act</strong></p><p>This bill administratively transfers approximately 72 acres of specified lands in Washington from the U.S. Forest Service to the Department of the Interior. Interior must take this land into trust for the benefit of the Quinault Indian Nation. Land taken into trust shall be part of the tribe's reservation.</p><p>The bill prohibits gaming on the land taken into trust.</p><p>The bill requires Interior, for purposes of taking the land into trust, to meet the disclosure requirements for hazardous substances, pollutants, or contaminants, without otherwise being required to&nbsp;remediate or abate those hazardous substances, pollutants, or contaminants.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -349,7 +359,8 @@
     ],
     "sponsor_bioguides": [
       "C000127"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -360,6 +371,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:09Z",
     "text_extraction_latest_update": "2026-12-25T12:52:53.876409Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:09Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:09Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

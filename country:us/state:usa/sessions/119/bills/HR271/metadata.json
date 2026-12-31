@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Family planning and birth control",
+    "Health facilities and institutions",
+    "Health programs administration and funding",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Defund Planned Parenthood Act of </strong><strong>2025</strong></p><p>This bill restricts federal funding for Planned Parenthood Federation of America, Inc. or any of its affiliates or clinics for one year.</p><p>Specifically, it prohibits providing federal funding to those entities unless they certify that the affiliates and clinics will not perform, and will not provide funds to entities that perform, abortions during that year. If the certification requirement is not met, the Department of Health and Human Services and the Department of Agriculture must recoup any federal assistance received by those entities.</p><p>However, the bill's funding restriction does not apply to abortions performed in cases of rape or incest or when necessary to resolve a physical condition that endangers a woman's life.</p><p>The bill also provides additional funding for community health centers for the one-year period. These funds are subject to the same abortion-related restrictions and exceptions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -630,7 +642,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -641,6 +654,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:18:03.182289Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

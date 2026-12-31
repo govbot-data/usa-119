@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Biological and life sciences",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Drug safety, medical device, and laboratory regulation",
+    "Drug therapy",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intellectual property",
+    "Research and development",
+    "Technology assessment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -220,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:22Z",
     "text_extraction_latest_update": "2026-12-12T15:48:22.112202Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

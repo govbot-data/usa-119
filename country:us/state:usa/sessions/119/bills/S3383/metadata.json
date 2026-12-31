@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Economic development",
+    "Federal-Indian relations",
+    "Indian lands and resources rights"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -275,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:21Z",
     "text_extraction_latest_update": "2026-12-12T16:49:59.131883Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:21Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:21Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

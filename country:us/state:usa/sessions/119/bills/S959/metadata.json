@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Canada",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Government studies and investigations",
+    "Mexico",
+    "North America",
+    "Tariffs",
+    "Trade restrictions",
+    "U.S. International Trade Commission"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Tariff Transparency Act of 2025</strong></p><p>This bill requires the U.S. International Trade Commission to investigate and report to Congress on the impact of additional&nbsp;tariffs on imports from Canada and Mexico. (President Donald&nbsp;J. Trump issued executive orders on February 1, 2025, to impose an additional 25% tariff on most imports from Canada and Mexico. These tariffs applied to all imports, except for Canadian energy or energy resources, which have an additional 10% tariff.)</p><p>Specifically, the report must assess (1) the impact of these tariffs on consumer prices; (2) the impact of any retaliation (e.g., retaliatory tariffs and export restrictions) imposed by Canada and Mexico on U.S. consumers, small businesses, farmers, and ranchers; and (3) the impact of the threat of tariffs and associated uncertainty with respect to the trade relationship between the United States, Canada, and Mexico on U.S. businesses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -250,7 +265,8 @@
     ],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -261,6 +277,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:16:57.932165Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

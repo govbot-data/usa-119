@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Veterans' organizations and recognition",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Priority Response for Veterans Impacted by Disasters and Emergencies Act"
+      "title": "To direct the Secretary of Veterans Affairs to expedite the processing of claims for disability compensation by veterans affected by major disasters."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Veterans Affairs to expedite the processing of claims for disability compensation by veterans affected by major disasters."
+      "title": "Priority Response for Veterans Impacted by Disasters and Emergencies Act"
     }
   ],
   "other_identifiers": [
@@ -152,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:00:54.197528Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

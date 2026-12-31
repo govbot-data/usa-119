@@ -6,7 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Arab-Israeli relations",
+    "Conflicts and wars",
+    "Detention of persons",
+    "Gaza Strip",
+    "International law and treaties",
+    "Israel",
+    "Middle East",
+    "Militias and paramilitary groups",
+    "Terrorism"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -352,7 +362,8 @@
     ],
     "sponsor_bioguides": [
       "S001215"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -363,6 +374,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:12:18.979815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

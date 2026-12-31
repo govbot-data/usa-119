@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Housing and community development funding",
+    "Housing finance and home ownership",
+    "Low- and moderate-income housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Heirs Estate Inheritance Resolution and Succession Act of 2025 or the HEIRS Act of 2025</strong></p><p>This bill requires the Department of Housing and Urban Development (HUD) to provide grants to assist individuals with the legal processes associated with inheriting certain real property.</p><p>Under the first program, HUD must provide grants to states&nbsp;that have enacted the Uniform Partition of Heirs Property Act (UPHPA) (or similar state law). The UPHPA provides due process protections against forced property sales&nbsp;for individuals who inherit real property from a landowner without a will. Historically, state property laws have provided that recipients of such property become tenants-in-common, which permits a single tenant to exercise their right to partition and sell the property.</p><p>A state or local government must use grant funds to assist residents with expenses related to establishing and documenting property ownership rights or settling a decedent's estate, including&nbsp;costs related to</p><ul><li>obtaining title reports, title abstracts, copies of public records, and land surveys;</li><li>estate planning;</li><li>heirs searches or tracing services; and</li><li>recording and filing fees, notary fees, and legal fees and expenses.</li></ul><p>Under the second program, HUD must provide grants to housing counseling agencies, legal services&nbsp;clinics at&nbsp;institutions of higher education, and qualified nonprofits.&nbsp;Such organizations must use grant funds to&nbsp;provide housing counseling, legal assistance, and financial assistance related to title clearing and home retention efforts for individuals who&nbsp;inherit property as tenants-in-common.</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Heirs Estate Inheritance Resolution and Succession Act of 2025 or the HEIRS Act of 2025</strong></p><p>This bill authorizes the Department of Housing and Urban Development (HUD) to provide grants to assist individuals with the legal processes associated with inheriting certain real property.</p><p>Under the first program, HUD may provide grants to states&nbsp;that have enacted the Uniform Partition of Heirs Property Act (UPHPA) (or similar state law). The UPHPA provides due process protections against forced property sales&nbsp;for individuals who inherit real property from a landowner without a will. Historically, state property laws have provided that recipients of such property become tenants-in-common, which permits a single tenant to exercise their right to partition and sell the property.</p><p>A state, tribe, or local government must use grant funds to assist&nbsp;residents in the jurisdiction with expenses related to establishing and documenting property ownership rights or settling a decedent's estate, including costs related to</p><ul><li>obtaining title reports, title abstracts, copies of public records, and land surveys;</li><li>estate planning;</li><li>heirs searches or tracing services; and</li><li>recording and filing fees, notary fees, and legal fees and expenses.</li></ul><p>Under the second program, HUD may provide grants to housing counseling agencies, legal services&nbsp;clinics at&nbsp;institutions of higher education, and qualified nonprofits.&nbsp;Such organizations must use grant funds to&nbsp;provide housing counseling, legal assistance, and financial assistance related to title clearing and home retention efforts for individuals who&nbsp;inherit property as tenants-in-common.</p><p>Both grant programs terminate seven years after the enactment of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a grant program for States that adopt the Uniform Partition of Heirs Property Act, and for other purposes."
+      "title": "Heirs Estate Inheritance Resolution and Succession Act of 2025"
     },
     {
       "note": "",
-      "title": "Heirs Estate Inheritance Resolution and Succession Act of 2025"
+      "title": "To establish a grant program for States that adopt the Uniform Partition of Heirs Property Act, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -262,7 +275,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -273,6 +287,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-02T10:11:42Z",
     "text_extraction_latest_update": "2026-12-12T18:20:07.061975Z",
-    "text_extraction_from_logs_update": "2026-09-02T10:11:42Z"
+    "text_extraction_from_logs_update": "2026-09-02T10:11:42Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

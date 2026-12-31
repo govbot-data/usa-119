@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Geography and mapping",
+    "Land transfers",
+    "Land use and conservation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -135,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T15:48:51.388801Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

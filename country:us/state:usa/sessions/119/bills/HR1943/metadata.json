@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Employee leave",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -286,7 +295,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -297,6 +307,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:31:05.941803Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

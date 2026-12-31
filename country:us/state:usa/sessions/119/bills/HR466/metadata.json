@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nuclear Waste Informed Consent Act</strong></p><p>This bill prohibits the Department of Energy (DOE) from using the Nuclear Waste Fund for certain activities related to radioactive waste disposal unless DOE has entered into a written agreement for a repository with (1) the governor of the&nbsp;state in which the proposed repository will be located, (2) affected local governments, (3) local&nbsp;governments contiguous to the affected local governments if spent nuclear fuel or high-level radioactive waste will be transported through them for disposal at the repository, and (4) affected Indian tribes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -134,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "T000468"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:13:04.860966Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

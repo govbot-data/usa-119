@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ending Forced Arbitration of Race Discrimination Act of 2025&nbsp;</strong></p><p>This bill prohibits a predispute arbitration agreement or predispute joint-action waiver&nbsp;from being valid or enforceable with respect to a case relating to a race discrimination dispute at the election of the person alleging the discrimination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -295,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "B001324"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:53:31.404081Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

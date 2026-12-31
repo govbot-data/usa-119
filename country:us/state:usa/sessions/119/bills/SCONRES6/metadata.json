@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This concurrent resolution expresses the sense of Congress that tax-exempt fraternal benefit societies serve as a private economic and social support system,&nbsp;providing benefits to their members&nbsp;is necessary to support the charitable and fraternal activities of the volunteer chapters,&nbsp;and their work should continue to be promoted.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -404,7 +409,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -415,6 +421,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:52:44.696298Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

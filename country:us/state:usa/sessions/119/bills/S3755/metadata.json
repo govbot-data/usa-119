@@ -6,7 +6,40 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Bankruptcy",
+    "Business ethics",
+    "Business investment and capital",
+    "Business records",
+    "Commodities markets",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Contracts and agency",
+    "Currency",
+    "Data collection, sharing, protection",
+    "Digital media",
+    "Economic performance and conditions",
+    "Federal Trade Commission (FTC)",
+    "Federal preemption",
+    "Financial services and investments",
+    "Fraud offenses and financial crimes",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Licensing and registrations",
+    "Performance measurement",
+    "Right of privacy",
+    "Securities",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -96,7 +129,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -107,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:36:36.770796Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

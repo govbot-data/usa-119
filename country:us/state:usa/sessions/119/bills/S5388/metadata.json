@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Student Loan Forgiveness for Farmers and Ranchers Act</strong></p> <p>This bill establishes a student loan forgiveness program for certain farmers&nbsp;or ranchers.</p> <p>Specifically, to receive loan forgiveness under this bill, a borrower must (1) make 120 monthly loan payments under a specified repayment plan while employed full-time at a qualified farm or ranch; and (2)&nbsp;fall within certain categories of individuals such as a beginner farmer or rancher, an&nbsp;individual underrepresented in the agricultural profession, or a veteran farmer or rancher.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T19:25:52.124134Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Forests, forestry, trees"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes April 25, 2025, as National Arbor Day. The resolution also&nbsp;celebrates the 153rd anniversary of Arbor Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -149,7 +157,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:56:28.716723Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

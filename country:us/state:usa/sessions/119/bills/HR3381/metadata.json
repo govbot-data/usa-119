@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Financial services and investments",
+    "Government information and archives",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Encouraging Public Offerings Act of 2025</strong></p><p>This bill provides statutory authority for all issuers of securities to use certain offering procedures that are available to emerging growth companies.</p><p>Specifically, the bill allows under statute issuers of securities to communicate with potential investors to ascertain interest in a contemplated securities offering, either before or after the filing of a registration statement (i.e., <em>test the waters</em>).</p><p>Additionally, issuers are allowed under statute to submit to the Securities and Exchange Commission, with respect to an initial public offering, initial registration, or follow-on offering, a confidential draft registration statement for review prior to public filing<em></em>.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:14:22.245317Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

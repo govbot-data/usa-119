@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aging",
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Financial literacy",
+    "Financial services and investments",
+    "Fraud offenses and financial crimes",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Senior Investor Initiative Act of 2025 or the Senior Security Act of 2025</strong></p><p>This bill establishes the Senior Investor Taskforce within the Securities and Exchange Commission. The taskforce must report on topics relating to investors over the age of 65, including industry trends and serious issues impacting such investors, and make recommendations for legislative or regulatory actions to address problems encountered by senior investors.</p><p>The Government Accountability Office must report on the financial exploitation of senior citizens.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "National Senior Investor Initiative Act of 2025"
+      "title": "To create an interdivisional taskforce at the Securities and Exchange Commission for senior investors."
     },
     {
       "note": "",
-      "title": "To create an interdivisional taskforce at the Securities and Exchange Commission for senior investors."
+      "title": "National Senior Investor Initiative Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -300,7 +313,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -311,6 +325,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:46:53.680419Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

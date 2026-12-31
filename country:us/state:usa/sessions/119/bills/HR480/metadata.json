@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Industrial facilities",
+    "International organizations and cooperation",
+    "Oil and gas"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:58:43.917765Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

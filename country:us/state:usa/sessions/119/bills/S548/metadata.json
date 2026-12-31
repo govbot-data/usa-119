@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Caribbean area",
+    "Crime prevention",
+    "Drug trafficking and controlled substances",
+    "Puerto Rico",
+    "Smuggling and trafficking",
+    "U.S. territories and protectorates",
+    "Virgin Islands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Caribbean Border Counternarcotics Strategy Act</b></p> <p>This bill provides statutory authority for the requirement for the Office of National Drug Control Policy (ONDCP) to include a Caribbean Border Counternarcotics Strategy in its National Drug Control Strategy. This strategy must include measures for preventing the illegal trafficking of drugs through the Caribbean region into the United States, including measures to combat drug trafficking and drug-related violent crime in Puerto Rico and the U.S. Virgin Islands.</p> <p>The bill also revises ONDCP's authorization to (1) add definitions for <i>state</i> and for <i>United States</i> to specify that its authorization includes U.S. territories and possessions, and (2) revise the definition for <i>supply reduction</i> to ensure that the National Drug Control Strategy includes efforts to disrupt the financial networks of drug trafficking organizations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:54:16.472680Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Subterranean Border Defense Act</strong></p><p>This bill requires recurring annual reporting by U.S. Customs and Border Protection (CBP) on the implementation of a strategic plan to counter illicit cross-border tunnel operations. Currently,&nbsp;CBP is only required to report once no later than one year after the plan's development.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -302,7 +310,8 @@
     ],
     "sponsor_bioguides": [
       "C001132"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -313,6 +322,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T20:02:04.017241Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

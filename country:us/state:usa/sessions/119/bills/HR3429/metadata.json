@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "Congressional oversight",
+    "International organizations and cooperation",
+    "Japan",
+    "Members of Congress",
+    "South Korea"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>US-Japan-ROK Trilateral Cooperation Act</strong></p><p>This bill requires the Department of State to seek to enter negotiations with the governments of Japan and South Korea with the goal of establishing regular trilateral meetings (referred to as the&nbsp;<em>US-Japan-ROK Inter-Parliamentary Dialogue</em>) to facilitate closer cooperation on shared interests and values.</p><p>The bill sets forth membership requirements for a group representing the United States in such meetings. The group must be composed of not more than eight Members of Congress appointed by congressional leaders to serve for a term of two years.</p><p>The bill also sets forth guidance and requirements for meeting frequency and location, group leadership, gifts and donations, expenditures, and reports.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -406,7 +419,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -417,6 +431,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:06:52.987832Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

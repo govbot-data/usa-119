@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Law enforcement officers"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -710,7 +714,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -721,6 +726,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T20:01:09.716663Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

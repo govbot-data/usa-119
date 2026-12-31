@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Inspiring New STEM Professionals by Investing in Renovation of Education Spaces Act or the INSPIRES Act</strong></p><p>This bill directs the Department of Education to establish grant programs (1) for the modernization, renovation, or repair of career- and technical-education facilities; and (2) to enable secondary schools that are located in rural areas or that serve Native American students to improve facilities that provide science, technology, engineering, and mathematics (STEM)&nbsp;education and to&nbsp;support high-speed internet in STEM facilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Inspiring New STEM Professionals by Investing in Renovation of Education Spaces Act"
+      "title": "A bill to enable schools serving grades 6 through 12 that are located in rural areas or that serve Native American students to remodel or build new facilities to provide STEM classrooms and laboratories and support high-speed internet, to establish a program to support the modernization, renovation, or repair of career and technical education facilities, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to enable schools serving grades 6 through 12 that are located in rural areas or that serve Native American students to remodel or build new facilities to provide STEM classrooms and laboratories and support high-speed internet, to establish a program to support the modernization, renovation, or repair of career and technical education facilities, and for other purposes."
+      "title": "Inspiring New STEM Professionals by Investing in Renovation of Education Spaces Act"
     }
   ],
   "other_identifiers": [
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T20:09:24.710331Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

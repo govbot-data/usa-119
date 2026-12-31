@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the commitment of the House of Representatives to advancing policies that will end roadway fatalities by 2050 and calls on Congress and the Department of Transportation to commit to working together to achieve zero roadway fatalities by 2050.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -197,7 +202,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +214,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:35:22.178619Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

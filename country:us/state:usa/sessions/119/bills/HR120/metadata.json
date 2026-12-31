@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:00:31.309617Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

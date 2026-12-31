@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Children\u2019s Health Insurance Program Permanency Act or the CHIPP Act</b></p> <p>This bill permanently extends the Children's Health Insurance Program (CHIP) and related measures, programs, and authorities. </p> <p>Specifically, the bill permanently funds CHIP and related programs that support the development of child health quality measures and outreach and enrollment efforts. The bill also permanently authorizes the Medicaid and CHIP express lane eligibility option, which allows states to use information from designated programs (e.g., the Supplemental Nutrition Assistance Program) to streamline eligibility determinations for children. Additionally, under the bill, states may expand eligibility to children whose family income exceeds the otherwise applicable limits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XXI of the Social Security Act to permanently extend the Children's Health Insurance Program, and for other purposes."
+      "title": "Children\u2019s Health Insurance Program Permanency Act"
     },
     {
       "note": "",
-      "title": "Children\u2019s Health Insurance Program Permanency Act"
+      "title": "To amend title XXI of the Social Security Act to permanently extend the Children's Health Insurance Program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -355,7 +360,8 @@
     ],
     "sponsor_bioguides": [
       "B001300"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -366,6 +372,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:46:42.027216Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional tributes",
+    "Sex, gender, sexual orientation discrimination",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the necessity and work of those who create LGBTQIA+ community spaces with the goals of equality and commends those who foster community partnerships between marginalized groups and local resources.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -326,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -337,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:24:50.059762Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,7 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Asia",
+    "Australia",
+    "China",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Economic development",
+    "Electric power generation and transmission",
+    "Energy efficiency and conservation",
+    "India",
+    "Indonesia",
+    "International organizations and cooperation",
+    "Japan",
+    "New Zealand",
+    "Oceania",
+    "Pacific Ocean",
+    "Papua New Guinea",
+    "Philippines",
+    "Public-private cooperation",
+    "Research and development",
+    "Supply chain",
+    "Taiwan",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -173,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:15Z",
     "text_extraction_latest_update": "2026-12-12T16:34:02.154322Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

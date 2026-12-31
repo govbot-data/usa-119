@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Oral Health Products Inclusion Act</strong></p><p>This bill allows individuals to use funds in a flexible spending arrangement (FSA), health reimbursement arrangement (HRA), health savings account (HSA), or Archer medical savings account (Archer MSA) to pay for toothbrushes (manual or electric), water flossers, and oral health products.</p><p>Under current law, reimbursements from an FSA or HRA and tax-free distributions from an HSA or Archer MSA may be used to pay for the qualified medical expenses. Reimbursements from an FSA or HRA for nonmedical expenses generally are not allowed and distributions from an HSA or Archer MSA for nonmedical expenses generally are taxed as income and may be subject to an additional penalty.</p><p>Under the bill, the definition of qualified medical expenses is expanded to include toothbrushes (manual or electric), water flossers, and oral health products.</p><p>The bill defines an <em>oral health product</em> as an over-the-counter product that is (1) used for preventing or treating dental cavities, plaque, or gingivitis;&nbsp;(2) suitable for topical administration to the teeth or gums; and (3) generally recognized as safe and effective.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:46:48.388718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

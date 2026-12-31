@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Diesel Price Reduction Act of 2026</strong></p><p>This bill requires the Department of Commerce to prohibit the export of diesel fuel from the United States to any country during certain periods after the average price has exceeded $5.00 per gallon.</p><p>Specifically, this prohibition shall apply if the diesel fuel price averages more than $5.00 per gallon for 14 consecutive days. The prohibition shall remain in effect until the diesel fuel price is below $4.50 per gallon for 30 consecutive days.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T16:46:59.510789Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

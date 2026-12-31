@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Mandatory Removal Proceedings Act</strong></p><p>This bill requires the immediate initiation of removal proceedings against a&nbsp;non-U.S. national (<em>alien</em> under federal law) whose visa is revoked on security and related grounds.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:10:48.939451Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

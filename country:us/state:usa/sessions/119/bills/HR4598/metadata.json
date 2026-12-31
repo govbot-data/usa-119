@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government trust funds",
+    "Indian lands and resources rights",
+    "New Mexico"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Technical Corrections to the Northwestern New Mexico Rural Water Projects Act, Taos Pueblo Indian Water Rights Settlement Act, and Aamodt Litigation Settlement Act</strong></p><p>This bill authorizes deposits representing unpaid interest into the&nbsp;Navajo Nation Water Resources Development Trust Fund, the Taos Pueblo Water Development Fund, and the Aamodt Settlement Pueblos\u2019 Fund. These funds were established in 2009 and 2010 under certain water rights settlement agreements that did not allow accrual of interest.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -172,7 +181,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000273"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-12-12T15:37:34.947877Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

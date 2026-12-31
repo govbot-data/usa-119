@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Chemistry",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental assessment, monitoring, research",
+    "Environmental health",
+    "Environmental regulatory procedures",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Hazardous wastes and toxic substances",
+    "Research administration and funding",
+    "Research and development",
+    "Scientific communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Improving Science in Chemical Assessments Act</b></p> <p>This bill modifies procedures related to specified chemical assessments performed by the Environmental Protection Agency (EPA). Specifically, chemical hazard identification and dose response assessments must be performed by the appropriate EPA program office (they are currently performed by the Integrated Risk Information System program).</p> <p>Additionally, the bill requires the EPA to establish a steering committee to ensure there is no duplication of effort by relevant program offices in conducting covered assessments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +119,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:35:40.839056Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

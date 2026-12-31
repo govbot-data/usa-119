@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Driving Forward Act</strong></p><p>This bill directs the Federal Motor Carrier Safety Administration (FMCSA) to permanently allow states to exempt school bus drivers from the \u201cunder-the-hood\u201d testing requirement for a commercial driver's license (CDL).</p><p>As background, on December 2, 2024, the&nbsp;FMCSA renewed an exemption through November 28, 2026, that allows states to exempt all school bus driver applicants for a CDL from the engine compartment portion of the pre-trip vehicle inspection skills testing requirement, commonly referred to as the under-the-hood testing requirement. States must meet certain terms and conditions for the exemption.</p><p>Under the bill, the FMCSA must make permanent the December 2, 2024, exemption, thus permanently allowing states to exempt school bus drivers from the under-the-hood testing requirement.&nbsp;States must meet the additional terms and conditions for an exemption, which include (1) restricting school bus drivers who are issued a CDL based on the exemption to the intrastate&nbsp;operation of school buses, and (2) requiring states to conduct the remaining pre-trip vehicle inspection components of the skills test.</p><p>Further,&nbsp;the FMCSA must require any state participating in the exemption to submit an annual report describing the number of drivers that obtain a CDL under the exemption.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:51:48.174294Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Licensing and registrations",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Export Control Enforcement and Enhancement Act</strong></p><p>This bill allows for expedited consideration of modifications to the Entity List. (The Entity List is managed by the Department of Commerce's Bureau of Industry and Security. The list identifies the names of persons who are involved, or have the potential to be involved, in activities contrary to U.S. national security or foreign policy interests.)</p><p>Specifically, the bill allows any member of the End-User Review Committee to submit proposals directly to the full committee requesting a vote for additions to, removals from, or other modifications with respect to the Entity List. Generally, within 30 days of receiving a proposal, the committee must vote to approve or disapprove the proposal.</p><p>Generally, the bill establishes a presumption of denial for a license application to export, reexport, or in-country transfer controlled items that involves a foreign person added to the Entity List under the authorities provided by this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -137,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:35:13.820171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

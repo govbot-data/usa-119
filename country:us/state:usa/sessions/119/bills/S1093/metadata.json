@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Economic development",
+    "Government studies and investigations",
+    "Rural conditions and development",
+    "Small business"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -154,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:08:10.087241Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

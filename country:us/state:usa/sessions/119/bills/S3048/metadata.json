@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Health technology, devices, supplies",
+    "Mental health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Controlled Substances Act to allow for the use of telehealth in substance use disorder treatment, and for other purposes."
+      "title": "Telehealth Response for E-prescribing Addiction Therapy Services Act"
     },
     {
       "note": "",
-      "title": "Telehealth Response for E-prescribing Addiction Therapy Services Act"
+      "title": "A bill to amend the Controlled Substances Act to allow for the use of telehealth in substance use disorder treatment, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -296,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -307,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:33:39.790771Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

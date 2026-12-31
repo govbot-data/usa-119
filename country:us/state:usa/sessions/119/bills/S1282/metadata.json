@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Rural Development&nbsp;Hospital Technical Assistance Program Act&nbsp;of 2025</strong></p><p>This bill provides statutory authority for the Rural Hospital Technical Assistance Program within the Department of Agriculture (USDA).</p><p>Under the bill, USDA must establish and maintain (directly or by grant, contract, or cooperative agreement) a program&nbsp;to help eligible hospital facilities in rural areas (i.e., an area with a population of 50,000 inhabitants or less).</p><p>The program must provide tailored technical assistance and training to hospital facilities to identify development needs for maintaining essential health care services and support action plans for financial, operational, and quality improvement projects to meet these needs. Development needs include (1) constructing, expanding, and modernizing health care facilities; (2) increasing telehealth capabilities; and (3) acquiring or upgrading health care information systems (e.g., electronic health records).</p><p>The program must also provide technical assistance and training to help hospital facilities to&nbsp;better manage their financial and business strategies and identify, and apply for assistance from, USDA loan and grant programs.</p><p>In selecting eligible hospital facilities to participate in the program, USDA must give priority to borrowers of loans and recipients of grants from certain USDA rural assistance programs.</p><p>USDA must also submit an annual report to Congress on the progress and results of the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -151,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:14:53.939830Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

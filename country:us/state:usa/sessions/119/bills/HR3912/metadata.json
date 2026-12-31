@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop the Baseline Bloat Act of 2025</strong></p><p>This bill changes the assumptions that the Congressional Budget Office uses to calculate the baseline for discretionary spending. (A baseline is a projection of federal spending and receipts during a fiscal year under current law.) Specifically, the bill changes the assumptions used for the discretionary spending baseline to exclude (1) resources designated as an emergency requirement, and (2) resources provided in supplemental appropriations laws.&nbsp;<br/><br/></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "G000576"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:30:19.873128Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

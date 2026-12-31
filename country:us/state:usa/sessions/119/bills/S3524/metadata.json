@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Parks, recreation areas, trails",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -390,7 +396,8 @@
     ],
     "sponsor_bioguides": [
       "M001243"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -401,6 +408,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:10Z",
     "text_extraction_latest_update": "2026-12-12T16:47:59.876212Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

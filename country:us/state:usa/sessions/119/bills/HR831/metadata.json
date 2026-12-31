@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arizona",
+    "California",
+    "Financial services and investments",
+    "Government trust funds",
+    "Lakes and rivers",
+    "Nevada",
+    "Water use and supply",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025</strong></p><p>This bill establishes an interest-bearing account for the nonfederal contributions for the Lower Colorado River Multi-Species Conservation Program, a cooperative effort between federal and nonfederal entities in Arizona, California, and Nevada. The program works to recover multiple species listed under the Endangered Species Act.</p><p>Currently, the pace of funding exceeds the pace of work. The bill allows the nonfederal contributions deposited in the fund to be made available, without further appropriation, for the program in the future. However, amounts derived from interest earned on amounts in the fund are subject to the availability of appropriations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -379,7 +393,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -390,6 +405,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:10Z",
     "text_extraction_latest_update": "2026-12-25T12:52:56.443743Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

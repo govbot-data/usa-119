@@ -6,16 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Veterans Affairs",
+    "Executive agency funding and structure",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Regular Order for Veterans Act of 2025 or the PRO Veterans Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to provide quarterly budget briefings to Congress and prohibits the VA from providing specified pay incentives to senior level employees.</p><p>First, the bill requires VA to provide quarterly budget briefings to Congress, which must include information on&nbsp;any budget shortfalls the VA may be experiencing. The VA must present its plans to address or mitigate shortfalls during such briefings.</p><p>Next, the bill prohibits the VA from providing certain senior level employees with a critical skill incentive, which is generally a payment bonus for employees possessing a high-demand skill or skill that is at a shortage. Specifically, the VA may not provide such an incentive to an employee in a Senior Executive Service position or other comparable position at the central office of the VA (e.g., the Veterans Health Administration), regardless of the actual location where the employee performs the functions of the position.</p><p>The bill also provides that an incentive may be provided to senior-level employees on an individual basis and upon approval by specified officers (e.g., the Under Secretary for Health). Additionally, senior-level employees whose positions are primarily at the central office of the VA but perform some portion of the job function&nbsp;at other VA facilities are exempt from the prohibition.</p><p>The VA must report to Congress annually regarding senior-level employees who were provided a critical skill incentive.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This bill requires the Department of Veterans Affairs (VA) to provide quarterly budget briefings to Congress, prohibits the VA from providing specified pay incentives to senior-level employees, and establishes an office to carry out customer service initiatives of the VA.</p><p><em>Protecting Regular Order for Veterans Act of 2025 or the PRO Veterans Act of 2025</em></p><p>(Sec. 1) This section requires the VA to provide quarterly budget briefings to Congress, which must include information on&nbsp;any budget shortfalls the VA may be experiencing. The VA must present its plans to address or mitigate shortfalls during such briefings.</p><p>Next, the section prohibits the VA from providing certain senior-level employees with a critical skill incentive, which is generally a payment bonus for employees possessing a high-demand skill or skill that is at a shortage. Specifically, the VA may not provide such an incentive to an employee in a Senior Executive Service position or other comparable position in the VA Central Office, regardless of the actual location where the employee performs the functions of the position.&nbsp; Senior-level employees whose positions are primarily in the VA Central Office but perform some portion of their job function based out of non-Central Office VA facilities are eligible for an incentive for&nbsp;their non-Central Office work.</p><p>The section also provides that an incentive may only be provided to senior-level employees on an individual basis and upon approval by specified officers (e.g., the Under Secretary for Health).</p><p>The VA must report to Congress annually regarding senior-level employees who were provided a critical skill incentive.</p><p><em>Improving Veterans\u2019 Experience Act of 2025</em></p><p>(Sec. 2) This section establishes the Veterans Experience Office through&nbsp;FY2028 to carry out the key customer experience initiatives of the VA relating to veteran and beneficiary satisfaction with and usage of VA benefits and services.</p><p>The Government Accountability Office must complete an analysis of and report on the methodology, effectiveness, and implementation of findings and feedback of veterans and beneficiaries used by the VA, including the Veterans Experience Office, to improve customer experience and satisfaction.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Protecting Regular Order for Veterans Act of 2025"
+      "title": "A bill to protect regular order for budgeting for the Department of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to protect regular order for budgeting for the Department of Veterans Affairs, and for other purposes."
+      "title": "Protecting Regular Order for Veterans Act of 2025"
     },
     {
       "note": "",
@@ -477,7 +495,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -488,6 +507,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:42:42.857782Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

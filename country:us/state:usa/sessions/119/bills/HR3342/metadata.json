@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Department of Justice",
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>BOP Direct-Hire Authority Act</strong></p><p>This bill provides direct-hire authority to the Bureau of Prisons (BOP) for the purpose of appointing qualified candidates to any&nbsp;competitive service positions that are unfilled. <em>Direct-hire authority</em> is an expedited hiring authority that allows federal agencies to fill positions for which there is a severe shortage of candidates or a critical hiring need.</p><p>The direct-hire authority provided by this bill expires on the date that 96% of the total number of competitive service positions at BOP facilities are filled.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -197,7 +207,8 @@
     ],
     "sponsor_bioguides": [
       "G000576"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +219,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T16:57:38.176806Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

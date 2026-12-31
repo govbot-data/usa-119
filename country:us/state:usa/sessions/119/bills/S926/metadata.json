@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Firearms and explosives",
+    "Health promotion and preventive care",
+    "Mental health",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Saving Our Veterans Lives Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to implement a program to provide, upon request, a firearm lockbox (or voucher for such item) to eligible individuals. Currently, there is a pilot program under which certain veterans may be prescribed a lockbox by a VA clinician.</p><p>The VA must also provide information with respect to the benefits of and options for secure firearm storage.</p><p>The VA must develop an informational video on the secure storage of firearms as a suicide prevention strategy and publish the video on its website. Additionally, the VA must publish information to inform individuals who participate in the lockbox program that such lockboxes are not for resale. The VA must also implement a public education campaign to educate eligible individuals about the availability of lockboxes under the program and that participation in the program does not affect the rights of an individual with respect to the lawful ownership of a firearm.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -149,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "K000383"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:42:14.503971Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Colorado",
+    "Congressional tributes",
+    "Hate crimes",
+    "Sex, gender, sexual orientation discrimination"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:39:53.427647Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

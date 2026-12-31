@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug trafficking and controlled substances",
+    "Employment and training programs",
+    "First responders and emergency personnel"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting First Responders from Secondary Exposure Act of 2025&nbsp;</strong></p><p>This bill expands the allowable uses of grant funds under the Comprehensive Opioid, Stimulant, and Substance Use&nbsp;Program administered by the Department of Justice.</p><p>Specifically, the bill allows grants to be used for purchasing containment devices for first responders and training first responders on the use of containment devices to prevent secondary exposure to fentanyl and other potentially lethal substances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -348,7 +357,8 @@
     ],
     "sponsor_bioguides": [
       "J000295"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -359,6 +369,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:58:35.215484Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Fraud offenses and financial crimes"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Keeping Violent Offenders Off Our Streets Act of 2025</strong></p><p>This bill broadens the definition of the term <em>business of insurance</em>, for the purposes of federal&nbsp;crimes related to insurance fraud, to include the posting of monetary bail, criminal bail bonds, and federal immigration bail bonds.</p><p>Under the bill, entities and organizations that pay cash bond or bail for defendants (e.g., charitable bail funds) are engaged in the business of insurance under federal law and subject to federal criminal provisions related to insurance fraud, as well as state licensing requirements and regulation by state insurance commissions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Keeping Violent Offenders Off Our Streets Act"
+      "title": "To amend title 18, United States Code, to prohibit fraud in connection with posting bail."
     },
     {
       "note": "",
-      "title": "To amend title 18, United States Code, to prohibit fraud in connection with posting bail."
+      "title": "Keeping Violent Offenders Off Our Streets Act"
     }
   ],
   "other_identifiers": [
@@ -411,7 +419,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -422,6 +431,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:26:35.968484Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

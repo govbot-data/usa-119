@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Government employee pay, benefits, personnel management",
+    "Lawyers and legal services"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -110,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:57Z",
     "text_extraction_latest_update": "2026-12-12T15:36:34.544945Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:57Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:57Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

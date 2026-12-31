@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NRC Office of Public Engagement and Participation Act of 2025</strong></p><p>This bill establishes an independent office within the Nuclear Regulatory Commission (NRC) to advocate for the public within NRC jurisdiction and support public participation in NRC proceedings and activities.&nbsp;</p><p>The bill also authorizes the NRC to compensate certain persons&nbsp;for reasonable attorney\u2019s fees, expert witness fees, and other costs of participating in NRC proceedings in certain circumstances where participation&nbsp;in the proceeding without compensation constitutes a significant financial hardship.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "L000593"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:16:40.529804Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

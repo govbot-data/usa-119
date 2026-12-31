@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Ohio",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill adjusts the boundary of the Dayton Aviation Heritage National Historical Park to include approximately one acre of land in Dayton, Ohio.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -187,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:09Z",
     "text_extraction_latest_update": "2026-12-12T19:09:12.057434Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

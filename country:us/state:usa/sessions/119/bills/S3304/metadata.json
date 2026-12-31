@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Medical Foods and Formulas Access Act of 2025</strong></p><p>This bill expands coverage under Medicare, Medicaid, the Children\u2019s Health Insurance Program (CHIP), and the Federal Employees Health Benefits Program to include medically necessary food and associated equipment and supplies.</p><p>The bill defines <em>medically necessary food</em> as specially formulated and processed products (e.g., nutritional formulas) prescribed by health care practitioners for individuals who have special dietary requirements  because of certain digestive or metabolic disorders or conditions. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -148,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:32:38.944439Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

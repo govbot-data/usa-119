@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Fires",
+    "Forests, forestry, trees",
+    "Land use and conservation",
+    "Public-private cooperation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -205,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "G000559"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:38:11.793120Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

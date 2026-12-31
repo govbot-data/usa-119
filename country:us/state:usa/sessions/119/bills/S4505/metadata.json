@@ -6,7 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Florida",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Louisiana",
+    "Minnesota",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New York State",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Postal service",
+    "South Carolina",
+    "Texas",
+    "Utah",
+    "Virginia",
+    "Wisconsin",
+    "Wyoming"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -224,7 +249,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +261,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T17:11:29.152806Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

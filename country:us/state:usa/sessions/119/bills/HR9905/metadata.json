@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 114 John Street in New York, New York, as the \"Jack Greenberg Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -310,7 +315,8 @@
     ],
     "sponsor_bioguides": [
       "G000599"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +327,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T20:44:13.706294Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

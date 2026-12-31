@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Motor vehicles",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>America the Beautiful Motorcycle Fairness Act</strong></p><p>This bill allows an additional motorcycle, including passengers, to accompany a motorcyclist with an America the Beautiful Annual Pass when visiting federal recreational lands and waters.&nbsp;</p><p>In 2024, the Department of the Interior limited the pass coverage to one motorcycle per pass rather than two. The bill specifies that the pass must cover the entrance fee and standard amenity recreation fee for the&nbsp;passholder and any passengers on the motorcycle along with one additional motorcycle with its passengers.</p><p>The bill also codifies current Interior policy that the pass covers&nbsp;the fees for a passholder and any accompanying passengers in a noncommercial vehicle.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -310,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:32:10.922383Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

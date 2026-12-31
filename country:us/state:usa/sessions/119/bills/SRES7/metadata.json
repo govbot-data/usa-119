@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization",
+    "Legislative rules and procedure",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution establishes 12:00 pm (noon) as&nbsp;the hour of daily meeting of the Senate.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -105,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:57:39.893403Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Drug therapy",
+    "Family planning and birth control",
+    "Federal preemption",
+    "Health care coverage and access",
+    "Health personnel",
+    "Prescription drugs",
+    "Retail and wholesale trades"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -339,7 +348,8 @@
     ],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -350,6 +360,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:34:51.170201Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

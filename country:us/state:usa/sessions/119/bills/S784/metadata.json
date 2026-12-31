@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Rural conditions and development",
+    "Transportation costs",
+    "Veterans' medical care",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Rural Veterans Transportation to Care Act</strong></p><p>This bill expands and makes permanent the Department of Veterans Affairs (VA) grant program that provides transportation options to veterans for medical purposes.</p><p>First, the bill expands the program to cover transportation for veterans in rural areas, in addition to veterans in highly rural areas (who are already eligible under the program).</p><p>The bill also authorizes the VA to award such grants to county veterans service organizations and tribal organizations to assist veterans with transportation for medical care.</p><p>Further, the bill increases the maximum grant amount to $60,000. However, if a grant recipient is required to purchase a vehicle to comply with the Americans with Disabilities Act of 1990, such grant amount may be increased to not more than $80,000.</p><p>Finally, the bill defines<em> rural</em> and <em>highly rural </em>in the same manner as the terms are given under the Rural-Urban Commuting Areas (RUCA) coding system of the Department of Agriculture. RUCA uses population density and commuting patterns to assign designations.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:11:57.966201Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

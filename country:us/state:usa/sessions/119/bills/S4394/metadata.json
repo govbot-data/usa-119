@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employment and training programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Promoting Police Leadership Act</strong></p><p>This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term <em>command-level personnel</em> means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a geographic subunit of the jurisdiction.</p><p>In developing and identifying curricula, the bill requires DOJ to consult with relevant state and local law enforcement agencies, organizations and fraternal associations, universities with appropriate enforcement or leadership programs, and other entities. DOJ must also develop a process for certifying&nbsp;training programs that include the curricula.</p><p>Finally, the bill requires the Government Accountability Office to review and report on the process for developing and identifying curricula and the certification of training programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,6 +235,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:24Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:55Z"
       }
     }
   ],
@@ -453,7 +480,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -462,8 +490,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:24Z",
+    "logs_latest_update": "2026-12-31T13:57:55Z",
     "text_extraction_latest_update": "2026-12-22T13:21:33.298819Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

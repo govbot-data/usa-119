@@ -6,8 +6,60 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "Australia",
+    "Bangladesh",
+    "Bhutan",
+    "Brunei",
+    "Burma",
+    "Cambodia",
+    "China",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Fiji",
+    "Free trade and trade barriers",
+    "Government trust funds",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Kiribati",
+    "Laos",
+    "Malaysia",
+    "Maldives",
+    "Marshall Islands",
+    "Micronesia",
+    "Mongolia",
+    "Nauru",
+    "Nepal",
+    "New Zealand",
+    "North Korea",
+    "Oceania",
+    "Palau",
+    "Papua New Guinea",
+    "Philippines",
+    "Samoa",
+    "Singapore",
+    "Solomon Islands",
+    "South Asia",
+    "South Korea",
+    "Sri Lanka",
+    "Supply chain",
+    "Taiwan",
+    "Thailand",
+    "Tonga",
+    "Trade agreements and negotiations",
+    "Tuvalu",
+    "Vanuatu",
+    "Vietnam"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>United States Trade Leadership in the Indo-Pacific Act</strong></p><p>This bill requires certain actions related to trade in the Indo-Pacific region.</p><p>Specifically, the bill directs the U.S. International Trade Commission to investigate the effects of existing Indo-Pacific regional trade agreements (e.g., the Regional Comprehensive Economic Partnership and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership) on U.S. exporters and competitiveness in the region.</p><p>Additionally, the bill establishes the Indo-Pacific Trade Strategy Commission to develop findings and recommendations for a comprehensive trade strategy for the Indo-Pacific region.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "M001205"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:26:32.932901Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

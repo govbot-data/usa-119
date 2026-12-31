@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Canadian Snowbird Act</strong></p><p>This bill authorizes the Department of Homeland Security to admit into the United States qualifying Canadian citizens as long-term nonimmigrant visitors.</p><p>A qualifying Canadian citizen is an individual who (1) is at least 50 years old, (2) maintains a Canadian residence, (3) owns a U.S. residence or has rented a U.S. accommodation for the duration of the individual's stay, (4) is not inadmissible or deportable, (5) will not engage in employment or labor for hire in the United States other than for a non-U.S.-based person or entity by whom the Canadian citizen was employed in Canada or for whom the Canadian citizen performed services in Canada, and (6) will not seek certain forms of assistance or benefits. A qualified individual may be admitted for up to 240 days during any single 365-day period.</p><p>The spouse of such an individual may be admitted under the same terms, except that the spouse is not required to separately satisfy the requirement for owning or renting a residence in the United States.</p><p>An individual admitted into the United States under this bill shall have nonresident alien tax status.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "L000597"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:34:32.134814Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

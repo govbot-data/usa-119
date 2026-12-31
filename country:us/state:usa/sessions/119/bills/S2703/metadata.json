@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Older Americans Act of 2025</strong></p><p>This bill prohibits a predispute arbitration agreement or predispute joint-action waiver from being valid or enforceable with respect to a case relating to an age discrimination dispute at the election of the person alleging the discrimination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:41:35.898880Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

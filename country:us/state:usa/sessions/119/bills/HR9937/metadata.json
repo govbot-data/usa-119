@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Leniency for Fentanyl Dealers Act</strong></p><p>This bill modifies the drug quantity thresholds that trigger a mandatory minimum prison term for a defendant who manufactures, distributes, imports, exports, or possesses with intent to distribute fentanyl.</p><p>Specifically, the bill reduces from 400 to 20 grams the fentanyl quantity and from 100 to 5 grams the fentanyl analogue quantity that trigger a mandatory minimum prison term for high-level first-time or repeat offenders. It also reduces from 40 to 2 grams the fentanyl quantity and from 10 to 0.5 grams the fentanyl analogue quantity that trigger a mandatory minimum prison term for low-level first-time or repeat offenders.</p><p>Additionally, the bill directs the U.S. Postal Service to increase the availability of chemical screening devices and dedicate the appropriate number of personnel to interdict fentanyl and other substances that are unlawfully imported into the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "S001188"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:12Z",
     "text_extraction_latest_update": "2026-12-12T20:23:57.400133Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

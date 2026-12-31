@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Federal appellate courts",
+    "Immigration status and procedures"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:16:58.700724Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

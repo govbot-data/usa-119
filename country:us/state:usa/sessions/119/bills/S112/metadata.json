@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Make the Migrant Protection Protocols Mandatory Act of 2025</strong></p><p>This bill requires the Department of Justice (DOJ) to remove certain non-U.S. nationals (<em>aliens</em> under federal law) from the United States while such an individual's application for admission is pending.</p><p>Specifically, if such an individual arrived by land from a foreign country bordering the United States and the individual is not clearly and beyond a doubt entitled to admission into the United States, DOJ must return that individual to that bordering foreign country while the individual's application for admission is pending. (Currently, DOJ may choose to detain such an individual or return the individual to the bordering foreign country while the application for admission is pending.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:59:01.436733Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

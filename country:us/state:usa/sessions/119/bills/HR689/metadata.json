@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Congressional oversight",
+    "Legal fees and court costs",
+    "Licensing and registrations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -349,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "M001228"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -360,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:33:32.767982Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

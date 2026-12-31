@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting the Right to Keep and Bear Arms Act of 2025</strong></p><p>This bill prohibits (1) the President or the Department of Health and Human Services from declaring emergencies or disasters for the purpose of imposing gun control; and (2) a federal officer or employee, or person operating under color of federal law or receiving federal funds, from banning the possession, manufacture, sale, or transfer of weapons to which the Second Amendment of the Constitution applies, ammunition, or firearm accessories while acting in support of relief from a major disaster or emergency.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -424,7 +429,8 @@
     ],
     "sponsor_bioguides": [
       "C001115"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -435,6 +441,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:02:32.943874Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

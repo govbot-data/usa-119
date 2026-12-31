@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities within or against Cuba&nbsp;unless a declaration of war or authorization to use military force for such purpose has been enacted.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -200,7 +205,8 @@
     ],
     "sponsor_bioguides": [
       "V000081"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:36:32.845255Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

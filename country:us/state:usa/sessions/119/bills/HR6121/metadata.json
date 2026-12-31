@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Promoting Physical Activity for Americans Act</b></p> <p>This bill requires the Department of Health and Human Services (HHS) to continue issuing at least every 10 years physical-activity guidelines based on the most current scientific and medical knowledge.</p> <p>HHS must also publish updated reports that detail evidence-based practices and highlight continuing physical-activity issues between iterations of the guidelines.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -195,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "M001213"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -206,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:31:48.385710Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

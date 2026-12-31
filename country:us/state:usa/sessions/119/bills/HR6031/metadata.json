@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Advantage Integrity Act of 2025</strong></p><p>This bill temporarily establishes geographic adjustments for certain Medicare Advantage payment formulations, and specifies that a certain percentage of corresponding payment increases must be directed toward payments for basic benefits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "H001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:38:14.258513Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

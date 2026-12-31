@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Healthy Meals Help Kids Learn Act of 2026</strong></p><p>This bill permanently increases the federal reimbursement rates for the school lunch and breakfast programs.</p><p>Specifically, beginning&nbsp;October 1, 2026, the bill provides an additional 45 cents per lunch served in the National School Lunch Program and an additional 28 cents per breakfast served in the School Breakfast Program. These amounts must be adjusted annually for inflation beginning July 1, 2027.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -234,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "H001046"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T11:01:23Z",
     "text_extraction_latest_update": "2026-12-12T15:46:45.554555Z",
-    "text_extraction_from_logs_update": "2026-09-25T11:01:23Z"
+    "text_extraction_from_logs_update": "2026-09-25T11:01:23Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

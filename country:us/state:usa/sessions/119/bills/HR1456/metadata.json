@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Crimes against property",
+    "Criminal justice information and records",
+    "Firearms and explosives",
+    "Internet, web applications, social media",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Gun Trafficker Detection Act</strong></p><p>This bill requires individual gun owners to report lost or stolen firearms to law enforcement.</p><p>Specifically, the bill requires gun owners to report a lost or stolen firearm to the Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF) or local law enforcement within 48 hours of discovery. A gun owner who fails to report a lost or stolen firearm is subject to a civil penalty of up to $1,000 for the first violation; a civil penalty of up to $5,000 and a one-year prohibition on receiving a firearm for the second violation; and a civil penalty of up to $5,000 and a five-year prohibition on receiving a firearm for the third or subsequent violation. Further, a gun owner who receives a firearm while subject to a one-year or five-year prohibition on such receipt is subject to criminal penalties\u2014a fine, a prison term of up to one year, or both.&nbsp;</p><p>Additionally, the bill prohibits making false statements or misrepresentations with respect to the information required in a report of a lost or stolen firearm. A violation is subject to criminal penalties\u2014a fine, a prison term of up to five years, or both.&nbsp;</p><p>The bill directs the ATF to create a web-based portal where individuals can report lost or stolen firearms. It also requires states to use at least 5% of funds under the Edward Byrne Memorial Justice Assistance Grant program to collect and manage data about lost or stolen firearms reported to local law enforcement.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -312,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -323,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:50:40.391744Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

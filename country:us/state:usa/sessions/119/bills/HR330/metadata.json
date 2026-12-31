@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Hospital care",
+    "Organ and tissue donation and transplantation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Organ Donation Referral Improvement Act</strong></p><p>This bill requires the&nbsp;Office of the Assistant Secretary for Planning and Evaluation (ASPE) in the&nbsp;Department of Health and Human Services to conduct a study on hospitals\u2019 use of electronic automated referrals for organ donations. The bill defines <em>electronic automated referral</em> as an electronic system that uses electronic health records to identify patients who are potential organ donors and automatically refers those patients to organ procurement organizations.&nbsp;</p><p>The ASPE must include specified components in the study, including identifying benefits, reviewing best practices, and developing recommendations for the use of electronic automated referrals for organ donations. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -225,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -236,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:53:57.876688Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

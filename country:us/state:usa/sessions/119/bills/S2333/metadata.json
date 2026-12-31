@@ -6,7 +6,10 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health information and medical records",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -160,7 +163,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-18T11:59:08.313331Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

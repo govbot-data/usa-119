@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6034",
-  "title": "A bill to amend the Congressional Budget Act of 1974 to address the scoring of measures reducing improper payments and fraud and require a review of scoring.",
+  "title": "TRUE SCORES Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Tracking and Recognizing Unlawful ExpenditureS in Congressional scoring, Oversight, Reporting, and EstimateS Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend the Congressional Budget Act of 1974 to address the scoring of measures reducing improper payments and fraud and require a review of scoring."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6034"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6034is/xml/BILLS-119s6034is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6034is/pdf/BILLS-119s6034is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +102,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:27Z",
     "text_extraction_latest_update": "2026-12-22T13:19:30.266795Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

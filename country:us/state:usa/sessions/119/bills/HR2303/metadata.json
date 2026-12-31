@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management",
+    "Lawyers and legal services",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "M001220"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:42:42.568233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

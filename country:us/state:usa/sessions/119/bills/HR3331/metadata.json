@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Coast guard",
+    "Licensing and registrations",
+    "Marine and inland water transportation",
+    "Transportation employees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -212,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:19Z",
     "text_extraction_latest_update": "2026-12-12T15:34:23.803979Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:19Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:19Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

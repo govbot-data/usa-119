@@ -6,7 +6,30 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Agriculture",
+    "House Committee on Armed Services",
+    "House Committee on Education and the Workforce",
+    "House Committee on Energy and Commerce",
+    "House Committee on Ethics",
+    "House Committee on Financial Services",
+    "House Committee on Foreign Affairs",
+    "House Committee on Homeland Security",
+    "House Committee on House Administration",
+    "House Committee on Natural Resources",
+    "House Committee on Oversight and Accountability",
+    "House Committee on Rules",
+    "House Committee on Science, Space, and Technology",
+    "House Committee on Small Business",
+    "House Committee on Transportation and Infrastructure",
+    "House Committee on Veterans' Affairs",
+    "House Committee on Ways and Means",
+    "House Committee on the Budget",
+    "House Committee on the Judiciary",
+    "House Permanent Select Committee on Intelligence",
+    "House of Representatives"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -239,7 +262,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +274,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:47:14.223781Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

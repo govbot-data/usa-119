@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supreme Court Ethics, Recusal, and Transparency Act of 2025</strong></p><p>This bill makes various changes related to the ethical standards, financial disclosure requirements, and recusal requirements that apply to Supreme Court Justices.</p><p>Among the changes, the bill requires the Supreme Court to</p><ul><li>adopt a code of conduct for Justices and establish procedures to receive and investigate complaints of judicial misconduct;</li><li>adopt rules governing the disclosure of gifts, income,&nbsp;or reimbursements received by the Justices and law clerks that are at least as rigorous as the House and Senate disclosure rules; and</li><li>establish procedural rules requiring each party or amicus to disclose any gift, income, or reimbursement provided to Justices.</li></ul><p>Additionally, the bill</p><ul><li>expands the circumstances under which a Justice or judge must be disqualified; and</li><li>requires the Supreme Court and the Judicial Conference to establish procedural rules for prohibiting the filing of or striking an amicus brief that would result in the disqualification of a Justice, judge, or magistrate judge.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -988,7 +993,8 @@
     ],
     "sponsor_bioguides": [
       "J000288"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -999,6 +1005,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:20:25.787290Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

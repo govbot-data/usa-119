@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Research and development",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>AI for Main Street Act</strong></p><p>This bill requires&nbsp;Small Business Development Centers to assist small businesses in evaluating artificial intelligence, including by providing best practices for using artificial intelligence&nbsp;and guidance about using artificial intelligence to plan for unexpected circumstances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -327,7 +337,8 @@
     ],
     "sponsor_bioguides": [
       "A000379"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -338,6 +349,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:32:25.280204Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

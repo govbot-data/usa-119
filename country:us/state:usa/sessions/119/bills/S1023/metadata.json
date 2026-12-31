@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Social Security Administration",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Social Security Overpayment Relief Act</strong></p><p>This bill prohibits the Social Security Administration from collecting overpayments made in error to Social Security or Supplemental Security Income recipients 10 or more years prior to the discovery of the error by the administration. This prohibition extends to the collection of funds directly from overpaid recipients and to the adjustment of future payments to those recipients.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "G000574"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:39:13.237355Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

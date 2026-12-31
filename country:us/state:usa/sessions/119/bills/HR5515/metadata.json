@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Forests, forestry, trees",
+    "Indian lands and resources rights",
+    "Land use and conservation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -146,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "H001100"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:33:24.614815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Crime victims",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Financial Exploitation Prevention Act of 2025</strong></p><p>This bill establishes procedures for delaying the redemption of certain securities if an investment company or agent believes&nbsp;that an older individual or an individual with certain impairments has been financially exploited.</p><p>Specifically, the bill allows for the delay of the redemption of a security issued by an open-end investment management company and serviced by a transfer agent&nbsp;if the company or agent reasonably believes the redemption involves the financial exploitation of an individual (1) age 65 or older, or (2) age 18 or older who is unable to protect his or her own interests due to a mental or physical impairment.&nbsp;(Open-end investment management companies offer securities in pooled investment vehicles such as mutual funds. Transfer agents facilitate certain transactions for corporations and investment companies, including dividend distribution and change of securities ownership.)</p><p>The company may initially delay the redemption for up to 15 days and, upon making a determination of exploitation, may delay the redemption an additional 10 days. A state regulator, appropriate administrative agency, or court may extend this period.&nbsp;In the event of delay, the company must hold the amounts related to the redemption in a demand deposit account.&nbsp;The bill also establishes notification requirements.&nbsp;</p><p>The bill requires the registered open-end investment company and transfer agent to notify the Securities and Exchange Commission (SEC) if they elect to comply with the procedures established under this bill.&nbsp;</p><p>Additionally, the SEC must make recommendations to address the financial exploitation of these adults.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Financial Exploitation Prevention Act of 2025</strong></p><p>This act establishes procedures for delaying the redemption of certain securities if an investment company or agent believes&nbsp;that an older individual or an individual with certain impairments has been financially exploited.</p><p>Specifically, the act allows for the delay of the redemption of a security issued by an open-end investment management company and serviced by a transfer agent&nbsp;if the company or agent reasonably believes the redemption involves the financial exploitation of an individual (1) age 65 or older, or (2) age 18 or older who is unable to protect his or her own interests due to a mental or physical impairment.&nbsp;(Open-end investment management companies offer securities in pooled investment vehicles such as mutual funds. Transfer agents facilitate certain transactions for corporations and investment companies, including dividend distribution and change of securities ownership.)</p><p>The company may initially delay the redemption for up to 15 days and, upon making a determination of exploitation, may delay the redemption an additional 10 days. A state regulator, appropriate administrative agency, or court may extend this period.&nbsp;In the event of delay, the company must hold the amounts related to the redemption in a demand deposit account.&nbsp;The act also establishes notification requirements.&nbsp;</p><p>The act requires the registered open-end investment company and transfer agent to notify the Securities and Exchange Commission (SEC) if they elect to comply with the procedures established under this act.&nbsp;</p><p>Additionally, the SEC must make recommendations to address the financial exploitation of these adults.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -522,7 +540,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -533,6 +552,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:06Z",
     "text_extraction_latest_update": "2026-12-12T15:59:31.859582Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:06Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:06Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

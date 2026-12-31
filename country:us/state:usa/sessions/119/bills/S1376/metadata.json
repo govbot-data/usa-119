@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Georgia",
+    "Government studies and investigations",
+    "North Carolina",
+    "Parks, recreation areas, trails",
+    "Tennessee"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Benton MacKaye National Scenic Trail Feasibility Study Act of 2025</strong></p><p>This bill requires the Forest Service to study the feasibility of designating the Benton&nbsp;MacKaye Trail as a national scenic trail. The trail&nbsp;traverses approximately 287 miles in Georgia, Tennessee, and North Carolina.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -197,7 +209,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +221,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:53:33.370587Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

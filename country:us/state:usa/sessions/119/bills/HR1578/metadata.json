@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Digital media",
+    "Licensing and registrations",
+    "User charges and fees",
+    "Veterans' medical care",
+    "Veterans' organizations and recognition",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Claims Education Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to, upon receipt of an initial claim for benefits from a claimant that is not represented by an accredited person (i.e., a veterans service organization, attorney, or agent recognized by the VA), provide (1) notice that an accredited person may assist the claimant, (2) notice that a veterans service organization may represent the claimant for free, (3) information regarding a search tool to find an accredited person to assist in the filing of claims, and (4) information on how and where to report a person who is not accredited and charged a fee to assist with a claim.</p><p>In its web portal, the VA must provide a warning regarding fees an agent or attorney may charge for assistance in filing benefits claims. (Under current law, fees are generally prohibited for filing an initial claim.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -373,7 +385,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -384,6 +397,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:07:17.452646Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

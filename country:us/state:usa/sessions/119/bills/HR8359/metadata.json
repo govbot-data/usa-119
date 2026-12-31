@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Missouri",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill updates in statute the address of the Specialist Jeffrey L. White, Jr. Post Office in Pacific, Missouri, since the post office has moved to a new building.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -269,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:03Z",
     "text_extraction_latest_update": "2026-12-12T16:57:53.274126Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

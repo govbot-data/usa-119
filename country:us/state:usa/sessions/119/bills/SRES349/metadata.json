@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural marketing and promotion",
+    "Commemorative events and holidays",
+    "Retail and wholesale trades"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -275,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:48:38.907316Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

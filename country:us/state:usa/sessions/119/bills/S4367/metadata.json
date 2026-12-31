@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Hot Rotisserie Chicken Act</strong></p><p>This bill includes hot rotisserie chicken as an eligible food to purchase with Supplemental Nutrition Assistance Program (SNAP) benefits.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "J000312"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:41:36.792477Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

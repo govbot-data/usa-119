@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Health programs administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Life and Taxpayers Act of 2025</strong></p><p>This bill requires entities receiving federal funds to certify that they will not, subject to certain exceptions, perform abortions or provide funding to other entities that perform abortions.</p><p>The bill provides exceptions for abortions performed in cases of rape or incest or when necessary to resolve a physical condition that endangers a woman's life.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -495,7 +503,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -506,6 +515,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:49:09.732409Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

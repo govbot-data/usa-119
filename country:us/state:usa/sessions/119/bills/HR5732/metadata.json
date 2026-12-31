@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Keep Air Travel Safe Act</strong></p><p>This bill provides continuing appropriations for the Transportation Security Administration (TSA) during any period in which there is a lapse in appropriations for TSA.&nbsp;It also requires the continuing appropriations to be funded using&nbsp;certain unobligated funds that were provided to U.S. Immigration and Customs Enforcement by the One Big Beautiful Bill Act.&nbsp;&nbsp;</p><p>The bill provides the appropriations for TSA to continue all programs, projects, or activities (including the costs of direct loans and loan guarantees) that were funded in the preceding fiscal year.</p><p>The appropriations provided by this bill are available from the first day of a lapse in appropriations for&nbsp;TSA until the earlier of</p><ul><li>the date on which the applicable regular appropriations bill for the fiscal year becomes law or a joint resolution making continuing appropriations becomes law, or&nbsp;</li><li>the date that is 180 days after the first day of a lapse in appropriations.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -406,7 +411,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -417,6 +423,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:17:47.916114Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

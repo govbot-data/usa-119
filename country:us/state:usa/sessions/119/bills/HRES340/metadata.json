@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the significance of Community College Month as a celebration of over 1,000 community colleges throughout the United States that serve local and regional needs and strengthen the U.S. economy.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -337,7 +342,8 @@
     ],
     "sponsor_bioguides": [
       "C001069"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -348,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:10:12.486826Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

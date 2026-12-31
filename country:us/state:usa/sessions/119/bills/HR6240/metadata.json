@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Hospital Closure Relief Act of </strong><strong>2025</strong></p><p>This bill temporarily allows additional hospitals to qualify as critical access hospitals (CAHs) that receive special payment under Medicare.</p><p>Currently, in order to qualify as a CAH under Medicare, a hospital must either (1) be located more than 35 miles (or 15 miles in mountainous regions or areas with only secondary roads) from another hospital, or (2) have been certified prior to January 1, 2006, by the state as a necessary provider of services in the area.</p><p>The bill allows&nbsp;a hospital to also qualify if the hospital is a small, rural hospital that (1) serves a health professional shortage area, or a high number of low-income individuals or Medicare beneficiaries; (2) has experienced financial losses for two consecutive years; and (3) attests to having a strategic plan to address financial solvency and to committing to provide a service that is in high demand in the hospital's service area. This authority expires nine years after the bill's enactment.</p><p>The Government Accountability Office must study the effects of the bill's implementation. In addition, the Medicare Payment Advisory Commission must study and recommend payment systems for rural hospitals under Medicare.&nbsp;The Centers for Medicare &amp; Medicaid Services must subsequently establish a mechanism and issue guidance on how newly designated CAHs may transition to different payment models under Medicare, including any new payment models recommended by the commission.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "V000138"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:14:49.749859Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

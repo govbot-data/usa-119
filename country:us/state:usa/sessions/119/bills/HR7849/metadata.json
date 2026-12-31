@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Farm Equipment Safety Act</b></p> <p>This bill provides that emissions standards under the Clean Air Act for nonroad engines and nonroad vehicles do not apply to nonroad engines and nonroad vehicles that are used for agricultural purposes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "S000929"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:45:20.945068Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Health programs administration and funding",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>PREEMIE Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2029 and establishes&nbsp;actions by the Department of Health and Human Services (HHS) to address preterm birth (i.e., babies born before 37 weeks of pregnancy).</p><p>Specifically, the bill reauthorizes&nbsp;epidemiological&nbsp;studies, data tracking, and prevention efforts conducted by the Centers for Disease Control and Prevention related to preterm birth.</p><p>Also, the bill requires HHS to establish an interagency working group to improve federal coordination and provide recommendations on preventing preterm birth, infant mortality, and related adverse birth outcomes.</p><p>Additionally, HHS must arrange for the National Academies of Sciences, Engineering, and Medicine to study preterm birth in the United States and report to HHS and Congress on certain aspects, including the financial costs and strategies to reduce the rate of preterm birth.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -466,7 +477,8 @@
     ],
     "sponsor_bioguides": [
       "K000385"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -477,6 +489,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:48:51.038680Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

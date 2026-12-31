@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employment and training programs",
+    "Higher education",
+    "Law enforcement administration and funding",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strong Communities Act of 2025</strong></p><p>This bill allows funds under the Community Oriented Policing Services grant program to be used to make competitive grants for local law enforcement agencies to provide training to officers and recruits who agree to serve in law enforcement agencies in their communities.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +161,8 @@
     ],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +173,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:42:08.746609Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

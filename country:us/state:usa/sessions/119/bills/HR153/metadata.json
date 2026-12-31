@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Government information and archives",
+    "Natural disasters",
+    "Public-private cooperation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Post-Disaster Assistance Online Accountability Act</b></p> <p>This bill establishes a centralized location to publish information on disaster assistance provided by federal agencies.</p> <p> The Small Business Administration, the Department of Housing and Urban Development, and any agencies providing disaster assistance must make available to the public on a quarterly basis information regarding (1) the total amount of assistance provided by the agency; (2) the amount provided that was expended or obligated; and (3) all projects or activities for which assistance was expended, obligated, or used.</p> <ul> </ul> <ul> </ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -248,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "E000235"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:38:31.520702Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health care quality",
+    "Health technology, devices, supplies",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Patient Monitoring Access Act or the RPM Access Act</strong></p><p>This bill conditions Medicare payment for remote patient monitoring services on certain requirements.</p><p>Specifically, the bill conditions payment on (1) the ability of certain health care practitioners to be available in real time to respond to any detected anomalies; (2) the use of a system that can transmit relevant data in a format that is compatible with electronic health records, as needed; and (3) the reporting of such data, as required by the Centers for Medicare &amp; Medicaid Services (CMS), to evaluate any cost savings as a&nbsp;result of such services.</p><p>The bill also establishes a floor for certain payment calculations with respect to such services.</p><p>The CMS must report on cost savings realized and expenses incurred from the use of such services over a four-year period.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Rural Patient Monitoring Access Act"
+      "title": "To amend title XVIII of the Social Security Act with respect to payment for remote patient monitoring under the Medicare program."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act with respect to payment for remote patient monitoring under the Medicare program."
+      "title": "Rural Patient Monitoring Access Act"
     }
   ],
   "other_identifiers": [
@@ -213,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "K000392"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -224,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:03:29.423697Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

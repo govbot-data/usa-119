@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Intergovernmental relations",
+    "Marine pollution",
+    "State and local government operations",
+    "Water quality",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Enhancing Science, Treatment, and Upkeep of America\u2019s Resilient and Important Estuarine Systems Act of 2025 or the ESTUARIES Act&nbsp;of 2025</strong></p><p>This bill reauthorizes through FY2031 grants provided under the National Estuary&nbsp;Program to protect and restore estuaries of national significance.&nbsp;Estuaries are coastal waterbodies where freshwater from rivers and streams mixes with the ocean\u2019s saltwater. Under the existing program, the Environmental Protection Agency provides grants for (1) developing and implementing comprehensive conservation and management plans for estuaries of national significance, and (2) addressing issues that threaten the ecological and economic well-being of such estuaries. The existing program provides grants to states, regional water pollution control agencies and entities, state coastal zone management agencies, interstate agencies, other public or nonprofit private agencies, institutions, organizations, and individuals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Enhancing Science, Treatment, and Upkeep of America\u2019s Resilient and Important Estuarine Systems Act of 2025"
+      "title": "A bill to amend the Federal Water Pollution Control Act to reauthorize the National Estuary Program, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Federal Water Pollution Control Act to reauthorize the National Estuary Program, and for other purposes."
+      "title": "Enhancing Science, Treatment, and Upkeep of America\u2019s Resilient and Important Estuarine Systems Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -107,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:34:07.013756Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

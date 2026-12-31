@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Crimes against children",
+    "Crimes against women",
+    "Criminal procedure and sentencing",
+    "Human trafficking",
+    "Immigration status and procedures",
+    "Organized crime",
+    "Smuggling and trafficking",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -244,7 +254,8 @@
     ],
     "sponsor_bioguides": [
       "G000603"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:07:40.017137Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

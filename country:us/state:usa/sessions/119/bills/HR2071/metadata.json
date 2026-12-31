@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural trade",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "International monetary system and foreign exchange",
+    "Seafood"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Save Our Shrimpers Act</strong></p><p>This bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms. The bill also requires an annual report on compliance by U.S. leadership of international financial institutions with policies to oppose financing for certain commodities or minerals.</p><p>Specifically, the bill requires the Department of the Treasury to condition any provision of federal funds to an international financial institution on the requirement that the funds not be used to finance any activity related to shrimp farming, shrimp processing, or the export of shrimp in any foreign country.</p><p>Under current law, Treasury must instruct U.S. leadership of international financial institutions to oppose providing financial assistance for the production or extraction of any commodity or mineral for export if (1) the commodity or mineral is in surplus on world markets, and (2) the export of such commodity or mineral will cause substantial injury to U.S. producers of&nbsp;a&nbsp;competing commodity or mineral (or of the same or a similar commodity or mineral). This bill requires the Government Accountability Office to investigate and annually report to Congress on the extent to which U.S. leadership at these institutions have carried out Treasury's instructions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +27,11 @@
     },
     {
       "note": "",
-      "title": "To prohibit Federal funds from being made available to international financial institutions for the purposes of financing foreign shrimp farms, and for other purposes."
+      "title": "To require the United States Executive Directors at the international financial institutions to oppose certain projects involving shrimp production."
     },
     {
       "note": "",
-      "title": "To require the United States Executive Directors at the international financial institutions to oppose certain projects involving shrimp production."
+      "title": "To prohibit Federal funds from being made available to international financial institutions for the purposes of financing foreign shrimp farms, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -578,7 +590,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -589,6 +602,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:12Z",
     "text_extraction_latest_update": "2026-12-29T14:47:44.961956Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:12Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:12Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

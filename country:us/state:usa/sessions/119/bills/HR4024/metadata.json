@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Filling Public Safety Vacancies Act</strong></p><p>The bill provides additional funding for grants for the hiring and rehiring of additional career law enforcement officers under the Department of Justice's Community Oriented Policing Services (COPS) program.</p><p>The bill also requires law enforcement agencies that use the funds to hire or rehire a law enforcement officer to (1) perform a background check on the law enforcement officer, and (2) ensure that the law enforcement officer undergoes a psychological evaluation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:15:32.265948Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

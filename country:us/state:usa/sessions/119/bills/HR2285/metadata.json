@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Homeland security",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Licensing and registrations",
+    "Research administration and funding",
+    "Research and development",
+    "State and local government operations",
+    "Terrorism"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -161,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "P000621"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:10:30.862133Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

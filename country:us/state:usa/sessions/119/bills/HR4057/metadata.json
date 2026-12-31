@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Border security and unlawful immigration",
+    "Congressional oversight",
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management",
+    "Law enforcement officers",
+    "Mental health",
+    "Service animals"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>CBP Canine Home Kenneling Pilot Act</strong></p><p>This bill requires the Office of Field Operations within U.S. Customs and Border Protection to establish a canine home kenneling pilot program. In home kenneling programs, canines used for law enforcement purposes are housed and cared for at the residences of their assigned handlers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -269,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "C001110"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:09:50.365414Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

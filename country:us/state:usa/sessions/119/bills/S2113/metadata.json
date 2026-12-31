@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Federal Reserve System",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>End the Fed\u2019s Big Bank Bailout Act</strong></p><p>This bill prohibits a Federal Reserve bank from paying earnings on balances maintained at a Federal Reserve bank by or on behalf of a depository institution. Currently, such balances may receive earnings at least once each quarter at a rate not to exceed the general level of short-term interest rates.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T19:12:04.354657Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

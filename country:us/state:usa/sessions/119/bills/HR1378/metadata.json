@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill reinstates (through 2031) the $13.25 (currently $10.50) per proof gallon limit on the amount that is transferred by the United States to Puerto Rico and the U.S. Virgin Islands from excise taxes collected on distilled spirits (e.g., rum) imported from Puerto Rico and the U.S. Virgin Islands.</p><p>As background, the United States imposes an excise tax of $13.50 per proof gallon on distilled spirits produced in or imported into the United States. A certain amount of the excise taxes collected on distilled spirits imported from Puerto Rico and the U.S. Virgin Islands is transferred back into the treasury of each possession. (This transfer is commonly known as the cover over or the rum cover over.) Currently, the rum cover over amount is limited to $10.50 per proof gallon. An additional rum cover over in the amount of $2.75 (for a total rum cover over of $13.25) authorized by Congress expired at the end of 2021.</p><p>The bill applies to distilled spirits brought into the United States after December 31, 2021.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -316,7 +321,8 @@
     ],
     "sponsor_bioguides": [
       "E000298"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -327,6 +333,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:22:05.816617Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

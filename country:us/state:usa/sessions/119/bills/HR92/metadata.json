@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Energy storage, supplies, demand",
+    "Land use and conservation",
+    "Marine and coastal resources, fisheries",
+    "Oil and gas",
+    "Strategic materials and reserves"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strategic Production Response and Implementation Act</strong></p><p>This bill modifies the Energy Policy and Conservation Act to prohibit&nbsp;the Department of Energy (DOE) from drawing down petroleum products in the Strategic Petroleum Reserve until DOE develops and implements a plan to increase the percentage of federal lands leased for oil and gas production. The increase must be equal to&nbsp;the percentage of petroleum in the Strategic Petroleum Reserve that is to be drawn down. However, the bill does not apply to a  drawdown of&nbsp;petroleum products in the case of a severe energy supply interruption, which is permitted under current law.&nbsp;</p><p>The plan must not provide for a total increase in the percentage of federal lands leased for oil and gas production in excess of 10%.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +116,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:33:08.876684Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

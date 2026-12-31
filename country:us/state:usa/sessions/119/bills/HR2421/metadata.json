@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Taxpayer Resources Act</strong></p><p>This bill provides that Department of Homeland Security functions (e.g., immigration enforcement) may not be assigned to Internal Revenue Service&nbsp;(IRS) personnel (e.g., IRS criminal investigators) unless the Treasury Inspector General for Tax Administration determines (1) such IRS personnel are trained to administer such functions, and (2) the imposition of such functions on IRS personnel will not impede the IRS from enforcing federal tax law and&nbsp;providing quality services to taxpayers.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "D000617"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:38:36.340630Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

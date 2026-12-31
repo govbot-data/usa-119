@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural practices and innovations",
+    "Agricultural research",
+    "Congressional oversight",
+    "Internet, web applications, social media",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Precision Agriculture Satellite Connectivity Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to review and recommend changes to its satellite rules to promote precision agriculture. Precision agriculture is a general term describing various crop management tools and practices that leverage technology like Global Positioning System (GPS) equipment&nbsp;and uncrewed aircraft systems (commonly known as drones)&nbsp;to optimize production and sustainability.</p><p>In conducting its review, the FCC must consult with the Task Force for Reviewing the Connectivity and Technology Needs of Precision Agriculture, which advises the FCC on methods to assess and advance broadband internet on unserved agricultural land and promote precision agriculture.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +312,8 @@
     ],
     "sponsor_bioguides": [
       "L000566"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +324,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:46:59.825479Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Homeland security",
+    "Research and development",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>DHS Special Events Program and Support Act</strong></p><p>This bill provides statutory authority for the Department of Homeland Security (DHS) to conduct security assessments and provide security and situational awareness support for pre-planned special events that are not designated as National Special Security Events. (National Special Security Events are major federal government or public events so designated by the President or&nbsp;DHS, such as presidential inaugurations, major international summits, and major sporting events.)</p><p>Under the bill, DHS must establish a standard process for federal, state, local, tribal, and territorial officials to voluntarily submit requests to DHS for event assessment and possible security and situational awareness support. DHS must assess such requests using a risk-based methodology and include a process for expedited consideration and, where appropriate, for reassessment.</p><p>DHS must also carry out research and development of technologies and techniques for enhancing DHS's security and situational awareness support to such officials relating to mass gatherings in a manner consistent with constitutional, privacy, civil rights, and civil liberties protections.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -179,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "T000468"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:44:16.511295Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

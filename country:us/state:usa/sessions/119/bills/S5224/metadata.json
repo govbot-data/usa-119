@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Aviation and airports",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Employment and training programs",
+    "Motor vehicles",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Runway Surface Awareness and Focused, Effective Training and Technology Act"
+      "title": "A bill to improve training for airport drivers in the movement area at commercial service airports through the establishment of a task force and the use of technology, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to improve training for airport drivers in the movement area at commercial service airports through the establishment of a task force and the use of technology, and for other purposes."
+      "title": "Runway Surface Awareness and Focused, Effective Training and Technology Act"
     }
   ],
   "other_identifiers": [
@@ -290,7 +298,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +310,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-12T15:29:17Z",
     "text_extraction_latest_update": "2026-12-12T19:51:46.983274Z",
-    "text_extraction_from_logs_update": "2026-12-12T15:29:17Z"
+    "text_extraction_from_logs_update": "2026-12-12T15:29:17Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

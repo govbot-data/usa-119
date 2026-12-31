@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Health care costs and insurance",
+    "Health promotion and preventive care",
+    "Medical tests and diagnostic methods",
+    "Minority health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prostate-Specific Antigen Screening for High-risk Insured Men Act or the PSA Screening for HIM Act</strong></p><p>This bill requires private health insurance plans to cover evidence-based, preventive care and screenings for prostate cancer that are not already covered under the recommendations of the U.S. Preventive Services Task Force for certain men.</p><p>Specifically, plans must cover such care and&nbsp;screenings for men&nbsp;who are age 40 and over and are at high risk of developing prostate cancer (e.g., with a family history of prostrate cancer). Such coverage must be provided without imposing any cost-sharing requirement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XXVII of the Public Health Service Act to require group health plans and health insurance issuers offering group or individual health insurance coverage to provide coverage for prostate cancer screenings without the imposition of cost-sharing requirements, and for other purposes."
+      "title": "Prostate-Specific Antigen Screening for High-risk Insured Men Act"
     },
     {
       "note": "",
-      "title": "Prostate-Specific Antigen Screening for High-risk Insured Men Act"
+      "title": "To amend title XXVII of the Public Health Service Act to require group health plans and health insurance issuers offering group or individual health insurance coverage to provide coverage for prostate cancer screenings without the imposition of cost-sharing requirements, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -436,7 +447,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -447,6 +459,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:53:30.684903Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

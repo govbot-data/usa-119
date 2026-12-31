@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Government lending and loan guarantees",
+    "Immigration status and procedures",
+    "Small Business Administration",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Entrepreneurs First Act</strong></p><p>This bill revises the application requirements for the Small Business Administration's 7(a) loan and 504 loan programs.</p><p>Specifically, the bill requires applications for such loans to include (1) the applicant's date of birth; and (2) a certification that the applicant or all beneficial owners are citizens, nationals, or lawful permanent residents of the United States.</p><p>The bill specifies that certain individuals are ineligible for such loans, including (1) asylees, (2) refugees, (3) individuals issued a visa to remain in the United States, (4) individuals legally classified as nonimmigrants, (5) individuals to whom deferred action has been granted pursuant to the Deferred Action for Childhood Arrivals, and (6) individuals without lawful status under the immigration laws of the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "American Entrepreneurs First Act"
+      "title": "To require the Administrator of the Small Business Administration to require an applicant for certain loans of the Administration to provide certain citizenship status documentation, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Administrator of the Small Business Administration to require an applicant for certain loans of the Administration to provide certain citizenship status documentation, and for other purposes."
+      "title": "American Entrepreneurs First Act"
     }
   ],
   "other_identifiers": [
@@ -342,7 +353,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -353,6 +365,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:40:00.751172Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

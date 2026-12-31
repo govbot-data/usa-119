@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal district courts",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Judicial procedure and administration",
+    "Legal fees and court costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Monitor Accountability Act</strong></p><p>This bill requires the Administrative Office of the U.S. Courts to establish conditions on the appointment of monitors to oversee state and local governmental entities. A <em>monitor</em> is an independent official appointed to oversee corrective reforms as part of a civil settlement agreement or consent decree, such as to remedy a pattern or practice of unconstitutional policing.</p><p>Among the conditions, this bill requires notice and an opportunity for public comment prior to the appointment of a monitor, limits an individual to one monitor appointment at a time, sets a five-year term limit for monitors, and requires a public accounting of the fees charged and services provided by the monitor. It also caps fees and explicitly authorizes the use of pro bono services.</p><p>In 2021, the Department of Justice began implementing a set of principles and specific recommendations regarding the use of monitors in civil settlement agreements and consent decrees involving state and local governmental entities, including recommendations relating to term limits, capping fees, and public accountability.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -390,7 +401,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -401,6 +413,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:19:27.136758Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

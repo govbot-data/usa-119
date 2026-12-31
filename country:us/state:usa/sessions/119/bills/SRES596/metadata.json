@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates February 2-February 6, 2026, as National School Counseling Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -278,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -289,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T19:55:15.575514Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

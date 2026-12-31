@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Commuting",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require Executive agencies to submit to Congress a study of the impacts of expanded telework and remote work by agency employees during the COVID-19 pandemic and a plan for the agency's future use of telework and remote work, and for other purposes."
+      "title": "Stopping Home Office Work\u2019s Unproductive Problems Act of 2025"
     },
     {
       "note": "",
-      "title": "Stopping Home Office Work\u2019s Unproductive Problems Act of 2025"
+      "title": "A bill to require Executive agencies to submit to Congress a study of the impacts of expanded telework and remote work by agency employees during the COVID-19 pandemic and a plan for the agency's future use of telework and remote work, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -146,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:58:18.788985Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

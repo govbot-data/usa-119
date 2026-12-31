@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes and honors Gold Shield Families for their sacrifices and support of their loved ones in service to our nation. Gold Shield Families consist of the families of fallen police officers, firefighters, emergency medical technicians (EMTs), correction officers, emergency dispatch officers, and emergency service providers.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -263,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +280,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T18:17:48.145793Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

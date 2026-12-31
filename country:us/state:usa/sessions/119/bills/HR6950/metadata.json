@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>District of Columbia Transportation Funding Equality Act</strong></p><p>This bill makes the District of Columbia eligible for certain Department of Transportation (DOT) grant programs by treating the District as a state under the programs.</p><p>Specifically, the bill applies to the Bus and Bus Facilities Grant Program, which provides funding for capital expenses to purchase and rehabilitate buses and to construct bus-related facilities. Under the program, a state is&nbsp;eligible for higher payments than a territory. Currently, the District is treated as a territory under the program.</p><p>The bill also treats the District as a state under two additional DOT programs. The National Culvert Removal, Replacement, and Restoration Grant Program provides competitive grants to eligible entities for projects that meaningfully improve or restore fish passage for certain types of fish. The Safe Streets and Roads for All grant program supports initiatives to prevent roadway deaths and serious injuries. Currently, the District is not included under either of these programs.</p><p>Further, the bill treats the District as a state for purposes of the Growing States and High Density States Formula, which provides additional money to some places (e.g., states with a population density greater than 370 persons per square mile) and is distributed through the Urbanized and Rural Area Formula Programs. Currently, the District is not included under the formula.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T20:39:16.748842Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

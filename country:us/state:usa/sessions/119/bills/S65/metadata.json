@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Firearms and explosives",
+    "Forests, forestry, trees",
+    "Intergovernmental relations",
+    "Judicial procedure and administration",
+    "Land use and conservation",
+    "Legal fees and court costs",
+    "Parks, recreation areas, trails",
+    "State and local government operations",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Constitutional Concealed Carry Reciprocity Act of 2025&nbsp;</strong></p><p>This bill allows a qualified individual to carry a concealed handgun into or possess a concealed handgun in another state that allows its residents to carry concealed firearms.</p><p>A qualified individual must (1) be eligible to possess, transport, or receive a firearm under federal law; (2) carry a valid photo identification document; and (3) carry a valid state-issued concealed carry permit, or be eligible to carry a concealed firearm in his or her state of residence.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -529,7 +545,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -540,6 +557,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:41:11.819992Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Environmental assessment, monitoring, research",
+    "Government studies and investigations",
+    "Performance measurement",
+    "Wages and earnings",
+    "Water resources funding",
+    "Water use and supply",
+    "Watersheds"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -97,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:11:52.386675Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

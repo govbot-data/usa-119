@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Achieving Thorough Transparency and Accessibility for Information Navigation on Mental Health Act of 2025 or the ATTAIN Mental Health Act</strong></p><p>This bill requires the Department of Health and Human Services to establish an online dashboard with information about federal grants relating to mental health and substance use disorders.&nbsp;</p><p>Among other requirements, the dashboard must be searchable, current, and indicate whether the application period is open or closed. The dashboard must also include information about associated state programs and subgrants.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to establish an interactive online dashboard to improve public access to information about grant funding related to mental health and substance use disorder programs."
+      "title": "Achieving Thorough Transparency and Accessibility for Information Navigation on Mental Health Act of 2025"
     },
     {
       "note": "",
-      "title": "Achieving Thorough Transparency and Accessibility for Information Navigation on Mental Health Act of 2025"
+      "title": "A bill to establish an interactive online dashboard to improve public access to information about grant funding related to mental health and substance use disorder programs."
     }
   ],
   "other_identifiers": [
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:36:19.359935Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

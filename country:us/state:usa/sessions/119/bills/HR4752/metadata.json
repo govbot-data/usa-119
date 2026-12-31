@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Reducing Hereditary Cancer Act</b></p> <p>This bill provides for Medicare coverage of germline mutation testing for individuals with a personal or family history of a hereditary cancer gene mutation or suspected history of hereditary cancer, as well as for associated coverage of risk-reducing surgeries and screenings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +407,8 @@
     ],
     "sponsor_bioguides": [
       "W000797"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +419,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:46:57.711786Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

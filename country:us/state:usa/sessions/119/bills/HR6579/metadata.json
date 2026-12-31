@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Justice for Breonna Taylor Act</b></p> <p>This bill prohibits no-knock warrants, which generally permit law enforcement officers to enter a premises without first identifying their authority and purpose. </p> <p>Specifically, it requires federal law enforcement officers to provide notice of their authority and purpose before executing a warrant. State and local law enforcement agencies that receive funds from the Department of Justice must execute warrants that require the serving officer to provide notice of his or her authority and purpose before forcibly entering a premises.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -375,7 +380,8 @@
     ],
     "sponsor_bioguides": [
       "M001220"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -386,6 +392,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:45:31.535967Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

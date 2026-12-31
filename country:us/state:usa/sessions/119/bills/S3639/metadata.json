@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Commodities markets",
+    "Government lending and loan guarantees",
+    "Licensing and registrations",
+    "Radio spectrum allocation",
+    "Spacecraft and satellites",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to expedite processing of satellite and space licenses, and for other purposes."
+      "title": "SAT Streamlining Act"
     },
     {
       "note": "",
-      "title": "SAT Streamlining Act"
+      "title": "A bill to expedite processing of satellite and space licenses, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -241,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -252,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-01T23:23:50Z",
     "text_extraction_latest_update": "2026-12-12T20:06:49.849219Z",
-    "text_extraction_from_logs_update": "2026-12-01T23:23:50Z"
+    "text_extraction_from_logs_update": "2026-12-01T23:23:50Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

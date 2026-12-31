@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "China",
+    "Education programs funding",
+    "Higher education",
+    "Iran",
+    "North Korea",
+    "Russia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -126,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "T000486"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:43:52.610322Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

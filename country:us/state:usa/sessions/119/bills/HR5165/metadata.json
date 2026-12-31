@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Go Pack Go Act of 2025</strong></p><p>This bill requires cable and satellite television providers to make Wisconsin-based television programming available to subscribers in counties assigned to out-of-state television markets.</p><p>U.S. counties are assigned to geographic television markets, and television providers are generally required to provide subscribers with programming local to their assigned market. Counties on state borders are sometimes assigned to out-of-state markets; subscribers in those counties often receive out-of-state programming (e.g., out-of-state news and sports).</p><p>Under the bill, a cable or satellite television provider must offer subscribers in specified Wisconsin counties with the choice of (1)&nbsp;programming local to the subscriber's assigned market that the provider is currently required to retransmit, (2) Wisconsin-based adjacent-market programming, or (3) both.</p><p>The bill also establishes that the provision of Wisconsin-based programming to subscribers who have elected it fulfills certain statutory coverage obligations applicable to providers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:32:01.145399Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

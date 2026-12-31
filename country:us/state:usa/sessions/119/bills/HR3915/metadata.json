@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong> Foreign Animal Disease Prevention, Surveillance, and Rapid Response Act of 2025</strong></p><p>This bill provides additional funding for Animal and Plant Health Inspection Service (APHIS) animal disease prevention and management programs and reauthorizes the programs through FY2030.</p><p>Specifically, the bill reauthorizes and provides additional funding for</p><ul><li>the National Animal Health Laboratory Network (a nationally coordinated network and partnership of federal, state, and university-associated animal health laboratories that provides animal health diagnostic testing to surveil and detect biological threats to U.S. animal health, public health, and the food supply);</li><li>the National Animal Disease Preparedness and Response Program (a collaborative network between APHIS and state departments of agriculture, state health officials, universities, Tribes, and others to carry out projects that enhance prevention, preparedness, detection, and response to emerging foreign animal diseases and boost efforts to keep them from entering and spreading in the United States); and</li><li>the National Animal Vaccine and Veterinary Countermeasures Bank (which allows the Department of Agriculture to stockpile animal vaccines and related products to use in the event of an outbreak of foot-and-mouth disease or other high-impact foreign animal diseases).</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "J000304"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:23:37.281524Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Responsible Wildland Fire Recovery Act</strong></p><p>This bill authorizes the Department of Agriculture (USDA) to waive certain requirements for matching federal funds in fire recovery projects. Specifically, USDA may waive cost-sharing requirements for projects responding to fires resulting from management activities (e.g., controlled burns) conducted by USDA on National Forest System land.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000273"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:29:04.759621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

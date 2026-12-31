@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "North Macedonia",
+    "Sovereignty, recognition, national governance and status"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -157,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:48:01.010609Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

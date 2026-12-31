@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong></strong>This bill directs the Department of Housing and Urban Development (HUD) and the Department of Agriculture (USDA) to withdraw the final determination titled<em> Adoption of Energy Efficiency Standards for New Construction of HUD- and USDA-Financed Housing</em> and published on April 26, 2024.</p><p>The determination adopted updated minimum energy efficiency standards for newly built homes (except manufactured housing) financed through certain HUD and USDA programs. Specifically, it adopted the (1) 2021 International Energy Conservation Code (IECC), which&nbsp;applies to single family homes and multifamily low-rise buildings up to three stories; and (2) 2019&nbsp;American National Standards Institute/American Society of Heating, Refrigerating, and Air-Conditioning Engineers/Illuminating Electrical Society (ANSI/ASHRAE/IES) Standard 90.1, which&nbsp;applies to multifamily residential buildings with four or more stories. HUD and USDA must also revert to using the energy efficiency standards required before the determination.</p><p>In addition, the bill prohibits HUD, USDA, and the Department of Veterans Affairs from taking actions or using federal funds to implement or enforce the determination or any substantially similar determination. It also prohibits the Federal Housing Finance Agency from finalizing, implementing, or enforcing a determination or rule relating to energy efficiency standards for single and multifamily housing.</p><p>Finally, the bill prohibits HUD and USDA from adopting updates to the IECC or ANSI/ASHRAE/IES Standard 90.1 in certain circumstances unless&nbsp;at least 26 states have adopted codes or standards that meet or exceed the update's requirements.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -197,7 +202,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +214,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:47:54.562313Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

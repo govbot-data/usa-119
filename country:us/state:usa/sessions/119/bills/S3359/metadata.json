@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fast Track To and Through College Act</strong></p><p>This bill requires the Department of Education to award grants to certain partnerships with state educational agencies to support statewide implementation of early college fast track pathways and early high school graduation fast track pathways.</p><p>The bill defines <em>early college fast track pathways</em> as programs of advanced coursework resulting in credit that (1) is equivalent to at least two semesters of full-time postsecondary enrollment, and (2) satisfies the requirements for a high school diploma. In addition, the bill defines <em>early high school graduation fast track pathways</em> as scholarships for students who graduate high school early, do not require remedial coursework in postsecondary education, and attend a public two- or four-year institution of higher education.</p><p>The bill also makes certain high school students participating in an early college fast track pathway eligible to receive&nbsp;Pell Grants.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -115,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "H001076"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:35:18.139492Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

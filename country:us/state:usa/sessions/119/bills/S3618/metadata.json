@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Congressional oversight",
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use",
+    "Federal Trade Commission (FTC)",
+    "Government information and archives",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Federal Trade Commission to submit to Congress a report on the ability of minors to access fentanyl through social media platforms, and for other purposes."
+      "title": "No Fentanyl on Social Media Act"
     },
     {
       "note": "",
-      "title": "No Fentanyl on Social Media Act"
+      "title": "A bill to require the Federal Trade Commission to submit to Congress a report on the ability of minors to access fentanyl through social media platforms, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -289,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:57Z",
     "text_extraction_latest_update": "2026-12-18T11:57:39.113632Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:57Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:57Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

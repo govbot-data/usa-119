@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency communications systems",
+    "Environmental assessment, monitoring, research",
+    "Geography and mapping"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill reauthorizes through FY2030 the National Volcano Early Warning and Monitoring System of the&nbsp;U.S. Geological Survey (USGS).&nbsp;</p><p>The system, implemented by the USGS in collaboration with the National Oceanic and Atmospheric Administration, includes a monitoring network, volcano observatories, a national data center, and external research grants.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -295,7 +304,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +316,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:04Z",
     "text_extraction_latest_update": "2026-12-12T18:59:50.779067Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

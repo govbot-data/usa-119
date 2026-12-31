@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution sets forth 13 articles of impeachment against President Donald Trump for high crimes and misdemeanors on charges of&nbsp;&nbsp;</p><ol><li>war power-murder-piracy;</li><li>militarization of domestic law enforcement;</li><li>serial unconstitutional detentions and deportations;</li><li>retaliation against constitutionally protected speech or association;</li><li>abuse of the pardon power\u2014sabotaging the rule of law;</li><li>illegally crippling or&nbsp;defunding programs to protect consumers, the needy, workers, and the environment;</li><li>usurpation of the congressional power of the purse;</li><li>contempt of Congress\u2014secret government;</li><li>perverting law enforcement to persecute political opponents and benefit friends;</li><li>suspending or dispensing with laws;</li><li>flouting Section 1 of the Fourteenth Amendment;</li><li>specious national emergency\u2014foreign terrorist organization declarations; and</li><li>domestic and foreign emoluments clauses.</li></ol>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -101,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "L000557"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:25:41.441048Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

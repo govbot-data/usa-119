@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Intelligence activities, surveillance, classified information",
+    "National Security Agency",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that the National Security Agency's bulk collection telephone records program was unconstitutional and that all federal charges against Edward Snowden should be dropped. (Mr. Snowden disclosed information about the program and was subsequently charged for unauthorized disclosure of national defense information, unauthorized disclosure of classified communication intelligence, and theft of government property).<br/><br/></p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "G000596"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:30:18.527125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

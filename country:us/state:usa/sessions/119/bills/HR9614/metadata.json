@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal officials",
+    "Government employee pay, benefits, personnel management",
+    "Nuclear Regulatory Commission (NRC)",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>NRC Staff Pay Alignment Act</strong></p><p>This bill allows the Nuclear Regulatory Commission (NRC) to increase the annual compensation of a career appointee. Specifically, NRC may set such compensation at a rate that is up to 10% over the maximum annual rate of basic pay for a Senior Executive Service position within the&nbsp;NRC. This authority applies regardless of when the career appointee was appointed.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -296,7 +306,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001226"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -307,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:16Z",
     "text_extraction_latest_update": "2026-12-12T15:30:59.296449Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:16Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:16Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

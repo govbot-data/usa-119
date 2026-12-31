@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates April 29, 2025, as National Fentanyl Awareness Day to bring attention to the impact of fake or counterfeit fentanyl pills.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -372,7 +381,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -383,6 +393,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:00:14.083005Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

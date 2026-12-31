@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Summer Meals Reaching Every Area's Child Hunger Act of 2026&nbsp;or the Summer Meals REACH Act of 2026 </strong></p><p>This bill expands the Summer Food Service Program by permanently making all children eligible to participate in the&nbsp;program, requiring reimbursements to camps for meals served to all children, and allowing all locations to provide&nbsp;grab-and-go meal services.</p><p>This Department of Agriculture program provides free meals to children in low-income areas&nbsp;through eligible organizations (e.g., camps), primarily&nbsp;when school is not in session.</p><p>The bill permanently&nbsp;allows all locations to provide <em>non-congregate</em> meal distribution, which is meal distribution outside of the typically required group, or congregate, setting (e.g., grab-and-go meal service). Current law limits non-congregate meal distribution to rural communities without access to a congregate meal site.</p><p>Further, the bill expands&nbsp;eligible service institutions by permanently allowing for on-site or off-site (i.e., remote) food&nbsp;service monitoring.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Richard B. Russell National School Lunch Act to eliminate certain requirements under the summer food service program for children, and for other purposes."
+      "title": "Summer Meals Reaching Every Area\u2019s Child Hunger Act of 2026"
     },
     {
       "note": "",
-      "title": "Summer Meals Reaching Every Area\u2019s Child Hunger Act of 2026"
+      "title": "To amend the Richard B. Russell National School Lunch Act to eliminate certain requirements under the summer food service program for children, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "M001229"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:42:09.039874Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

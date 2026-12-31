@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment and training programs",
+    "Government information and archives",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Higher education",
+    "Internet, web applications, social media",
+    "Long-term, rehabilitative, and terminal care",
+    "Medical education",
+    "Nursing",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -177,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:02:29.414350Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

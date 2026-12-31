@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Business investment and capital",
+    "Business records",
+    "Congressional oversight",
+    "Hazardous wastes and toxic substances",
+    "Land transfers",
+    "Licensing and registrations",
+    "Mining",
+    "Oil and gas",
+    "Performance measurement",
+    "Pollution liability",
+    "Seashores and lakeshores"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -258,7 +271,8 @@
     ],
     "sponsor_bioguides": [
       "M001241"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -269,6 +283,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:40:22.490381Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

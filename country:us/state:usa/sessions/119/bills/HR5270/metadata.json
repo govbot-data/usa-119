@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Federal Reserve System",
+    "Financial crises and stabilization",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Stress Testing Accountability and Transparency Act</strong></p><p>This bill requires the Federal Reserve Board to make public certain details concerning annual stress tests performed by the board and prohibits certain stress test practices. (Stress tests assess a financial institution\u2019s response to a hypothetical disruptive economic event. The board sets an institution\u2019s capital requirements or stress capital buffer based on the results.)&nbsp;</p><p>Specifically, the bill requires the board to issue a rule that establishes the models, assumptions, and methods used by the board to perform annual stress tests on certain nonbank financial companies and large bank holding companies. The board must also issue a rule determining the stress capital buffer requirement for certain companies that have at least two results from periodic stress tests. In addition, the board must disclose annually each scenario to be used in stress testing.</p><p>Further, the board is prohibited from materially changing stress test methodologies outside of the rulemaking process. The board must also ensure that stress capital buffer requirements and risk-based capital requirements do not contain capital requirements for the same risks. The board is also prohibited from performing climate-related stress tests.&nbsp;</p><p>The Government Accountability Office must report on the effectiveness of the stress tests every three years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:40:03.792505Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense that the Department of State should formally confirm that the Monroe Doctrine is no longer part of U.S. policy towards Latin America and the Caribbean.</p><p>Specifically, the resolution calls on the United States to develop&nbsp;a <em>New Good Neighbor</em> policy to foster improved relations and deeper cooperation with all countries of the Western Hemisphere.  The resolution calls for this policy to involve</p><ul><li>creation of a new approach to promoting development based on respect for sovereign economic development plans of the region's governments;</li><li>reform of the Organization of American States in coordination with Latin American and Caribbean governments&nbsp;to promote accountability and transparency;&nbsp;and</li><li>termination of all unilateral economic sanctions and robust congressional oversight over the imposition of such sanctions.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -247,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "V000081"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:10:59.899885Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

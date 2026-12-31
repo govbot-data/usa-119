@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Community Mental Wellness and Resilience Act of 2025</strong></p><p>This bill requires the Centers for Disease Control and Prevention to award competitive grants for planning and implementing community mental wellness and resilience programs through networks of schools, businesses, health and human services providers, and other community groups. These programs take a public health approach to build the capacity of the community to detect, prevent, and heal mental health, behavioral health, and psychosocial conditions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "T000469"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:39:28.802718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

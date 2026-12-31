@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Legislative Enforcement Against Setbacks from Harmful DOGE Actions Act"
+      "title": "To direct the head of the Department of Government Efficiency to submit a report to Congress on the personnel of the Department and present information to Congress on the activities carried out by the Department, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the head of the Department of Government Efficiency to submit a report to Congress on the personnel of the Department and present information to Congress on the activities carried out by the Department, and for other purposes."
+      "title": "Legislative Enforcement Against Setbacks from Harmful DOGE Actions Act"
     }
   ],
   "other_identifiers": [
@@ -283,7 +289,8 @@
     ],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -294,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:24:47.389260Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

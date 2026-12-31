@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Indian social and development programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill updates references in the <em>U.S. Code</em> to certain provisions in Title 25 (Indians). In 2016, Congress transferred certain provisions in Chapter 14 (Miscellaneous) and Chapter 19 (Indian Land Claims Settlements) of Title 25 to new chapters at the end of the title as part of an effort to reclassify the code. To reflect the reclassification of the code, this bill updates references to Title 25.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -156,7 +163,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -244,7 +251,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001322"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +263,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:13Z",
     "text_extraction_latest_update": "2026-12-29T14:45:07.491535Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:13Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

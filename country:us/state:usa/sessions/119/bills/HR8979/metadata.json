@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Elementary and Secondary School Counseling Act</strong></p><p>This bill directs the Department of Education to award formula grants to states and, through them, subgrants to local educational agencies to increase access to school-based, mental-health-services providers at high-need public elementary and secondary schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -196,7 +201,8 @@
     ],
     "sponsor_bioguides": [
       "M001231"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -207,6 +213,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:48:42.744196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

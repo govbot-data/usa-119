@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug safety, medical device, and laboratory regulation",
+    "Drug trafficking and controlled substances",
+    "Prescription drugs",
+    "Supply chain"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Modern Authentication of Pharmaceuticals Act of 2025</strong></p><p>This bill requires each dose of a pharmaceutical product that is a controlled substance and that is taken orally in solid form (i.e., pills) to include a physical chemical identifier.&nbsp;(Physical chemical identifiers are substances that possess a unique physical or chemical property, such as inks, pigments, flavors, and molecular taggants, that unequivocally identify and authenticate a drug or dosage.) Under the bill, physical chemical identifiers must be included in or on the product and must be machine readable.&nbsp;&nbsp;</p><p>The bill applies to products manufactured beginning five years after the bill's enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "D000230"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:39:40.420575Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

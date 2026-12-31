@@ -6,7 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Appropriations",
+    "Congressional oversight",
+    "Department of Education",
+    "Disability and health-based discrimination",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Intergovernmental relations",
+    "Racial and ethnic relations",
+    "Sex, gender, sexual orientation discrimination",
+    "Special education",
+    "State and local finance",
+    "State and local government operations",
+    "Teaching, teachers, curricula",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -198,7 +219,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:46:21.160495Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

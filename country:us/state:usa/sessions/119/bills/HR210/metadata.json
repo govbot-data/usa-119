@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Dental care",
+    "Health care coverage and access",
+    "Health technology, devices, supplies",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Dental Care for Veterans Act</b></p> <p>This bill expands eligibility for veterans for dental care provided by the Department of Veterans Affairs (VA). Specifically, the bill makes all veterans who are enrolled in the VA health care system eligible for VA-provided dental services. Currently, only veterans who have a service-connected dental issue or meet other narrow criteria are eligible for certain dental services.</p> <p>The bill phases in eligibility over four years based upon existing eligibility, degree of service-connected disability or other disability, prisoner of war status, award of a Purple Heart, financial need, or VA health care eligibility.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1146,7 +1156,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1157,6 +1168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:34:51.400827Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

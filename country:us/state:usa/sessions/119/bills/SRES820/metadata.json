@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Historic sites and heritage areas",
+    "Marine and inland water transportation"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -143,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T18:39:25.186347Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

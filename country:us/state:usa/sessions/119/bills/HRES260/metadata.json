@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural education",
+    "Commemorative events and holidays",
+    "Migrant, seasonal, agricultural labor",
+    "Women's employment"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -253,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -264,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:38:29.583766Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

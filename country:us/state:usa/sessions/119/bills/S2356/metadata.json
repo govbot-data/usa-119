@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Accelerating the Development of Advanced Psychology Trainees Act or the ADAPT Act</strong></p><p>This bill provides for Medicare coverage of services that are furnished by advanced psychology trainees. It also requires the Centers for Medicare &amp; Medicaid Services to issue guidance for states on coverage options for such services under Medicaid and the Children's Health Insurance Program (CHIP).<br/></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to expand psychological mental and behavioral health services to Medicare, Medicaid, and CHIP beneficiaries by permitting reimbursement of psychological services provided by certain supervised psychology trainees, and facilitating the reimbursement of those services."
+      "title": "Accelerating the Development of Advanced Psychology Trainees Act"
     },
     {
       "note": "",
-      "title": "Accelerating the Development of Advanced Psychology Trainees Act"
+      "title": "A bill to expand psychological mental and behavioral health services to Medicare, Medicaid, and CHIP beneficiaries by permitting reimbursement of psychological services provided by certain supervised psychology trainees, and facilitating the reimbursement of those services."
     }
   ],
   "other_identifiers": [
@@ -125,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:32:57.553527Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

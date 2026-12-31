@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Human trafficking",
+    "Public contracts and procurement",
+    "Smuggling and trafficking"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:36:20.282982Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

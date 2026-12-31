@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adoption and foster care",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for the designation of May 2025 as National Foster Care Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -259,7 +269,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -270,6 +281,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:20:04.256753Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Improving Atmospheric River Forecasts Act</strong></p><p>This bill requires the National Oceanic and Atmospheric Administration (NOAA) to establish an atmospheric river forecast improvement program.</p><p>In carrying out the program, NOAA must seek to reduce loss of life and property and other economic losses caused by atmospheric river events through research and development on accurate, effective, and actionable forecasting and warnings. The program must generally involve the establishment of quantitative atmospheric river forecast skill metrics, the development of an atmospheric river forecast system within a unified forecast system, and the development of tools and products to predict periods of active or inactive atmospheric river landfalls and inland penetration, among other activities.&nbsp;</p><p>The program must periodically test and evaluate the value of incorporating innovative observations (e.g., observations from radar, aircraft, ocean buoys, and other sources) to facilitate the improvement of modeling and forecasting. The program must also consider the development of best practices for communicating the existence and severity of atmospheric river events, as well as other information about atmospheric rivers.&nbsp;The program may seek to improve precipitation modeling, with an emphasis on forecasting for complex terrain.&nbsp;</p><p>The bill also requires NOAA to&nbsp;acquire and sustain adequate crewed and uncrewed aircraft (i.e., drones), equipment, and personnel necessary to meet air reconnaissance mission requirements annually during the expected atmospheric river season (November through March).&nbsp;</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T19:19:56.143137Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

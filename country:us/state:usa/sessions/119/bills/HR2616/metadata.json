@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elementary and secondary education",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Parental Rights Over The Education and Care of Their Kids Act or the PROTECT Kids Act</strong></p><p>This bill requires public elementary and middle schools, as a condition of receiving certain federal funds for elementary and secondary education, to obtain parental consent before changing a student's gender on school forms or changing a student's sex-based accommodations.</p><p>Specifically, an elementary school or a school consisting of only grades 5-8 must obtain parental consent before changing a minor student's (1) gender markers, pronouns, or preferred name on any school form; or (2) sex-based accommodations, including locker rooms or bathrooms.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +23,11 @@
     },
     {
       "note": "",
-      "title": "Parental Rights Over The Education and Care of Their Kids Act"
+      "title": "PROTECT Kids Act"
     },
     {
       "note": "",
-      "title": "PROTECT Kids Act"
+      "title": "Parental Rights Over The Education and Care of Their Kids Act"
     }
   ],
   "other_identifiers": [
@@ -456,7 +464,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -467,6 +476,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:32:28.524334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

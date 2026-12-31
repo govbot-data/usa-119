@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Broadcasting, cable, digital technologies",
+    "China",
+    "Congressional oversight",
+    "Licensing and registrations",
+    "Technology assessment",
+    "Technology transfer and commercialization",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Undersea Cable Control Act</strong></p><p>This bill requires the President and the Department of Commerce to take certain actions to prevent foreign adversaries from acquiring items needed to support the construction, maintenance, or operation of undersea cable projects. For the purposes of this bill, a<em> foreign adversary</em> is any foreign government or nongovernment person (entity or individual) engaged in certain conduct that significantly and adversely affects U.S. national security.</p><p>Within one year of the bill's enactment,&nbsp;the President must seek to enter into agreements with allies and partners to prevent such items from being available to foreign adversaries.</p><p>Furthermore, Commerce must determine the appropriate level of export and transfer controls for such items under the Export Administration Regulations.</p><p>The bill also requires Commerce to develop a strategy to prevent such items from being available to foreign adversaries. The President must report annually to Congress on this strategy.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -244,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:38:05.599023Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

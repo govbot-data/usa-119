@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ellie Helton, Lisa Colagrossi, Kristen Shafer Englert, Teresa Anne Lawrence, and Jennifer Sedney Focused Research Act or Ellie's Law</strong></p><p>This bill authorizes through FY2030 appropriations for the National Institute of Neurological Disorders and Stroke to conduct or support research on unruptured brain aneurysms in a patient population diversified by age, sex, and race.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Ellie Helton, Lisa Colagrossi, Kristen Shafer Englert, Teresa Anne Lawrence, and Jennifer Sedney Focused Research Act"
+      "title": "To provide for further comprehensive research at the National Institute of Neurological Disorders and Stroke on unruptured intracranial aneurysms, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for further comprehensive research at the National Institute of Neurological Disorders and Stroke on unruptured intracranial aneurysms, and for other purposes."
+      "title": "Ellie Helton, Lisa Colagrossi, Kristen Shafer Englert, Teresa Anne Lawrence, and Jennifer Sedney Focused Research Act"
     }
   ],
   "other_identifiers": [
@@ -604,7 +609,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -615,6 +621,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:58:13.482010Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

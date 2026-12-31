@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Health facilities and institutions",
+    "Public-private cooperation",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes the necessity of community care for veterans and affirms that it complements the mission of the Department of Veterans Affairs (VA). The resolution urges the VA to implement the letter and spirit of the VA Mission Act of 2018, which establishes the Veterans Community Care Program, to ensure veterans have timely access to community providers when the VA cannot meet their needs. Further, the resolution reaffirms the commitment of the Senate to timely, quality, affordable, veteran-centered care.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -166,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:25:40.873300Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

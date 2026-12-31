@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Geography and mapping",
+    "Land transfers",
+    "Land use and conservation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:49:59.905879Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

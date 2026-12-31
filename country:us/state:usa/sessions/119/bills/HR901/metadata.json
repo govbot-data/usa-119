@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Research and development",
+    "U.S. and foreign investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Research Security and Accountability in DHS Act</strong></p><p>This bill requires the Science and Technology Directorate in the Department of Homeland Security (DHS) to develop a department-wide policy for safeguarding research and development from unauthorized access or disclosures of sensitive information in related acquisitions.</p><p>Additionally, the Government Accountability Office must report on the compliance of DHS with a 2021 presidential memorandum and related guidance that required certain disclosures about government-funded research and development (e.g., conflicts of interest involving foreign governments).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -248,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:43:20.675755Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

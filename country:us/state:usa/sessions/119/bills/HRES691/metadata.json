@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution (1) recognizes the 135 years of significant and meaningful contributions the 1890 Institutions (i.e., historically Black universities established under the Second Morrill Act of 1890) have made to the United States, (2) supports the efforts of the Department of Agriculture and other federal agencies to build stronger partnerships with such institutions, and (3) commits to working in a bipartisan way to address the past funding and program inequities of such institutions.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "A000370"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:03:30.419107Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

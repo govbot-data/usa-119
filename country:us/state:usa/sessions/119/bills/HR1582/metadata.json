@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Volunteer Driver Tax Appreciation Act of 2025</strong></p><p>This bill increases the standard mileage rate used in calculating the federal tax deduction for the use of a passenger automobile by an individual to transport persons (other than such individual) or property on behalf of a qualified charitable organization (e.g., certain veteran and fraternal groups,&nbsp;government entities, and religious organizations). The bill increases the rate from the standard charitable rate of 14 cents per mile to the standard business mileage rate, which is 70 cents per mile for 2025.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -240,7 +245,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +257,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:37:07.727430Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

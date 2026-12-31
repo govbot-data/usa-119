@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution congratulates the people of Greece as they celebrate the 205th anniversary of the War of Greek Independence. The resolution also expresses support for the principles of democracy, human rights, and the rule of law to which the people of the United States and Greece are committed.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -217,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:08:13.886643Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

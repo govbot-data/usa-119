@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Customs enforcement",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Fraud offenses and financial crimes",
+    "Law enforcement administration and funding",
+    "Smuggling and trafficking"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting American Industry and Labor from International Trade Crimes Act of 2025</strong></p><p>This bill requires the Department of Justice&nbsp;to establish a task force, program, or other similar structure within its Criminal Division to investigate and prosecute trade-related crimes.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -656,7 +670,8 @@
     ],
     "sponsor_bioguides": [
       "H001091"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -667,6 +682,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:46Z",
     "text_extraction_latest_update": "2026-12-12T19:58:00.970767Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

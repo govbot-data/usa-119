@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "First responders and emergency personnel",
+    "Law enforcement officers",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Law Enforcement Officer and Firefighter Recreation Pass Act</strong></p><p>This bill directs the Forest Service and the Department of the Interior to make the National Parks and Federal Recreational Lands Pass available, without charge, to law enforcement officers and firefighters.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -242,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "S001232"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -253,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:11Z",
     "text_extraction_latest_update": "2026-12-12T15:44:35.026446Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Louisiana",
+    "Members of Congress",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -986,7 +991,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -997,6 +1003,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:10:33.683259Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

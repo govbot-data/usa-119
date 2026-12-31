@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on House Administration",
+    "House Committee on the Budget",
+    "House of Representatives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution elects designated Members of the House of Representatives&nbsp;to the Committee on the Budget and the Committee on House Administration.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +122,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001189"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:48:38.962371Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

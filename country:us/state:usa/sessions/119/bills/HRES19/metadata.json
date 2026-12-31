@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Congressional operations and organization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that the House should not adjourn until all of the annual appropriations bills for the current fiscal year have been enacted. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -101,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "O000175"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:05:50.931725Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

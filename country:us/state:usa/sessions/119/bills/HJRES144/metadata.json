@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Department of Veterans Affairs",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -1486,7 +1494,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1497,6 +1506,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:33:10.254428Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

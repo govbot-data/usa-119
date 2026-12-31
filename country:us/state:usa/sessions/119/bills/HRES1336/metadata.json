@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides for the House of Representatives to consider&nbsp;on the same day without a two-thirds vote&nbsp;any resolution reported by the Committee on Rules through the legislative day of June 5, 2026, relating to a measure providing for reconciliation pursuant to title II of S.Con.Res.33. Specifically, the resolution waives a House Rule requiring a two-thirds vote to consider a report from the Committee on Rules on the same day it is presented to the House.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -199,7 +207,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +219,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:55:14.925170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

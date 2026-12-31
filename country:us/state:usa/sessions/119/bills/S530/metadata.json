@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Department of the Interior",
+    "Environmental regulatory procedures",
+    "Land use and conservation",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -170,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:31:14.739697Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Criminal procedure and sentencing",
+    "Department of Justice",
+    "Government information and archives",
+    "Health technology, devices, supplies",
+    "Licensing and registrations",
+    "Manufacturing",
+    "Prescription drugs",
+    "Retail and wholesale trades",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -148,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "S001218"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:19:01.473732Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

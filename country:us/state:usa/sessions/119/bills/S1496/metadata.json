@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>New Markets for State-Inspected Meat and Poultry Act of</strong><strong> 2025</strong></p><p>This bill allows meat and poultry products inspected by State Meat and Poultry Inspection programs to be sold in interstate commerce. Under the inspection programs, the Department of Agriculture Food Safety and Inspection Service allows states that meet certain requirements to inspect meat and poultry.</p><p>The state-inspected products are currently limited to intrastate commerce, unless a state opts into a separate Cooperative Interstate Shipment Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -185,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -196,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:49:28.465745Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

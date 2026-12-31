@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Electric power generation and transmission",
+    "Energy efficiency and conservation",
+    "Energy storage, supplies, demand",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>State Planning for Reliability and Affordability Act</strong></p><p>This bill requires certain state authorities that regulate electric utilities to consider the establishment of measures regarding the reliable availability of electricity over specified time periods. These requirements would apply to electric utilities that use integrated resource plans\u2014plans that project future electricity use to ensure resource adequacy, as opposed to utilities that rely on capacity markets, which use price trends for resource planning.</p><p>Specifically, the state authorities must consider requiring the integrated resource plans of electric utilities to include measures to ensure the reliable availability of electric energy over a 10-year period to maintain the operation of reliable generation facilities or the procurement of electric energy from reliable generation facilities.</p><p>The bill defines <em>reliable generation facilities</em> as facilities that</p><ul><li>enable the generation of electric energy on a continuous basis over a period of not fewer than 30 days;&nbsp;</li><li>have adequate fuel or a continuously available energy source on-site to enable the continuous generation of electric energy for at least 30 days, or have contractual obligations that achieve the same;</li><li>have&nbsp;operational characteristics to enable the generation of electric energy during emergency and severe weather conditions; and</li><li>provide services such as frequency support and voltage support.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -503,7 +513,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -514,6 +525,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:45:50.824866Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

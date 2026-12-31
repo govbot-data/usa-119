@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National African Immigrant and Refugee HIV/AIDS and Hepatitis Awareness (NAIRHHA) Day. The resolution also&nbsp;recognizes the importance of dedicating more attention and resources to addressing HIV/AIDS and viral hepatitis in African immigrant and refugee communities across the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -100,7 +105,8 @@
     ],
     "sponsor_bioguides": [
       "J000288"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:09:50.799480Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

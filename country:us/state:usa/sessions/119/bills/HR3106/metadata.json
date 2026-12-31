@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Atmospheric science and weather",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Infrastructure development",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Weatherizing Infrastructure in the North and Terrorism Emergency Readiness Act of 2025</strong></p><p>This bill requires the Department of Homeland Security (DHS) to develop and conduct an exercise to enhance collective domestic preparedness for and response to a terrorist attack during an extreme cold weather event (e.g., an event caused by a polar vortex when Arctic air expands southward). The scenario in the exercise must involve a terrorist attack causing cascading effects on critical infrastructure (i.e., systems and assets of vital importance to national security, public health, or safety) and must address how public and private entities can coordinate to mitigate such effects and bolster community resilience. &nbsp;&nbsp;</p><p>Within 60 days after completion of the exercise,&nbsp;DHS must submit to Congress an after-action report including the initial findings of the exercise, plans for incorporating lessons learned into future operations, and any proposed legislative changes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -330,7 +341,8 @@
     ],
     "sponsor_bioguides": [
       "K000402"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -341,6 +353,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:40:20.338777Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

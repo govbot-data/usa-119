@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commuting",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Transportation employees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>TSA Commuting Fairness Act</strong></p><p>This bill directs the Transportation Security Administration (TSA) to submit to Congress a study on the feasibility of treating as on-duty hours the time TSA employees working at airport locations spend traveling between regular duty locations, airport parking lots,&nbsp;and bus and transit stops.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -98,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:26:43.384995Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

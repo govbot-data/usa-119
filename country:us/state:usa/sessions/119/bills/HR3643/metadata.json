@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Census and government statistics",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Health information and medical records",
+    "Intergovernmental relations",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -182,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "M001239"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T20:00:33.778997Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

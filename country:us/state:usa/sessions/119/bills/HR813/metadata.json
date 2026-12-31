@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Funding is Zero for Zero Nutrition Options (FIZZ-NO) Act of 2025</strong></p><p>This bill revises the Supplemental Nutrition Assistance Program (SNAP) to prohibit the use of SNAP benefits to purchase soda. Under the bill, <em>soda </em>means a carbonated beverage that contains more than 1 gram of added sugar, artificial sweetener, or flavoring per serving.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:32:24.873560Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Civil actions and liability",
+    "Computers and information technology",
+    "Cosmetics and personal care",
+    "Drug safety, medical device, and laboratory regulation",
+    "Federal preemption",
+    "Government information and archives",
+    "Manufacturing",
+    "Retail and wholesale trades"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Humane Cosmetics Act of 2025</strong></p><p>This bill generally prohibits animal testing in the evaluation of cosmetic products, and it prohibits the sale or transport of cosmetics developed using animal testing, subject to civil penalties. These prohibitions begin one year after enactment.</p><p>The bill specifies exceptions to these prohibitions, including if such animal testing (1) is conducted outside the United States to comply with a foreign regulatory authority; (2) is pursuant to a finding by the Food and Drug Administration (FDA) that there are no&nbsp;nonanimal alternatives to test the safety of a potentially dangerous cosmetic product or ingredient; (3) is of a product or ingredient for a drug or device subject to regulation by the FDA; or (4) is required for a noncosmetic purpose pursuant to a state, federal, or foreign regulatory authority.</p><p>Further, evidence derived from animal testing conducted more than one year after the bill's enactment may not be used to establish the safety of a cosmetic product or ingredient that is regulated by the FDA, subject to limited exceptions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1548,7 +1563,8 @@
     ],
     "sponsor_bioguides": [
       "B001292"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1559,6 +1575,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:00.092730Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

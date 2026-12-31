@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "Government information and archives",
+    "Senate",
+    "Senate Committee on Foreign Relations"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -104,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T18:36:36.752201Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

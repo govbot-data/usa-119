@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Energy prices",
+    "Income tax credits",
+    "Landlord and tenant",
+    "Public utilities and utility rates"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:14:00.964496Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

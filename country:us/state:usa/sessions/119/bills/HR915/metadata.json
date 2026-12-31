@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computer security and identity theft",
+    "Government lending and loan guarantees"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Small Business Technological Act of 2025</strong></p><p>This bill authorizes the Small Business Administration (SBA) to finance under the 7(a) loan program business software or cloud computing services that facilitate business operations, product or service delivery, payroll processing, human resources functions, sales and billing functions, or accounting or tracking of inventory. Such software or services include business tools that utilize artificial intelligence.</p><p>The 7(a) loan program is the SBA's primary business loan program that provides loan guaranties for participating lenders to provide financing to small businesses that are otherwise unable obtain reasonable credit terms.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Small Business Technological Act of 2025"
+      "title": "To authorize small business loans to finance access to modern business software, and for other purposes."
     },
     {
       "note": "",
-      "title": "To authorize small business loans to finance access to modern business software, and for other purposes."
+      "title": "Small Business Technological Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -329,7 +338,8 @@
     ],
     "sponsor_bioguides": [
       "A000379"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -340,6 +350,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:39:25.686231Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Brake for Kids Act of 2025</strong></p><p>This bill directs the Department of Transportation (DOT) to produce and distribute a national public safety campaign on the dangers of illegally passing stopped school buses. Specifically, the campaign must increase awareness and education about the issue through a variety of media, including television, radio, and social media&nbsp;advertising.&nbsp;</p><p>DOT must use Infrastructure Investment and Jobs Act funds to produce and distribute the campaign.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -379,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -390,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:42:45.397424Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

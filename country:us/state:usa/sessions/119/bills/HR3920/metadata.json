@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Lawless Cities Accountability Act of 2025</strong></p><p>This bill prohibits federal funding for a jurisdiction that is a lawless jurisdiction.</p><p>The term <em>lawless jurisdiction</em> means a state or political subdivision of a state that does one of the following:</p><ul><li>forbids law enforcement from intervening to restore order during widespread violence or destruction,</li><li>withdraws law enforcement protection from an area or structure that law enforcement officers are lawfully entitled to access,</li><li>disempowers or defunds law enforcement agencies, or</li><li>refuses to accept law enforcement assistance from the federal government amid widespread violence or destruction.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:35:16.343970Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

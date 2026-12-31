@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Civil actions and liability",
+    "Employment discrimination and employee rights",
+    "Federal Labor Relations Authority",
+    "Government employee pay, benefits, personnel management",
+    "Intergovernmental relations",
+    "Judicial review and appeals",
+    "Labor-management relations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1857,7 +1867,8 @@
     ],
     "sponsor_bioguides": [
       "N000188"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1868,6 +1879,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:09:49.849506Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

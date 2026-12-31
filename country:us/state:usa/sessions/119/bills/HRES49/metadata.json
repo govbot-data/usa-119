@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Legislative rules and procedure",
+    "Members of Congress",
+    "National symbols"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution prohibits a Member, Delegate, or Resident Commissioner from bringing or displaying any flag of a foreign nation on the House floor while it is in session. However, the prohibition does not apply to a Member wearing a flag of a foreign nation as a lapel pin or using a depiction of such a flag as part of an exhibit during a speech or debate under House rules.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -191,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -202,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:55:49.922692Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

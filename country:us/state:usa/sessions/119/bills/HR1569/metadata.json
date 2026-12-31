@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Border security and unlawful immigration",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Customs enforcement",
+    "Drug trafficking and controlled substances",
+    "Law enforcement administration and funding",
+    "Performance measurement",
+    "Smuggling and trafficking"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Contraband Awareness Technology Catches Harmful Fentanyl Act"
+      "title": "To establish a pilot program to assess the use of technology to speed up and enhance the cargo inspection process at land ports of entry along the border."
     },
     {
       "note": "",
-      "title": "To establish a pilot program to assess the use of technology to speed up and enhance the cargo inspection process at land ports of entry along the border."
+      "title": "Contraband Awareness Technology Catches Harmful Fentanyl Act"
     }
   ],
   "other_identifiers": [
@@ -387,7 +397,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -398,6 +409,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:15:40.740101Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

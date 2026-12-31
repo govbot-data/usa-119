@@ -6,7 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Child care and development",
+    "Data collection, sharing, protection",
+    "Department of Health and Human Services",
+    "Employment and training programs",
+    "Energy assistance for the poor and aged",
+    "Executive agency funding and structure",
+    "Food assistance and relief",
+    "Government information and archives",
+    "Housing and community development funding",
+    "Lighting, heating, cooling",
+    "Low- and moderate-income housing",
+    "Nutrition and diet",
+    "Performance measurement",
+    "Poverty and welfare assistance",
+    "Public housing",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -122,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:59:00.591711Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

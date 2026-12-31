@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional oversight",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Government studies and investigations",
+    "Performance measurement",
+    "Youth employment and child labor"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -130,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:30:10.920125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

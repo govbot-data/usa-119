@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elections, voting, political campaign regulation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Act</strong></p><p>This bill prohibits federal officeholders from directly soliciting contributions for certain federal election purposes.&nbsp;</p><p>Specifically, the bill prohibits a federal officeholder from soliciting funds directly from any person (1) for or on behalf of any political committee, or (2) for or on the behalf of any person for use for federal election activity. However, a federal officeholder may participate in a fundraising event (e.g., planning, attending, or speaking at an event), as long as the federal officeholder does not engage in any written or verbal solicitation of funds in connection with the event.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001296"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:16:25.893103Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

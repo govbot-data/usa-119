@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Art, artists, authorship",
+    "District of Columbia",
+    "First responders and emergency personnel",
+    "Monuments and memorials"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>National Emergency Medical Services Memorial Extension Act</strong></p><p>This bill reauthorizes the National Emergency Medical Services Memorial Foundation to establish&nbsp;in Washington, DC, a monument to commemorate the commitment and service represented by emergency medical services. This authorization expires seven years after enactment of the bill.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>National Emergency Medical Services Memorial Extension Act</strong></p><p>This act reauthorizes the National Emergency Medical Services Memorial Foundation to establish&nbsp;in Washington, DC, a monument to commemorate the commitment and service represented by emergency medical services. This authorization expires in seven years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -481,7 +495,8 @@
     ],
     "sponsor_bioguides": [
       "H001067"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -492,6 +507,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-22T10:39:29Z",
     "text_extraction_latest_update": "2026-12-12T18:13:23.977113Z",
-    "text_extraction_from_logs_update": "2026-09-22T10:39:29Z"
+    "text_extraction_from_logs_update": "2026-09-22T10:39:29Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

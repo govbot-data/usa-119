@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Motor Carrier Safety Screening Modernization Act</strong></p><p>This bill expands and modifies a commercial vehicle operator safety screening program to allow the motor carrier industry to access an individual operator's crash and serious safety violation inspection history during employment.&nbsp;Under current law, this Federal Motor Carrier Safety Administration (FMCSA)&nbsp;program provides information for pre-employment screening.</p><p>The bill also directs FMCSA to revise the appeals process for DataQs to require an appeal to be decided by a person other than the person that issued the violation. DataQs is the online system for motor carriers and commercial motor vehicle drivers&nbsp;to request and track a review of federal and state crash and inspection data that the requestor believes is incomplete or incorrect.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "M000871"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:43:54.374481Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

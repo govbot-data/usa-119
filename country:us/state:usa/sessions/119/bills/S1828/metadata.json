@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "State and local government operations",
+    "Transportation programs funding",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -107,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:53:06.679171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

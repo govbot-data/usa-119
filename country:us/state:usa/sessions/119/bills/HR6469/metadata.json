@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Internet, web applications, social media",
+    "Iran",
+    "Middle East",
+    "Spacecraft and satellites",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To require a report on internet freedom in Iran."
+      "title": "Feasibility Review of Emerging Equipment for Digital Open Media Act"
     },
     {
       "note": "",
-      "title": "Feasibility Review of Emerging Equipment for Digital Open Media Act"
+      "title": "To require a report on internet freedom in Iran."
     }
   ],
   "other_identifiers": [
@@ -433,7 +442,8 @@
     ],
     "sponsor_bioguides": [
       "M001241"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -444,6 +454,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:56:31.345636Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

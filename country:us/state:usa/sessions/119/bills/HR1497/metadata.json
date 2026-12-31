@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Allergies",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases",
+    "National Institutes of Health (NIH)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NIH Reform Act</strong></p><p>This bill separates the National Institute of Allergy and Infectious Diseases (NIAID) into three separate institutes: the National Institute of Allergic Diseases, the National Institute of Infectious Diseases, and the National Institute of Immunologic Diseases.</p><p>The bill also requires that the President appoint the directors of the new institutes (under current law, the Director of NIAID is appointed by the Director of the National Institutes of Health). It further requires that the Senate confirm the appointment of the directors of the new institutes and the National Cancer Institute.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:05:25.481692Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

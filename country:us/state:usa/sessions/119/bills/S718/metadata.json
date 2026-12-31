@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Judicial procedure and administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Eric's Law</b></p> <p>This bill modifies procedures with respect to capital sentencing hearings.</p> <p>If a jury at a capital sentencing hearing does not reach a unanimous recommendation on the defendant's sentence and there is a motion by the attorney for the government, the court must order a new special sentencing hearing and impanel a new jury. If the new jury at the special sentencing hearing does not reach a unanimous recommendation on the defendant's sentence, then the court is prohibited from imposing a death sentence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T20:31:46.740399Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

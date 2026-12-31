@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Boxing Therapy for Parkinson's Access Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to furnish boxing-based exercise classes to veterans who (1) are enrolled in the VA health care system, (2) have been diagnosed with Parkinson's disease (or a similar movement disorder), and (3) elect to participate in such classes to treat the disease or disorder.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -165,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T16:37:58.385745Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Farmland",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Government information and archives",
+    "Land transfers",
+    "Land use and conservation",
+    "Parks, recreation areas, trails",
+    "Vermont"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Marsh-Billings-Rockefeller National Historical Park Establishment Act Amendments Act of 2025</strong></p><p>This bill expands the boundaries of the Marsh-Billings-Rockefeller National Historical Park in Woodstock, Vermont, allows the National Park Service (NPS) to acquire land within the boundaries through a variety of means, and provides statutory authority for the National Park Service Stewardship Institute, which is a program of the park.</p><p>Specifically, the bill expands the boundary of the park to include the King Farm.&nbsp;</p><p>The bill also allows the&nbsp;NPS to acquire lands within the park by purchasing, transferring, or exchanging land in addition to the current authorization to acquire land by donation.</p><p>The acquired King Farm land must include&nbsp;rights of access between the acquired land and the park. The&nbsp;acquired King Farm land may be used for certain agricultural, forestry, conservation, and educational purposes.</p><p>The bill also outlines the purposes of the National Park Service Stewardship Institute.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +119,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001318"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:16:28.556052Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

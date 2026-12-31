@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Canada",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "North America"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Northern Border Security Enhancement and Review Act</strong></p><p>This bill requires the Department of Homeland Security (DHS) to regularly perform a threat analysis of the northern U.S. border.</p><p>The analysis must be performed every two years and include terroristic and criminal threats, improvements needed to prevent terrorism and reduce criminal activity, and whether preclearance and advance&nbsp;inspection operations&nbsp;at northern ports of entry could prevent terrorists from entering in the United States.</p><p>DHS must (1) update its northern border strategy after performing each&nbsp;threat analysis, and (2) provide a classified briefing to Congress. If DHS determines no update is required, DHS must notify Congress.</p><p>U.S. Customs and Border Protection\u2019s Air and Marine Operations (AMO) must develop performance measures to assess the AMO\u2019s effectiveness at securing the northern border between ports of entry in air and maritime environments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,6 +231,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:54Z"
       }
     }
   ],
@@ -602,7 +625,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -611,8 +635,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:31Z",
+    "logs_latest_update": "2026-12-31T13:57:54Z",
     "text_extraction_latest_update": "2026-12-22T13:22:02.840583Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

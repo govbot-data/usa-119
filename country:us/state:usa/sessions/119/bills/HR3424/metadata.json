@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government buildings, facilities, and property"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Shared Property Agency Collaboration and Engagement Act of 2025 or the SPACE Act of 2025</strong></p><p>This bill directs the General Services Administration (GSA) to collaborate with federal agencies&nbsp;regarding the use of shared-space arrangements in federally&nbsp;leased buildings.</p><p>The GSA must (1) collaborate with tenants of federally&nbsp;leased space to better identify concerns around shared-space arrangements; (2) develop criteria that would facilitate the expanded use of space sharing; (3) identify how special-use space can be used to improve space sharing; and (4) establish measurable objectives, in consultation with tenants, to quantify the success of shared-space arrangements among federal agencies.</p><p>GSA must brief Congress on implementation of the bill within six months after the bill's enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Shared Property Agency Collaboration and Engagement Act of 2025"
+      "title": "To require the Administrator of the General Services Administration to collaborate with Federal tenants with respect to shared-space arrangements, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Administrator of the General Services Administration to collaborate with Federal tenants with respect to shared-space arrangements, and for other purposes."
+      "title": "Shared Property Agency Collaboration and Engagement Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -323,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "O000177"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -334,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:25:37.743481Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Climate change and greenhouse gases",
+    "Coal",
+    "Department of the Interior",
+    "Mining",
+    "Wyoming"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -84,7 +91,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +103,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:37:49.585434Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

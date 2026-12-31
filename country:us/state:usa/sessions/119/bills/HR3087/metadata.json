@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Racial and ethnic relations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -344,7 +352,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -355,6 +364,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:11:15.118202Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

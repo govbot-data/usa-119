@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reaching English Learners Act</strong></p><p>This bill directs the Department of Education to establish a grant program for preparing individuals who are training to become teachers to effectively instruct English learners. Under the program, grants must be given to partnerships between (1) certain institutions of higher education, and (2) high-need local educational agencies or high-need early childhood education programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -165,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "G000606"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T17:45:54.515657Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

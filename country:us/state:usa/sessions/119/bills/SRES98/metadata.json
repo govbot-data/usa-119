@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Elections, voting, political campaign regulation",
+    "Hong Kong",
+    "Human rights",
+    "Protest and dissent",
+    "Rule of law and government transparency"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -236,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:38:14.759792Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

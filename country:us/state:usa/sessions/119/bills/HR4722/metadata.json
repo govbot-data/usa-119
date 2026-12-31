@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Urban Indian Health Parity Act</b></p> <p>This bill&nbsp;applies a&nbsp;Federal Medical Assistance Percentage (i.e., the federal matching rate under Medicaid) of 100% with respect to amounts expended as medical assistance for services received through an Urban Indian organization&nbsp;under a grant or contract with the Indian Health Service.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "R000599"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:36:30.947208Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

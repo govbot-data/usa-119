@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Congressional committees",
+    "Government ethics and transparency, public corruption",
+    "House Committee on Ethics",
+    "Members of Congress",
+    "Sex offenses"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -167,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:17Z",
     "text_extraction_latest_update": "2026-12-12T17:35:13.635055Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

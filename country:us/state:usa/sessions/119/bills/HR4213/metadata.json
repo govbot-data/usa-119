@@ -6,8 +6,62 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Aviation and airports",
+    "Border security and unlawful immigration",
+    "Building construction",
+    "Canada",
+    "Coast guard",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Customs enforcement",
+    "Department of Homeland Security",
+    "Disaster relief and insurance",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Federal Emergency Management Agency (FEMA)",
+    "Fires",
+    "First responders and emergency personnel",
+    "Floods and storm protection",
+    "Geography and mapping",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government trust funds",
+    "Human trafficking",
+    "Immigration status and procedures",
+    "Infrastructure development",
+    "Intellectual property",
+    "Intelligence activities, surveillance, classified information",
+    "Internet, web applications, social media",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Lease and rental services",
+    "Motor vehicles",
+    "North America",
+    "Pollution liability",
+    "Prescription drugs",
+    "Protection of officials",
+    "Public contracts and procurement",
+    "Public transit",
+    "Radiation",
+    "Refugees, asylum, displaced persons",
+    "Research administration and funding",
+    "Research and development",
+    "Smuggling and trafficking",
+    "Transportation programs funding",
+    "Transportation safety and security",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Department of Homeland Security Appropriations Act, 2026</strong></p><p>This bill provides FY2026 appropriations for the Department of Homeland Security (DHS).</p><p>Specifically, the bill provides appropriations to DHS for Departmental Management, Intelligence, Situational Awareness, and Oversight, including</p><ul><li>the Office of the Secretary and Executive Management;</li><li>the Management Directorate;</li><li>Intelligence, Analysis, and Situational Awareness; and</li><li>the Office of Inspector General.</li></ul><p>In addition, the bill provides appropriations for Security, Enforcement, and Investigations, including</p><ul><li>U.S. Customs and Border Protection,</li><li>U.S. Immigration and Customs Enforcement,</li><li>the Transportation Security Administration,</li><li>the U.S. Coast Guard, and</li><li>the U.S. Secret Service.</li></ul><p>The bill provides appropriations for Protection, Preparedness, Response, and Recovery, including</p><ul><li>the Cybersecurity and Infrastructure Security Agency, and</li><li>the Federal Emergency Management Agency (FEMA).</li></ul><p>The bill provides appropriations for Research, Development, Training, and Services, including</p><ul><li>U.S. Citizenship and Immigration Services,</li><li>the Federal Law Enforcement Training Centers, and</li><li>the Science and Technology Directorate.</li></ul><p>The bill also sets forth requirements and restrictions for using funds provided by this and other appropriations acts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +182,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:25:24.541666Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

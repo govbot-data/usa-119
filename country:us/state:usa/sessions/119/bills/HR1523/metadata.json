@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Computers and information technology",
+    "Department of Health and Human Services",
+    "Digestive and metabolic diseases",
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Responsible and Effective Virtual Experiences through Novel Technology to Deliver Improved Access and Better Engagement with Tested and Evidence-based Strategies Act or the PREVENT DIABETES Act</strong></p><p>This bill&nbsp;allows health care entities to provide virtual services under the Medicare Diabetes Prevention Program for an additional three years.</p><p>The Medicare Diabetes Prevention Program&nbsp;offers Medicare beneficiaries who are at risk of developing Type 2 diabetes specialized training and education regarding diet, exercise, and other behavioral changes. The Centers for Medicare &amp; Medicaid Services issued temporary authorization for entities participating in the program to provide these services virtually until December 31, 2027.</p><p>The bill extends the authorization for virtual services until December 31, 2030.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide for the inclusion of virtual diabetes prevention program suppliers in the Medicare Diabetes Prevention Program Expanded Model, and for other purposes."
+      "title": "Promoting Responsible and Effective Virtual Experiences through Novel Technology to Deliver Improved Access and Better Engagement with Tested and Evidence-based Strategies Act"
     },
     {
       "note": "",
-      "title": "Promoting Responsible and Effective Virtual Experiences through Novel Technology to Deliver Improved Access and Better Engagement with Tested and Evidence-based Strategies Act"
+      "title": "To provide for the inclusion of virtual diabetes prevention program suppliers in the Medicare Diabetes Prevention Program Expanded Model, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -200,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "D000197"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:35:24.596902Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Elementary and secondary education",
+    "Emergency communications systems",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Alyssa's Legacy Youth in Schools Safety Alert Act or the ALYSSA Act</b></p> <p>This bill requires each local educational agency (LEA), as a condition of receiving federal elementary and secondary education funds, to ensure that each elementary and secondary school served by the LEA is equipped with at least one silent panic alarm for use in a school security emergency.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:59:53.068670Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

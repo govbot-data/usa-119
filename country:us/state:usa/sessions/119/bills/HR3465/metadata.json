@@ -78,12 +78,12 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "S 1788",
+      "identifier": "HR 11270",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 11270",
+      "identifier": "S 1788",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -139,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

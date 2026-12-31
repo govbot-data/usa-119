@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Income tax exclusion",
+    "Natural disasters",
+    "Residential rehabilitation and home repair",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Disaster Mitigation and Tax Parity Act of 2025</strong></p><p>This bill excludes from gross income, for federal income tax purposes, payments received from a state catastrophe loss mitigation program by an individual&nbsp;for the purpose of making improvements to the individual\u2019s property that mitigate the impact of certain disasters.</p><p>Under current law, individuals may exclude from gross income, for federal income tax purposes, payments received under the Robert&nbsp;T. Stafford Disaster Relief and Emergency Assistance Act or the National Flood Insurance Act (as in effect on April 15, 2005) for hazard mitigation. (Some exceptions apply.) Further, under current law, such payments do not increase the basis of the property for which the payments are made.</p><p>The bill allows a similar exclusion from gross income for certain payments received by an individual from a program established by</p><ul><li>a state (or any political subdivision or instrumentality of the state),</li><li>a joint powers authority, or</li><li>an entity that was established by the state to provide essential or basic property insurance and is regulated by the state.</li></ul><p>Under the bill, such payments must be for making improvements to the individual\u2019s property for the sole purpose of reducing damage that would be done to the property by a windstorm, earthquake, flood, or wildfire.</p><p>Finally, the bill provides that such payments from a state catastrophe loss mitigation program do not increase the basis of the property for which the payments are made.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:44:25.979156Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

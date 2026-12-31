@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Firearms and explosives",
+    "Law enforcement officers",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1190,7 +1197,8 @@
     ],
     "sponsor_bioguides": [
       "R000609"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1201,6 +1209,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:51:28.817312Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

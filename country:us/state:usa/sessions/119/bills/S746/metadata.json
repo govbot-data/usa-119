@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Defund NPR Act</strong></p><p>This bill prohibits federal funding of National Public Radio (NPR) or any successor organization.&nbsp;The prohibition includes the payment of dues to or the purchase of programming from NPR by a public broadcast station using federal funds. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:57:15.631267Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Government trust funds",
+    "Health programs administration and funding",
+    "Health promotion and preventive care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Public Health Funding Restoration Act</strong></p><p>This bill increases annual funding for the Prevention and Public Health Fund for FY2026-FY2029. This fund supports prevention, wellness, and public health activities carried out by the Department of Health and Human Services, including researching and tracking public health threats.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +412,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +424,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:57:07.048642Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

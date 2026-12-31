@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Dental care",
+    "Employee hiring",
+    "Employment and training programs",
+    "Health care coverage and access",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Medical education",
+    "Rural conditions and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Action for Dental Health Act</strong></p><p>This bill reauthorizes through FY2030 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><em></em><strong>Action for Dental Health Act</strong></p><p>This bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -495,7 +513,8 @@
     ],
     "sponsor_bioguides": [
       "K000385"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -506,6 +525,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:13Z",
     "text_extraction_latest_update": "2026-12-25T12:52:50.835720Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:13Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:13Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

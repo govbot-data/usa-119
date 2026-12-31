@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Food industry and services",
+    "Seafood"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -190,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "K000383"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:18Z",
     "text_extraction_latest_update": "2026-12-12T15:56:31.757846Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

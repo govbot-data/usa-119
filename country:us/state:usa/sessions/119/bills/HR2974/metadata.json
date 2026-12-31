@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Training and Nutrition Stability Act</strong></p><p>This bill excludes specific employment and training program funds from income when determining eligibility for the Supplemental Nutrition Assistance Program (SNAP).</p><p>As background, a&nbsp;household must have an income below a certain level to qualify for SNAP program benefits.&nbsp;Certain allowances, earnings, and payments do not count towards a household's income.</p><p>Under this bill, examples&nbsp;of programs excluded from income&nbsp;include Workforce Innovation and Opportunity Act (WIOA) programs, vocational rehabilitation programs, and refugee employment programs.</p><p>This bill also removes the requirement that earnings from on-the-job training be considered earned income for purposes of determining SNAP eligibility.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "E000297"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:50:55.736843Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

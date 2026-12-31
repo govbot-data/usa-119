@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Perinatal Workforce Act</strong></p><p>This bill establishes programs and requires research to diversify&nbsp;the perinatal workforce and advance respectful maternal care delivery models.</p><p>Specifically, the Department of Health and Human Services (HHS) must award grants to education and training programs to grow and diversify the professions that make up the perinatal workforce. HHS must also disseminate guidance on respectful maternal care delivery. This guidance must cover, among other topics, recruiting and retaining maternity care providers from diverse backgrounds and incorporating trained midwives and other perinatal health workers into maternity care teams.</p><p>In addition, the National Institutes of Health must study best practices for culturally and linguistically congruent maternity care. This is care that is in agreement with the preferred cultural values, beliefs, languages, worldview, and practices of health care consumers and other stakeholders.</p><p>The Government Accountability Office must also report on certain aspects of perinatal health care professions. The reporting must focus on barriers to entering those professions for low-income and minority women.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -493,7 +498,8 @@
     ],
     "sponsor_bioguides": [
       "M001160"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -504,6 +510,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:16:31.566560Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

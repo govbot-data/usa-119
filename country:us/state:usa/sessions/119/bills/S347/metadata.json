@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Congressional oversight",
+    "Hazardous wastes and toxic substances",
+    "Indian lands and resources rights",
+    "Land use and conservation",
+    "Rural conditions and development",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Brownfields Reauthorization Act of 2025</strong></p><p>This bill extends through FY2030 and modifies the Brownfields Program under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (CERCLA). The Brownfields Program is administered by the Environmental Protection Agency (EPA) to provide grants and technical assistance to states, communities, tribes, and other entities to assess, clean up, and reuse contaminated properties.</p><p>First, the bill expands eligibility for Brownfields Program resources to tax-exempt organizations defined under section 501(c)(6) of the Internal Revenue Code, which are organizations that are not organized for profit and do not provide net earnings to private shareholders or individuals (e.g., chambers of commerce).</p><p>Additionally, the bill</p><ul><li>increases to $1 million the maximum grant amount that the EPA may provide for brownfield remediation per site,</li><li>removes the 5% cap that a grant recipient may use for administrative costs,</li><li>reduces the cost-sharing requirement for grant recipients from 20% to 10%,</li><li>requires the EPA to waive cost-sharing requirements for grant recipients located in small communities or disadvantaged areas,</li><li>authorizes the use of grants by a state or Indian tribe for the implementation of a response program,</li><li>modifies the criteria used to rank grant applications by requiring the consideration of whether the applicant has a plan to engage a diverse set of local groups and organizations that represent the views of the local community directly affected by the proposed brownfield project, and</li><li>requires the EPA to report on and update application ranking criteria and the approval process.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:46:15.770220Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

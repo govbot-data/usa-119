@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business investment and capital"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Merchant Banking Modernization Act</strong></p><p>This bill requires financial holding companies to be allowed to hold merchant banking investments&nbsp;for a minimum of 15 years.</p><p>Currently, financial holding companies are generally prohibited from holding interests in nonfinancial companies, however, there are statutory exemptions for merchant banking activities\u2014financial services for private commercial entities. As a result of these financial services, the financial holding company may gain equity in these private commercial entities through portfolio holdings. Under current regulations, these holdings are subject to certain limitations, including a holding limit of 10 years, with the option of extending the period subject to review by the Federal Reserve Board.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:41:16.080847Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

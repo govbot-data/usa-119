@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11474",
-  "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+  "title": "REVEAL Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Real-time Enforcement and Verification for Ethical AI Labeling Act"
+    },
+    {
+      "note": "",
+      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11474"
@@ -67,7 +76,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/xml/BILLS-119hr11474ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/pdf/BILLS-119hr11474ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -98,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-18T11:57:40.238469Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Gender Delusion Disqualification Act</strong></p><p>This bill prohibits individuals with a gender<em>&nbsp;</em>dysphoria<em> </em>diagnosis from occupying certain positions in executive agencies or obtaining or renewing certain federal credentials. (<em>Gender </em><em>dysphori</em>a refers to the distress that may accompany the incongruence between one's experienced or expressed gender and one's assigned gender.)</p><p>Under the bill, an individual with gender dysphoria may not occupy a position for which the employing agency&nbsp;has established&nbsp;mental health standards. Such standards are criteria the agency uses to determine whether an individual's diagnosed mental health condition renders them unable to safely or effectively perform the duties of a position. The criteria may be established through agency regulation, medical evaluation protocols, or government-wide personnel suitability standards.</p><p>The bill also prohibits individuals with gender dysphoria from obtaining or renewing any license, certificate, or other&nbsp;credential that is&nbsp;issued by an executive agency and is conditioned on&nbsp;the individual satisfying specified mental health standards.&nbsp;For example, the Federal Aviation Administration&nbsp;prohibits airline pilot licenses from being issued to individuals with certain mental health diagnoses (e.g., bipolar disorder).</p><p>Executive agencies must issue regulations necessary to establish these requirements for covered positions and credentials within 180 days after&nbsp;the bill's enactment.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-10T10:11:03Z",
     "text_extraction_latest_update": "2026-12-12T20:26:19.194347Z",
-    "text_extraction_from_logs_update": "2026-09-10T10:11:03Z"
+    "text_extraction_from_logs_update": "2026-09-10T10:11:03Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

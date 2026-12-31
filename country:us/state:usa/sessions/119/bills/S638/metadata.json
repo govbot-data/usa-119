@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Minnesota",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill prevents decreases in annual payments provided to Cook, Lake, and Saint Louis Counties in Minnesota for national forest lands in the Boundary Waters Canoe Area Wilderness. Specifically,&nbsp;the bill modifies the formula created under the&nbsp;Thye-Blatnik Act that the Department of the Treasury uses to determine the amount&nbsp;of the payments. Treasury must&nbsp;base the payments on the highest fair appraised value, including historical fair appraised values, rather than on the fair appraised value of the land.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -229,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:31Z",
     "text_extraction_latest_update": "2026-12-22T13:20:12.652791Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

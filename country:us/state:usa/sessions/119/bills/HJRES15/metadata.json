@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of Energy",
+    "Energy efficiency and conservation",
+    "Lighting, heating, cooling"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the final rule titled <em>Energy Conservation Program: Energy Conservation Standards for Commercial Water Heating Equipment</em>, which was submitted by the Department of Energy on October 6, 2023. The rule adopts more stringent energy conservation standards for commercial water heating equipment under the Energy Policy and Conservation Act in order to achieve more energy savings.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +101,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001233"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +113,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:30:34.045505Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

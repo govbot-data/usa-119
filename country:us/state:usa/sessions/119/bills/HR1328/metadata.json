@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supply Chain Security and Growth Act of 2025</strong></p><p>This bill establishes a tax credit for qualified investments made in certain facilities that are located in a U.S. possession and manufacture drugs, pharmaceuticals, semiconductors, or certain other items, subject to limitations. The bill also increases the deemed-paid foreign tax credit for taxes paid to a U.S. possession.</p><p>Specifically, under the bill, a taxpayer (other than a prohibited foreign entity) is allowed a tax credit for 40% of an investment in certain property that is</p><ul><li>placed into service during the tax year;</li><li>integral to the operation of a critical supply chain facility; and</li><li>constructed, reconstructed, or erected by the taxpayer, or property acquired for original used by the taxpayer.</li></ul><p>The bill defines <em>critical supply chain facility</em> as a facility that (1) manufactures active pharmaceutical ingredients, drugs, biologic products, medical countermeasures, medical diagnostic devices, semiconductors, semiconductor manufacturing equipment, aerospace equipment, or artificial nanomaterials; and (2) is located in Puerto Rico, Guam, American Samoa, the Northern Mariana Islands, or the Virgin Islands.</p><p>Under the bill, the tax credit is transferable and may be claimed as a direct cash payment (i.e., elective payment). (Limitations apply.)</p><p>Finally, the bill increases to 100% (from 80%) the deemed-paid foreign tax credit for income taxes paid or accrued by a controlled foreign corporation (CFC) to a U.S. possession. (Under current law, a U.S. shareholder of a CFC is allowed a tax credit for income taxes paid by a CFC on certain income attributable to the U.S. shareholder.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:56:06.768343Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

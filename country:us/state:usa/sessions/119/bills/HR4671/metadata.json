@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Employee benefits and pensions",
+    "Family relationships",
+    "Fires",
+    "First responders and emergency personnel"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -223,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "H001090"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:22Z",
     "text_extraction_latest_update": "2026-12-29T14:46:14.430829Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:22Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:22Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child health",
+    "Congressional oversight",
+    "Drug, alcohol, tobacco use",
+    "Government information and archives",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Sex and reproductive health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service Act to reauthorize and extend the Fetal Alcohol Spectrum Disorders Prevention and Services program, and for other purposes."
+      "title": "Advancing FASD Research, Services and Prevention Act"
     },
     {
       "note": "",
-      "title": "Advancing FASD Research, Services and Prevention Act"
+      "title": "A bill to amend the Public Health Service Act to reauthorize and extend the Fetal Alcohol Spectrum Disorders Prevention and Services program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -191,7 +199,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -202,6 +211,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:33:37.278481Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

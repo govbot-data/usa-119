@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Museums, exhibitions, cultural centers",
+    "Music",
+    "Performing arts",
+    "Travel and tourism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>American Music Tourism Act of 2025</strong></p><p>This bill directs the National Travel and Tourism Office (NTTO) of the Department of Commerce to promote tourism to music-related and sports attractions.</p><p>The bill requires NTTO to promote domestic and international travel and tourism to&nbsp;U.S. music festivals, concert venues, and other music-related attractions and locations. The bill also expands NTTO's current mandate to facilitate sports and recreation events and activities to include the&nbsp;promotion of international travel and tourism to such activities in the United States.</p><p>NTTO must report its activities and findings to Congress within one year after the bill's enactment and, thereafter, every two years.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>American Music Tourism Act of 2025</strong></p><p>This act directs the National Travel and Tourism Office (NTTO) of the Department of Commerce to promote tourism to music-related and sports attractions.</p><p>The act requires NTTO to promote domestic and international travel and tourism to&nbsp;U.S. music festivals, concert venues, and other music-related attractions and locations. The act also expands NTTO's current mandate to facilitate sports and recreation events and activities to include the&nbsp;promotion of international travel and tourism to such activities in the United States.</p><p>NTTO must report its activities and findings to Congress within one year of this act&nbsp;and, thereafter, every two years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -428,7 +443,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -439,6 +455,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-14T04:36:10Z",
     "text_extraction_latest_update": "2026-12-12T16:02:16.544036Z",
-    "text_extraction_from_logs_update": "2026-10-14T04:36:10Z"
+    "text_extraction_from_logs_update": "2026-10-14T04:36:10Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

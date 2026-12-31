@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "South Dakota",
+    "State and local taxation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Wounded Knee Massacre Memorial and Sacred Site Act</b></p> <p>This bill directs the Department of the Interior to complete all actions necessary to place approximately 40 acres of land in Oglala Lakota County, South Dakota, into restricted fee status for the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe. <i>Restricted fee status</i> refers to land that is owned by a tribe or tribal member but is subject to restrictions by the United States against alienation (i.e., sale or transfer) or encumbrance (e.g., liens, leases, or rights-of-way) by operation of law.</p> <p>The bill requires the land to be held and maintained as a memorial and sacred site, as outlined by the document titled<i> Covenant Between the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe</i> and dated October 21, 2022. Further, it prohibits commercial development and gaming activity on the land.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Wounded Knee Massacre Memorial and Sacred Site Act</strong></p><p>This act directs the Department of the Interior to complete all actions necessary to place approximately 40 acres of land in Oglala Lakota County, South Dakota, into restricted fee status for the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe. <em>Restricted fee status</em> refers to land that is owned by a tribe or tribal member but is subject to restrictions by the United States against alienation (i.e., sale or transfer) or encumbrance (e.g., liens, leases, or rights-of-way) by operation of law.</p><p>The act requires the land to be held and maintained as a memorial and sacred site, as outlined by the document titled<em> Covenant Between the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe</em> and dated October 21, 2022. Further, it prohibits commercial development and gaming activity on the land.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +417,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +429,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:16:05.659631Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

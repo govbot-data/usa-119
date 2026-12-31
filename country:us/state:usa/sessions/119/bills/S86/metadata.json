@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management",
+    "Inflation and prices",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill eliminates automatic increases to pay&nbsp;for Members of Congress, beginning with the 120th Congress. </p><p>Current law automatically increases Member&nbsp;pay according to a formula. The annual increase is (1) based on the percentage change in private sector wages as measured by the Employment Cost Index (ECI); and (2) capped at the percentage increase to General Schedule (GS) employees' base pay.&nbsp;The annual adjustment automatically goes into effect unless Congress modifies the increase in legislation.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -93,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:56:24.148061Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Official Giveaways Of Taxpayers\u2019 Income to Oppressive Nations Act or the NO GOTION Act</strong></p><p>This bill prohibits an entity that is created in, organized in, or controlled (in the aggregate) by China, Russia, Iran, or North Korea, or an entity controlled (in the aggregate) by one or more of such entities, from claiming multiple energy-related federal tax credits and incentives.</p><p>Specifically, the bill prohibits such entities from claiming the federal tax credits for</p><ul><li>alternative fuel vehicle refueling property,</li><li>second-generation&nbsp;biofuel,</li><li>biodiesel fuel,</li><li>sustainable aviation fuel,</li><li>renewable electricity production,</li><li>carbon sequestration,</li><li>zero-emission nuclear power production,</li><li>clean hydrogen production,</li><li>clean commercial vehicles,</li><li>advanced manufacturing production,</li><li>clean electricity production,</li><li>clean fuel production,</li><li>investments in energy property,</li><li>advanced energy projects,</li><li>clean electricity investment,</li><li>biodiesel mixtures,</li><li>alternative fuel, and</li><li>alternative fuel mixtures.</li></ul><p>Further, such entities are prohibited from claiming the federal tax deduction for energy efficient improvements to commercial buildings.</p><p>Finally, such entities are not entitled to a credit or refund of federal excise taxes paid&nbsp;on biodiesel, alternative fuel, or sustainable aviation fuel mixtures produced by the entities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to deny certain green energy tax benefits to companies connected to certain countries of concern."
+      "title": "No Official Giveaways Of Taxpayers\u2019 Income to Oppressive Nations Act"
     },
     {
       "note": "",
-      "title": "No Official Giveaways Of Taxpayers\u2019 Income to Oppressive Nations Act"
+      "title": "To amend the Internal Revenue Code of 1986 to deny certain green energy tax benefits to companies connected to certain countries of concern."
     }
   ],
   "other_identifiers": [
@@ -337,7 +342,8 @@
     ],
     "sponsor_bioguides": [
       "M001194"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -348,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:46:21.501750Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Performance measurement",
+    "Roads and highways",
+    "State and local finance",
+    "Transportation programs funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T20:19:01.428049Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

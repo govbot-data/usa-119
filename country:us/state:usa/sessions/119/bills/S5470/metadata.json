@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting our Students in Schools Act of </strong><strong>2026</strong></p><p>This bill prohibits the use of corporal punishment in schools that receive federal funding.</p><p>Specifically, the bill authorizes the Department of Education (ED) to take specified actions (e.g., withholding funds and issuing cease-and-desist orders) for schools that allow school personnel, law enforcement officers, or school security guards to subject students to corporal punishment.</p><p>The bill also establishes enforcement provisions, including a private right of action for a student who has been subjected to corporal punishment.</p><p>Each state educational agency (SEA) that receives federal funding must submit specified information to ED, including a school climate report that describes the SEA's policies and procedures related to exclusionary and aversive discipline practices in schools.</p><p>Additionally, the bill authorizes ED to award three-year grants to SEAs and, through them, subgrants to local educational agencies to implement positive behavioral interventions and supports to address student behavior and reduce exclusionary and aversive discipline practices.</p><p>ED must promulgate regulations as necessary to ensure compliance with the bill. The Department of Defense and the Department of the Interior must ensure that the schools they operate or fund also comply with these regulations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T11:01:21Z",
     "text_extraction_latest_update": "2026-12-12T16:48:20.856687Z",
-    "text_extraction_from_logs_update": "2026-09-25T11:01:21Z"
+    "text_extraction_from_logs_update": "2026-09-25T11:01:21Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

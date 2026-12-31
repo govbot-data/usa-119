@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Health and Human Services",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Health personnel",
+    "Indian social and development programs",
+    "Medical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -147,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "S001218"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -158,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:50:38.317699Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

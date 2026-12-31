@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Sanctions",
+    "State and local government operations",
+    "Trade restrictions",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Foreign Emissions and Nonattainment Clarification for Economic Stability Act"
+      "title": "A bill to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes."
+      "title": "Foreign Emissions and Nonattainment Clarification for Economic Stability Act"
     }
   ],
   "other_identifiers": [
@@ -107,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:22:36.946235Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

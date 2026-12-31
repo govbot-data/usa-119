@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer affairs",
+    "Corporate finance and management",
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Enhancing Multi-Class Share Disclosures Act </b></p> <p>This bill requires issuers of securities with multi-class share structures to disclose certain information in any proxy solicitation or consent solicitation material. A multi-class share structure occurs when a company issues two or more classes of shares that have different voting rights. For example, a company may issue one class of shares with no or few voting rights for the public, and another class with more voting rights for company founders and executives. </p> <p>Under the bill, the issuer must disclose certain information about each director, director nominee, named executive officer, and each beneficial owner of securities with 5% or more of the total combined voting power of all classes of securities entitled to vote in the election of directors. Specifically, the issuer must disclose (1) the number of shares of all classes of securities entitled to vote in the election of directors beneficially owned by such person, and (2) the amount of voting power held by such person.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -297,7 +307,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -308,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:17:36.674134Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

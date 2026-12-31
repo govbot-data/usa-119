@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Rural Housing Accessibility Act</strong></p><p>This bill requires a public housing agency (PHA) that uses less than 95% of its budget authority in a given year to accept a housing choice voucher from a family that received the voucher from an agency in a different jurisdiction.&nbsp;The PHA that accepts the voucher (1) must make assistance payments to the family under an annual contributions contract, and (2) may not bill the initial PHA for the assistance payments for more than 12 months.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:25:13.887412Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Detention of persons",
+    "Disability and health-based discrimination",
+    "Due process and equal protection",
+    "Racial and ethnic relations",
+    "Religion",
+    "Sex, gender, sexual orientation discrimination"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -265,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -276,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:09:19.425873Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

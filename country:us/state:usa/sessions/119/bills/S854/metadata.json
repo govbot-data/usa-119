@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advisory bodies",
+    "Biological and life sciences",
+    "Congressional oversight",
+    "Employee performance",
+    "Federal officials",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Infectious and parasitic diseases",
+    "Public contracts and procurement",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -160,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:37:58.688300Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

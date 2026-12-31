@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Medicaid",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -142,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:10Z",
     "text_extraction_latest_update": "2026-12-12T15:56:10.638989Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

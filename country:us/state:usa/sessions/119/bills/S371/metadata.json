@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Small business"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -210,7 +215,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -221,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:21:14.757797Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

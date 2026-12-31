@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Child Hunger Act of 2025</strong></p><p>This bill expands the Department of Agriculture's (USDA's)&nbsp;Summer Electronic Benefit Transfer Program for Children (Summer EBT) to include coverage during a school closure period. (Summer EBT provides grocery-buying benefits to low-income families with school-aged children when schools are closed for the summer.)</p><p>Under the bill, a&nbsp;<em>school closure period</em> means a period in which an elementary school or secondary school is closed, operating remotely, or operating in a hybrid manner for five or more consecutive weekdays during a calendar year.</p><p>The bill also increases the daily value of the benefit to cover the cost of breakfast, lunch, and a snack for every day school is closed.</p><p>For FY2026, USDA must pay each state agency and covered tribal organization 100% of the administrative expenses (currently 50%) incurred in operating the program. The&nbsp;rate that USDA must pay for administrative expenses decreases each fiscal year until it reaches 50% of the expenses for FY2031 and each fiscal year thereafter.</p><p>USDA must also provide grants to states to support the development or upgrading of data systems that are necessary to implement Summer EBT.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "L000593"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:35:27.699866Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

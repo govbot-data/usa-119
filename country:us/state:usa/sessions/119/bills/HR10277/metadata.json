@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Access to School Supplies Act of 2026</strong></p><p>This bill directs the Department of Education to carry out a pilot program to make competitive grants for up to 10 qualified local educational agencies to purchase school supplies. <em>School supplies</em> refer to books, supplies, and supplementary materials used by students and instructional staff in the classroom.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "L000602"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-05T11:42:18Z",
     "text_extraction_latest_update": "2026-12-12T15:44:52.705230Z",
-    "text_extraction_from_logs_update": "2026-09-05T11:42:18Z"
+    "text_extraction_from_logs_update": "2026-09-05T11:42:18Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military history",
+    "Military operations and strategy",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes the achievements and contributions of the AH-64 Apache attack helicopter to the defense of the United States and its allies and honors the dedication, service, and sacrifice of U.S. Army aviators, maintainers, and support personnel who operate and sustain the AH-64 Apache. Further, the resolution acknowledges the role of the AH-64 Apache in ensuring the maintenance of close air support and precision strike capability.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -206,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "K000377"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:30:18.700965Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

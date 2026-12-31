@@ -6,8 +6,25 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Commemorative events and holidays",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Hazardous wastes and toxic substances",
+    "Historical and cultural resources",
+    "Library of Congress",
+    "Military history",
+    "Monuments and memorials",
+    "Veterans' organizations and recognition",
+    "Vietnam"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes the 50th anniversary of the end of the Vietnam War and honors the men and women of the U.S. Armed Forces who served in the war. Further, the resolution recognizes various&nbsp;organizations and memorials&nbsp;that honor Vietnam veterans.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -122,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:09:38.271137Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

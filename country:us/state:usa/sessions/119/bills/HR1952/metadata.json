@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Future Funding for Agricultural Research, Mentorship, and Education Reauthorization Act or the Future FARMER Act</strong></p><p>This bill reauthorizes&nbsp;through FY2029 National Institute of Food and Agriculture grants and fellowships for food and agriculture science education. This includes programs such as the (1) Higher Education Challenge Grants Program,&nbsp;(2)&nbsp;Agriculture in the Classroom Program, and (3) National Awards Program for Excellence in College and University Teaching in the Food and Agricultural Sciences.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "R000622"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:54:45.011946Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

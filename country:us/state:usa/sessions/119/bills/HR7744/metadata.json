@@ -6,16 +6,69 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Aviation and airports",
+    "Border security and unlawful immigration",
+    "Citizenship and naturalization",
+    "Coast guard",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Customs enforcement",
+    "Department of Homeland Security",
+    "Department of Transportation",
+    "Detention of persons",
+    "Director of National Intelligence",
+    "Disaster relief and insurance",
+    "Emergency planning and evacuation",
+    "Employee benefits and pensions",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Federal Emergency Management Agency (FEMA)",
+    "First responders and emergency personnel",
+    "Floods and storm protection",
+    "Geography and mapping",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Immigration status and procedures",
+    "Intellectual property",
+    "Intelligence activities, surveillance, classified information",
+    "Law enforcement administration and funding",
+    "Lease and rental services",
+    "Members of Congress",
+    "Motor vehicles",
+    "Natural disasters",
+    "Pollution liability",
+    "Protection of officials",
+    "Public contracts and procurement",
+    "Public transit",
+    "Puerto Rico",
+    "Radiation",
+    "Railroads",
+    "Research and development",
+    "Senate",
+    "Supreme Court",
+    "Transportation safety and security",
+    "User charges and fees",
+    "Youth employment and child labor"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Department of Homeland Security Appropriations Act, 2026</strong></p><p>This bill provides appropriations to the Department of Homeland Security (DHS) for the remainder of FY2026. It also ends the partial DHS shutdown that began on February 14, 2026, because the continuing resolution (CR) that was funding DHS expired and a regular FY2026 DHS appropriations bill had not been enacted.&nbsp;</p><p>Specifically, the bill provides appropriations to DHS for Departmental Management, Intelligence, Situational Awareness, and Oversight, including</p><ul><li>the Office of the Secretary and Executive Management;</li><li>the Management Directorate;</li><li>Intelligence, Analysis, and Situational Awareness; and</li><li>the Office of Inspector General.</li></ul><p>In addition, the bill provides appropriations for Security, Enforcement, and Investigations, including</p><ul><li>U.S. Customs and Border Protection,</li><li>U.S. Immigration and Customs Enforcement,</li><li>the Transportation Security Administration,</li><li>the U.S. Coast Guard, and</li><li>the U.S. Secret Service.</li></ul><p>The bill provides appropriations for Protection, Preparedness, Response, and Recovery, including</p><ul><li>the Cybersecurity and Infrastructure Security Agency, and</li><li>the Federal Emergency Management Agency (FEMA).</li></ul><p>The bill provides appropriations for Research, Development, Training, and Services, including</p><ul><li>U.S. Citizenship and Immigration Services,</li><li>the Federal Law Enforcement Training Centers, and</li><li>the Science and Technology Directorate.</li></ul><p>The bill also authorizes back pay, in accordance with current law, for federal employees who were affected by the partial&nbsp;DHS shutdown.</p><p>Finally, the bill ratifies and&nbsp;approves certain obligations that were incurred during the partial DHS&nbsp;shutdown, including obligations incurred to maintain the essential level of activity to protect life and property and bring about an orderly termination of government functions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes."
+      "title": "Further Additional Continuing Appropriations Act, 2026"
     },
     {
       "note": "",
-      "title": "Further Additional Continuing Appropriations Act, 2026"
+      "title": "Making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -326,7 +379,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001053"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -337,6 +391,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:48:19.001709Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

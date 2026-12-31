@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Energy efficiency and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates October 7, 2026, as Energy Efficiency Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -269,7 +277,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +289,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:15Z",
     "text_extraction_latest_update": "2026-12-12T19:13:09.371867Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

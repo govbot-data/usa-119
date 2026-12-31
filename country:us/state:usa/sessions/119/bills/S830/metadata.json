@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Adult day care",
+    "Family services",
+    "Health programs administration and funding",
+    "Home and outpatient care",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:51:57.984903Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

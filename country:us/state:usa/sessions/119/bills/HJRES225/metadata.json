@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Corporate finance and management",
+    "Government corporations and government-sponsored enterprises",
+    "Smithsonian Institution"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -124,7 +128,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -272,7 +276,8 @@
     ],
     "sponsor_bioguides": [
       "S001172"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -283,6 +288,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-29T14:46:41.108015Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

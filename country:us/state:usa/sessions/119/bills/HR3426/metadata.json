@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Building construction",
+    "Federal district courts",
+    "Government buildings, facilities, and property"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Courthouse Affordability and Space Efficiency (CASE) Act of 2025</strong></p><p>This bill provides statutory authority for the General Services Administration (GSA) courtroom sharing policy and limits construction of new courthouses.&nbsp;</p><p>Under the bill, GSA must ensure courtroom sharing by magistrate, bankruptcy, and senior district judges. Specifically</p><ul><li>in courthouses with 10 or more active district judges, GSA must provide two courtrooms per 3 active district judges (except such courthouses may contain not less than 9 courtrooms for active district judges);</li><li>in courthouses with 3 or more bankruptcy judges, GSA must provide one courtroom per 2 bankruptcy judges;</li><li>in courthouses with 3 or more senior district judges, GSA must provide one courtroom per 2 senior district judges; and</li><li>in courthouses with 3 or more magistrate judges, GSA must provide one courtroom per 2 magistrate judges.</li></ul><p>GSA is prohibited from constructing a new courthouse that does not comply with the courtroom sharing requirements. Additionally, if a new courthouse will add capacity in the GSA inventory, existing space in the same courthouse complex must be fully utilized or relinquished from such inventory.</p><p>GSA must update the U.S. Courts Design Guide to reflect these requirements within 180 days after the bill's enactment.&nbsp;(The Design Guide&nbsp;sets forth the federal judiciary\u2019s requirements for the design, construction, and renovation of court facilities and is intended for use by individuals involved in federal court construction projects.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -380,7 +389,8 @@
     ],
     "sponsor_bioguides": [
       "S001229"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -391,6 +401,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:21:33.415974Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

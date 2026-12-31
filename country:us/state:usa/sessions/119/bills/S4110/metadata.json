@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Government lending and loan guarantees",
+    "Health personnel",
+    "Higher education",
+    "Medical education",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act</strong></p><p>This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals&nbsp;to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA).</p><p>For instance, the bill revises an educational loan repayment program for certain pediatric health specialists that agree to practice in areas with shortages of such specialists. The bill (1) requires direct clinical care to comprise at least half of the required service hours, (2) broadens the eligible specialties to include&nbsp;any pediatric mental or behavioral health discipline&nbsp;HRSA determines appropriate, and (3) specifically authorizes focusing care on children enrolled in Medicaid.&nbsp;</p><p>Also, the bill specifically authorizes grants to entities such as states and health professions schools for supporting the nursing workforce by providing analysis, technical assistance, and best practices for alleviating nursing workforce shortages.&nbsp;</p><p>Finally, the bill expands grants for recruiting youth into public health careers to include outreach to middle school students (current law only includes outreach to high school students).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -77,7 +89,7 @@
       }
     },
     {
-      "description": "The committee substitute withdrawn by Unanimous Consent.",
+      "description": "Measure laid before Senate by unanimous consent.",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -87,7 +99,7 @@
       }
     },
     {
-      "description": "Measure laid before Senate by unanimous consent.",
+      "description": "The committee substitute withdrawn by Unanimous Consent.",
       "date": "2026-12-18T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -247,7 +259,8 @@
     ],
     "sponsor_bioguides": [
       "R000122"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +271,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:11Z",
     "text_extraction_latest_update": "2026-12-29T14:45:29.883254Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:11Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:11Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

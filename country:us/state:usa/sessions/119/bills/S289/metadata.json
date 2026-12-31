@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Consumer affairs",
+    "Hazardous wastes and toxic substances",
+    "Product safety and quality",
+    "Retail and wholesale trades"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Youth Poisoning Protection Act</strong></p><p>This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product.</p><p>The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Youth Poisoning Protection Act</strong></p><p>This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product.&nbsp;The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,6 +216,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:24Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -362,7 +389,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -371,8 +399,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:24Z",
+    "logs_latest_update": "2026-12-31T13:58:06Z",
     "text_extraction_latest_update": "2026-12-22T13:19:56.694109Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

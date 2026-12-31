@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Income tax deferral",
+    "Life, casualty, property insurance",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>GRACE for Military Survivors Act</strong></p><p>This bill extends the period of time by which a military death gratuity or Servicemembers\u2019 Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.&nbsp;</p><p>As background, an individual may contribute a military death gratuity or a&nbsp;SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account. Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the payment was received. (This is commonly referred to as a qualified rollover.)&nbsp;</p><p>The bill treats a contribution of a military death gratuity or&nbsp;SGLI payment to a Roth IRA or Coverdell education savings account as a qualified rollover if the contribution is made within three years of the date the payment was received. Transition rules apply to the rollover of such amounts received on or after October 7, 2001, and before the enactment of the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,6 +170,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:28Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
       }
     }
   ],
@@ -1248,7 +1270,8 @@
     ],
     "sponsor_bioguides": [
       "T000460"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1257,8 +1280,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:28Z",
+    "logs_latest_update": "2026-12-31T13:57:51Z",
     "text_extraction_latest_update": "2026-12-22T13:20:26.214768Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

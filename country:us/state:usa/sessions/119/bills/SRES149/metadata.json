@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal justice information and records",
+    "Employment discrimination and employee rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates April 2025 as Second Chance Month to promote awareness of unnecessary legal and social barriers that prevent individuals with criminal records from becoming productive members of society.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -249,7 +257,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -260,6 +269,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:15:05.760225Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

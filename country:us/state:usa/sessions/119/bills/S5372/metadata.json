@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Kayleigh\u2019s Law Act of 2026</strong></p><p>This bill establishes a federal statutory framework to require federal courts to issue an order prohibiting contact with a victim (i.e., a no-contact order) in the case of a defendant who is convicted of certain violent crimes or sex crimes.</p><p>Specifically, in the case of a defendant convicted of a felony offense that is a crime of violence or that involves a sexual act or sexual conduct, on a motion by the victim or federal government, the court must issue a no-contact order.</p><p>Under the framework, the no-contact order must be imposed at sentencing and be in effect for the lifetime of the defendant unless it is terminated or suspended in accordance with specified procedures. Additionally, no fee may be assessed&nbsp;or collected from a victim in connection with the issuance of a no-contact order.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T15:30:48.749334Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

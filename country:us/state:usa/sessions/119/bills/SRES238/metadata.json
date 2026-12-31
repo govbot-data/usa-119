@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Education of the disadvantaged",
+    "Elementary and secondary education",
+    "School administration",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution congratulates the students, families, teachers, administrators, and staff of public charter schools across the United States for (1)&nbsp;making ongoing contributions to public education, (2) making important strides in closing the academic achievement gap in U.S. schools, and (3) strengthening the public school system.</p><p>The resolution supports the ideals and goals of the 26th annual National Charter Schools Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -295,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:29:57.907506Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

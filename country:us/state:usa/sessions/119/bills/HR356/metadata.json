@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "District of Columbia",
+    "Government employee pay, benefits, personnel management",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding",
+    "Legislative rules and procedure",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>District of Columbia Prosecutor Home Rule Act</strong></p><p>This bill shifts the responsibility for prosecuting all violations of the laws, ordinances, and regulations of the District of Columbia (DC) to a local prosecutor's office.</p><p>Currently, the responsibility for prosecuting such violations is shared between DC and the federal government. Generally, the local Office of the Attorney General for the District of Columbia prosecutes crimes committed by juveniles and criminal violations of municipal regulations, and the federal&nbsp;U.S. Attorney's Office for the District of Columbia prosecutes all other crimes.</p><p>The bill also specifies that current employees of the U.S. Attorney's Office for the District of Columbia who continue to be employed by the local prosecutor's office retain their eligibility as federal employees for purposes of health insurance, retirement, and&nbsp;other federal benefits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +120,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:16:21.490508Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

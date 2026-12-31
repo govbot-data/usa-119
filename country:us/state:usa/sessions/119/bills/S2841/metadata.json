@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civics education",
+    "Elementary and secondary education",
+    "Teaching, teachers, curricula"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -147,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "K000383"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -158,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:17:45.601257Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

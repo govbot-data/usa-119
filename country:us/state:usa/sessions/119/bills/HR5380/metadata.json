@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Labor Market Response Act</strong></p><p>This bill requires grant applications for&nbsp;the Health Profession Opportunity Grants (HPOG) program to include information on in-demand jobs or worker shortages, including a description of the availability&nbsp;of recent labor market information. (The HPOG program provides education and training to low-income individuals for in-demand occupations in the health care field.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001296"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:00:36.131510Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

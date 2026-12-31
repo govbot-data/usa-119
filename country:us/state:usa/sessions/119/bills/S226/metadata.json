@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Afghanistan",
+    "Asia",
+    "Congressional oversight",
+    "Foreign aid and international relief",
+    "Foreign and international banking",
+    "Foreign loans and debt"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>No Tax Dollars for Terrorists Act</strong></p><p>This bill requires the Department of State to develop and implement a strategy to discourage foreign countries and nongovernmental organizations from providing financial or material support to the&nbsp;Taliban, including by using U.S.-provided foreign assistance to discourage countries and organizations from providing such support to the Taliban.</p><p>The State Department must report to Congress&nbsp;on (1) foreign countries and nongovernmental organizations that have provided financial or material support to the Taliban and U.S. efforts to oppose such support; (2) the strategy to discourage such support and a plan for the strategy's implementation; (3) U.S.-funded direct cash assistance programs in Afghanistan; and (4) the Afghan Fund, including Taliban influence over Da Afghanistan Bank (the Afghan central bank).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -148,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "S001232"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:11:15.354286Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

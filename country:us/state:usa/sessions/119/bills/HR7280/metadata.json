@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Data collection, sharing, protection",
+    "Department of Veterans Affairs",
+    "Public contracts and procurement",
+    "Right of privacy",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -158,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "B001315"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -169,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:32:14.950727Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

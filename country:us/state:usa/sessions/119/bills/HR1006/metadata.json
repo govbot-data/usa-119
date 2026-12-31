@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Higher Education Accountability Tax Act </strong></p><p>This bill increases the excise tax on the net investment income of certain private university and college endowments and expands the number of universities and colleges that are subject to the excise tax.</p><p>Under current law,&nbsp;certain private universities and colleges&nbsp;with 500 or more tuition-paying students (of which more than 50% are located in the United States) and endowment assets of at least $500,000 per student (per student threshold) pay an excise tax in the amount of 1.4% on the net investment income from such endowments. Endowment assets that are used directly in carrying out the institution's tax-exempt educational purpose are excluded from&nbsp;the tax.</p><p>The bill increases the amount of the excise tax to (1) 10% of the net investment income from a university and college endowment, or (2) 20% of the net investment income from a university and college endowment maintained by an institution that increases tuition over a three-year period (preceding the current tax year) at a rate that is higher than the inflation rate.</p><p>Under the bill, the tuition price for purposes of determining whether the 20% excise tax rate applies is the average yearly price charged to all first-time, full-time undergraduate students (including students who receive financial aid).&nbsp;</p><p>Further, the bill expands the number of universities and colleges subject to the excise tax by lowering the per student threshold to $250,000.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "J000295"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:45:47.847645Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

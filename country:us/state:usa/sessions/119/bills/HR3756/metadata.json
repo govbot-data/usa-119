@@ -6,16 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Commerce",
+    "Free trade and trade barriers",
+    "Government information and archives",
+    "International organizations and cooperation",
+    "Marine and coastal resources, fisheries",
+    "Marine and inland water transportation",
+    "Navigation, waterways, harbors",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sanctions",
+    "Seafood",
+    "Visas and passports",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Fighting Foreign Illegal Seafood Harvests Act of 2025"
+      "title": "To combat illegal, unreported, and unregulated fishing at its sources globally."
     },
     {
       "note": "",
-      "title": "To combat illegal, unreported, and unregulated fishing at its sources globally."
+      "title": "Fighting Foreign Illegal Seafood Harvests Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -226,7 +243,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -237,6 +255,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:47:04.357171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

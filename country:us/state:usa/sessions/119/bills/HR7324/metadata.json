@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>More Behavioral Health Providers Act</strong> <strong>of 2026</strong></p><p>This bill provides for additional Medicare payments to health care practitioners who provide services in mental health professional shortage areas for individuals with mental health or substance use disorders. The bill applies to physicians, physician assistants, nurse practitioners, clinical nurse specialists, clinical social workers, clinical psychologists, marriage and family therapists, and mental health counselors.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "B001315"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:15:22.463203Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

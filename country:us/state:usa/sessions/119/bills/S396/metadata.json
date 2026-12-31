@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop Government Rewards Enriching Executives in the District Act of 2025 or the Stop GREED Act of 2025</strong></p><p>This bill prohibits the Department of Veterans Affairs (VA) from providing certain senior level employees with a critical skill incentive, which is generally a payment bonus for employees possessing a high-demand skill or skill that is at a shortage. Specifically, the VA may not provide such an incentive to an employee in a Senior Executive Service position or other comparable position at the central office of the VA (e.g., the Veterans Health Administration), regardless of the actual location where the employee performs the functions of the position.</p><p>The bill also provides that an incentive may be provided to senior-level employees on an individual basis and upon approval by specified officers (e.g., the Under Secretary for Health). Additionally, senior-level employees whose positions are primarily at the central office of the VA but perform some portion of the job function&nbsp;at other VA facilities are exempt from the prohibition.</p><p>The VA must report to Congress annually regarding senior-level employees who were provided a critical skill incentive.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -116,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:48:14.430739Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

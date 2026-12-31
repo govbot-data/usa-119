@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Health technology, devices, supplies",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Telehealth Response for E-prescribing Addiction Therapy Services Act or the TREATS Act</strong></p><p>This bill permanently allows health care practitioners to prescribe certain controlled substances for treating substance use disorders via telehealth without evaluating the patient in person. </p><p>Generally, a health care practitioner may not prescribe a controlled substance via telehealth unless they first conduct an in-person medical evaluation. Federal regulations currently provide a temporary exception to this requirement, allowing practitioners to prescribe schedule II-V controlled substances for legitimate medical purposes (such as treating substance use disorders)&nbsp;via telehealth without an in-person evaluation. However, this temporary regulatory flexibility expires on December 31, 2025.</p><p>The bill permanently allows practitioners to prescribe schedule III-V controlled substances for the treatment of a substance use disorder via telehealth without conducting an in-person evaluation. In such instances, a practitioner may conduct a telehealth evaluation using audio-only or audio and video equipment. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -379,7 +388,8 @@
     ],
     "sponsor_bioguides": [
       "N000188"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -390,6 +400,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:53:52.805155Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Higher education",
+    "Indian social and development programs",
+    "Minority education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Tribal Colleges and Universities Week. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -88,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000629"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:24Z",
     "text_extraction_latest_update": "2026-12-12T17:15:38.455768Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:24Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:24Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

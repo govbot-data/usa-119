@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Civil actions and liability",
+    "Crimes against property",
+    "Criminal procedure and sentencing",
+    "Family planning and birth control",
+    "Fires",
+    "Religion",
+    "U.S. Sentencing Commission"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:01:51.360459Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

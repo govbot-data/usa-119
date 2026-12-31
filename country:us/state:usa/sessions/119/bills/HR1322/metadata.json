@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Government trust funds",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "New Mexico",
+    "Water quality",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -114,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "L000273"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:57:17.510786Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

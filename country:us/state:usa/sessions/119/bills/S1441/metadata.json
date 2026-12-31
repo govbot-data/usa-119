@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Service animals",
+    "Social work, volunteer service, charitable organizations",
+    "Veterans' pensions and compensation",
+    "Veterinary medicine and animal diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Service Dogs Assisting Veterans Act of 2025 or the SAVES Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to establish a five-year pilot program to award grants on a competitive basis to nonprofit entities to provide service dogs to veterans who have certain disabilities, conditions, or diagnoses (e.g., a visual impairment).</p><p>Under the program, the VA may provide up to $2 million to a nonprofit entity in a fiscal year.</p><p>The VA must provide a veterinary insurance policy to veterans who receive a service dog through a grant under the program.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Secretary of Veterans Affairs to award grants to nonprofit entities to assist such entities in carrying out programs to provide service dogs to eligible veterans, and for other purposes."
+      "title": "Service Dogs Assisting Veterans Act of 2025"
     },
     {
       "note": "",
-      "title": "Service Dogs Assisting Veterans Act of 2025"
+      "title": "A bill to require the Secretary of Veterans Affairs to award grants to nonprofit entities to assist such entities in carrying out programs to provide service dogs to eligible veterans, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -451,7 +462,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -462,6 +474,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:40:25.812628Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

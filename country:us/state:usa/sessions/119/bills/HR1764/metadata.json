@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Multilateral development programs",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Aligning SEC Regulations for the World Bank's International Development Association Act </strong></p><p>This bill exempts from securities regulations any securities issued by the International Development Association (IDA)&nbsp;of the World Bank. The association provides loans and grants to developing countries. The Securities and Exchange Commission may suspend this exemption at any time.</p><p>The bill does not apply if, before the bill's date of enactment, the Department of the Treasury reports that IDA is providing financial support to a country whose government has repeatedly provided support for acts of international terrorism, as determined by the Department of State.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -271,7 +281,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +293,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:13:18.869257Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

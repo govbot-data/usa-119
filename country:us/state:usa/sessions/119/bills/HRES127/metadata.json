@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional-executive branch relations",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "House of Representatives",
+    "Intelligence activities, surveillance, classified information",
+    "Presidential administrations",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution requests that the President provide (and directs the Department of the Treasury to provide) to the House of Representatives all communication related to</p><ul><li>access to or use of the Treasury payment system by the Department of Government Efficiency (DOGE), Elon Musk, or any member of his team;</li><li>access to or use of confidential tax returns or tax return information by DOGE, Elon Musk, or a member of his team; and</li><li>any screenshots taken of the data or records in the Treasury payment system by DOGE, Elon Musk, or a member of his team.&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -312,7 +325,8 @@
     ],
     "sponsor_bioguides": [
       "D000399"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -323,6 +337,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T20:39:56.302751Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

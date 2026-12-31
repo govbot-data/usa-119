@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Border security and unlawful immigration",
+    "Immigration status and procedures",
+    "Intergovernmental relations",
+    "Small Business Administration",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Save SBA from Sanctuary Cities Act</strong></p><p>This bill requires the relocation of a regional, district, or local office of the Small Business Administration (SBA) if the SBA makes a public determination that the office is located in a sanctuary jurisdiction.&nbsp;The SBA must relocate that office, within 60 days of such determination, to a location that is not a sanctuary jurisdiction.</p><p>Under the bill, a&nbsp;sanctuary jurisdiction is a state or political subdivision thereof that prohibits or restricts any government entity or official from (1) exchanging with another government entity information regarding the citizenship or immigration status of an individual; or (2) complying with specified requests by the Department of Homeland Security.</p><p>Additionally, the SBA may not establish an office in a sanctuary jurisdiction.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Administrator of the Small Business Administration to relocate certain offices of the Small Business Administration in sanctuary jurisdictions, and for other purposes."
+      "title": "Save SBA from Sanctuary Cities Act"
     },
     {
       "note": "",
-      "title": "Save SBA from Sanctuary Cities Act"
+      "title": "To direct the Administrator of the Small Business Administration to relocate certain offices of the Small Business Administration in sanctuary jurisdictions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -425,7 +437,8 @@
     ],
     "sponsor_bioguides": [
       "F000475"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -436,6 +449,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:18:36.649961Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

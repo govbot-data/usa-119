@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Gasoline Export Ban Act of 2026</strong></p><p>This bill prohibits the exportation of gasoline produced in the United States during certain periods of high gasoline prices.</p><p>Specifically, the bill directs the President to prohibit the exportation of gasoline produced in the United States during periods when the average price for gasoline in the United States has been equal to or higher than $3.12 per gallon for each of the preceding seven days.</p><p>The President may exempt from the prohibition exports of gasoline as the President determines to be consistent with the national interest and the purposes of the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000389"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:52:22.108275Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Child health",
+    "Commemorative events and holidays",
+    "Medical research"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for the designation of May 17, 2025, as DIPG Pediatric Brain Cancer&nbsp;Awareness Day. <em>DIPG</em> refers to diffuse intrinsic pontine glioma, a terminal childhood brain cancer.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "R000122"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:09:59.371374Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

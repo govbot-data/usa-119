@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Firearms and explosives",
+    "Government buildings, facilities, and property",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>LEOSA Reform Act</strong></p> <p>This bill broadens the authority for certain individuals to carry concealed firearms in school zones and across state lines. </p> <p>Specifically, the bill exempts the following categories of individuals from the federal prohibition on possessing (or discharging) a firearm in a school zone:</p> <ul> <li>certain active and retired law enforcement officers who are authorized to carry concealed firearms under federal law, and</li> <li>individuals who are allowed to carry concealed firearms under the law of a state. </li> </ul> <p>Additionally, the bill allows qualified active and retired law enforcement officers to carry concealed firearms and ammunition (including magazines) in national parks; on state, local, or private property that is open to the public; and in certain federal facilities that are open to the public.</p> <p>Finally, the bill permits states to reduce the frequency with which retired law enforcement officers must meet certain qualification standards. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:56:55.053054Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

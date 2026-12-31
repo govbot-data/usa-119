@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Books and print media",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Postal Regulatory Commission",
+    "Postal service",
+    "U.S. Postal Service"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -166,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:53:30.211618Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

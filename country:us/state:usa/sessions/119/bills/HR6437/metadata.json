@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Child safety and welfare",
+    "Consumer affairs",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "F000478"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:19:21.302373Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

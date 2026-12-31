@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Intergovernmental relations",
+    "Medicaid",
+    "State and local finance",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Cover Outstanding Vulnerable Expansion-eligible Residents Now Act"
+      "title": "To amend title XIX of the Social Security Act to provide for a demonstration project under the Medicaid program for political subdivisions of States to provide medical assistance for the expansion population under such program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title XIX of the Social Security Act to provide for a demonstration project under the Medicaid program for political subdivisions of States to provide medical assistance for the expansion population under such program, and for other purposes."
+      "title": "Cover Outstanding Vulnerable Expansion-eligible Residents Now Act"
     }
   ],
   "other_identifiers": [
@@ -409,7 +416,8 @@
     ],
     "sponsor_bioguides": [
       "D000399"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -420,6 +428,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:35:33.755267Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

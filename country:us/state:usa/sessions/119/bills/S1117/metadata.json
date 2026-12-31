@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Quality Loss Adjustment Improvement for Farmers Act</strong></p><p>This bill directs the&nbsp;Federal Crop Insurance Corporation (FCIC) to review and revise quality loss adjustment coverage&nbsp;and provides for the establishment of a regional discount factor for soybeans, as needed.</p><p>The FCIC is a government corporation that&nbsp;finances and administers the federal crop insurance program (FCIP) operations. Under the FCIP, farmers may&nbsp;purchase insurance coverage against financial losses&nbsp;caused by certain adverse growing and market conditions,&nbsp;including for quality losses. The federal government subsidizes the premiums that farmers pay for these insurance policies.</p><p>The bill directs the FCIC to contract with a qualified entity to conduct a review at least once every five years&nbsp;of the quality loss adjustment procedures. Based on each review, the FCIC must make adjustments to the procedures. Each review must include engagement from regionally diverse industry stakeholders for each agricultural commodity for which a quality loss adjustment is offered.</p><p>The bill also directs the&nbsp;FCIC, in certain circumstances, to establish a&nbsp;state or regional discount factor for soybeans to reflect the average quality discounts applied to the local or regional market prices of the soybean crop. The FCIC must take this action&nbsp;in the event of (1) specific emergency or disaster declarations for a state or region, or (2) the occurrence of a salvage market for soybeans in a state or region.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:22:11.809550Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

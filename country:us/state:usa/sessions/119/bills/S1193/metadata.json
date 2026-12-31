@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Land transfers",
+    "Utah",
+    "Water use and supply",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -256,7 +261,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -267,6 +273,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:44:19.628607Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Indiana",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -177,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "Y000064"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:19Z",
     "text_extraction_latest_update": "2026-12-29T14:47:30.551944Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:19Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:19Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

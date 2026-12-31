@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Domestic violence and child abuse",
+    "Emergency communications systems",
+    "Human trafficking",
+    "Motor vehicles",
+    "Right of privacy",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safe Vehicle Access for Survivors Act</strong></p><p>This bill requires providers of connected vehicle services, upon the request of a domestic violence survivor, to terminate or disable an identified domestic abuser\u2019s access to a vehicle\u2019s connected capabilities and data.</p><p>Specifically, within two business days of receiving a request from a survivor, a covered provider must, if technically feasible (1) terminate or disable the connected vehicle account associated with the identified abuser or the relevant vehicle, or the vehicle\u2019s connected capabilities; or (2) instruct the survivor on how to terminate or disable connected services directly.</p><p>Covered providers may not make the termination of connected vehicle services or accounts contingent on any requirement other than the provision of specified information by the survivor. For example, a provider may not require a survivor to pay a fee or extend their contract with the provider.</p><p>Under the bill, an <em>abuser</em> is an individual identified by a survivor who committed or allegedly committed certain acts against the survivor, including domestic violence, sexual assault, stalking, and sex trafficking. A <em>survivor</em> is an adult against whom such an act was committed. Further, a <em>covered provider</em> is a vehicle manufacturer, affiliate, or entity acting on behalf of a manufacturer that provides a connected vehicle service. <em>Connected vehicle service</em> is any capability that enables a person to remotely access data from or send commands to a vehicle.</p><p>Finally, the Federal Communications Commission must prescribe regulations governing how covered providers address survivors\u2019 requests related to connected vehicles.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -372,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -383,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:47:33.413833Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

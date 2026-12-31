@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Agriculture",
+    "Department of the Interior",
+    "Employee hiring",
+    "Federal officials",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Direct Hire To Fight Fires</strong></p><p>This bill provides permanent direct-hire authority to the Department of Agriculture (USDA) and the Department of the Interior to fill wildland firefighter and firefighting support positions in the Forest Service and Interior agencies.</p><p>The bill also requires USDA and Interior to implement policies to recruit and retain wildland firefighters and related personnel, such as by streamlining the hiring process and reducing barriers for firefighters transferring between agencies.</p><p>Further, the bill requires USDA and Interior to annually report related data to Congress, including the number of firefighters needed for the coming year, the number of firefighting vacancies in each state, and existing barriers to filling such vacancies. The report must also be made available on a public website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T20:07:23.233190Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

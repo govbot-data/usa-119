@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution celebrates 55 years of diplomatic relations between the United States and Fiji, commends the nation on its free and fair elections, and encourages this democratic trend into the future. The resolution&nbsp;also&nbsp;expresses support for continued cooperation between the United States and Fiji in areas of mutual interest, including fisheries and marine resource conservation, environmental challenges and resilience, and global health.</p><p>Lastly, this resolution recognizes Fiji\u2019s participation in multinational security forces and multilateral institutions, including the United&nbsp;Nations, the International Monetary Fund, the World Trade Organization, and the World Bank.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T19:42:57.899656Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

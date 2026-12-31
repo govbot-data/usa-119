@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Business records",
+    "Civil actions and liability",
+    "Consumer Financial Protection Bureau",
+    "Consumer affairs",
+    "Government studies and investigations",
+    "Lawyers and legal services",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Civil Investigative Demand Reform Act of 2025</strong></p><p>This bill revises the Consumer Financial Protection Bureau\u2019s (CFPB\u2019s) civil investigative demand process. The demand process is used to gather information relevant to a violation of consumer financial law before formal proceedings.&nbsp;</p><p>Under&nbsp;the bill, such demands must be issued and served no later than six years after the date of the violation. The demand must also provide specific reference to particular facts regarding the violation.&nbsp;</p><p>The bill establishes a process that allows an advising attorney to submit questions on behalf of a person compelled by a demand to appear for oral testimony.&nbsp;</p><p>The bill also allows for judicial review if the&nbsp;CFPB denies a petition to set aside or modify a demand. These petitions must be treated as confidential.</p><p>In addition, the bill expands the grounds on which a petitioner may seek relief from such a demand to include a demonstration that the demand (1) is unduly burdensome, expensive, and outside the scope of the inquiry; (2) is unreasonably cumulative or duplicative; or (3) can be obtained from some other source that is more convenient, less burdensome, or less expensive.</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Civil Investigative Demand Reform Act of 2026</strong></p><p>This bill revises the Consumer Financial Protection Bureau\u2019s (CFPB\u2019s) civil investigative demand process. The demand process is used to gather information relevant to a violation of consumer financial law before formal proceedings.&nbsp;</p><p>Under&nbsp;the bill, such demands must be issued and served no later than six years after the date of the violation. The demand must also provide specific reference to particular facts regarding the violation.&nbsp;</p><p>The bill establishes a process that allows an advising attorney to submit questions on behalf of a person compelled by a demand to appear for oral testimony.&nbsp;</p><p>The bill also allows for judicial review if the&nbsp;CFPB denies a petition to set aside or modify a demand. These petitions must be treated as confidential.</p><p>In addition, the bill expands the grounds on which a petitioner may seek relief from such a demand to include a demonstration that the demand (1) is unduly burdensome, expensive, and outside the scope of the inquiry; (2) is unreasonably cumulative or duplicative; or (3) can be obtained from some other source that is more convenient, less burdensome, or less expensive.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -221,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -232,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-12-12T16:59:46.279072Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

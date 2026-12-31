@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "House of Representatives",
+    "Members of Congress",
+    "Utah"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -104,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T20:30:06.157664Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Commemorative events and holidays",
+    "Energy efficiency and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates the week of September 14-18, 2026, as National Clean Energy Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -220,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:14Z",
     "text_extraction_latest_update": "2026-12-12T17:30:17.216020Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:14Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:14Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Consumer credit",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>1071 Repeal to Protect Small Business Lending Act</strong></p><p>This bill repeals the statute that requires financial institutions to collect data regarding applications for women-owned, minority-owned, or small business loans. Currently, financial institutions must collect and report to the Consumer Financial Protection Bureau information on (1) how many applications were received; (2) the disposition of each application; (3) the type of loan; (4) the amount applied for; (5) the amount approved; and (6) each applicant\u2019s census tract, revenue, race, sex, and ethnicity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -642,7 +651,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -653,6 +663,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:01:54.754761Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

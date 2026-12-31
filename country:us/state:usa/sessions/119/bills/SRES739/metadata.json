@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Congressional tributes",
+    "Members of Congress",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -974,7 +979,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -985,6 +991,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:39:06.255185Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

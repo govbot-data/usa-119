@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stamp Out Veterans Medical Debt Act</strong></p><p>This bill requires the U.S. Postal Service to issue and sell a Veterans Medical Debt Relief Stamp to help pay medical debt incurred by veterans for hospital care, medicals services, and extended care services furnished by the Department of Veterans Affairs, including through the Veterans Community Care Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "F000474"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:54:03.028792Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

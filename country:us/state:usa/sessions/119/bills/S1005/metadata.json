@@ -6,7 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Economic development",
+    "Electric power generation and transmission",
+    "Employment and training programs",
+    "Federal-Indian relations",
+    "Fires",
+    "First responders and emergency personnel",
+    "Floods and storm protection",
+    "Geography and mapping",
+    "Government information and archives",
+    "Infrastructure development",
+    "Intergovernmental relations",
+    "Land transfers",
+    "Land use and conservation",
+    "Low- and moderate-income housing",
+    "Nevada",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Pipelines",
+    "Public-private cooperation",
+    "Roads and highways",
+    "Sports and recreation facilities",
+    "Water use and supply",
+    "Watersheds",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +139,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:30:44.781657Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

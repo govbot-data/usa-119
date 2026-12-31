@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>ATF Transparency Act</strong></p><p>This bill modifies procedural requirements related to the transfer or making of firearms that are subject to regulation under the National Firearms Act (e.g., machine guns, short-barreled shotguns, and silencers).</p><p>The bill generally permits the transfer of a firearm if three business&nbsp;days have elapsed since the application to transfer the firearm was filed, and the application has not been denied. Additionally, the bill establishes an administrative relief process with respect to an application to transfer that is denied.</p><p>The bill permits the making of a firearm if three business&nbsp;days have elapsed since the application to make the firearm was filed,&nbsp;and the application has not been denied.</p><p>Finally, the bill requires reports on firearms-related background check inquiries that remain unresolved after 90 days and the percentage of firearms-related background check inquiries related to the transfer of a firearm that were administered by the Federal Bureau of Investigation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:21:27.157637Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

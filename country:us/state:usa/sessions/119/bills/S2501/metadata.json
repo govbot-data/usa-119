@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Department of Veterans Affairs",
+    "Executive agency funding and structure",
+    "Fraud offenses and financial crimes",
+    "Housing finance and home ownership",
+    "Veterans' loans, housing, homeless programs",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -130,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:03:47.992732Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Human rights",
+    "Religion"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution calls upon the President to&nbsp;prioritize the humanitarian release of five specified individuals (Pastor Jin Mingri, Pastor Gao Quanfu and his wife Pang Yu, Dr. Gulshan Abbas, and Jimmy Lai) and others unjustly detained by China during future engagements with China's President&nbsp;Xi Jinping.</p><p>The resolution also (1) urges the President to seek verifiable proof of life, access to independent legal counsel, family communication, and medical care for these detainees; and (2) reaffirms the U.S. commitment to defending political and religious freedom and advocating for the release of those unjustly detained for exercising such fundamental freedoms.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,7 +226,8 @@
     ],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +238,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:31:32.544723Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

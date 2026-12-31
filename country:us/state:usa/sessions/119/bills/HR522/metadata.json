@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Assistance and Impartial Treatment of Help In Small Business Act</strong></p><p>This bill implements a proposed rule by the Small Business Administration (SBA) that allows certain faith-based organizations to access business loan and disaster assistance programs.&nbsp;</p><p>The programs include the Intermediary Lending Program (ILP), Business Loan programs (7(a), microloan,&nbsp;and 504 programs), Economic Injury Disaster Loan (EIDL) program, Military Reservist Economic Injury Disaster Loan (MREIDL) program, and Immediate Disaster Assistance Program (IDAP).&nbsp;</p><p>Current SBA regulations generally prohibit access to these programs if an organization is&nbsp;principally engaged in teaching, instructing, counseling, or indoctrinating religion or religious beliefs.</p><p>Recent Supreme Court opinions have found it unconstitutional to deny an otherwise qualified recipient access to a public benefit based solely on the organization's religious character (e.g., Trinity Lutheran Church of&nbsp;Columbia, Inc. v. Comer, 582 U.S. 449 (2017)).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Fair Assistance and Impartial Treatment of Help In Small Business Act"
+      "title": "To ensure equal treatment for certain faith-based organizations in certain Small Business Administration programs."
     },
     {
       "note": "",
-      "title": "To ensure equal treatment for certain faith-based organizations in certain Small Business Administration programs."
+      "title": "Fair Assistance and Impartial Treatment of Help In Small Business Act"
     }
   ],
   "other_identifiers": [
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "M000871"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:28:59.846747Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

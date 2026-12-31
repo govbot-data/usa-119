@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arkansas",
+    "Geography and mapping",
+    "Land transfers"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill directs the Forest Service to convey approximately one acre of land to Perry County, Arkansas, upon the request of the county. The county must use the land for public purposes, such as supporting education and youth development. If it ceases to be used for such purposes, then the property must, at the discretion of the Forest Service, revert to the United States.</p><p>The exact acreage of land to be conveyed must be determined by a survey satisfactory to the Forest Service.</p><p>The conveyance must be subject to valid existing rights, made without consideration, made by quitclaim deed, and subject to other terms and conditions that&nbsp;the Forest Service considers to be appropriate to protect the interests of the United States.</p><p>As a condition of the conveyance, the county must pay costs associated with the conveyance, including the cost of a survey, any environmental analysis or resources survey required under federal law, and any analysis required to comply with the National Historic Preservation Act.</p><p>The bill prohibits the Forest Service from having to provide any covenant or warranty for the property and improvements conveyed to the county.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -394,7 +403,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -405,6 +415,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:28Z",
     "text_extraction_latest_update": "2026-12-24T13:09:25.719300Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:28Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:28Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

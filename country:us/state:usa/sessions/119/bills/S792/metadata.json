@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Government Spectrum Valuation Act </strong></p><p>This bill requires the National Telecommunications and Information Administration (NTIA) to periodically estimate the value of specified electromagnetic spectrum that is allocated to federal agencies.</p><p>Each federal agency that is assigned or allocated a portion of that spectrum must include the most recent estimated value of its spectrum, as determined by NTIA,&nbsp;in its annual budget and financial statements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -98,7 +103,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:58:14.353848Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

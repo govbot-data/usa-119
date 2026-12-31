@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Veterans' medical care",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Captain Paul W. \"Bud\" Bucha VA Medical Center Act of 2025</strong></p><p>This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul&nbsp;W. \"Bud\" Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. \"Bud\" Bucha VA Medical Center.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -209,7 +219,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000216"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:55:48.998845Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

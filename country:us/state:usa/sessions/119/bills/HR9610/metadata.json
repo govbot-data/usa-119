@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civics education",
+    "Department of Education",
+    "Department of Labor",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Executive agency funding and structure",
+    "Language arts"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Less Bureaucracy, Better K-12 Education Act</strong></p><p>This bill transfers specified functions relating to elementary and secondary education from the Department of Education (ED) to the Department of Labor.</p><p>Specifically, the bill transfers to Labor&nbsp;all the functions and authorities exercised by ED before the bill's effective date related to elementary and secondary education programs. These programs include, among others, programs for disadvantaged students, migratory students, at-risk students, and English language learners, as well as programs for teacher development, literacy, and charter schools. (On November 18, 2025, ED announced an interagency agreement&nbsp;with Labor for Labor to manage competitions, provide technical assistance, and integrate ED's programs with Labor's existing employment and training programs, while ED must maintain its statutory responsibilities and program oversight.)</p><p>Additionally, the bill transfers to Labor all personnel and appropriations related to the functions that are transferred under this bill.</p><p>The bill outlines the authority of the Office of Management and Budget (OMB) related to the functions that are transferred under this bill, including that OMB must ensure that this bill does not create a net increase in full-time equivalent employees at Labor or ED. Further, OMB must certify compliance with the bill to specified congressional&nbsp;committees.</p><p>The transfer of these functions does not affect any suits, proceedings, or applications for benefits, services, licenses, permits, certificates, or financial assistance that are pending on the date of this bill's effective date.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -125,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "H001102"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:25:01.557405Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

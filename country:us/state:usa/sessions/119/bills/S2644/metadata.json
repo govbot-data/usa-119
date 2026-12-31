@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Military history",
+    "Parks, recreation areas, trails",
+    "South Carolina",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -232,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "G000359"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -243,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:23Z",
     "text_extraction_latest_update": "2026-12-22T13:22:16.853286Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

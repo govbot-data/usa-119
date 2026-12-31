@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Crimes against property",
+    "Criminal procedure and sentencing",
+    "District of Columbia",
+    "Motor vehicles",
+    "Sex offenses",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strong Sentences for Safer D.C. Streets Act</strong></p><p>This bill establishes and increases mandatory minimum sentences of imprisonment for specified crimes in the District of Columbia.</p><p>First, the bill mandates a sentence of life imprisonment without parole for first-degree murder (currently, the mandatory minimum sentence is 30 years imprisonment and the maximum sentence is life imprisonment without parole). The bill also repeals provisions that prohibit the sentencing of individuals under the age of 18 to life imprisonment without parole for first-degree murder.</p><p>The bill also establishes a mandatory minimum sentence of </p><ul><li>10 years imprisonment for second-degree murder,</li><li>10 years imprisonment for kidnapping,</li><li>25 years imprisonment for first- degree sexual abuse, and</li><li>25 years imprisonment for rape.&nbsp;</li></ul><p>Finally, the bill increases the mandatory minimum sentence for</p><ul><li>first-degree burglary from 5 years to 10 years imprisonment,</li><li>unarmed carjacking from 7 years to 10 years imprisonment,</li><li>armed carjacking from 15 years to 20 years imprisonment, and</li><li>rape with a prior conviction of a crime of violence from 7 years to 30 years imprisonment.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Strong Sentences for Safer D.C. Streets Act"
+      "title": "To increase the mandatory minimum sentences applicable to certain crimes in the District of Columbia, and for other purposes."
     },
     {
       "note": "",
-      "title": "To increase the mandatory minimum sentences applicable to certain crimes in the District of Columbia, and for other purposes."
+      "title": "Strong Sentences for Safer D.C. Streets Act"
     }
   ],
   "other_identifiers": [
@@ -190,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:30:55.568599Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

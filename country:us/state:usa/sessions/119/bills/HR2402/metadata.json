@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Hungry Kids in Schools Act</strong></p><p>This bill directs the Department of Agriculture&nbsp;(USDA) to establish an option for states to utilize a statewide Community Eligibility Provision (CEP) for USDA school meal programs. As background, the CEP allows eligible schools, groups of schools, and school districts the option to offer free breakfast and lunch to all enrolled students without collecting household applications.</p><p>Specifically, USDA must establish a statewide CEP option that may be used by a state agency. The state agency must provide state (nonfederal) funding to local educational agencies to reimburse applicable schools at the free reimbursement rate for 100% of the meals served.</p><p>Eligibility for the statewide CEP must be based on a statewide calculation of the percentage of identified enrolled students, regardless of a school's local educational agency. Further, the bill lowers the CEP participation threshold for a statewide CEP to an identified student percentage (ISP) of zero, from a minimum of 25% under current regulations.&nbsp;The ISP is the percentage of students who are eligible for free school meals without a household application, primarily those who are directly certified through the Supplemental Nutrition Assistance Program (SNAP).</p><p>In addition, the bill specifies that the reimbursement multiplier for school meals remains at the current level of 1.6. The reimbursement multiplier is used to calculate how many meals will be reimbursed at the free meal rate.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "A000371"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:51:42.222947Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

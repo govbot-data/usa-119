@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Diplomacy, foreign officials, Americans abroad",
+    "Federal officials",
+    "Legislative rules and procedure",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution provides for the en bloc consideration in Executive Session of nominations for various executive officers and ambassadors. The agencies in which the executive officers shall serve&nbsp;include the Departments of Defense, Energy, the Interior, and Labor.&nbsp;The ambassadors shall represent the United States to Argentina, Greece, Liechtenstein, and Sweden.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -312,7 +322,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -323,6 +334,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:39:12.898814Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fair Milk Pricing for Farmers Act</strong></p><p>This bill requires manufacturers to report production cost and product yield information for all dairy products processed in the same facility or facilities to the Department of Agriculture (USDA) Dairy Product Mandatory Reporting Program. Further, USDA must publish a report containing the information obtained under these new requirements and publish a report every two years thereafter.</p><p>As background, under the Dairy Product Mandatory Reporting Program, USDA must collect certain dairy product sales information from manufacturers and release the data&nbsp;on a weekly basis.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:15:48.995752Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Public contracts and procurement",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Plain Language in Contracting Act</strong></p><p>This bill requires that notices of contracting opportunities for small businesses are written in a clear, concise, and accessible manner.</p><p>Each notice also must comply with the requirements of the Plain Writing Act of 2010, which are applicable to publications and notices by federal agencies.</p><p>The Small Business Administration must issue rules to implement these requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -310,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:37:53.744372Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

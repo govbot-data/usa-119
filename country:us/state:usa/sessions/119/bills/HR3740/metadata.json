@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Equal Access to Justice for Victims of Gun Violence Act of 2025</strong></p><p>This bill removes limitations on the civil liability of gun manufacturers and the disclosure of gun trace data in civil actions.</p><p>Specifically, the bill repeals the Protection of Lawful Commerce in Arms Act, which prohibits civil actions against a firearm or ammunition manufacturer, seller, importer, dealer, or trade association for damages resulting from the criminal or unlawful misuse of a firearm.</p><p>Additionally, the bill states that firearms trace data maintained by the Bureau of Alcohol, Tobacco, Firearms and Explosives is not immune from legal process. Such data is subject to discovery; is admissible as evidence; and may be used, relied on, or disclosed in a civil action or administrative proceeding.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1142,7 +1147,8 @@
     ],
     "sponsor_bioguides": [
       "S001193"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1153,6 +1159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:05:18.466959Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Demonstrating that Empowerment Makes Opportunities Act or the DEMO Act</strong></p><p>This bill establishes and provides FY2026 funding for demonstration projects that provide education and training for in-demand health care occupations to low-income individuals with criminal records. The Department of Health and Human Services must consult with the Department of Labor and the Department of Justice on these projects.</p><p>Entities eligible to administer these projects include state, tribal, territorial, and local governments; institutions of higher education; specified health care providers; and other organizations with a demonstrated history of providing health professional training. As part of the projects, entities must provide legal assistance to project participants to address their criminal records and associated employment barriers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000096"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:45:29.321118Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

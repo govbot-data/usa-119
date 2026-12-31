@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Military facilities and property",
+    "Military personnel and dependents",
+    "Public-private cooperation",
+    "Social work, volunteer service, charitable organizations"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -247,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "F000477"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:33:40.078873Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

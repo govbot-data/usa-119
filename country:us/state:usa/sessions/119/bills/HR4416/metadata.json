@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Emergency communications systems",
+    "Environmental assessment, monitoring, research",
+    "Floods and storm protection",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -100,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "R000305"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:53:32.978821Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

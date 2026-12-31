@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Growing and Preserving Innovation in America Act of 2025</strong></p><p>This bill makes permanent the increased percentage rates at which a domestic corporation may deduct (for federal tax purposes) foreign-derived intangible income and global intangible low-taxed income (GILTI).</p><p>As background, for tax years beginning after 2017 and before 2026, a domestic corporation generally is allowed a tax deduction equal to the sum of (1) 37.5% of the corporation\u2019s foreign-derived intangible income, and (2) 50% of the corporation\u2019s GILTI and any dividends that are attributable to the corporation\u2019s GILTI. However, under current law, the tax deduction decreases starting in 2026, to the sum of (1) 21.875% of the corporation\u2019s foreign-derived intangible income, and (2) 37.5% of the corporation\u2019s GILTI and any dividends that are attributable to the corporation\u2019s GILTI.</p><p>Under the bill, for tax years beginning in 2026, a domestic corporation generally may claim a tax deduction equal to the sum of (1) 37.5% of the corporation\u2019s foreign-derived intangible income, and (2) 50% of the corporation\u2019s GILTI and any dividends that are attributable to the corporation\u2019s GILTI.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "F000446"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:19:32.144262Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

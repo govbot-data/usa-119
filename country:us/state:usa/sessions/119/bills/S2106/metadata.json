@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Safe Environment from Countries Under Repression and Emergency Act or the SECURE Act</strong></p><p>This bill allows qualified nationals of a country that has or had a temporary protected status designation&nbsp;(certain countries in which nationals experience conflict or other unsafe conditions)&nbsp;to obtain lawful permanent residence (sometimes referred to as a <em>green card</em>).</p><p>To qualify for a green card, such an individual must (1) have or had temporary protected status, (2) have qualified for such status on certain dates, or (3) have been present in the United States due to having been granted deferred enforced departure status that extended past a certain date. Furthermore, the individual must (1) have been continuously present in the United States for three years before applying for a green card or before being removed after a certain date, (2) not be inadmissible or deportable for certain reasons, and (3) pass applicable background checks.</p><p>The continuous presence requirement may be waived in certain instances.</p><p>Such an individual's spouse, domestic partner, child, or unmarried child may also obtain a green card under this bill upon meeting certain requirements.</p><p>An individual with a pending application shall receive work authorization and be eligible for travel authorization.</p><p>An individual may not be removed if the individual (1) has a pending application, or (2) is prima facie eligible for a green card under this bill and intends to apply.</p><p>Information from applications may not be used or shared for immigration enforcement, with limited exceptions such as for identifying fraudulent claims.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to provide a process for granting lawful permanent resident status to aliens from certain countries who meet certain eligibility requirements, and for other purposes."
+      "title": "Safe Environment from Countries Under Repression and Emergency Act"
     },
     {
       "note": "",
-      "title": "Safe Environment from Countries Under Repression and Emergency Act"
+      "title": "A bill to provide a process for granting lawful permanent resident status to aliens from certain countries who meet certain eligibility requirements, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -407,7 +412,8 @@
     ],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -418,6 +424,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:50:46.985507Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

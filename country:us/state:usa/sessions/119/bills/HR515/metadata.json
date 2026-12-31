@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military personnel and dependents",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Military Readiness Not Discrimination Act</strong></p><p>This bill addresses the standards for eligibility for service in the Armed Forces. Specifically, the bill provides that any qualifications established or applied relating to eligibility for service in any of the Armed Forces must not include any criteria relating to the race, color, national origin, religion, or sex (including gender identity, sexual orientation, or sex characteristics) of an individual.</p><p>Additionally, any personnel policy developed or implemented by a military department with respect to members of the Armed Forces must ensure equality of treatment and opportunity for all persons, without regard to race, color, national origin, religion, or&nbsp;sex (including gender identity, sexual orientation, or sex characteristics).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -558,7 +566,8 @@
     ],
     "sponsor_bioguides": [
       "J000305"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -569,6 +578,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:46:40.614144Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

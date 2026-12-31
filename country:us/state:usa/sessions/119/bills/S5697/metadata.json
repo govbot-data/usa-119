@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Information Quality Assurance Act of 2026</strong></p><p>This bill requires the Office of Management and Budget to revise the guidelines for federal agencies with respect to the dissemination or use of <em>influential information or evidence</em>, which&nbsp;means information or evidence&nbsp;about which an agency can reasonably determine that reliance on or dissemination of has, or will have, a clear and&nbsp;substantial impact on important public actions, policies or statements, or on important private sector decisions.</p><p>The guidelines must ensure that federal agencies rely on the best reasonably available influential&nbsp;information and evidence that is appropriate for the purpose when developing, issuing, or informing the public about the rules and guidance of the agency.</p><p>An agency also must publish&nbsp;(1) the critical factual material relied on as part of the rulemaking or guidance development process, and (2) a citation to any other source used to inform the rulemaking or guidance development process.</p><p>The guidelines must also require an agency to provide certain opportunities for the public to comment on the critical factual material upon which the agency relied.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:19Z",
     "text_extraction_latest_update": "2026-12-12T15:31:46.811605Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:19Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:19Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

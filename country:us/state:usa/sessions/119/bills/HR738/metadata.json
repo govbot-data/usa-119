@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elections, voting, political campaign regulation",
+    "Postal service",
+    "State and local government operations",
+    "Voting rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Universal Right To Vote by Mail Act of 2025</strong></p><p>This bill expands voting by mail in federal elections.</p><p>Specifically, the bill prohibits states from imposing on eligible voters additional conditions or requirements to cast ballots by mail in federal elections, except states may impose a deadline for requesting the ballot and related voting materials and for returning a ballot.</p><p>The bill also requires states to provide individuals with notice and opportunity to cure discrepancies or defects with their absentee or mail-in ballots.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -252,7 +262,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -263,6 +274,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:11:04.633934Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

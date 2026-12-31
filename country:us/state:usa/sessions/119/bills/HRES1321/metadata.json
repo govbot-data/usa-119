@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution calls on the Nigerian government to ensure all legal proceedings involving Mazi Nnamdi Kanu are conducted in full accordance with Nigeria\u2019s constitutional obligations and international human rights commitments.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -82,7 +87,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000307"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +99,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:25:17.874108Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

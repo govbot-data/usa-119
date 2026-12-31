@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution celebrates the achievements and&nbsp;legacy of the Connecticut company Pratt &amp; Whitney on its 100<sup>th </sup>anniversary and recognizes the company&nbsp;for its excellence in engineering, innovation, and public service.</p><p>It also commends and thanks the past and present skilled employees of Pratt &amp; Whitney, including machinists, engineers, technicians, and veterans.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "L000557"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:52:04.953080Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

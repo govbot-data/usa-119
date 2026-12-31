@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employment and training programs",
+    "Fraud offenses and financial crimes",
+    "Government employee pay, benefits, personnel management",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Fraud Prevention Workforce Training Act</strong></p><p>This bill requires the Office of Management and Budget (OMB) and the Department of the Treasury to&nbsp;establish and maintain a mandatory antifraud and&nbsp;improper payment prevention training program for federal employees whose&nbsp;roles involve federal financial assistance or oversight of federal programs. The program must also be made available to state, local, and tribal governments to train relevant personnel.</p><p>Under the bill, federal agencies must ensure that all federal employees in roles involving oversight of federal programs or federal financial assistance complete the training every two years. (Such positions include program administrator or officer, financial administrator or manager, disbursement certifying official, auditing official, and grants manager.) The Office of Personnel Management shall certify and maintain records of completion.</p><p>Treasury must also provide the program and related technical assistance to state, local, and tribal governments for training&nbsp;employees who are responsible for the administration of federally funded programs.  Federal agencies may make completion of the program a condition of a federal grant or award.</p><p>The program curriculum must include comprehensive instruction on specified topics, including (1) identifying fraud and improper payment risks in federal programs; (2) using government-wide&nbsp;antifraud data sharing and&nbsp;other payee validation programs; and (3) reporting mechanisms for suspected fraud, waste, and abuse.</p><p>No later than two years after the date of the bill's enactment, Treasury and OMB must provide&nbsp;Congress with a report on program implementation.</p><p>Finally, Treasury may prescribe any regulations necessary to implement and administer the training program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 5, United States Code, to establish an antifraud and improper payment training program for Federal program administrators, to provide for the availability of such training to State and local entities administering Federally funded programs, and for other purposes."
+      "title": "To amend title 5, United States Code, to establish a mandatory antifraud and improper payment training program for Federal program administrators, to provide for the availability of such training to State and local entities administering Federally funded programs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 5, United States Code, to establish a mandatory antifraud and improper payment training program for Federal program administrators, to provide for the availability of such training to State and local entities administering Federally funded programs, and for other purposes."
+      "title": "To amend title 5, United States Code, to establish an antifraud and improper payment training program for Federal program administrators, to provide for the availability of such training to State and local entities administering Federally funded programs, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -257,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "G000576"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -268,6 +280,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:53:57.869962Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

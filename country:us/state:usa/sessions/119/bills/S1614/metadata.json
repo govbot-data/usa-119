@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Authorizing Vocational and Instructional Aviation Training for Eligible Veterans Act of 2025 or the AVIATE Act of 2025</strong></p><p>This bill authorizes the Department of Veterans Affairs (VA) to approve nondegree flight training courses for certain veterans with service-connected disabilities as part of the VA\u2019s vocational rehabilitation programs under the Veteran Readiness and Employment (VR&amp;E) program. Generally, the VR&amp;E program provides job training and other employment-related services to veterans with service-connected disabilities, including long-term employment training courses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -116,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:37:42.170515Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

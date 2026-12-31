@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution calls on the people of the United States to observe Memorial Day to honor the men and women who died in the pursuit of freedom and peace.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -478,7 +483,8 @@
     ],
     "sponsor_bioguides": [
       "G000591"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -489,6 +495,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:01:47.647177Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

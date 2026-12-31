@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arizona",
+    "Federal-Indian relations",
+    "Monuments and memorials",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Chiricahua National Park Act</strong></p><p>This bill redesignates the Chiricahua National Monument in Arizona as the Chiricahua National Park.</p><p>The bill directs the National Park Service (NPS) to (1) ensure the protection of traditional cultural and religious sites in the park, and (2) provide access to those sites by members of Indian tribes for traditional cultural and customary uses. </p><p>Upon the request of an Indian tribe, the&nbsp;NPS may temporarily close to general public use one or more specific areas of the park to protect traditional cultural and customary uses in the area by members of the tribe. The closure must be limited to the smallest practicable area for the minimum period necessary for the traditional cultural and religious activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "K000377"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:56Z",
     "text_extraction_latest_update": "2026-12-12T18:59:44.996666Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:56Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

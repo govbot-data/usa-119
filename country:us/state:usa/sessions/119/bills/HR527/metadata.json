@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening Wildfire Resiliency Through Satellites Act of 2025</strong></p><p>This bill requires the U.S. Geological Survey to establish a competitive grant program to fund satellite monitoring of wildfires. The entities eligible to receive the grants are state foresters, emergency managers, and equivalent state officials. Grant recipients must use the funds for purchasing and integrating satellite data on wildfire monitoring and for using the data to detect and manage wildfires.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:12:41.370905Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

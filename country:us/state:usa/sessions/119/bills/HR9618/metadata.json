@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Environmental Protection Agency (EPA)",
+    "Environmental regulatory procedures",
+    "Motor carriers",
+    "Motor vehicles"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Clean Air Act to preserve regulatory stability for motor vehicles, motor vehicle engines, nonroad vehicles, and nonroad engines, and for other purposes."
+      "title": "Diesel Engine Flexibility Act"
     },
     {
       "note": "",
-      "title": "Diesel Engine Flexibility Act"
+      "title": "To amend the Clean Air Act to preserve regulatory stability for motor vehicles, motor vehicle engines, nonroad vehicles, and nonroad engines, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -187,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "F000482"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:42:49.738086Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

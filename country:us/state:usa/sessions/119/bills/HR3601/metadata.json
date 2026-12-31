@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National ACERT Grant Program Authorization Act</strong></p><p>This bill requires the Department of Justice, in coordination with the Department of Health and Human Services, to award grants for states, Indian tribes, localities, and community-based organizations to establish response teams to address adverse childhood experiences associated with exposure to trauma.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:49:06.706380Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

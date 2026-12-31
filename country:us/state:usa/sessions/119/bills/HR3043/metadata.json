@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Accountability in Foreign Animal Research Act</strong></p><p>This bill prohibits the Department of Health and Human Services from conducting or supporting biomedical research or experimentation on vertebrate animals in a facility or through an entity that is located in or affiliated with China, Iran, North Korea, Russia, or another foreign country of concern.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -186,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "M001136"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -197,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:10:43.634021Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

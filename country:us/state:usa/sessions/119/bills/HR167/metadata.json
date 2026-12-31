@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Coal",
+    "Environmental assessment, monitoring, research",
+    "Government liability",
+    "Hazardous wastes and toxic substances",
+    "Intergovernmental relations",
+    "Land use and conservation",
+    "Mining",
+    "Public participation and lobbying",
+    "State and local government operations",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Community Reclamation Partnerships Act of 2025</strong></p><p>This bill revises the Abandoned Mine Land Reclamation Program, which restores land and water adversely impacted by surface coal mines that were abandoned before August 3, 1977.</p><p>Until September 30, 2032, the bill allows a state with an approved reclamation program to enter into a memorandum of understanding with relevant federal or state agencies for remediating mine drainage on abandoned mine land and water impacted by abandoned mines.</p><p>In addition, the bill authorizes a partnership between a state and a community reclaimer for remediating abandoned mine land if certain conditions are met. A community reclaimer is a person who (1) voluntarily assists a state in a reclamation project, (2) did not participate in the creation of site conditions at the proposed site or activities that caused any land or waters at the site to become eligible for reclamation or drainage abatement expenditures, and (3) is not subject to outstanding violations of surface coal mining permits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -199,7 +215,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:25:33.539550Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

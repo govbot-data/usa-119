@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Data collection, sharing, protection",
+    "Geography and mapping",
+    "Government information and archives",
+    "Hunting and fishing",
+    "Internet, web applications, social media",
+    "Navigation, waterways, harbors",
+    "Outdoor recreation"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Modernizing Access to Our Public Oceans Act</strong></p><p>This bill directs the National Oceanic and Atmospheric Administration (NOAA) to publish geospatial data related to&nbsp;public recreational use of federal waterways (e.g., boating and fishing).</p><p>Under the bill,&nbsp;NOAA must consult with relevant stakeholders (including state and local governments, Indian tribes, and Native Hawaiian organizations) to develop and adopt&nbsp;standards for&nbsp;the coordination and dissemination of&nbsp;geospatial data relating to fishing restrictions and&nbsp;recreational vessels' use of federal waterways,&nbsp;including&nbsp;the&nbsp;exclusive economic&nbsp;zone of the United States (EEZ).&nbsp;(The EEZ generally includes waters between 3 and 200 miles seaward from the U.S. coastline.)</p><p>Within four years after the bill is enacted, NOAA must provide&nbsp;geographic information system data on a public website that&nbsp;identifies and describes the locations where and conditions under which certain recreational activities are restricted in federal waterways. Specifically, the website must&nbsp;identify (1) locations where&nbsp;fishing restrictions are imposed, (2)&nbsp;areas in the&nbsp;EEZ with restrictions on&nbsp;specified recreational vessel types,&nbsp;and (3) federally protected areas (e.g., National Marine Sanctuaries). NOAA must also continue to provide digitized navigation information related to the EEZ and make the information available on the website to the extent practicable.</p><p>The bill allows NOAA to coordinate and partner with nonfederal entities to carry out this bill. It also&nbsp;directs NOAA to work with other federal agencies&nbsp;to ensure&nbsp;compatibility and interoperability among federal databases with respect to collecting and disseminating&nbsp;geospatial data&nbsp;related to the public outdoor recreational use of the EEZ.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Modernizing Access to Our Public Oceans Act</strong></p><p>This act&nbsp;directs the National Oceanic and Atmospheric Administration (NOAA) to standardize and publish geospatial data related to public recreational use of federal waterways (e.g., boating and fishing).</p><p>Under the act, NOAA must consult with relevant stakeholders (including state and local governments, Indian tribes, and Native Hawaiian organizations) to develop and adopt standards for the coordination and dissemination of geospatial data relating to fishing restrictions and recreational vessels' use of federal waterways, including the exclusive economic zone of the United States (EEZ). (The EEZ generally includes waters between 3 and 200 miles seaward from the U.S. coastline.)</p><p>Within four years after the act is enacted, NOAA must provide geographic information system data on a public website that identifies and describes the locations where and conditions under which certain recreational activities are restricted in federal waterways. Specifically, the website must identify (1) locations where fishing restrictions are imposed, (2) areas in the EEZ with restrictions on specified recreational vessel types, and (3) federally protected areas (e.g., National Marine Sanctuaries). NOAA must also continue to provide digitized navigation information related to the EEZ and make the information available on the website to the extent practicable.</p><p>The act allows NOAA to coordinate and partner with nonfederal entities to carry out this act. It also directs NOAA to work with other federal agencies to ensure compatibility and interoperability among federal databases with respect to collecting and disseminating geospatial data related to the public outdoor recreational use of the EEZ.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +419,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +431,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:10Z",
     "text_extraction_latest_update": "2026-12-12T18:09:09.575434Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

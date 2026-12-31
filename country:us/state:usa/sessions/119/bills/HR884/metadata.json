@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Elections, voting, political campaign regulation",
+    "Immigration status and procedures",
+    "State and local government operations",
+    "Voting rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits a non-U.S. citizen from voting in a District of Columbia (DC) election and repeals relevant provisions of DC law.</p><p>Federal law prohibits noncitizens from voting in a federal election; however, in 2022, DC enacted a law allowing noncitizens who meet residency and other requirements to vote in local elections. This bill repeals the DC law, which went into effect on February 23, 2023.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -458,7 +469,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -469,6 +481,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:50:27.520817Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

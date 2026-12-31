@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural equipment and machinery",
+    "Farmland",
+    "Income tax exclusion",
+    "Industrial facilities",
+    "Inflation and prices",
+    "Manufacturing",
+    "Securities"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -122,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:46:42.728548Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

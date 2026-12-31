@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Business expenses",
+    "Department of the Treasury",
+    "Income tax credits",
+    "Income tax deductions",
+    "Motor fuels",
+    "Oil and gas",
+    "Pipelines",
+    "Sales and excise taxes",
+    "Tax administration and collection, taxpayers",
+    "Taxation of foreign income"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>End Oil and Gas Tax Subsidies Act of 2025</strong></p><p>This bill repeals or limits tax deductions and credits related to oil and gas production; increases the amortization period of geological and geophysical expenses; prohibits the use of the last-in, first-out (LIFO) accounting method by certain oil companies; and expands the definition of crude oil for certain purposes.</p><p>The bill repeals the</p><ul><li>tax credits for producing oil and gas from marginal wells and enhanced oil recovery,</li><li>tax deduction for intangible drilling and development costs for oil and gas wells,</li><li>percentage depletion,</li><li>tax deduction for tertiary injectant expenses, and</li><li>exception to the passive loss limitations for working interests in oil and gas property.</li></ul><p>The bill increases the amortization period for geological and geophysical expenses from two years to seven years and prohibits major integrated oil companies from using the LIFO accounting method.</p><p>The bill excludes from the qualified business income tax deduction items related to oil and gas production, refining, processing, transporting, and distribution.</p><p>The bill provides statutory authority for Internal Revenue Service regulations that exclude from the definition of a tax for purposes of the foreign tax credit levies imposed by foreign countries or U.S. possessions on persons that receive a specific economic benefit from the country or possession.</p><p>Finally, the bill defines crude oil for purposes of the excise tax on crude oil received at a U.S. refinery and&nbsp;imported petroleum  to include bitumen or bituminous mixtures or oil derived from such mixtures (including tar sands) and oil derived from&nbsp;kerogen-bearing sources (including oil shale).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -245,7 +263,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -256,6 +275,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:11:56.296106Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

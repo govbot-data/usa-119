@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Rural Health Innovation Act of 2026</strong></p><p>This bill establishes two grant programs to increase access to emergency care in rural areas. The Federal Office of Rural Health Policy within the Health Resources and Services Administration must administer these programs.</p><p>First, the office must provide grants to federally qualified health centers and rural health clinics to enhance the provision of walk-in urgent care, triage, and other emergency services in rural areas. Recipients of these grants may use funds for establishing or maintaining such rural facilities, including construction and renovation or expanding the hours of operation.</p><p>Second, the office must provide grants to health departments in rural areas for emergency services (including triage and transport to emergency departments), primary care services, and similar services provided by emergency departments.&nbsp;Recipients of these grants may use funds for staffing, equipment, and community outreach regarding rural health departments' services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:44:14.928314Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

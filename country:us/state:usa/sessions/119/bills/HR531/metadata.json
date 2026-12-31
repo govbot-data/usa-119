@@ -6,8 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Australia",
+    "Civil actions and liability",
+    "Fiji",
+    "Fishes",
+    "International law and treaties",
+    "Kiribati",
+    "Law enforcement administration and funding",
+    "Licensing and registrations",
+    "Marine and coastal resources, fisheries",
+    "Marshall Islands",
+    "Micronesia",
+    "Nauru",
+    "New Zealand",
+    "Pacific Ocean",
+    "Palau",
+    "Papua New Guinea",
+    "Samoa",
+    "Solomon Islands",
+    "Tonga",
+    "Tuvalu",
+    "User charges and fees",
+    "Vanuatu"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>South Pacific Tuna Treaty Act of 2025</strong></p><p>This bill revises federal requirements for U.S. commercial fishing vessels operating in the South Pacific. The changes reflect amendments to the South Pacific Tuna Treaty that were agreed to at Nadi, Fiji, on December 3, 2016. The treaty details mutual obligations of the United States and 16 Pacific Island countries when U.S. fishing vessels operate in the region.&nbsp;</p><p></p><p></p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -209,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "R000600"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:00:52.900184Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

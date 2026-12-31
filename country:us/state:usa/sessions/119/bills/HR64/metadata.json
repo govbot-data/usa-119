@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Border security and unlawful immigration",
+    "Detention of persons",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Grant's Law</strong></p><p>This bill requires the Department of Justice to detain a non-U.S. national (<em>alien</em> under federal law) found to be unlawfully present in the United States and arrested for various crimes that would render the individual deportable or inadmissible.</p><p>The Department of Homeland Security (DHS) may release the individual to an appropriate authority for proceedings related to the arrest, but DHS must resume custody for any period that the individual is not in such authority's custody.</p><p>If the individual is not convicted of crimes for which the individual was arrested, DHS must continue to detain the individual until removal proceedings are completed. DHS must complete such removal proceedings within 90 days.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:24:42.193046Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

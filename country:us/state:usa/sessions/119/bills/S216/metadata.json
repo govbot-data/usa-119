@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aquatic ecology",
+    "Charitable contributions",
+    "Department of Commerce",
+    "Indian social and development programs",
+    "International organizations and cooperation",
+    "Marine pollution",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Social work, volunteer service, charitable organizations",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Save Our Seas 2.0 Amendments Act</strong></p><p>This bill reauthorizes&nbsp;and modifies&nbsp;administration of&nbsp;Marine Debris Program (MDP) activities&nbsp;and the Marine Debris Foundation. (The program and the foundation support efforts to assess, prevent, and otherwise address marine debris and its adverse impacts on the U.S. economy, the&nbsp;marine environment, and navigation safety.)</p><p>First, the bill reauthorizes the National Oceanic and Atmospheric Administration's (NOAA's)&nbsp;Marine Debris Program through FY2029.&nbsp;The bill authorizes NOAA to&nbsp;provide contributions for&nbsp;MDP project costs on an in-kind basis in an amount that&nbsp;NOAA determines represents the value it derives from the project. The bill also authorizes NOAA to&nbsp;enter into agreements other than cooperative agreements,&nbsp;contracts, and grant agreements&nbsp;for projects.</p><p>Next, the bill modifies requirements for the Marine Debris Foundation and reauthorizes it&nbsp;for FY2025. Among other changes, the bill designates the current Chief Operating Officer (i.e., the first officer or employee appointed by the board) as the Chief Executive Officer (CEO)&nbsp;and specifies that the board has the authority to appoint, review the performance of, and remove the CEO. The bill authorizes the CEO to appoint, supervise, and remove&nbsp;foundation employees and officers.</p><p>Further, the bill&nbsp;directs the foundation to develop and implement best practices for conducting outreach to Indian tribes and tribal governments.&nbsp;The foundation must locate its principal office in the National Capital Region or a coastal shoreline community.</p><p>Finally, the bill authorizes the foundation to match contributions from regional organizations, Indian tribes, tribal organizations, and foreign governments.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -387,7 +403,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -398,6 +415,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:30:58.171737Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

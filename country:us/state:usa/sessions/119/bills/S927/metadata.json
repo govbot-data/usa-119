@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care costs and insurance",
+    "Health programs administration and funding",
+    "Medicaid",
+    "Prescription drugs",
+    "Retail and wholesale trades"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Pharmacies in Medicaid Act</strong></p><p>This bill provides funds beginning in FY2026 for the Centers for Medicare &amp; Medicaid Services to survey retail and non-retail pharmacies (e.g., mail-order pharmacies) to determine average prices of covered outpatient drugs under Medicaid. Pharmacies that fail to participate in the surveys are subject to civil penalties.</p><p>The bill additionally provides funds for FY2026 for the Office of the Inspector General of the Department of Health and Human Services to study the results of the survey and report accordingly to Congress.</p><p>The bill also requires pass-through pricing models, and prohibits spread-pricing, for payment arrangements with pharmacy benefit managers under Medicaid.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:26:11.145104Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

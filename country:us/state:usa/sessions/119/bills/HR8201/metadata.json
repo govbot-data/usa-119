@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Mental health"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -142,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "L000590"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:20:22.104372Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

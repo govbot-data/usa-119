@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Know Your Body Act</strong></p><p>This bill directs the Office on Women's Health of the Department of Health and Human Services to create educational materials with respect to covered disorders for elementary and secondary school students. <em>Covered disorders</em> refer to uterine, ovarian, and related hormonal and menstrual disorders, such as endometriosis, uterine fibroids, and polyendocrine metabolic&nbsp;syndrome.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -146,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:10Z",
     "text_extraction_latest_update": "2026-12-12T16:18:42.891573Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

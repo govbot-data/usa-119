@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Building construction",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Licensing and registrations",
+    "Pollution liability"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>New Source Review Permitting Improvement Act</b> </p> <p>This bill modifies terminology for purposes of the New Source Review (NSR) permitting program of the Environmental Protection Agency (EPA).</p> <p>In order for a change to a stationary source to be a <i>modification</i> (a change to a stationary source that increases the air pollutant emissions or results in new pollutants) for purposes of the NSR permitting program, the maximum hourly emission rate achievable by such source must be higher than the maximum hourly rate achievable by such source during any hour in the 10-year period preceding the change.</p> <p>A change at a stationary source is not considered to be a <i>modification</i> under the bill if it is designed to (1) reduce the amount of any air pollutant emitted; or (2) restore, maintain, or improve the reliability of operations at, or safety of, the source. However, such changes are not excepted if the EPA determines the increase in the maximum achievable hourly emission rate from such change would cause an adverse effect on human health or the environment.</p> <p><i>Construction</i>, in connection with a major emitting facility (a type of stationary source), does not include a change at such a facility that does not result in a significant emissions increase or a significant net emissions increase.</p> <p>In relation to major emitting facilities in nonattainment areas, the terms <i>modifications </i>and <i>modified</i> do not include changes at such facilities that do not result in a significant emissions increase or a significant net emissions increase.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -392,7 +404,8 @@
     ],
     "sponsor_bioguides": [
       "G000568"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -403,6 +416,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:52:04.087551Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

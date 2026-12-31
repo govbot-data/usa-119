@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health technology, devices, supplies",
+    "Medical tests and diagnostic methods",
+    "Prescription drugs",
+    "Retail and wholesale trades",
+    "Supply chain",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>VA Hospital Inventory Management System Authorization Act</strong></p><p>This bill authorizes the Department of Veterans Affairs (VA) to purchase or develop and implement a cloud-based&nbsp;information technology system for the Veterans Health Administration (VHA) to manage inventory. If the VA purchases or develops such a system, the VA must implement a pilot program at one VHA facility before implementing the system throughout the entire VA to determine whether the functions of the system are satisfactory.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -320,7 +332,8 @@
     ],
     "sponsor_bioguides": [
       "K000399"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -331,6 +344,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:24:00.057659Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

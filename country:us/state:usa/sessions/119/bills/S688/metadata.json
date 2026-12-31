@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Commerce",
+    "Free trade and trade barriers",
+    "Government information and archives",
+    "International organizations and cooperation",
+    "Marine and coastal resources, fisheries",
+    "Marine and inland water transportation",
+    "Navigation, waterways, harbors",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sanctions",
+    "Seafood",
+    "Visas and passports",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -347,7 +364,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -358,6 +376,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:49:10.886240Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

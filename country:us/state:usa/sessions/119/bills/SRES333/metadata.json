@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Florida",
+    "Professional sports"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution congratulates the Florida Panthers for winning the 2025 National Hockey League Stanley Cup Final.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:04:08.173764Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

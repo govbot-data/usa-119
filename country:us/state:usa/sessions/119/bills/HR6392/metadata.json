@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elementary and secondary education"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Home School Graduation Recognition Act</strong></p><p>This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are&nbsp;high school graduates for purposes of eligibility for federal student aid.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,6 +227,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:41Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:45Z"
       }
     }
   ],
@@ -446,7 +465,8 @@
     ],
     "sponsor_bioguides": [
       "H001102"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -455,8 +475,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:41Z",
+    "logs_latest_update": "2026-12-31T13:57:45Z",
     "text_extraction_latest_update": "2026-12-22T13:22:18.611397Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

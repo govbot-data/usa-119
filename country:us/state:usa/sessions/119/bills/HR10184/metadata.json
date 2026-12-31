@@ -6,7 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Consumer Financial Protection Bureau",
+    "Consumer affairs",
+    "Consumer credit",
+    "Credit and credit markets",
+    "Debt collection",
+    "Federal district courts",
+    "Financial services and investments",
+    "Fraud offenses and financial crimes",
+    "Government Accountability Office (GAO)",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Inflation and prices",
+    "Small business",
+    "State and local courts",
+    "State and local government operations",
+    "User charges and fees",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -401,7 +427,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -412,6 +439,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:29Z",
     "text_extraction_latest_update": "2026-12-12T18:51:28.718587Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:29Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:29Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

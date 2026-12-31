@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Original Black History Month Resolution of 2025</strong></p><p>This resolution recognizes the importance of commemorating Black History Month as it acknowledges the achievements of Black Americans throughout the nation's history.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -850,7 +855,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -861,6 +867,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:42Z",
     "text_extraction_latest_update": "2026-12-12T18:22:49.610014Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:42Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:42Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

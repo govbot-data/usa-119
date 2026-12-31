@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child care and development",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Housing and community development funding",
+    "Public housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Build Housing with Care Act of 2025</strong></p><p>This bill establishes a competitive grant program to support co-located childcare and housing facilities. It also requires the Government Accountability Office to study the availability and affordability of childcare for residents of public housing.</p><p>Specifically, the Department of Housing and Urban Development must award the grants to eligible entities, which include community development financial institutions, public housing authorities, licensed childcare providers, government entities, housing developers, and consortia of such entities. Entities must use the grants for designing, planning, constructing, acquiring, renovating, or otherwise supporting new or existing housing facilities with childcare providers&nbsp;on the same premises or nearby.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -405,7 +416,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -416,6 +428,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T19:03:44.657997Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

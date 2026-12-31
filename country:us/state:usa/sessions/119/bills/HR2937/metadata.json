@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Providing Resources and Occupational Training for Emotional Crisis and Trauma in 911 Act or the PROTECT 911 Act</strong></p><p>This bill establishes a grant program, and requires the Department of Health and Human Services (HHS) to develop resources, for addressing mental health conditions among public safety telecommunicators. These include 9-1-1 operators and other public safety personnel who are responsible for responding to requests for emergency assistance.</p><p>Specifically, HHS must award grants to state, local, and regional emergency communications centers or nonprofits for behavioral health and wellness programs to prevent and mitigate job-related mental health issues among public safety telecommunicators.</p><p>Additionally, HHS must develop and disseminate (1) best practices for identifying, preventing, and treating post-traumatic stress disorder among public safety telecommunicators; and (2) resources for educating mental health professionals about workplace culture, stressors, and common mental health issues relating to public safety telecommunicators.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety telecommunicators."
+      "title": "Providing Resources and Occupational Training for Emotional Crisis and Trauma in 911 Act"
     },
     {
       "note": "",
-      "title": "Providing Resources and Occupational Training for Emotional Crisis and Trauma in 911 Act"
+      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety telecommunicators."
     }
   ],
   "other_identifiers": [
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "K000385"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:32:18.819232Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

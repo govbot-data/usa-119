@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pedestrian Hazard, Awareness, and Safety Expansion Act of 2025 or the PHASE Act of 2025</strong></p><p>This bill directs the National Institute of Standards and Technology (NIST) and the Department of Transportation (DOT) to&nbsp;conduct studies and award grants&nbsp;to improve road safety for pedestrians and vulnerable road users.</p><p>Specifically, the bill directs NIST to transmit to DOT potential solutions to improve and enhance traffic control devices using innovative technologies in order to better equip vehicle operators (including bicycles) and protect pedestrians and vulnerable road users.&nbsp;</p><p>In addition, DOT must establish a program to provide grants to cities, Indian tribes, and municipalities to implement infrastructure that improves pedestrian safety (e.g., innovative technology for crosswalks, expanded buffer zones, and upgraded highway traffic signals).</p><p>DOT must also carry out a study on developing physical alternatives to better protect pedestrians and vulnerable road users from traffic incidents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -122,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:32:20.476218Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

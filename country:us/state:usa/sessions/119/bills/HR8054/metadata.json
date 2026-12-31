@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the Palm Beach International Airport in Florida as the Donald J. Trump International Airport.</p><p>Further, the Federal Aviation Administration must work with the International Air Transport Association, the International Civil Aviation Organization, and the World Meteorological Organization to change the identifying letters of the airport from PBI to DJT.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -113,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:40:18.409807Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

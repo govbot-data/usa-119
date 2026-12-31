@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Medicare Beneficiary Co-Pay Fairness Act</strong></p><p>This bill limits the amount of coinsurance that may be assessed under Medicare for services performed in ambulatory surgical centers.</p><p>Specifically, if the applicable coinsurance amount exceeds the inpatient hospital deductible, the Centers for Medicare &amp; Medicaid Services must reduce the coinsurance amount so that it is equal to the amount of the deductible and pay the difference to the service provider.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:26:16.808535Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

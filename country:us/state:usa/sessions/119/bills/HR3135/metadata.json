@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Regulation Advancement for Capital Enhancement Act of 2025 or the RACE Act of 2025</strong></p><p>This bill allows issuers with offerings that were previously exempted from securities registration requirements to issue an additional class of securities if certain criteria are met.</p><p>Specifically, this bill allows an issuer who issued securities under Regulation A&nbsp;(a small offering of securities exempt from registration requirements)&nbsp;to issue an additional class of securities if the securities in the additional class are substantially similar to the original class and the offering amount does not exceed specified dollar limits. However, the securities offered in the additional class are not required to have the same nature or terms.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:53:00.257726Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

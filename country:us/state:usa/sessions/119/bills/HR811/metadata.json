@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional oversight",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Government studies and investigations",
+    "Performance measurement",
+    "Youth employment and child labor"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mentoring to Succeed Act of 2025</strong></p><p>This bill establishes grants to support mentoring programs for eligible youth (e.g., in-school youth, out-of-school youth, or youth who are failing academically or who meet specified criteria).&nbsp;</p><p>Specifically, the bill directs the Department of Labor  to award competitive grants for certain community-based organizations or partnerships involving community-based organizations to (1) establish, expand, or support mentoring programs; (2) assist eligible youth enrolled in secondary schools in developing cognitive and social-emotional skills; and (3) prepare eligible youth for success in high school, postsecondary education, and the workforce.</p><p>Additionally, Labor must work with the Department of Justice's Office of Juvenile Justice and Delinquency Prevention and the Department of Education to (1) refer grant recipients to the National Mentoring Resource Center to obtain mentoring resources, and (2) provide grant recipients with information regarding transitional services for eligible youth returning from correctional facilities and transition services for students with disabilities.</p><p>The bill also requires Labor's Chief Evaluation Office to study and report on mentoring programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -222,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -233,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:42:52.621526Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

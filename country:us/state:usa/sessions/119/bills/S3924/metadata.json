@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>We Can't Wait Act of 2026</strong></p><p>This bill permits Social Security Disability Insurance (SSDI) beneficiaries to elect expedited payment of benefits in exchange for a reduction in the amount of their monthly benefit.&nbsp;</p><p>Specifically, the bill allows individuals to elect to receive SSDI benefits beginning the month after the onset of disability. Under current law, individuals generally must wait five months after the onset of disability to begin receiving SSDI benefits.</p><p>Individuals who opt to receive expedited payment during the first three years the bill is in effect must accept a 5.75% reduction in monthly benefits. At the three-year point and every five years thereafter, the Social Security Administration (SSA) must recalculate the applicable percentage to ensure no negative fiscal impact to the Federal Disability Insurance Trust Fund. Changes to the designated percentage may not impact the benefit amount received by existing beneficiaries.&nbsp;</p><p>SSA must make available an online tool for calculating the impact of electing to receive benefits during the waiting period on an individual\u2019s SSDI benefit.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:38:45.561293Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

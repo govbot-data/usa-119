@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Business ethics",
+    "Civil actions and liability",
+    "Data collection, sharing, protection",
+    "Health care costs and insurance",
+    "Health information and medical records"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Employee Retirement Income Security Act of 1974 to ensure plan fiduciaries have access to de-identified information relating to health claims, and for other purposes."
+      "title": "Health Data Access, Transparency, and Affordability Act of 2026"
     },
     {
       "note": "",
-      "title": "Health Data Access, Transparency, and Affordability Act of 2026"
+      "title": "To amend the Employee Retirement Income Security Act of 1974 to ensure plan fiduciaries have access to de-identified information relating to health claims, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -179,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "O000177"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T16:05:00.765046Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

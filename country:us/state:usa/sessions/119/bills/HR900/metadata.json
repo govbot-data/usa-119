@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency planning and evacuation",
+    "Geography and mapping",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Natural disasters",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sinkhole Mapping Act of 2025</strong></p><p>This bill directs the U.S. Geological Survey (USGS)&nbsp;to establish a program to</p><ul><li>study the short-term and long-term mechanisms that cause sinkholes, including extreme storm events, prolonged droughts causing shifts in water management practices, aquifer depletion, and other major changes in water use; and</li><li>develop maps, using three-dimensional elevation data, that depict zones that are at greater risk of forming sinkholes.</li></ul><p>The USGS&nbsp;must establish a public website that displays such maps and other relevant information critical for use by community planners and emergency managers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -455,7 +467,8 @@
     ],
     "sponsor_bioguides": [
       "S001200"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -466,6 +479,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:02Z",
     "text_extraction_latest_update": "2026-12-25T12:52:47.378641Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:02Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:02Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

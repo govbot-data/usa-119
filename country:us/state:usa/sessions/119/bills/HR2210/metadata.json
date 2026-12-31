@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Saving NASA\u2019s Workforce Act</strong></p><p>This bill prohibits the National Aeronautics and Space Administration (NASA) from initiating or implementing any reduction in its workforce until FY2026 full-year appropriations for NASA have been enacted. During this period, NASA is also prohibited from conducting involuntary separations for employees in the competitive service, career employees in the excepted service, and career appointees in the Senior Executive Service, except in cases of misconduct, delinquency, or inefficiency. &nbsp;</p><p>On January 20, 2025, President Donald Trump issued an executive order titled <em>Ending Radical and Wasteful Government DEI Programs and Preferencing</em>, which required executive branch agencies to terminate diversity, equity, and inclusion offices and positions. Further, on February 11, 2025, President Trump issued an executive order titled <em>Implementing the President\u2019s \u201cDepartment of Government Efficiency\u201d Workforce Optimization Initiative</em>, which required executive branch agencies to initiate large-scale reductions in force.</p><p>On March 10, 2025, NASA announced that it would close certain offices and lay off associated staff in compliance with these executive orders. NASA ultimately closed the Office of Technology, Policy, and Strategy; the Office of the Chief Scientist; and the Diversity, Equity, Inclusion, and Accessibility Branch of the Office of Diversity, Equity, and Inclusion.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -252,7 +257,8 @@
     ],
     "sponsor_bioguides": [
       "L000397"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -263,6 +269,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:43:46.931100Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

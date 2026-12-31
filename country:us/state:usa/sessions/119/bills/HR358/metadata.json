@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commodities markets",
+    "Family relationships",
+    "Financial services and investments",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Inflation and prices",
+    "Members of Congress",
+    "Securities",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Corruption in Government Act</strong></p><p>This bill lengthens the limitations on former Congress Members'&nbsp;contact with the legislative branch&nbsp;and restricts certain financial transactions by&nbsp;Members&nbsp;and their spouses.</p><p>Specifically, the bill lengthens the cooling off period that prohibits former Members from contacting Members, officers, or employees of the House or Senate on behalf of a third party. During this post-employment waiting period, a former Member may not communicate with the intent to influence the official actions of a Member, officer, or employee of the House of Representatives or Senate. The bill lengthens the waiting period from one to three years after a Member of the House leaves&nbsp;office and from two to six years after a Senator leaves office.</p><p>Next, the bill prohibits Members of Congress and their spouses from&nbsp;holding, buying, or selling financial instruments such as stocks, securities futures, and commodities while the Member holds office. However, covered financial instruments may be held in a qualified blind trust. A Member or spouse who violates this provision must disgorge any resulting profits, may not take a related financial loss as an income tax deduction, and may be fined&nbsp;up to&nbsp;$50,000. The supervising ethics office of each chamber must audit Members' compliance with these&nbsp;requirements every two years.&nbsp;</p><p>Additionally, the bill eliminates automatic annual increases to Members' pay beginning in the 120th Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:54:29.302351Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

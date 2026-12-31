@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian lands and resources rights",
+    "Labor-management relations",
+    "Minority employment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tribal Labor Sovereignty Act of </strong><strong>2025</strong></p><p>This bill excludes Indian tribes and tribal enterprises and institutions on tribal land from requirements for employers under the National Labor Relations Act (NLRA). (Currently under the NLRA, employers may not engage in unfair labor practices and must allow employees to form unions, engage in collective bargaining, and take collective action.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -242,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "M001194"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -253,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:13:03.567494Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

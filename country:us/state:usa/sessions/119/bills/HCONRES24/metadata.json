@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Congressional tributes",
+    "U.S. Capitol",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution authorizes the Capitol Visitor Center to be used on June 8, 2025, for an event to celebrate the birthday of King Kamehameha I.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -257,7 +267,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -268,6 +279,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:33:59.623007Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

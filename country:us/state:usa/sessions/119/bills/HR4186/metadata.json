@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Connecting Students with Mental Health Services Act</b></p> <p>This bill requires the Department of Education (in coordination with the Department of Health and Human Services) to carry out a grant program for eligible entities to support the mental and behavioral health of elementary and secondary school students. An eligible entity is a partnership between (1) a local educational agency or a consortium of such agencies, and (2) a community health care provider or an educational service agency.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "K000391"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:40:17.022234Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

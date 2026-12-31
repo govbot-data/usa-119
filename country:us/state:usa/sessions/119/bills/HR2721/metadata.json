@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Honoring Our Heroes Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to establish and implement a two-year pilot program to furnish, when requested, an appropriate headstone or burial marker to commemorate covered veterans. Covered veterans are veterans who died on or before November 1, 1990, and were released or discharged from service under conditions other than dishonorable. Currently, these benefits are only available to eligible veterans who died on or after November 1, 1990.</p><p>The bill requires the VA to update the National Cemetery Administration website with respect to the requirements for eligibility for a headstone or burial marker.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -321,7 +331,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000402"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -332,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:32:45.865218Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

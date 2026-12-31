@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "First responders and emergency personnel",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Licensing and registrations",
+    "Medical research",
+    "Mental health",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -202,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -213,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:01:43.993126Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Illinois",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -177,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-29T14:45:27.068911Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

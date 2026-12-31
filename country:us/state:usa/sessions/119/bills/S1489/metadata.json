@@ -6,7 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Age discrimination",
+    "Centers for Disease Control and Prevention (CDC)",
+    "Community life and organization",
+    "Congressional oversight",
+    "Crime prevention",
+    "Criminal investigation, prosecution, interrogation",
+    "Data collection, sharing, protection",
+    "Department of Health and Human Services",
+    "Disability and health-based discrimination",
+    "Employment discrimination and employee rights",
+    "Executive agency funding and structure",
+    "Federal-Indian relations",
+    "Government information and archives",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Housing discrimination",
+    "Indian social and development programs",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Medical education",
+    "Medical research",
+    "Mental health",
+    "Minority health",
+    "Poverty and welfare assistance",
+    "Racial and ethnic relations",
+    "Research administration and funding",
+    "Sex, gender, sexual orientation discrimination",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -150,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:31:47.859222Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

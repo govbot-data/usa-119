@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Business Owners Protection Act of 2025</strong></p><p>This bill terminates certain Securities and Exchange Commission (SEC) authorities established under the Dodd-Frank Wall Street Reform and Consumer Protection Act. Specifically, any authority established under that act that provides the SEC with discretion as to whether to establish a requirement for private entities and for which the SEC has not issued a notice of proposed rulemaking or a guidance document before January 1, 2025, is terminated upon the date of enactment of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -237,7 +251,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -248,6 +263,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:17:08.304102Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

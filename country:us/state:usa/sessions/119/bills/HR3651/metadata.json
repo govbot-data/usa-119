@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Our Protesters Act of 2025</strong></p><p>This bill modifies the criminal civil rights statute that prohibits deprivation of rights under color of law.</p><p>Current law prohibits the deprivation of federally protected rights, privileges, or immunities by a government official (including a law enforcement officer).</p><p>This bill specifies that use of force during a response to a protest constitutes a deprivation of rights, privileges, or immunities.</p><p>Additionally, the bill removes the death penalty as a penalty option if death results or if certain aggravating factors are present.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "O000173"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:18:49.068416Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

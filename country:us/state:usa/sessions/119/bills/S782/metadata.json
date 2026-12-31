@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Expanding Local Meat Processing Act of 2025</strong></p><p>This bill directs the Department of Agriculture to revise its regulations to allow certain packers to hold an ownership interest in, finance, or participate in the management or operation of a market agency selling livestock on a commission basis.</p><p>The bill applies to packers that have a cumulative slaughter capacity of (1) less than 2,000 animals per day or 700,000 animals per year with respect to cattle or sheep, and (2) less than 10,000 animals per day or 3 million animals per year with respect to hogs.</p><p>In addition, the bill includes a disclosure requirement for a market agency that has an ownership interest in, finances, or participates in the management or operation of a packer to which the agency sells consigned livestock. Specifically, the market agency must disclose on the account of sale (1) the name of the packer, and (2) the nature of the relationship between the market agency and the packer.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:49:59.373705Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Air quality",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Energy storage, supplies, demand",
+    "Geography and mapping",
+    "Hazardous wastes and toxic substances",
+    "Higher education",
+    "Oil and gas",
+    "Pipelines",
+    "Pollution liability",
+    "Public-private cooperation",
+    "Research and development",
+    "Soil pollution",
+    "Technology assessment",
+    "Technology transfer and commercialization",
+    "Water quality"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -137,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "W000814"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:48:23.487620Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

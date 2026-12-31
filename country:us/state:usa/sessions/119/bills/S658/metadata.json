@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Investors' Personally Identifiable Information Act </strong></p><p>This bill prohibits the Securities and Exchange Commission (SEC) from requiring a national securities exchange or association (or a member of either) to provide a market participant's personally identifiable information to satisfy the reporting requirements of the Consolidated Audit Trail (i.e., data used to track market activity). However, this information must be provided to the SEC upon request if the information is related to a securities investigation. The SEC must destroy the information not later than one day after the conclusion of the matter for which this information was required.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -166,7 +171,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +183,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:08:18.271446Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Military history",
+    "Military personnel and dependents",
+    "Social work, volunteer service, charitable organizations",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates December 13, 2025, as National Wreaths Across America Day and honors the Wreaths Across America project, patriotic escort units, the U.S. trucking industry, and the volunteers and donors involved in this tradition. Additionally, the resolution recognizes the service and sacrifices of veterans, members of the Armed Forces, and their families.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:33:01.771575Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

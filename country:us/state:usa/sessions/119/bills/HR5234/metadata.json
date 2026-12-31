@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Local School Foods Expansion Act of 2025 </strong></p><p>This bill expands and otherwise revises a program to support state procurement of domestically grown unprocessed fruits and vegetables under the National School Lunch Program.</p><p>Specifically, the bill expands the number of participating states from a maximum of 8 to a maximum of 14. </p><p>In addition,&nbsp;the bill&nbsp;establishes additional requirements with respect to priorities, reporting, and evaluations, including with respect to socially disadvantaged populations and the program's economic impact.</p><p>The bill provides funds for the program through FY2030.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "J000298"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:45:32.818451Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

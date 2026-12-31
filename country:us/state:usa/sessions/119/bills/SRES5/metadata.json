@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional leadership",
+    "House of Representatives",
+    "Members of Congress",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution notifies the House of Representatives of the election of the Honorable Charles E. Grassley&nbsp;as President pro tempore of the Senate.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T18:46:44.333325Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

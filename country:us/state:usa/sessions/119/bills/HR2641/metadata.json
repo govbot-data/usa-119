@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Immigration status and procedures",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires all&nbsp;contractors and subcontractors of an executive or legislative branch agency to participate in the E-Verify program. The E-Verify program allows employers and recruiters to verify an individual's immigration status and employment authorization.&nbsp;Currently, federal contractors (and certain subcontractors) are required to participate in the program, subject to exceptions, such as when a contract is for a short duration or is valued below a specific amount.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -144,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T20:07:56.766723Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

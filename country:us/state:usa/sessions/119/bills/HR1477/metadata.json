@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Congressional oversight",
+    "Crimes against animals and natural resources",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal justice information and records",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Intergovernmental relations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Animal Cruelty Enforcement Act of 2025</strong></p><p>This bill establishes a new section in the Environment and Natural Resources Division of the Department of Justice to enforce federal laws concerning animal cruelty.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -596,7 +610,8 @@
     ],
     "sponsor_bioguides": [
       "J000295"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -607,6 +622,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:45:50.169866Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

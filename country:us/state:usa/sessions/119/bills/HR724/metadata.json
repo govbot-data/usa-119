@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget process",
+    "Congressional Budget Office (CBO)",
+    "Congressional agencies",
+    "Congressional oversight",
+    "Economic performance and conditions",
+    "Government information and archives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>CBO Show Your Work Act </b></p> <p>This bill requires the Congressional Budget Office (CBO) to make available to Congress and the public each fiscal model, policy model, and data preparation routine that the CBO uses to estimate the costs and other fiscal, social, or economic effects of legislation. </p> <p>For each estimate of the costs and other fiscal effects of legislation, the CBO must also disclose, in a manner sufficient to permit replication by individuals not employed by the CBO, the data, programs, models, assumptions, and other details of the computations used to prepare the estimate. </p> <p>For data that may not be disclosed, the CBO must make available to Congress and the public</p> <ul> <li> a complete list of all data variables for the data; </li> <li> descriptive statistics for all data variables for the data, to the extent that the descriptive statistics do not violate the rule against disclosure; </li> <li> a reference to the statute requiring that the data not be disclosed; and </li> <li> contact information for the individual or entity who has unrestricted access to the data. </li> </ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -411,7 +424,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -422,6 +436,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:39:02.584496Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

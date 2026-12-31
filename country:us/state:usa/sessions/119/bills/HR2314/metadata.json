@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Access In Residency Act of 2025 or the FAIR Act of 2025</strong></p><p>This bill requires hospitals that receive graduate medical education (GME) payments under Medicare to report certain information about the composition of their medical residency training programs.</p><p>Specifically, hospitals must provide to the Centers for Medicare &amp; Medicaid Services (CMS) (1) the number of applicants for residencies who are from osteopathic medical schools and from allopathic medical schools, (2) the number of applicants who are accepted from each of these types of medical schools, and (3) an affirmation that the hospital considers applicants from each of these types of medical schools and accepts specified related examination results, as appropriate. Hospitals that do not provide this information are subject to a 2% reduction in their GME payments.</p><p>The CMS must post the information it receives on a public website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Fair Access In Residency Act"
+      "title": "To amend title XVIII of the Social Security Act to require hospitals with approved medical residency training programs to submit to the Secretary of Health and Human Services certain information regarding osteopathic and allopathic candidates for such programs."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to require hospitals with approved medical residency training programs to submit to the Secretary of Health and Human Services certain information regarding osteopathic and allopathic candidates for such programs."
+      "title": "Fair Access In Residency Act"
     }
   ],
   "other_identifiers": [
@@ -298,7 +303,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -309,6 +315,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:53:23.456709Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

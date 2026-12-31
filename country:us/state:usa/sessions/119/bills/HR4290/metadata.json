@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "New Mexico",
+    "Nuclear weapons",
+    "Radiation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "V000136"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:27Z",
     "text_extraction_latest_update": "2026-12-29T14:45:19.377669Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:27Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:27Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

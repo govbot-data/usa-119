@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska",
+    "Land transfers",
+    "Licensing and registrations",
+    "Metals",
+    "Mining",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill specifies that all federally acquired lands are eligible to be considered for&nbsp;hardrock mineral leasing under the Mineral Leasing Act for Acquired Lands (MLAAL). The bill defines the term&nbsp;<em>hardrock mineral</em> to (1) include deposits of minerals found in sedimentary or other rocks, base metals, precious metals,&nbsp;industrial minerals, and precious and semi-precious gemstones; and (2) exclude deposits of coal, oil, oil shale, gas, sodium, potassium, sulfur, or mineral materials subject to disposition under the Materials Act of 1947.</p><p>By way of background, hardrock minerals are not currently listed under the MLAAL as deposits subject to a lease, while mineral resources such as coal, phosphate, oil, gas, gilsonite, and sulfur are listed. As a result, federal lands may be leased for mining&nbsp;hardrock minerals only if the federal lands were acquired under a statute, such as the Weeks Act, that specifically authorizes the land to be used for hardrock mineral leasing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -379,7 +391,8 @@
     ],
     "sponsor_bioguides": [
       "F000246"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -390,6 +403,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T19:01:58.504172Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

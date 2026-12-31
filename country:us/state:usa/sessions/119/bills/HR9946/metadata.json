@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Equity in STI&nbsp;Testing Act</strong></p><p>This bill provides for coverage, without cost-sharing, of testing for certain sexually transmitted infections under Medicare Advantage, Medicaid, the Children's Health Insurance Program (CHIP), TRICARE, Department of Veterans Affairs health benefits, and the Indian Health Service.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -199,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-24T11:14:11Z",
     "text_extraction_latest_update": "2026-12-12T16:02:54.250309Z",
-    "text_extraction_from_logs_update": "2026-09-24T11:14:11Z"
+    "text_extraction_from_logs_update": "2026-09-24T11:14:11Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

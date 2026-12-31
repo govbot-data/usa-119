@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Returning Illegals over Turmoil Act</strong></p><p>This bill establishes grounds for removal from, and future inadmissibility to, the United States for&nbsp;non-U.S. nationals (<em>aliens</em> under federal law) who incite violence, participate in a riot or civil disturbance, or commit certain other acts while in the United States.</p><p>Specifically, if, at the time of the offense, an individual is unlawfully present in the United States, a recipient of Deferred Action for Childhood Arrivals (DACA) status, or a lawful permanent resident, that individual is deportable and permanently inadmissible to the United States.</p><p>This applies to such individuals convicted of, or who have admitted to having committed acts that constitute</p><ul><li>incitement to violence or physical participation in a riot or civil disturbance under federal, state, or local law;</li><li>an actual or attempted assault, battery, or use of force against a law enforcement officer or a member of the Armed Forces of the United States; or</li><li>the willful destruction, defacement, or vandalism of property owned or operated by a federal, state, or local government.</li></ul><p>The Department of Homeland Security may designate such offenses as grounds for expedited removal during specified types of declared emergencies.</p><p>The bill also requires the detention of these individuals.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -351,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -362,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:56:30.056098Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

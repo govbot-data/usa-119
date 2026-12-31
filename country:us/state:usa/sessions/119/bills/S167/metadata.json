@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Firearms and explosives",
+    "Law enforcement officers",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protect and Serve Act of 2025</strong></p><p>This bill establishes a new criminal offense for knowingly assaulting a law enforcement officer and causing serious bodily injury (or attempting to do so) in circumstances that affect interstate commerce.</p><p>It imposes criminal penalties\u2014a prison term, a fine, or both\u2014on a violator.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -344,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -355,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:24:53.178112Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

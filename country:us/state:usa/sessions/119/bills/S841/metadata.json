@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Fraud offenses and financial crimes",
+    "Internet, web applications, social media",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Romance Scam Prevention Act</strong></p><p>This bill requires online dating service providers (i.e., mobile applications or websites) to provide users with&nbsp;a fraud ban notification if the user has established an account with the service and received a message through the service from a banned user of the service.</p><p>The fraud ban notification must include (1) the username or other profile identifier of the banned user and the most recent time when the user who is receiving the notification sent or received a message through the service&nbsp;to or from the banned user, (2) a statement that the banned user may have been using a false identity or&nbsp;attempting to defraud other users, (3) a statement that the user should not send cash (or another form of currency) or personal financial information to another user, (4)  information about avoiding online fraud (e.g., a link to another website or a disclosure) and (5) contact information for the provider's customer service department.</p><p>The bill provides for enforcement of these requirements by the Federal Trade Commission and state attorneys general.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:05:11.026204Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

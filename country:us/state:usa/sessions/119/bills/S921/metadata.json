@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Emergency medical services and trauma care",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Hospital care",
+    "Medical tests and diagnostic methods"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Tyler\u2019s Law</strong></p><p>This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.</p><p>Specifically, SAMHSA must study topics including how frequently hospital emergency departments test for fentanyl or related substances in patients experiencing an overdose, the resources necessary to implement&nbsp;such testing, and how such testing may impact patients.</p><p>Within nine months after the study\u2019s completion and based on its results,&nbsp;SAMHSA must issue guidance regarding (1) whether hospital emergency departments should implement testing for fentanyl or related substances as a routine procedure for patients experiencing an overdose, (2) how to ensure clinicians know which substances they are testing for in routine drug tests, (3) how such testing may affect the future risk of overdose and other health outcomes, and (4) available federal resources to assist hospital emergency departments in implementing testing for fentanyl or related substances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -230,6 +242,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:25Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:53Z"
       }
     }
   ],
@@ -481,7 +505,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -490,8 +515,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:25Z",
+    "logs_latest_update": "2026-12-31T13:57:53Z",
     "text_extraction_latest_update": "2026-12-22T13:21:58.723229Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:25Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:25Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

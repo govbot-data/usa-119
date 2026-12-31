@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Military medicine",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans' True Choice Act of 2025</strong></p><p>This bill allows covered veterans to receive coverage under TRICARE Select, a health care program of the Department of Defense (DOD). Veterans covered by this bill include those with service-connected disabilities, former prisoners of war, Purple Heart recipients, Medal of Honor recipients, those discharged from service due to disability, and those entitled to disability compensation.</p><p>The Department of Veterans Affairs (VA) must reimburse DOD's costs of enrolling eligible veteran beneficiaries in the program.</p><p>A covered veteran may not concurrently receive medical care from DOD and the VA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +140,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:25:10.607358Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

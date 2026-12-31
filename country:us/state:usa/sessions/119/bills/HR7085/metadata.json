@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Business records",
+    "Conflicts and wars",
+    "Metals",
+    "Mining",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill repeals reporting requirements related to the use of certain minerals from the Democratic Republic of the Congo (DRC) and the surrounding area by publicly traded companies.&nbsp;</p><p>Currently, publicly traded companies must annually make disclosures if certain minerals (tin, tungsten, tantalum, or gold) are necessary to the functionality or production of a product manufactured by the company. As part of the reporting process, companies must determine if such minerals are from the DRC or the surrounding area and exercise due diligence to determine if the minerals are DRC conflict free, not found to be DRC conflict free, or are unable to be classified. (<em>DRC conflict free</em> means the minerals do not finance or benefit armed groups in the DRC or an adjoining country.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -162,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:35:28.416112Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

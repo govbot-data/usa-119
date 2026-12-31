@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "Congressional operations and organization",
+    "Presidents and presidential powers, Vice Presidents",
+    "U.S. Capitol"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This concurrent resolution reauthorizes the Joint Congressional Committee on Inaugural Ceremonies&nbsp;relating to the January 20, 2025, Presidential inauguration. The reauthorization is effective beginning January 3, 2025.</p><p>The joint committee is authorized to make the necessary arrangements for the&nbsp;inauguration of the President-elect and the Vice President-elect of the United States, including using the&nbsp;Capitol&nbsp;rotunda and Emancipation Hall for such proceedings and ceremonies.</p><p>The joint committee was established during the 118th Congress and consists of three Senators and three Members of the House of Representatives.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -196,7 +206,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -207,6 +218,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:35:14.930644Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

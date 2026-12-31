@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Environmental Protection Agency (EPA)",
+    "Parks, recreation areas, trails",
+    "South Dakota",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the Environmental Protection Agency (EPA) final rule titled <em>Air Plan Approval; South Dakota; Regional Haze Plan for the Second Implementation Period</em> (90 Fed. Reg. 41893) and published on August 28, 2025. The final rule approved South Dakota\u2019s revision to its state implementation plan to satisfy the requirements of the EPA\u2019s regional haze rule. (The regional haze rule requires states to take actions to improve visibility in national parks and wilderness areas.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -137,7 +149,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:41:17.514179Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

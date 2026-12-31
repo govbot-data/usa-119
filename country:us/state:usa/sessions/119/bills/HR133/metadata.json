@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional-executive branch relations",
+    "Mining",
+    "Oil and gas",
+    "Presidents and presidential powers, Vice Presidents",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting American Energy Production Act</strong></p><p>This bill prohibits the President from declaring a moratorium on the use of hydraulic fracturing unless Congress authorizes the moratorium. The bill also expresses the sense of Congress that states should maintain primacy&nbsp;(authority) for the regulation of hydraulic fracturing for oil and natural gas production on state and private lands.</p><p>Hydraulic fracturing, or fracking, is a process to extract underground resources such as oil or gas from a geologic formation by injecting water, a propping agent (e.g., sand), and chemical additives into a well under enough pressure to fracture the formation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +121,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B000825"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:21:05.414779Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

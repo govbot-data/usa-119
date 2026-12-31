@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Companion Animal Protection Against Cruel Testing Act</strong></p><p>This bill prohibits the use of funds made available to covered federal agencies for any biomedical research activity involving a live dog or cat. <em>Covered agencies</em> are agencies or offices within the Department of Health and Human Services (HHS) that award, administer, or expend federal funds for biomedical research.</p><p>This prohibition also applies to activities that materially facilitate biomedical research involving a live dog or cat (e.g., salaries, facility maintenance, and administrative support primarily related to such research). It does not apply to transportation and rehousing of animals previously used in biomedical research or observational activities that do not involve alteration of an animal\u2019s normal environment or medical care.</p><p>The prohibition applies to federal funds obligated or expended beginning 180 days after the bill is enacted. HHS may waive the prohibition in limited circumstances if necessary to respond to a specified emergency.</p><p>Recipients of funding from covered agencies must make reasonable efforts to transfer dogs and cats no longer needed for research to rescue organizations or other appropriate entities. Further, recipients may only euthanize an animal if a veterinarian has determined euthanasia is necessary for animal welfare or public safety.</p><p>If HHS determines that a recipient has violated a provision of the bill, it may withhold further funding to the recipient, recover funds expended in violation, and impose other administrative remedies.</p><p>Finally, the Government Accountability Office must report to Congress on the bill's implementation within three years after the bill takes effect.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:37Z",
     "text_extraction_latest_update": "2026-12-12T15:59:53.477498Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

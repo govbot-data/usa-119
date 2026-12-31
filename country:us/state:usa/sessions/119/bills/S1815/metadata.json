@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>End Diaper Need Act of 2025</strong></p><p>This bill establishes and expands programs to provide low-income families and other vulnerable groups with access to diapers and related supplies.</p><p>Specifically, it provides additional funding for FY2026-FY2029 to meet the diapering needs of certain low-income families and adults through the Social Services Block Grant Program. This grant program provides a flexible funding stream to states and territories to support social services for vulnerable children, adults, and families.</p><p>The bill exempts these funds for diapering needs from sequestration. Sequestration is a process of automatic, across-the-board reductions under which budgetary resources are permanently cancelled to enforce specific budget policy goals.</p><p>The bill requires these funds to be used to meet the diapering needs of</p><ul><li>low-income families with one or more infants, toddlers, or medically complex children (i.e., children who are age three or older and diagnosed with a serious condition such as bowel or bladder incontinence); and</li><li>low-income families with adults, or children or adults with disabilities, who rely on diapers and other adult incontinence materials.</li></ul><p>The bill also allows individuals to buy medically necessary diapers and related supplies with funds from health savings accounts and other tax-advantaged accounts for health care expenses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:47:11.739196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

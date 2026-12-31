@@ -6,8 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of the Treasury",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Office of Management and Budget (OMB)",
+    "Right of privacy",
+    "Social security and elderly assistance",
+    "State and local government operations",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pre-Payment Fraud Prevention and Treasury Data Access Act</strong></p><p>This bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).</p><p>Specifically, the Department of the Treasury must establish certain requirements that agencies must meet before directing Treasury to make a payment of federal funds. These pre-payment requirements must include verification of payee information, payment details, and fund availability. Further, agencies must, to the extent practicable, verify the accuracy of payee bank account information before directing Treasury to make a payment.</p><p>The bill also expands the Do Not Pay system, which provides agencies with access to centralized data for the purpose of verifying payee eligibility, and provides statutory authority for Treasury\u2019s role as administrator of the system. The bill requires specified data assets to be added to the system and authorizes Treasury to (1) designate additional data assets for inclusion, and (2) access certain taxpayer and Social Security information for the system. The bill specifies that information obtained through the system may only be used to prevent and recover improper payments and establishes penalties for the unlawful disclosure of such information.</p><p>The bill explicitly requires executive agencies and state and local governments administering federally funded programs to screen payees against all appropriate Do Not Pay data assets and risk tools before making an award or directing a payment.</p><p>Finally, the bill establishes post-award reporting requirements for certain first-time fund recipients under federal programs for awards of&nbsp;$50,000 or more.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Pre-Payment Fraud Prevention and Treasury Data Access Act</strong></p><p>This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.</p><p>Specifically, the Department of the Treasury must require agencies to take certain actions&nbsp;before directing Treasury to make a payment of federal funds, such as verification of payee information and fund availability. (A March 2025 <a href=\"https://www.federalregister.gov/documents/2025/03/28/2025-05524/protecting-americas-bank-account-against-fraud-waste-and-abuse\">executive order</a> directs Treasury to establish similar pre-payment requirements for agencies.)</p><p>The bill also explicitly requires agencies to screen payees in the Do Not Pay system, which is administered by Treasury and provides agencies with centralized data for the purpose of verifying payee eligibility. Further, the bill grants Treasury access to specified data assets for use in the system and authorizes Treasury to add other data assets, provided the agency or entity responsible for an asset consents to its inclusion in the system.</p><p>The bill also imposes various limits on access to and use of system data. For example, the bill specifies that information obtained through the Do Not Pay system may only be used to prevent and recover improper payments&nbsp;and establishes penalties for the unlawful disclosure of such information, including a fine of up to $250,000. Further, only individuals designated by Treasury\u2019s Bureau of the Fiscal Service may access federal payment systems. These individuals must complete training and individualized security screenings.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -261,6 +283,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:28Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -447,7 +481,8 @@
     ],
     "sponsor_bioguides": [
       "C001108"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -456,8 +491,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:28Z",
+    "logs_latest_update": "2026-12-31T13:58:13Z",
     "text_extraction_latest_update": "2026-12-22T13:22:10.130660Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

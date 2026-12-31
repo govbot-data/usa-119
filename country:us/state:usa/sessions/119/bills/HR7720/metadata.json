@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Child Care Payment Integrity and Fraud Accountability Act"
+      "title": "To amend the Child Care and Development Block Grant Act of 1990 to require States to account for fraudulent payments made under such Act."
     },
     {
       "note": "",
-      "title": "To amend the Child Care and Development Block Grant Act of 1990 to require States to account for fraudulent payments made under such Act."
+      "title": "Child Care Payment Integrity and Fraud Accountability Act"
     }
   ],
   "other_identifiers": [
@@ -181,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "M001233"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:54:49.646944Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill eliminates a requirement that, to the maximum extent practicable, certain construction subcontracts awarded by the Small Business Administration must be awarded within the county or state where the work is to be performed.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -150,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:45:22.118578Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

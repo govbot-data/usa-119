@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Electric Supply Chain Act</strong></p><p>This bill requires the Department of Energy (DOE) to periodically assess the supply chain that supports the generation and transmission of electricity and report on the assessment to the appropriate congressional committees.</p><p>Specifically, DOE must periodically assess and report on</p><ul><li>information including trends and vulnerabilities in the supply of components needed for generating or transmitting electricity, barriers to expanding U.S. capacity to process critical materials, and domestic policies that deter greater investment into the supply chain;</li><li>emerging issues in the supply chain; and</li><li>recommendations to address these emerging issues and to secure and expand the supply chain.</li></ul><p>The initial report must be submitted no later than one year after the date of enactment of this bill.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:34:36.945294Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Access to Specialty care Everywhere Act of 2025 or the EASE Act of 2025</strong></p><p>This bill requires the Center for Medicare and Medicaid Innovation (CMMI) to test a model that uses a network of providers to remotely furnish specialty health care to Medicare, Medicaid, and Children's Health Insurance Program (CHIP) beneficiaries in rural areas.</p><p>To conduct the model, the CMMI must select at least one provider network that is a nonprofit entity and that consists of at least 50 federally qualified health centers, rural health clinics, critical access hospitals, or rural emergency hospitals. At least half of the providers in the network must be located in rural areas. Providers must use digital methods (e.g., telehealth technology) to provide specialty care and must coordinate with beneficiaries' primary care providers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XI of the Social Security Act to require the Center for Medicare and Medicaid Innovation to test a model to improve access to specialty health services for certain Medicare and Medicaid beneficiaries."
+      "title": "Ensuring Access to Specialty care Everywhere Act of 2025"
     },
     {
       "note": "",
-      "title": "Ensuring Access to Specialty care Everywhere Act of 2025"
+      "title": "To amend title XI of the Social Security Act to require the Center for Medicare and Medicaid Innovation to test a model to improve access to specialty health services for certain Medicare and Medicaid beneficiaries."
     }
   ],
   "other_identifiers": [
@@ -307,7 +312,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -318,6 +324,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:46:52.058725Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

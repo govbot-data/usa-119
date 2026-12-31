@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution (1) condemns President Donald Trump's actions toward the press, (2) reaffirms the importance of the free press, and (3) urges continued efforts to secure the release of U.S. Agency for Global Media journalists imprisoned abroad.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -188,7 +193,8 @@
     ],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:38:31.255977Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

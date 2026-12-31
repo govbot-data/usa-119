@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Feed Our Families Act of 2025</strong></p><p>This bill provides appropriations for carrying out the Food and Nutrition Act of 2008 during the first 90-day period of a lapse in discretionary appropriations for carrying out the act during any fiscal year beginning after FY2024. The Food and Nutrition Act of 2008 is the authorizing statute for several Department of Agriculture nutrition and food assistance programs, including the Supplemental Nutrition Assistance Program (SNAP).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -506,7 +511,8 @@
     ],
     "sponsor_bioguides": [
       "S001223"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -517,6 +523,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:29:13.681192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

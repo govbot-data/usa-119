@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Conflicts and wars",
+    "Europe",
+    "Metals",
+    "Russia",
+    "Trade restrictions",
+    "Ukraine"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -105,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:18:58.725539Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

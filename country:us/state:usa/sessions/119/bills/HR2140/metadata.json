@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Motor fuels",
+    "Motor vehicles"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Diesel Emissions Reduction Act of 2025 </strong></p><p>This bill reauthorizes through FY2029 a diesel emissions reduction program under which the Environmental Protection Agency provides grants, rebates, or loans for replacing diesel engines or retrofitting the engines with pollution control technologies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -354,7 +364,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -365,6 +376,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-12-12T19:34:19.157583Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

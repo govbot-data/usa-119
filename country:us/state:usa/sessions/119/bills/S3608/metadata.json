@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Trade Transparency Unit Strategy Act</strong></p><p>This bill requires a strategy and report related to the expansion of trade transparency units. Trade transparency units examine trade anomalies and financial irregularities associated with trade-based money laundering, customs fraud, contraband smuggling, and tax evasion.</p><p>Specifically, the Department of Homeland Security must coordinate with the Departments of State, Commerce, and the Treasury to submit a strategy to Congress. This strategy must (1) expand information sharing between U.S. Customs and Border Protection, Homeland Security Investigations of U.S. Immigration and Customs Enforcement, appropriate elements of the Department of Commerce, the Financial Crimes Enforcement Network of the Department of the Treasury, and appropriate counterparts of foreign customs agencies through trade transparency units; and (2) improve&nbsp;intra-agency, interagency, and other multilateral information sharing with respect to these units.</p><p>The Government Accountability Office must submit a report to Congress that includes an assessment of the strategy.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001232"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:30:40.458936Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

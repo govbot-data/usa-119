@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Government trust funds",
+    "Public contracts and procurement",
+    "Transportation programs funding",
+    "Transportation safety and security",
+    "Travel and tourism",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026 or the SAFEGUARDS Act of 2026</strong></p><p>This bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology.</p><p>As background, TSA collects passenger civil aviation security service fees (often referred to as the 9/11 security fee or passenger security fee) on air carrier passengers originating at airports in the United States. In general, these fees are deposited into the Department of the Treasury general fund and applied towards debt reduction. A portion of these fees are allocated to TSA for aviation security.</p><p>The bill requires that the first $500 million collected in each fiscal year from passenger security fees be deposited into the Aviation Security Capital Fund. This is an increase from the currently required $250 million. This fund provides for the costs associated with acquiring and installing in-line baggage screening systems (i.e., systems that use a conveyor belt infrastructure to automatically screen, sort, and track baggage) to accommodate checked baggage explosives detection equipment and for certain other airport security improvements.</p><p>The bill also requires that&nbsp;the next $250 million collected in each fiscal year from passenger security fees be deposited into a new Aviation Security Checkpoint Technology Fund for the costs associated with acquiring,&nbsp;installing, and sustaining&nbsp;aviation security checkpoint technology.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -492,7 +505,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -503,6 +517,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:25Z",
     "text_extraction_latest_update": "2026-12-24T13:10:20.079555Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:25Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:25Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

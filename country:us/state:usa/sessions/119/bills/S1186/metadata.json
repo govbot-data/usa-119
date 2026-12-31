@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Lower Drug Costs for Families Act</b></p> <p>This bill applies certain Medicare prescription drug rebate requirements to prescription drugs that are available under private health insurance.</p> <p>Current law requires drug manufacturers to issue rebates to the Centers for Medicare &amp; Medicaid Services for brand-name drugs without generic equivalents under Medicare that (1) cost $100 or more per year per individual, and (2) for which prices increase faster than inflation. Manufacturers that fail to comply are subject to civil penalties.</p> <p>The bill applies these requirements to prescription drugs that are available in the commercial market under private health insurance. It also indexes rebate calculations to drug prices in 2016 (as opposed to 2021).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:42:56.861768Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

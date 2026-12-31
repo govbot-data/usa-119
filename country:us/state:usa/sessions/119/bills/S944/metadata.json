@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Sarah Debbink Langenkamp Active Transportation Safety Act</strong></p><p>This bill expands the Highway Safety Improvement Program (HSIP) to include additional bicyclist and pedestrian&nbsp;safety measures and increases the federal cost share for certain safety projects.</p><p>Specifically, the bill allows HSIP to fund projects (1) for the connection of two or more segments of existing bicyclist or pedestrian infrastructure, or (2) that are based on a state's plan to improve the safety of vulnerable road users (e.g., bicyclists or pedestrians) in areas identified as high-risk. In addition, the bill allows an increased federal cost share of up to 100% for these projects.</p><p>The bill also allows an increased federal cost share of up to 100% for transportation projects that meet certain criteria, including&nbsp;(1) the project includes a Federal Highway Administration Proven Safety Countermeasure for bicyclists or pedestrians (e.g., bicycle lanes, walkways, and crosswalk visibility enhancements), or (2) the relevant state strategic highway safety plan includes an emphasis area that is related to vulnerable road users.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:55:25.860960Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

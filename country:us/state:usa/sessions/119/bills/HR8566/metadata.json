@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Sibling Relationships in Foster Care Act</strong></p><p>This bill requires the Administration for Children and Families to establish a competitive pilot grant program for foster care agencies to increase the placement of siblings together in foster care, specifically sibling groups of three or more siblings, sibling groups with a wide age range, and sibling groups with, or that include a youth with, complex needs.</p><p>Grant funds must be used to develop specialized foster care programs that (1) are designed to identify available placements for, and place together, such sibling groups; and (2) are evidence-based and proven to substantially increase joint sibling placements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:59:33.979620Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

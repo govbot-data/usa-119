@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Senior Citizens Tax Elimination Act </strong></p><p>This bill excludes Social Security and Tier I railroad retirement benefits from gross income for purposes of federal income taxes. The bill also provides funds to cover reductions in transfers to the Social Security and Railroad Retirement trust funds resulting from the enactment of this bill. </p><p>Generally, under current law, a&nbsp;portion of an individual's&nbsp;Social Security and Tier I railroad retirement benefits may be included in gross income if the individual's modified adjusted gross income plus one-half of such benefits received by the individual during the tax year exceed $25,000 (or $32,000 for married joint filers or $0 for certain married individuals who file a separate federal tax return). Some limitations and special rules apply.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +407,8 @@
     ],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +419,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:22:30.941691Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

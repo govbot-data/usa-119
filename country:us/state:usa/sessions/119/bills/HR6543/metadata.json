@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Care Worker and First Responder Fairness Act</strong></p><p>This bill exempts from the Social Security Retirement Earnings Test (RET) wages earned through work as a health care professional or first responder during the COVID-19 pandemic. Under the RET, benefits are reduced for beneficiaries who are younger than full retirement age if they earn wages in excess of a specified annual limit.&nbsp;</p><p>Further, the Social Security Administration may issue waivers to individuals employed as health care professionals or first responders during a declared public health emergency in which there is a shortage of health care workers. Wages earned by individuals granted waivers during a public health emergency are exempt from the RET.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T19:41:30.569413Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

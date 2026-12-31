@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Disability and paralysis",
+    "Health personnel",
+    "Medical research",
+    "Neurological disorders"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -98,7 +105,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:18Z",
     "text_extraction_latest_update": "2026-12-12T17:36:42.343283Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

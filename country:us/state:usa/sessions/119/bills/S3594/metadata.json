@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Nutrition Administration Assistance Act of 2026</strong></p><p>This bill authorizes additional funding through FY2030 to pay administration costs incurred by states for certain Department of Agriculture nutrition&nbsp;programs. The bill specifically authorizes funding for administration costs incurred by</p><ul><li>state agencies to carry out the Commodity Supplemental Food Program,</li><li>states to carry out state plans under the Emergency Food Assistance Program, and</li><li>states to carry out the Seniors Farmers' Market Nutrition Program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -98,7 +103,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:49:04.559880Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

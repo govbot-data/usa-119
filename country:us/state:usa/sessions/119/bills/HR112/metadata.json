@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Department of Agriculture",
+    "Energy efficiency and conservation",
+    "Energy research",
+    "Energy storage, supplies, demand",
+    "Forests, forestry, trees",
+    "Government buildings, facilities, and property",
+    "Government lending and loan guarantees",
+    "Lighting, heating, cooling",
+    "Research administration and funding",
+    "Research and development",
+    "Rural conditions and development",
+    "Small business"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +117,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:03:15.218487Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

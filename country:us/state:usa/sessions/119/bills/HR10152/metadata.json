@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Public-private cooperation",
+    "Technology assessment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Open-Source AI Leadership Act</strong></p><p>This bill requires the Department of Commerce to assess and publish information about risks related to use of certain foreign adversary artificial intelligence (AI) models. The bill also authorizes Commerce to take specified actions to support adoption of U.S. AI models.</p><p>Specifically, the bill requires Commerce to identify, assess, and make public (as appropriate) any risk associated with the adoption and use of open AI models developed or made available by China, Iran, North Korea, or Russia, or an individual or entity subject to the control thereof. This includes risks related to the confidentiality of personal or proprietary information, the efficacy of features intended to prevent misuse of a model, or the economic or national security of the United States.</p><p>(An <em>open AI model</em> is an AI model (1) with model weights that are publicly released for download or distribution; or (2) that is distributed under an open license that permits use, modification, and redistribution of the model\u2019s source code and model weights.)</p><p>Commerce must annually publish a report&nbsp;that assesses risks and provides&nbsp;information relating to&nbsp;the  adoption, cost, and performance of foreign adversary open AI models, including a comparison with open AI models developed and made available by U.S. individuals and entities. Commerce must submit such reports to Congress.</p><p>Further, Commerce may take specified actions to support the adoption and use of open AI models developed by U.S. individuals and entities, including identifying and addressing barriers to the adoption and use of such models.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -151,7 +165,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T17:00:07.356780Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

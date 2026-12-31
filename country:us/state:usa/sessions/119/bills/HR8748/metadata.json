@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accidents",
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Railroads",
+    "Research and development",
+    "Roads and highways",
+    "Solid waste and recycling",
+    "Technology assessment",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "F000480"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:44:38.860438Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

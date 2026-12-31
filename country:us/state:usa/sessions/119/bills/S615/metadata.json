@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Chemical Tax Repeal Act </strong></p><p>This bill repeals the Hazardous Substance Superfund excise tax imposed on certain chemicals and chemical substances.</p><p>Under current law, an excise tax is imposed through December 31, 2031, on taxable chemicals&nbsp;and taxable chemical substances that are (1) manufactured or produced in the United States, or (2) imported into the United States. The excise tax rate varies between 44 cents per ton to $9.74 per ton, depending on the chemical and certain other variables. (There are 42 listed taxable chemicals and 151 listed taxable chemical substances.)</p><p>Further, under current law, amounts collected from the excise tax on taxable chemicals and taxable chemical substances are deposited into the Hazardous Substance Superfund, which finances the remediation of certain environmentally contaminated sites.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:50:53.702128Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employee benefits and pensions",
+    "Financial services and investments",
+    "Government employee pay, benefits, personnel management",
+    "Religion",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Retirement Fairness for Charities and Educational Institutions Act of 2025</strong><em></em></p><p>This bill allows 403(b) retirement plans (i.e., retirement plans designed for certain employees of public schools, charities, and churches) to invest in collective investment trusts, which are a group of pooled investment assets held by a bank or trust company, and in insurance company separate accounts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -539,7 +550,8 @@
     ],
     "sponsor_bioguides": [
       "L000491"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -550,6 +562,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:21Z",
     "text_extraction_latest_update": "2026-12-12T20:04:41.202783Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

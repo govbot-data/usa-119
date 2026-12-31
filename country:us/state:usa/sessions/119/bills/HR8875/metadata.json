@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Digestive and metabolic diseases",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health personnel",
+    "Health technology, devices, supplies",
+    "Home and outpatient care",
+    "Medicare",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Home Dialysis Act of 2026</strong></p><p>This bill provides for Medicare coverage of staff-assisted home dialysis respite care and renal mental health services that are furnished at the home of a beneficiary with end-stage renal disease.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -138,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "M001205"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-26T12:32:24Z",
     "text_extraction_latest_update": "2026-12-26T12:34:02.225932Z",
-    "text_extraction_from_logs_update": "2026-12-26T12:32:24Z"
+    "text_extraction_from_logs_update": "2026-12-26T12:32:24Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

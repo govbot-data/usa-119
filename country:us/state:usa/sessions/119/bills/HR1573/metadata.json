@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Data collection, sharing, protection",
+    "Military personnel and dependents",
+    "Right of privacy",
+    "State and local government operations",
+    "Student records"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -207,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "L000590"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:50:26.588079Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

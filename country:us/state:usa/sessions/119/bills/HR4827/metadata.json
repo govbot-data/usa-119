@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Consumer Financial Protection Bureau",
+    "Consumer credit",
+    "Debt collection",
+    "Health care costs and insurance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -254,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -265,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:43:30.319847Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

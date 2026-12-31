@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Specialty Crops Reporting on Opportunities and Promotion Act of 2026 or the Specialty CROP Act of 2026</strong></p><p>This bill expands the annual&nbsp;reporting requirements for the Technical Assistance for Specialty Crops program to require the Department of Agriculture&nbsp;(USDA) to provide specific information on the competitiveness of U.S. exports of specialty crops.</p><p>Specifically, the bill modifies the requirements for&nbsp;a congressionally mandated&nbsp;annual report on U.S. specialty crop trade issues to require USDA to report specific information on acts, policies, and practices of foreign countries that constitute significant barriers to, or distortions of, U.S. exports of specialty crops.</p><p>Further, USDA must consult with the Office of the United States Trade Representative (USTR) on the report. Before preparing the report, USDA, in coordination with the USTR,&nbsp;must seek comments from the public and the Agricultural Technical Advisory Committee for Trade in Fruits and Vegetables.</p><p>Under the bill, USDA must submit the report to Congress in an unclassified form, but may include a classified annex. The unclassified portion of the report must be publicly available.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Specialty Crops Reporting on Opportunities and Promotion Act of 2026"
+      "title": "To require a report on the competitiveness of United States exports of specialty crops."
     },
     {
       "note": "",
-      "title": "To require a report on the competitiveness of United States exports of specialty crops."
+      "title": "Specialty Crops Reporting on Opportunities and Promotion Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-20T06:04:20Z",
     "text_extraction_latest_update": "2026-12-12T16:25:18.014542Z",
-    "text_extraction_from_logs_update": "2026-08-20T06:04:20Z"
+    "text_extraction_from_logs_update": "2026-08-20T06:04:20Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

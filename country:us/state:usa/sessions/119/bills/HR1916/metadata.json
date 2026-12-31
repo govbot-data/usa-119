@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pay Our Border Patrol and Customs Agents Act of 2025</strong></p><p>This bill provides FY2025 appropriations for the salaries and expenses of certain U.S. Customs and Border Protection (CBP) employees who are required to work during a lapse in appropriations (i.e., government shutdown) in FY2025.</p><p>Specifically, the bill provides appropriations to CBP for the salaries and expenses of agents of the&nbsp;U.S. Border Patrol and officers of the Office of Field Operations who are excepted from furlough (i.e., required to work) during a lapse in discretionary appropriations in FY2025.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -281,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "D000594"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:42:06.994874Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

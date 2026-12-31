@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Intergovernmental relations",
+    "State and local finance",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>District of Columbia Local Funds Act, 2025</strong></p><p>This bill appropriates FY2025 local funds to the District of Columbia for programs and activities included in the District's Fiscal Year 2025 Local Budget Act of 2024.&nbsp;</p><p>Under current law, Congress is required to approve the District's annual budget. This bill approves the budget and allows the District to spend local funds for programs and activities that are included in the budget at the rates specified in the budget.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -213,7 +223,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -224,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T17:47:56.921365Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

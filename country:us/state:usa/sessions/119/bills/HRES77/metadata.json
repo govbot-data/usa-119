@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Commemorative events and holidays",
+    "Constitution and constitutional amendments",
+    "Detention of persons",
+    "Japan",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of Fred Korematsu Day of Civil Liberties and the Constitution.</p><p>It also encourages all people to reflect on the importance of political leadership and vigilance and on the values of justice and civil rights during times of uncertainty and emergency.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -134,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "T000472"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T15:57:14.101146Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Books and print media",
+    "Congressional oversight",
+    "Digital media",
+    "Education programs funding",
+    "Government studies and investigations",
+    "Higher education",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Affordable College Textbook Act</strong></p><p>This bill provides statutory authority for an open textbook grant program for&nbsp;institutions of higher education (IHEs). (A similar program, known as the Open Textbooks Pilot program, first received federal funding in FY2018.)</p><p>Specifically, the bill directs the Department of Education to make grants to IHEs  or states on behalf of IHEs&nbsp;to support projects that expand the use of open textbooks. An <em>open textbook</em> is an educational resource that either resides in the public domain or has been released under an intellectual license that permits its free use, reuse, modification, and sharing with others.</p><p>Within three years of the bill's enactment, the Government Accountability Office must report to Congress on the cost of textbooks at IHEs. This report must examine, among other topics, the factors that have contributed&nbsp;to the change in the cost of textbooks.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:55:59.404259Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

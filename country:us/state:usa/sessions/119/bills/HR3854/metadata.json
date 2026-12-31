@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government information and archives",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Modernizing All Veterans and Survivors Claims Processing Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to plan and implement certain technological improvements to its systems, particularly in relation to the processing of claims and benefits.</p><p>First, the bill requires the VA to submit to Congress its plan to make available an automation tool for processing claims. Such tool must automate the retrieval of the records of the veteran, compile evidence relevant to the determination of the claim, provide automated decision support relevant to the determination, automate information sharing between federal agencies, and assist in generating correspondence regarding the claim.</p><p>Within one year of submitting this plan, the VA must ensure that each VA program office responsible for processing claims for pension or survivor benefits has an automation tool that at least assists in generating correspondence regarding the claim.</p><p>The VA must also implement policies, processes, and technological capabilities to ensure that a claims processor is made aware of and assigned to address situations when (1) there is an increase in the amount of dependency compensation paid to a beneficiary for a child, and (2) any educational assistance is paid to the child of a veteran.</p><p>Finally, the VA must submit a plan to Congress to ensure documents in the Veterans Benefits Management System are correctly labeled when uploaded.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Modernizing All Veterans and Survivors Claims Processing Act"
+      "title": "To direct the Secretary of Veterans Affairs to submit a plan to expand the use of certain automation tools in the Department of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Veterans Affairs to submit a plan to expand the use of certain automation tools in the Department of Veterans Affairs, and for other purposes."
+      "title": "Modernizing All Veterans and Survivors Claims Processing Act"
     }
   ],
   "other_identifiers": [
@@ -306,7 +316,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -317,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:00:32.203006Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

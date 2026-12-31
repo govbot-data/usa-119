@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reviewing Economic and Protection Objectives for Reciprocal Tariffs Act or the REPORT Act</strong></p><p>This bill requires public and congressional&nbsp;notification of certain increases or decreases in a duty&nbsp;(i.e., tariff) imposed by the President on articles imported into the United States.&nbsp;</p><p>Specifically, the President must publish information in the Federal Register within 48 hours of increasing or decreasing a duty on articles imported into the United States&nbsp;pursuant to a law or regulation authorizing modifications to duties on an emergency or discretionary basis. This publication must include (1) notice of such determination, and (2) a detailed justification for such increase or decrease.</p><p>Additionally, the Office of the U.S. Trade Representative must brief specified congressional committees within seven days of the President making a determination to modify a duty. The briefing must include the justification for the President's determination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Reviewing Economic and Protection Objectives for Reciprocal Tariffs Act"
+      "title": "To require the publication of a detailed justification with respect to certain tariff modifications, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the publication of a detailed justification with respect to certain tariff modifications, and for other purposes."
+      "title": "Reviewing Economic and Protection Objectives for Reciprocal Tariffs Act"
     }
   ],
   "other_identifiers": [
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:36:14.375592Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

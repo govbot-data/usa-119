@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Staged Accident Fraud Prevention Act of 2026 </strong></p><p>This bill makes staging a collision with a commercial motor vehicle a federal crime.</p><p>Specifically, a person who is operating a motor vehicle and intentionally causes a collision&nbsp;with a commercial motor vehicle (or arranges for another person to cause such a collision) is subject to a fine, a prison term of up to 20 years, or both. If the collision results in serious bodily injury or death, the prison term may not be less than 20 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T17:46:19.429317Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

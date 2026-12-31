@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill requires the Department of the Interior to study the feasibility of designating the Bay Area Ridge Trail as a national scenic trail. The trail extends approximately 550 miles in the San Francisco Bay Area of California. Interior must complete the feasibility study no later than three years after this bill's enactment.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -463,7 +473,8 @@
     ],
     "sponsor_bioguides": [
       "H001068"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -474,6 +485,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:08Z",
     "text_extraction_latest_update": "2026-12-24T13:10:22.224680Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:08Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:08Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

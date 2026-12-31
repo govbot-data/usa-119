@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Crawfish Recovery Assistance from Weather Disasters And Droughts Act or the CRAWDAD Act</strong></p><p>This bill modifies access to the Emergency Assistance for Livestock, Honey Bees, and Farm-Raised Fish Program (ELAP) and the Livestock Forage Disaster Program (LFP).&nbsp;The Farm Service Agency (FSA) administers these programs.</p><p>The bill expands coverage under ELAP for losses caused by adverse weather or drought. The bill includes under ELAP the loss of a crawfish harvest due to adverse weather or drought. (This program provides payments to producers of livestock, honey bees, and farm-raised fish as compensation for losses due to disease, adverse weather, feed or water shortages, or other conditions that are not covered under other programs.)</p><p>The FSA must&nbsp;establish ELAP documentation standards for (1) collecting data, (2) the production of crawfish,&nbsp;and (3) defining loss conditions due to drought.</p><p>The bill also specifies that eligibility under LFP for livestock producers applies to producers with weaned or unweaned livestock.&nbsp;Currently, unweaned livestock are not eligible for the program. (LFP makes payments to eligible livestock producers who have suffered grazing losses on drought-affected pastureland, including cropland planted specifically for grazing.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:15:12.135568Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

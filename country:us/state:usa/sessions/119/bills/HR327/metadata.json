@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Congressional tributes",
+    "Criminal procedure and sentencing",
+    "Government studies and investigations",
+    "Military history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Valor Earned Not Stolen Act of 2025</strong></p><p>This bill increases the maximum prison term\u2014from one year to three years\u2014for an individual who falsely claims to be the recipient of certain military awards (e.g., a Medal of Honor or Purple Heart) with the intent to obtain money, property, or other tangible benefit.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -204,7 +215,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:38:29.302892Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

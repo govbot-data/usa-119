@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Geography and mapping",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Metals"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -128,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "H001100"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T15:46:21.847267Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

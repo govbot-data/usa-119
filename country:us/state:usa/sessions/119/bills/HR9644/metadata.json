@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Advantage MLR Transparency Act</strong></p><p>This bill requires Medicare Advantage (MA) organizations to publish certain information regarding revenue and expenses and to present information about benefits in a certain manner.</p><p>Specifically, MA organizations must submit to the Centers for Medicare &amp; Medicaid Services and publish on their websites information about the revenue received under each offered plan and a breakdown of related expenses, including for items other than claims. MA organizations must also, to the extent practicable, present electronic information about plan benefits to beneficiaries in a manner that is similar to how such information is presented by private insurers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +117,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:27:50.580293Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Atmospheric science and weather",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Floods and storm protection",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Public-private cooperation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Transformational Artificial intelligence to Modernize the Economy against Extreme Weather and Wildfires Act"
+      "title": "A bill to enhance the use by the National Oceanic and Atmospheric Administration of artificial intelligence for weather forecasting, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to enhance the use by the National Oceanic and Atmospheric Administration of artificial intelligence for weather forecasting, and for other purposes."
+      "title": "Transformational Artificial intelligence to Modernize the Economy against Extreme Weather and Wildfires Act"
     }
   ],
   "other_identifiers": [
@@ -187,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:45:10.769546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

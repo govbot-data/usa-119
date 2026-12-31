@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Spotted Wing Abatement Trust Act of 2026 or the SWAT Act of 2026</strong></p><p>This bill directs the Animal and Plant Health Inspection Service to establish a fund for research relating to, and activities to mitigate the negative effects of, spotted wing drosophila. Spotted wing drosophila is an invasive species of insect from East Asia that has caused significant damage to unripe berry and stone fruit crops in the United States, including raspberries, blackberries, blueberries, strawberries, peaches, plums, and cherries.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Plant Protection Act to establish a fund for spotted wing drosophila research and mitigation."
+      "title": "Spotted Wing Abatement Trust Act of 2026"
     },
     {
       "note": "",
-      "title": "Spotted Wing Abatement Trust Act of 2026"
+      "title": "To amend the Plant Protection Act to establish a fund for spotted wing drosophila research and mitigation."
     }
   ],
   "other_identifiers": [
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T16:05:08.195443Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

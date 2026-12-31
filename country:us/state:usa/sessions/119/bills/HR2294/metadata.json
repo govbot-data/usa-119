@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Aquatic ecology",
+    "Data collection, sharing, protection",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Government information and archives",
+    "Great Lakes",
+    "Marine and coastal resources, fisheries"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill reauthorizes and modifies the National Oceanic and Atmospheric Administration's&nbsp;Integrated Ocean Observation System (IOOS).&nbsp;(The IOOS is made up of radar, gliders, buoys, vessels, and different models and forecasts that collect data points to monitor and report on conditions along the nation's coasts and in marine waters.)</p><p>Specifically, the bill reauthorizes the IOOS through FY2030. The bill also&nbsp;directs the Interagency Ocean Observation Committee (which coordinates interagency planning, budgeting, and assessments for the system) to develop requirements and processes&nbsp;for regional offices and federally funded projects of the agencies of the committee to collaborate with the regional coastal observing systems for data sharing at regional levels.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -532,7 +547,8 @@
     ],
     "sponsor_bioguides": [
       "E000235"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -543,6 +559,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T17:36:04.206001Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

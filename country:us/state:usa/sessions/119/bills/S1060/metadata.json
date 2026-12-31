@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act or the AMERICA Act</strong><br/><br/>This bill limits certain large digital advertising companies from owning multiple types of advertising exchanges or brokerages and imposes certain duties with respect to the interests of the customers of such brokerages. Advertising exchanges and brokerages generally facilitate advertisers and publishers in buying and selling advertising inventory through an automated bidding process.<br/><br/>Specifically, companies with more than $20 billion in annual digital advertising revenue are prohibited from owning more than one type of service within the digital advertising marketplace. For example, a company, such as Google, may not own a digital advertising exchange and provide software that assists publishers of online advertisements in selling advertising space on their websites.<br/><br/>Additionally, companies with more than $5 billion in annual digital advertising revenue that provide brokerage services to buyers or sellers of digital advertisements must act in the best interest of their brokerage customers. The bill also establishes transparency and privacy requirements for such brokerages.<br/><br/>The bill provides for enforcement of these requirements by the Department of Justice, state attorneys general, and private right of action.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Clayton Act to prevent conflicts of interest and promote competition in the sale and purchase of digital advertising."
+      "title": "Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act"
     },
     {
       "note": "",
-      "title": "Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act"
+      "title": "A bill to amend the Clayton Act to prevent conflicts of interest and promote competition in the sale and purchase of digital advertising."
     }
   ],
   "other_identifiers": [
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:23:34.175397Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

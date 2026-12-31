@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Old Glory Only Act</b></p> <p>This bill prohibits the flying of any flag other than the U.S. flag over U.S. diplomatic and consular posts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -396,7 +401,8 @@
     ],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -407,6 +413,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:14:52.638501Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

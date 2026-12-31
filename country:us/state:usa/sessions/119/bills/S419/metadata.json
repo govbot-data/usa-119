@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Family services",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Reauthorizing Support and Treatment for Officers in Crisis Act of 2025</strong></p><p>This bill reauthorizes through FY2029 grants for&nbsp;state and local law enforcement agencies and other organizations to provide family support services and mental health services to law enforcement personnel.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -282,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -293,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:31:16.141026Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

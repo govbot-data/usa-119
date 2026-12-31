@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Manufacturing",
+    "Public-private cooperation",
+    "Rural conditions and development",
+    "Solid waste and recycling",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Strategies To Eliminate Waste and Accelerate Recycling Development Act of 2025 or the STEWARD Act of 2025</strong></p><p>This bill establishes requirements to expand recycling and composting efforts, including by creating (1) a pilot grant program, and (2) data collection and reporting requirements.</p><p>The bill directs the Environmental Protection Agency (EPA) to establish a pilot program that awards grants for improving recycling accessibility in communities, particularly in underserved communities. States, local governments, Indian tribes, and public-private partnerships may apply for those grants.</p><p>The bill also directs the EPA to&nbsp;collect&nbsp;data related to composting and recycling infrastructure from states, local governments, and Indian tribes. Within three years and every four years thereafter, the EPA must prepare an inventory of certain recycling facilities in the United States. The EPA must also develop a metric for determining the proportion of recyclable materials in commercial and municipal waste streams that are being diverted from a circular market.</p><p>The bill allows the EPA to develop (1) a standardized estimated rate of recyclable materials that have been brought to recycling or composting facilities, and (2) an estimated national recycling rate. The EPA may&nbsp;use the rates and information collected to provide states, local government, and Indian tribes data and technical assistance, such as assistance to reduce their overall waste and to increase their recycling and composting rates.</p><p>The bill establishes a variety of reporting requirements for the EPA and directs the&nbsp;Government Accountability Office to publish a report on certain federal agency activities related to recycling.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -267,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:32:40.219829Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

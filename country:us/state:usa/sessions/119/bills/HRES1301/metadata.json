@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural practices and innovations",
+    "Commemorative events and holidays",
+    "Mental health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of Mental Health Awareness in Agriculture Day to raise awareness around mental health in the agricultural industry and reduce the stigma associated with mental illness.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -287,7 +296,8 @@
     ],
     "sponsor_bioguides": [
       "B001295"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +308,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T20:19:50.784233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

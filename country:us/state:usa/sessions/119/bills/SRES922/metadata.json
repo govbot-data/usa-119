@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Military operations and strategy",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates October 26, 2026, as the Day of the Deployed in honor of the deployed members of the Armed Forces and their families.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -98,7 +107,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:18Z",
     "text_extraction_latest_update": "2026-12-12T20:26:26.744395Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

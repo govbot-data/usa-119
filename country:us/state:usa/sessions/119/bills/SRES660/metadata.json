@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Iraq",
+    "Middle East",
+    "Military operations and strategy",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution honors the sacrifice of Air Force Major John A. Klinner, Air Force Major Ariana G. Savino, Air Force Technical Sergeant Ashley B. Pruitt, Air Force Captain Seth R. Koval, Air Force Captain Curtis J. Angst, and Air Force Master Sergeant Tyler H. Simmons. Further, the resolution expresses condolences and gratitude to the Gold Star Families and loved ones of these servicemembers who perished during an accident while in western Iraq in support of Operation Epic Fury on March 12, 2026.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -137,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "B001319"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:57:56.205848Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

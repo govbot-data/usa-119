@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Birth defects",
+    "Child health",
+    "Dental care",
+    "Government studies and investigations",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Home and outpatient care",
+    "Hospital care",
+    "Surgery and anesthesia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -599,7 +609,8 @@
     ],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -610,6 +621,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:36:47.965667Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

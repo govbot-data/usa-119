@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Preventing Pretrial Gun Purchases Act</b></p> <p>This bill prohibits the sale or disposition of a firearm or ammunition to a person who is subject to a pretrial release order that prohibits the person from purchasing, possessing, or receiving firearms. It also establishes grants for states and Indian tribes to report information about pretrial release orders to the National Instant Criminal Background Check System.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:03:42.995188Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

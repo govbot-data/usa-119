@@ -6,8 +6,22 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "Government information and archives",
+    "Government studies and investigations",
+    "House Committee on Oversight and Government Reform",
+    "Human trafficking",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution directs the Committee on Oversight and Government Reform&nbsp;to continue its investigation into the federal government's investigation of Jeffrey Epstein and Ghislaine Maxwell and to release to the public committee records relating to the committee's investigation, subject to limited exceptions.</p><p>Under the resolution, the committee&nbsp;records to be publicly disclosed include unclassified records referring or relating to&nbsp;Epstein's detention and death; flight logs of aircraft owned or used by Epstein;&nbsp;individuals named in connection with&nbsp;Epstein\u2019s criminal activities, civil settlements, or immunity or plea agreements; immunity deals, sealed settlements, or plea bargains of Epstein or his associates; entities with ties to Epstein\u2019s trafficking or financial networks; and internal Department of Justice communications concerning decisions to investigate or charge Epstein or his associates.</p><p>The resolution&nbsp;provides that the committee may withhold or redact portions of records with written justification that such portions contain (1) victims' personally identifiable information; (2) child sexual abuse materials; (3) images of death, physical abuse, or injury; (4) information which would jeopardize an active federal investigation or prosecution; or (5) classified information. The committee may not withhold or redact&nbsp;records on the basis of embarrassment, reputational harm, or political sensitivity.</p><p>The resolution states support for the committee's subpoenas and investigatory actions and encourages timely compliance with them. Additionally, the committee shall issue investigative reports as it deems&nbsp;necessary.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +219,8 @@
     ],
     "sponsor_bioguides": [
       "J000311"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:53:54.677494Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

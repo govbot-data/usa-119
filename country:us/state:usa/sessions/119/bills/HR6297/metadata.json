@@ -6,12 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Religion",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Europe from Antisemitic Crime and Extremism Act or the PEACE Act</strong></p><p>This bill requires the Department of State to periodically brief Congress over the next three years on (1) the threat of&nbsp;antisemitism and acts of international terrorism in Europe; and (2) diplomatic engagements with certain governments on transatlantic cooperative efforts to counter antisemitism and acts of international terrorism that may threaten transatlantic stability, the safety and security of U.S. citizens, and institutions abroad.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Department of State to provide briefings on antisemitism in Europe."
+      "title": "To require the Department of State to consult with Congress on antisemitism in Europe."
     },
     {
       "note": "",
@@ -19,7 +30,7 @@
     },
     {
       "note": "",
-      "title": "To require the Department of State to consult with Congress on antisemitism in Europe."
+      "title": "To require the Department of State to provide briefings on antisemitism in Europe."
     }
   ],
   "other_identifiers": [
@@ -289,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "F000484"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:55:19.784634Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

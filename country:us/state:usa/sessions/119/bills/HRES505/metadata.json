@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the historic significance of the 127th anniversary of the Philippines' sovereignty and independence.</p><p>The resolution also (1) reaffirms the bonds of friendship and cooperation between the United States and the Philippines, (2) recognizes the courage and bravery of Filipino and Filipino American&nbsp;servicemembers who have fought alongside and in the U.S. armed forces, and (3) supports the recognition of Philippines Independence Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -167,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "M001219"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:43:53.684888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

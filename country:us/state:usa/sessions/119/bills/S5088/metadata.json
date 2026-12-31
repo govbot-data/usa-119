@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Ensuring Kids Have Access to Medically Necessary Dental Care Act</b></p> <p>This bill modifies dental coverage under the Children's Health Insurance Program (CHIP). Specifically, the bill prohibits lifetime or annual limits on CHIP dental coverage. It also requires states to offer dental-only supplemental coverage under CHIP to children who have other health insurance but are otherwise eligible for CHIP (i.e., wraparound coverage); such coverage is currently at the option of the state.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T16:45:44.146963Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

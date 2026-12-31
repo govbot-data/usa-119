@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Health care costs and insurance",
+    "Health programs administration and funding",
+    "Legislative rules and procedure",
+    "Medicaid",
+    "Medicare",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Social Security and Medicare Act</strong></p><p>This bill requires a two-thirds vote before Congress may consider legislation that would reduce retirement, health, or other benefits administered by the Social Security Administration or the Centers for Medicare &amp; Medicaid Services.</p><p>Specifically, such legislation may not be considered in either chamber of Congress until two-thirds of Members present and voting agree to a motion to consider the legislation. However, this restriction does not apply to legislation that reduces payments to Medicare Advantage plans so long as it also increases, in an amount equal to or greater than the reduction, payments made for other purposes under Medicare.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "P000607"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:01:18.451944Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

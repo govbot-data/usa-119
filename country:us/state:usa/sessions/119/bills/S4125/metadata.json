@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop Presidential Embezzlement Act</strong></p><p>This bill imposes a federal excise tax equal to 100% of the damages received by the President, Members of Congress,  other specified federal government officials, and certain related persons from a civil action brought against the United States.</p><p>The excise tax applies to a <em>covered person</em>, which the bill defines as any individual who has served as</p><ul><li>the President,</li><li>the Vice President,</li><li>a specified senior level official (e.g., members of the President's Cabinet), or</li><li>a Member of Congress.</li></ul><p>A <em>covered person</em> also includes certain businesses, trusts, and family members associated with that official, including a spouse, sibling, parent, or child.</p><p>The excise tax is imposed on damages received by a covered person and&nbsp;related to a civil action (1) that was filed against the United States by the covered person; and (2) was filed or settled, or resulted in a verdict or judgment, while the individual was serving as President or in one of the other specified government roles, or within one year after the individual left the position.</p><p>Damages subject to the excise tax are excluded from the covered person\u2019s gross income.</p><p>Finally, a federal tax deduction is not allowed for the excise tax on such civil damages.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -142,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:32:34.859882Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

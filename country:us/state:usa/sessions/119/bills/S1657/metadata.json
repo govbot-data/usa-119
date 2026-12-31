@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Review Every Veteran's Claim Act of 2025</strong></p><p>This bill prohibits the Department of Veterans Affairs (VA) from denying a claim for benefits on the sole basis that a veteran failed to appear for a medical examination provided by the VA in conjunction with the claim for benefits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -145,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:58:43.133299Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

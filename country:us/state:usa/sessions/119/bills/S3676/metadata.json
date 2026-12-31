@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cultural exchanges and relations",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Sports and recreation facilities"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -172,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T18:47:14.196481Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

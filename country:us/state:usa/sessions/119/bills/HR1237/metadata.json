@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Agriculture, Nutrients, and Essential Lands from Solar Act or the PANELS Act</strong></p><p>This bill excludes expenses for solar property placed in service on prime or unique farmland from the energy investment tax credit. The bill also excludes solar facilities placed on prime or unique farmland from the clean electricity production tax credit.</p><p>Under current law, businesses may be able to claim an energy investment tax credit for qualified solar property placed into service before January 1, 2025. This bill excludes expenses for solar property placed into service on prime or unique farmland (e.g., land with the best combination of physical and chemical characteristics for the production of food and other related uses)&nbsp;from the energy investment tax credit.</p><p>Further, under current law, a business may also be able to claim the clean electricity production&nbsp;tax credit for the production of electricity using a&nbsp;qualified facility that has no greenhouse gas emissions. The amount of the tax credit is based on the amount of electricity produced and sold by a qualified facility placed into service in 2025 or after. This bill modifies the definition of qualified facility to exclude solar facilities placed on prime or unique farmland.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Protect Agriculture, Nutrients, and Essential Lands from Solar Act"
+      "title": "To amend the Internal Revenue Code of 1986 to deny the energy credit to property located on prime or unique farmland, as defined by the Secretary of Agriculture in part 657 of title 7, Code of Federal Regulations, if such property is used for generating solar energy."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to deny the energy credit to property located on prime or unique farmland, as defined by the Secretary of Agriculture in part 657 of title 7, Code of Federal Regulations, if such property is used for generating solar energy."
+      "title": "Protect Agriculture, Nutrients, and Essential Lands from Solar Act"
     }
   ],
   "other_identifiers": [
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "B001295"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:15:10.598598Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

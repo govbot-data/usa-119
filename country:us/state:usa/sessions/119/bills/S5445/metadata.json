@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><em></em><strong>GRACE for Military Survivors Act</strong></p><p>This bill extends the period of time by which a military death gratuity or Servicemembers\u2019 Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.&nbsp;</p><p>As background, an individual may contribute a military death gratuity or a&nbsp;SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account. Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the payment was received. (This is commonly referred to as a qualified rollover.)&nbsp;</p><p>The bill treats a contribution of a military death gratuity or&nbsp;SGLI payment to a Roth IRA or Coverdell education savings account as a qualified rollover if the contribution is made within three years of the date the payment was received. Special rules apply to the rollover of such amounts received on or after October 7, 2001, and before the enactment of the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-24T11:14:10Z",
     "text_extraction_latest_update": "2026-12-12T16:44:32.658437Z",
-    "text_extraction_from_logs_update": "2026-09-24T11:14:10Z"
+    "text_extraction_from_logs_update": "2026-09-24T11:14:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

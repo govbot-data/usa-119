@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intellectual property",
+    "Small business",
+    "Subversive activities",
+    "Supply chain"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Combating Foreign Threats to Main Street Act of 2026</strong></p><p>This bill requires the Small Business Administration&nbsp;to publish materials to educate small businesses about how they could be harmed by foreign adversary conduct such as cyber intrusions, fraud, intellectual property theft, or the use of forced labor.</p><p>The educational materials must (1) describe the conduct that poses such harm, (2) identify best practices for small businesses to protect sensitive information and supply chains, and (3) provide guidance for cybersecurity and data protection.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -270,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-12-12T15:42:25.040432Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

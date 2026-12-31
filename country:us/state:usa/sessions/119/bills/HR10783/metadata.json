@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Civil actions and liability",
+    "Legal fees and court costs",
+    "Sex offenses"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:43Z",
     "text_extraction_latest_update": "2026-12-12T17:50:39.023576Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:43Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:43Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

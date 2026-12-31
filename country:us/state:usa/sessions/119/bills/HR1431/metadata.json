@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "New Jersey",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\"."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,6 +220,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:42Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:59Z"
       }
     }
   ],
@@ -448,7 +470,8 @@
     ],
     "sponsor_bioguides": [
       "P000034"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -457,8 +480,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:42Z",
+    "logs_latest_update": "2026-12-31T13:57:59Z",
     "text_extraction_latest_update": "2026-12-22T13:21:22.473707Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:42Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:42Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

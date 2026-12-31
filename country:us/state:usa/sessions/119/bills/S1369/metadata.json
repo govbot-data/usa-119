@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "China",
+    "Congressional oversight",
+    "Endangered and threatened species",
+    "Foreign property",
+    "International organizations and cooperation",
+    "Marine and coastal resources, fisheries",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sanctions",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Protecting Global Fisheries Act of 2025"
+      "title": "A bill to support the execution of bilateral agreements concerning illicit transnational maritime activity and to authorize the President to impose sanctions with respect to illegal, unreported, or unregulated fishing and the sale, supply, purchase, or transfer of endangered species, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to support the execution of bilateral agreements concerning illicit transnational maritime activity and to authorize the President to impose sanctions with respect to illegal, unreported, or unregulated fishing and the sale, supply, purchase, or transfer of endangered species, and for other purposes."
+      "title": "Protecting Global Fisheries Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -194,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:50:28.671259Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

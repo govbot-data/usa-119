@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Commuting",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Employee performance",
+    "Employment and training programs",
+    "Family relationships",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Labor-management relations",
+    "Law enforcement officers",
+    "Office of Personnel Management (OPM)",
+    "Veterans' education, employment, rehabilitation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -97,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T18:27:03.318838Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

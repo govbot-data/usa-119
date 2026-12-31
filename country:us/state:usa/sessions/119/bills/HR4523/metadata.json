@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Infrastructure development",
+    "Railroads",
+    "Transportation programs funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes technical amendments to Title 49 (Transportation) of the <em>U.S. Code</em>, including amendments related to the Railroad Rehabilitation and Improvement Financing program.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -156,7 +166,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -297,7 +307,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "O000177"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -308,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:09Z",
     "text_extraction_latest_update": "2026-12-29T14:48:00.651509Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

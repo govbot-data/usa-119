@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disability assistance",
+    "Government information and archives",
+    "Health personnel",
+    "Home and outpatient care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -246,7 +251,8 @@
     ],
     "sponsor_bioguides": [
       "H001076"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -257,6 +263,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:46Z",
     "text_extraction_latest_update": "2026-12-12T15:51:59.122599Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

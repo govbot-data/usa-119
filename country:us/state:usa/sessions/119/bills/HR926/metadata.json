@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Conflicts and wars",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Military history",
+    "Parks, recreation areas, trails",
+    "Tennessee",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -247,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:30:15.518171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

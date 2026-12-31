@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting American Allies Act</strong></p><p>This bill exempts articles imported into the United States from Israel or Ukraine from additional tariffs imposed by an April 2, 2025, <a href=\"https://www.govinfo.gov/content/pkg/FR-2025-04-07/pdf/2025-06063.pdf\">executive order</a>.</p><p>On April 2, 2025, President Donald J. Trump signed an executive order imposing an additional 10% tariff on most imports to the United States and additional country-specific tariffs on 57 trading partners (including a 17% tariff on Israel). Therefore, this executive order imposes an additional 10% tariff on imports from Ukraine and an additional 17% tariff on imports from Israel. This bill exempts articles from Israel or Ukraine from these additional tariffs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "M001217"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:06:42.240718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

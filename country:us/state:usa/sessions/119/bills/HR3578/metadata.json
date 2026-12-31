@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Veterans\u2019 Experience Act of 2025</strong></p><p>This bill establishes the Veterans Experience Office within the Department of Veterans Affairs (VA) to carry out the key customer experience initiatives of the VA relating to veterans\u2019 and beneficiaries\u2019 satisfaction with and usage of VA benefits and services.</p><p>Additionally, the office must</p><ul><li>require the heads of other organizations and offices within the VA to report regularly on customer experience metrics, action plans, and other customer experience improvement efforts;</li><li>collect veteran-derived data to determine satisfaction and for use in policymaking;</li><li>provide strategic guidance and strategies to VA entities for engaging with veterans and beneficiaries;</li><li>assess and advise the VA on the accuracy and helpfulness of websites and customer-facing information of the VA; and</li><li>assess and advise the VA on the status and opportunities for improvement of the customer service efforts of the VA.</li></ul><p>The requirements of this bill terminate on September 30, 2028.</p><p>The Government Accountability Office must analyze and report on the methodology, effectiveness, and implementation of the VA\u2019s approach to improving veteran and beneficiary customer experience and satisfaction.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -129,7 +134,8 @@
     ],
     "sponsor_bioguides": [
       "B001315"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +146,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:34:03.421992Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

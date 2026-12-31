@@ -6,7 +6,38 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Appropriations",
+    "Atmospheric science and weather",
+    "Aviation and airports",
+    "Budget process",
+    "Community life and organization",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Agriculture",
+    "Department of the Interior",
+    "Disaster relief and insurance",
+    "Ecology",
+    "Emergency planning and evacuation",
+    "Executive agency funding and structure",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Land use and conservation",
+    "Military education and training",
+    "Military operations and strategy",
+    "Motor vehicles",
+    "Parks, recreation areas, trails",
+    "Research and development",
+    "Social work, volunteer service, charitable organizations",
+    "Transportation safety and security",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -120,7 +151,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:39:58.450784Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

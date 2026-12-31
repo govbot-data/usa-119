@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Department of Housing and Urban Development",
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Housing discrimination",
+    "Income tax credits",
+    "Intergovernmental relations",
+    "Landlord and tenant",
+    "Low- and moderate-income housing",
+    "Residential rehabilitation and home repair"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "V000081"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T20:31:29.928211Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

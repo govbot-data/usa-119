@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill establishes the Commission on National Agricultural Statistics Service (NASS) Modernization to study and provide recommendations on modernizing and streamlining data collection at NASS. As background, NASS conducts the Census of Agriculture and provides official statistics on agricultural production and other farm sector indicators.</p><p>The 11-member commission must include 4 specified members from the Department of Agriculture, 1 member from the Bureau of Labor Statistics, and 6 members appointed by the House and Senate Agriculture Committees.</p><p>At the request of the commission chair, federal agencies must provide the commission information related to the study.</p><p>The commission must submit a report to the President and Congress on the results of the study within two years of the bill's enactment. The report must include (1) an inventory of surveys conducted by NASS and their frequency; and (2) recommendations for administrative, regulatory, and legislative changes.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -128,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "M001212"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:02:49.568010Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

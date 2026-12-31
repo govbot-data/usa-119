@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Homeland Security",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Members of Congress",
+    "New Jersey"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution censures Representative LaMonica McIver and removes her from the Committee on Homeland Security.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -270,7 +282,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +294,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:54:41.784374Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management",
+    "Income tax exclusion",
+    "Military personnel and dependents"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -163,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:30:48.913815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

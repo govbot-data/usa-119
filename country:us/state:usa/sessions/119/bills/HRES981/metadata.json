@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that (1) Congress should adopt a fiscal target to reduce the federal budget deficit to 3% of gross domestic product or less as soon as possible and no later than the end of FY2030; and (2) after the target is achieved, Congress should continue to pursue further deficit reduction with the goal of achieving a balanced federal budget.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -271,7 +276,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +288,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:30:55.419164Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

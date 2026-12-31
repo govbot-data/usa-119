@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Medical research",
+    "National Institutes of Health (NIH)",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Humane and Existing Alternatives in Research and Testing Sciences Act of 2025 or the HEARTS Act of 2025</strong></p><p>This bill establishes a center within the National Institutes of Health (NIH) and requires other activities to promote alternatives to using animals in research and testing.</p><p>The duties of the center include developing nonanimal research models (e.g., advanced cell cultures, advanced imaging systems) and training scientists about the methods.</p><p>Additionally, if an agency or other entity conducting federally funded research uses animals for research and testing, it must develop and update a plan for reducing such use and periodically report to the center the number and types of animals it uses.</p><p>The NIH must also provide incentives for the use of nonanimal research and generally ensure that nonanimal alternatives are considered when reviewing research proposals. Further, applications for NIH research grants must include an assurance that nonanimal methods for carrying out the research are unavailable.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Public Health Service Act to ensure that nonanimal methods are prioritized, where applicable and feasible, in proposals for all research to be conducted or supported by the National Institutes of Health, to provide for the establishment of the National Center for Alternatives to Animals in Research and Testing, and for other purposes."
+      "title": "Humane and Existing Alternatives in Research and Testing Sciences Act of 2025"
     },
     {
       "note": "",
-      "title": "Humane and Existing Alternatives in Research and Testing Sciences Act of 2025"
+      "title": "To amend the Public Health Service Act to ensure that nonanimal methods are prioritized, where applicable and feasible, in proposals for all research to be conducted or supported by the National Institutes of Health, to provide for the establishment of the National Center for Alternatives to Animals in Research and Testing, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -256,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -267,6 +280,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T18:24:14.247290Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Higher education",
+    "Louisiana"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution commends Centenary College of Louisiana on the occasion of its bicentennial and its years of service to Louisiana and the United States. It also recognizes Centenary College of Louisiana for its dedication and long-standing contributions to higher education in Louisiana.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:11.299192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates August 1, 2025, as Gold Star Children\u2019s Day and honors the sacrifices and hardships of the children of fallen members of the Armed Forces.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -98,7 +103,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:30:19.347143Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

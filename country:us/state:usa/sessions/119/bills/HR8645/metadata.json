@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>New Pathways Act</b></p> <p>This bill revises existing requirements for the Bureau of Prisons (BOP) to help prisoners obtain identification documents prior to their release.</p> <p>With respect to U.S. citizens, the BOP must obtain and provide a Social Security card, a proof of U.S. citizenship document, and a photo identification card.</p> <p>With respect to noncitizens, the BOP must help obtain proof of lawful status and, if applicable, an employment authorization document.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -178,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -189,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:30:50.950253Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

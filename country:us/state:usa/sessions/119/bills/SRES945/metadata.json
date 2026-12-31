@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Mammals",
+    "North America",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -245,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -256,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:18Z",
     "text_extraction_latest_update": "2026-12-12T17:27:40.287038Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

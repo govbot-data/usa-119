@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Criminal procedure and sentencing",
+    "Digital media",
+    "Right of privacy",
+    "Sex offenses",
+    "U.S. Sentencing Commission"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:57:21.019778Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

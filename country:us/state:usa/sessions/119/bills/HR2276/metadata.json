@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Higher education",
+    "Racial and ethnic relations",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Combating Racist Teaching in Schools Act or the CRT Act</strong></p> <p>This bill prohibits federal funds from being awarded to elementary or secondary schools or institutions of higher education that promote certain race-based theories or compel teachers or students to affirm belief in such theories in a manner that discriminates on the basis of race, color, or national origin.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:51:55.183586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

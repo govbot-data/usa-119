@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Smuggling and trafficking",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Lieutenant Osvaldo Albarati Stopping Prison Contraband Act</strong></p><p>This bill increases federal criminal penalties for providing or attempting to provide a cell phone to an individual who is incarcerated at a prison.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -388,7 +397,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -399,6 +409,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:34:22.148358Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

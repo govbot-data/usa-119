@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Emergency medical services and trauma care",
+    "Health care costs and insurance",
+    "Inflation and prices"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000034"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:49Z",
     "text_extraction_latest_update": "2026-12-12T18:14:35.106943Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:49Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:49Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

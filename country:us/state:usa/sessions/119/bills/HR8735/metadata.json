@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Intergovernmental relations",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h8735_rh_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>American Sovereignty and Monterey Historic Military Site Study Act</strong></p><p>This bill directs the Department of the Interior to study the suitability and feasibility of designating the Lower Presidio Historic Park in Monterey, California, as a unit of the National Park System. In conducting the study, Interior must evaluate the national significance of the park and consider alternatives for preservation.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>American Sovereignty and Monterey Historic Military Site Study Act</strong></p><p>This bill directs the Department of the Interior to study the suitability and feasibility of designating the Lower Presidio Historic Park in Monterey, California, as a unit of the National Park System. In conducting the study, Interior must evaluate the national significance of the park and consider alternatives for preservation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -275,7 +290,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +302,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:04Z",
     "text_extraction_latest_update": "2026-12-12T20:11:57.616495Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

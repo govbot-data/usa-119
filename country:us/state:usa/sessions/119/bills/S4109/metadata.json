@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Biological and life sciences",
+    "Blood and blood diseases",
+    "Cell biology and embryology",
+    "Health programs administration and funding",
+    "Organ and tissue donation and transplantation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Stem Cell Therapeutic and Research Reauthorization Act of 2026</strong></p><p>This bill reauthorizes through FY2031 and revises programs that help patients receive transplants of bone marrow or umbilical cord blood from biologically unrelated donors. These programs are administered by the Health Resources and Services Administration (HRSA).</p><p>The bill reauthorizes the&nbsp;C.W. Bill Young Cell Transplantation Program. This program supports transplantation of bone marrow and cord blood by increasing the quantities of donations, providing processes for matching and distributing donated materials to patients, and providing related information and research. The bill also expands periodic reviews of the state of stem cell science to specifically include a review of the use of&nbsp;high-quality cord blood units and other emergent technologies to develop new therapies for potential inclusion in the program.</p><p>Also, the bill reauthorizes and revises the National Cord Blood Inventory program, through which HRSA contracts with qualified cord blood banks to collect and maintain a supply of high-quality units for transplantation through the C.W. Bill Young Cell Transplantation Program. The bill amends the inventory program by (1) changing the inventory goal from 150,000 units to a sufficient supply as determined by&nbsp;HRSA, (2) requiring HRSA to manage the size and composition of the inventory to maximize clinical utility and efficiency, and (3) defining <em>high quality cord blood unit</em> to mean a unit meeting current industry standards and the requirements of the Food and Drug Administration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -271,7 +282,8 @@
     ],
     "sponsor_bioguides": [
       "R000122"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +294,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-16T02:06:53Z",
     "text_extraction_latest_update": "2026-12-16T02:09:13.262826Z",
-    "text_extraction_from_logs_update": "2026-12-16T02:06:53Z"
+    "text_extraction_from_logs_update": "2026-12-16T02:06:53Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

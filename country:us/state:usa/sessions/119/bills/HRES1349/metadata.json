@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of an Our Roads, Our Safety Week and recognizes the vital role of commercial motor vehicle drivers.</p><p>The resolution also urges all road users to learn the <em>Rules of the Road</em> for sharing space with large trucks and buses.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:37:07.660454Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

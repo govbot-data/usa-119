@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Crime prevention",
+    "Department of Homeland Security",
+    "Executive agency funding and structure",
+    "Intelligence activities, surveillance, classified information",
+    "Law enforcement administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -138,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:30:25.874110Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

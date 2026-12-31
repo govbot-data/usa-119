@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fertilizer Research Act of 2025</strong></p><p>This bill directs the Department of Agriculture to publish on the department's website a report on the U.S. fertilizer industry. Among other things, the report must include</p><ul><li>a description of the impacts on the fertilizer industry that influence the prices that agricultural producers receive for their products;</li><li>a description of the size and value of the U.S. fertilizer market over the previous 25 years;</li><li>a description of the importation of fertilizer into the United States and the impacts that antidumping and countervailing duties have on retail fertilizer prices;</li><li>a study of market concentration of the U.S. fertilizer industry;</li><li>an assessment of the regulatory environment governing fertilizer production, distribution, and usage; and</li><li>a description of the extent to which current public price reporting of fertilizer is transparent for market participants and recommendations on whether further reporting is needed.&nbsp;&nbsp;&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -186,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -197,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:05:48.474270Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

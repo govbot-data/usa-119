@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "International monetary system and foreign exchange",
+    "International organizations and cooperation",
+    "Terrorism",
+    "War crimes, genocide, crimes against humanity"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Support for Terror Act</strong></p><p>This bill establishes measures to prevent the allocation or use of certain funds to support genocide or terrorism.</p><p>Specifically, the bill requires the Department of the Treasury to instruct the U.S. Executive Director at the International Monetary Fund (IMF) to oppose the allocation of Special Drawing Rights to any country that is a perpetrator of genocide or a state sponsor of terrorism and to advocate that the IMF adopt a rule prohibiting such an allocation.&nbsp;(Special Drawing Rights are international reserve assets created by the IMF to supplement member countries' official foreign exchange reserves.)</p><p>Further, the bill requires Treasury, the Department of State, and the U.S. Agency for International Development to jointly review and report on assistance provided to nongovernmental organizations and international organization to ensure such assistance is not being provided to the Taliban or other terrorist organizations. Each prime awardee of this assistance must provide evidence that all subawardees are complying with U.S. anti-terrorism financing laws.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:44:03.304953Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

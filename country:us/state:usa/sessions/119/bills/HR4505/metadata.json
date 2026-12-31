@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Commerce",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Employee hiring",
+    "Federal officials",
+    "Government employee pay, benefits, personnel management",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Export Controls Enforcement Act</strong></p><p>This bill provides statutory authority for the Export Control Officer Program. Under the program, export control officers assist in monitoring the compliance of transactions subject to the Export Administration Regulations outside the United States to prevent and detect illicit diversion to unauthorized end uses, end users, or destinations.</p><p>Specifically, the bill directs the Department of Commerce's Bureau of Industry and Security (BIS) to establish the program for five years and station at least 20 export control officers at U.S. diplomatic or consular posts. The bill also&nbsp;outlines the duties of export control officers.</p><p>Additionally, BIS must appoint a director to lead the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -230,7 +242,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -241,6 +254,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:14:25.884168Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

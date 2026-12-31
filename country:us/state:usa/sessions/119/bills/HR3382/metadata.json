@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Securities and Exchange Commission (SEC)",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Small Entity Update Act </strong></p><p>This bill requires the Securities and Exchange Commission (SEC) to study approaches to reduce the impact of SEC rules on small businesses and other small entities, make appropriate recommendations, and revise applicable rules.&nbsp;</p><p>Specifically, the bill requires the SEC to evaluate the current definition of&nbsp;<em>small entity</em> with respect to SEC rules.</p><p>Under the bill, the SEC must provide specific and detailed recommendations to Congress on how the SEC can revise the definition of <em>small entity</em> to (1) align with specified statutory goals, including reducing unnecessary burdens on small entities; and (2) expand the number of entities covered. In addition, the SEC must adjust for inflation every five years any dollar amounts used to define small entities.</p><p>The SEC must also revise the applicable rules to implement these recommendations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -341,7 +352,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -352,6 +364,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:37:59.399621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

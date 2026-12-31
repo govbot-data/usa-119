@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Making Access To Cleanup Happen Act of 2025 or the MATCH Act of 2025</strong></p><p>This bill modifies the Department of Agriculture's (USDA's) Emergency Watershed Protection (EWP) program to allow sponsors (i.e., states, local governments, and Indian tribes) to undertake certain emergency watershed protection measures prior to entering into a project agreement with&nbsp;USDA and count the costs as part of the sponsor's share of the project cost once&nbsp;an agreement with USDA is in place.</p><p>As background, USDA's&nbsp;EWP Program offers assistance to sponsors to carry out projects that help safeguard people and property from floods, drought, fires, windstorms, and other natural disasters that impair a watershed.</p><p>This bill requires USDA to identify a list of emergency watershed protection measures that a sponsor may incur costs for prior to entering into a&nbsp;project agreement with USDA under the EWP Program.&nbsp;USDA must develop a procedure, to be implemented at the state level, through which these entities may request additional emergency watershed protection measures. The cost of undertaking these additional measures may be incurred by a sponsor prior to entering into an agreement with USDA.</p><p>Further, USDA must consider pre-agreement costs incurred by a sponsor for undertaking the emergency watershed protection measures as meeting part of a sponsor's contribution towards the project costs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -77,6 +82,11 @@
       "relation_type": "companion"
     },
     {
+      "identifier": "HR 11270",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 1110",
       "legislative_session": "117",
       "relation_type": "companion"
@@ -84,11 +94,6 @@
     {
       "identifier": "S 757",
       "legislative_session": "118",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 11270",
-      "legislative_session": "119",
       "relation_type": "companion"
     }
   ],
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:40:20.585945Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

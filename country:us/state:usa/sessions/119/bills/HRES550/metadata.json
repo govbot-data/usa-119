@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that (1) lesbian, gay, bisexual, transgender, queer, intersex, and asexual (LGBTQIA+) rights are human rights and protected by the U.S. Constitution; (2) LGBTQIA+ Pride Month should be celebrated; and (3) all Americans should be treated equally regardless of sexual orientation, sex characteristics, or gender identity. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1285,7 +1290,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1296,6 +1302,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:28:44.339097Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

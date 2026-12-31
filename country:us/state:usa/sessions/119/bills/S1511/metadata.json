@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Housing and community development funding",
+    "Housing finance and home ownership",
+    "Housing supply and affordability",
+    "Income tax credits",
+    "Low- and moderate-income housing",
+    "Residential rehabilitation and home repair",
+    "State and local finance",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:29:34.191487Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

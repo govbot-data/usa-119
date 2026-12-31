@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government buildings, facilities, and property",
+    "Government information and archives",
+    "Infrastructure development",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Broadband Deployment Tracking Act</strong></p><p>This bill requires the National Telecommunications and Information Administration to submit a plan to Congress for tracking the acceptance, processing, and disposition of applications for communications use authorizations. (These are requests for easements, rights-of-way, leases, licenses, or other authorizations to locate or modify a transmitting device, support structure, or other communications facility on public lands or National Forest System land.)&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -326,7 +337,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -337,6 +349,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:30:23.915738Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Voice for Farm Workers Act</strong></p><p>This bill reauthorizes and&nbsp;expands the duties of the Farmworker Coordinator at the Department of Agriculture (USDA). (Part of the Office of Partnerships and Public Engagement, the coordinator identifies challenges faced by farmworkers and coordinates with USDA programs and other federal agencies to address&nbsp;the community\u2019s needs.)</p><p>The bill reauthorizes the position of Farmworker Coordinator through FY2031.&nbsp;</p><p>Among other things, the bill also requires the coordinator&nbsp;to</p><ul><li>develop and implement a plan to coordinate USDA farmworker outreach activities and services,</li><li>collaborate with USDA's agencies and offices on farmworker-related programmatic and policy decisions,</li><li>communicate to employers of farmworkers information about federal programs for which their employees may be eligible, and</li><li>measure and analyze the outcomes of USDA farmworker programs and activities.</li></ul><p>Further, the bill expands the coordinator's existing duties to include (1) serving as a liaison to institutions of higher education and local educational agencies, and (2) consulting with community-based nonprofit organizations on areas such as technical skills and job training programs.</p><p>The bill also directs the coordinator to hire the staff who are necessary to carry out the coordinator's activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T15:40:46.804143Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

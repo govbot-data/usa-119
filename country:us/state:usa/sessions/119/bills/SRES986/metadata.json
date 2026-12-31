@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Homelessness and emergency shelter",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +99,8 @@
     ],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:03Z",
     "text_extraction_latest_update": "2026-12-12T17:24:22.407399Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

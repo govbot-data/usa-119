@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Consumer affairs",
+    "Fraud offenses and financial crimes",
+    "Intellectual property"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -131,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T18:50:37.928698Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

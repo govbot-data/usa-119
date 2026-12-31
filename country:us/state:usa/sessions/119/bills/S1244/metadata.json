@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Education Savings Accounts for Military Families Act of </strong><strong>2025</strong></p><p>This bill directs the Department of Education (ED) to establish a program to provide&nbsp;children with parents on active duty in the uniformed services with funds to pay educational expenses.</p><p>Specifically, ED must establish a tax-exempt Military Education Savings Account for dependent children of parents in the uniformed services for the payment of the children's educational expenses. Funds in the savings account may be used for specified purposes, including the cost of attendance at a private elementary or private secondary school or institution of higher education, private tutoring, or costs associated with an apprenticeship or other vocational training program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:03:50.735609Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

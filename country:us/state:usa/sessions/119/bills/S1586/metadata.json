@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Child safety and welfare",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Data collection, sharing, protection",
+    "Digital media",
+    "Family relationships",
+    "Federal Trade Commission (FTC)",
+    "Federal preemption",
+    "Internet, web applications, social media",
+    "Licensing and registrations",
+    "Product safety and quality",
+    "Right of privacy",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:54:48.987214Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

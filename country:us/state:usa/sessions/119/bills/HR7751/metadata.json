@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Parks to People Active Transportation Act</strong></p><p>This bill requires the Department of Transportation (DOT) to establish a grant program for states, localities, and Indian tribes to support community greenway paths for walking, bicycling, and other motor vehicle alternatives.</p><p>DOT must designate eligible greenway paths that are considered regionally or nationally significant through a national greenway paths network; paths must cross multiple localities or states, reduce congestion, improve safety, benefit the environment, support communities, or meet other specified criteria. Eligible projects must support access to public parks, transportation, and other community needs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +195,8 @@
     ],
     "sponsor_bioguides": [
       "M001229"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:55:37.009081Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

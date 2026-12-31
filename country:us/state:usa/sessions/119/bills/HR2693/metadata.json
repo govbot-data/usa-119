@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "District of Columbia",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>District of Columbia Electronic Transmittal of Legislation Act</strong></p><p>This bill authorizes the District of Columbia (DC) Council to transmit legislation, including amendments to the DC Charter, to Congress by electronic means. (Current law requires most nonemergency DC legislation to be transmitted to Congress for&nbsp;a period of congressional review.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -152,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:29:41.861788Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

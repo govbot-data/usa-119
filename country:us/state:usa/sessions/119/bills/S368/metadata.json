@@ -6,16 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Budget deficits and national debt",
+    "Business investment and capital",
+    "Competition and antitrust",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Economic performance and conditions",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Industrial policy and productivity",
+    "Inflation and prices",
+    "Judicial review and appeals",
+    "Legislative rules and procedure",
+    "Monetary policy",
+    "Unemployment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Bureaucratic Limitation and Overreach Control Act"
+      "title": "A bill to require congressional approval for rules that are expected to cost not less than $50,000,000 annually, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to require congressional approval for rules that are expected to cost not less than $50,000,000 annually, and for other purposes."
+      "title": "Bureaucratic Limitation and Overreach Control Act"
     }
   ],
   "other_identifiers": [
@@ -127,7 +145,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:33:56.627467Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

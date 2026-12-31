@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting America From Spies Act</strong></p><p>This bill expands the grounds for barring non-U.S. nationals (<em>aliens</em> under federal law) from entering the United States on the basis&nbsp;of espionage or sabotage.</p><p>Currently, an individual is inadmissible if the individual seeks to enter the United States to engage in an act that (1) violates a U.S. law relating to espionage or sabotage; or (2) violates any U.S. law prohibiting the export of goods, technology, or sensitive information. Under the bill, an individual is inadmissible if the individual engages, has engaged, or will engage in such an act or in an act that would violate any U.S. law relating to espionage or sabotage if it occurred in the United States.</p><p>Furthermore, the bill expands these grounds of inadmissibility and other security-related grounds to cover the spouse or child of the barred individual if the act occurred in the last five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "C001118"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:41:48.088359Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

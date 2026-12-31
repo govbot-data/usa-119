@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Family relationships",
+    "Financial services and investments",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Members of Congress",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Insider Trading Act</strong></p><p>This bill generally prohibits Members of Congress and their spouses and dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.</p><p>Specifically, Members of Congress and the spouses and dependent children of Members may not purchase covered investments. Between 7 and 14 days before a Member or a covered spouse or dependent sells a covered investment, the relevant Member must file public notice of the intent to sell with the Clerk of the House of Representatives or the Secretary of the Senate. The Clerk or Secretary must publish this notice online. If the individual decides not to sell the covered investment, the notice must be withdrawn.</p><p>Under the bill, a <em>covered investment</em> is a security issued by a publicly traded company or a comparable economic interest. Some investments are exempt, including interest in a widely held investment fund and certain investments held in a trust.</p><p>Violations of these provisions are subject to a fee and, in the case of a purchase, a requirement to sell the covered investment. The fee must equal the sum of (1) the greater of $2,000 or 10% of the transaction value, and (2) any net gain realized from the transaction during a specified period. The fee may not be paid using campaign donations or Members\u2019 official allowances.</p><p>Certain transactions by covered spouses and dependents are permitted, including&nbsp;trades&nbsp;made as part of employment compensation and the automatic reinvestment of dividends into the same stock or interest.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -215,7 +227,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +239,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-03T04:17:26Z",
     "text_extraction_latest_update": "2026-12-12T16:29:43.859251Z",
-    "text_extraction_from_logs_update": "2026-12-03T04:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-03T04:17:26Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

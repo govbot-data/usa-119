@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Cardiovascular and respiratory health",
+    "Department of Labor",
+    "Emergency medical services and trauma care",
+    "Government employee pay, benefits, personnel management",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases",
+    "Medicaid",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Presidents and presidential powers, Vice Presidents",
+    "Public contracts and procurement",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Freedom from Mandates Act</strong></p><p>This bill nullifies certain executive orders regarding COVID-19 safety and prohibits the Departments of Labor and Health and Human Services (HHS) from taking specified actions with respect to vaccination against COVID-19.</p><p>Specifically, the bill nullifies Executive Order 14042 (relating to ensuring adequate COVID-19 safety protocols for federal contractors) and Executive Order 14043 (requiring COVID-19 vaccination for federal employees).</p><p>Labor may not issue any rule requiring employers to mandate vaccination of employees against COVID-19 or requiring testing of employees who are unvaccinated.</p><p>HHS may not (1) require a health care provider, as a condition of participation in the Medicare or Medicaid program, to mandate vaccination of employees against COVID-19 or require testing of employees who are unvaccinated; or (2) otherwise penalize such a provider for failure to mandate such vaccination or require such testing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:43:35.335590Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

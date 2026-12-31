@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Tax treatment of families"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution commemorates the one-year anniversary of the enactment of tax relief as part of the 2025 reconciliation act. It also expresses support for tax policies that benefit American families, farmers, seniors, small businesses, and workers.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -131,7 +139,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:12:40.899941Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

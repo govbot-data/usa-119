@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>More Homes on the Market Act </strong></p><p>This bill increases the amount of gain from the sale of a principal residence that an individual may exclude from gross income (for federal tax purposes).</p><p>Under the bill, an individual may exclude from gross income gain from the sale of a principal residence of up to $500,000 (currently $250,000), and taxpayers who are married and file a joint federal income tax return may exclude up to $1 million (currently $500,000).&nbsp;The bill also requires these amounts to be adjusted annually for inflation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1568,7 +1573,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1579,6 +1585,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:25:13.840180Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

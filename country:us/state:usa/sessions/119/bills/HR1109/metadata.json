@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Legal fees and court costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Litigation Transparency Act of 2025</strong></p><p>This bill generally requires parties in a civil&nbsp;action&nbsp;to disclose to the court and other named parties the identity of any person (other than counsel) that has a right to receive a payment or thing of value contingent upon the outcome of the civil action. The bill also requires parties to produce the agreement creating the contingent right to payment or a thing of value.</p><p>These requirements apply to claims that are pending on or commenced after this bill's date of enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -376,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -387,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:37:15.351180Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

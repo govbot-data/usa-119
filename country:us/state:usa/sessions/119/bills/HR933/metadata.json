@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Nutrition and diet"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Defending Domestic Orange Juice Production Act of 2025 </strong></p><p>This bill requires finished pasteurized orange juice to contain at least 10% by weight of orange juice soluble solids, exclusive of the solids of any added optional sweetening ingredients. (Current regulations require at least 10.5% by weight of orange juice soluble solids.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -321,7 +330,8 @@
     ],
     "sponsor_bioguides": [
       "F000472"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -332,6 +342,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:56:23.322163Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

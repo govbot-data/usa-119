@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military personnel and dependents",
+    "Veterans' pensions and compensation",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Major Richard Star Act</strong></p><p>This bill allows a veteran with a combat-related disability to receive retirement pay, without reduction, concurrently with their disability compensation. This includes veterans with a combat-related disability and fewer than 20 years of creditable service. (Currently, veterans who receive combat-related special compensation and retirement pay are subject to an offset in retirement pay for concurrent receipt of such benefits.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -3322,7 +3331,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -3333,6 +3343,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:23Z",
     "text_extraction_latest_update": "2026-12-12T18:35:48.928373Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

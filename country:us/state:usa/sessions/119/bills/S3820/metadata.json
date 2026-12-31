@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Soil Conservation And Regeneration Education Act of 2026 or the Soil CARE Act of 2026</strong></p><p>This bill directs the Department of Agriculture (USDA) to establish a training program for soil health management in Natural Resources Conservation Service (NRCS) programs.</p><p>Under the bill,<em> soil health management</em> means land management methods used to increase and balance soil health, such as microbial biomass and macrofauna, for the purpose of improving biological functions, including forming and stabilizing soil structure, cycling nutrients, controlling pests and disease, and degrading or detoxifying contaminants.</p><p>The training program must (1) provide education, resources, and technical support to NRCS personnel and third-party providers on the rapidly evolving methodologies, science, and practices for improving soil health; and (2) assist NRCS personnel and third-party providers in supporting agricultural producers in understanding and implementing soil health management systems that regenerate farmland.</p><p>The training program must be available twice every two years in each NRCS region and include both an online curriculum and in-person training workshops.</p><p>The training program must be developed and delivered through cooperative agreements with entities with soil health management systems expertise and experience working with and training producers.</p><p>The bill includes minimum curriculum requirements for the training program, including specific units on soil health and diversified production systems.</p><p>USDA must review and update the training program curriculum and materials every two years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -116,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:21:28.870522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

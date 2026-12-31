@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Open RAN Outreach Act</strong></p><p>This bill requires the National Telecommunications and Information Administration (NTIA) to conduct outreach and provide technical assistance to small communications network providers regarding the benefits, uses, and challenges of Open Radio Access Network (Open RAN) standards and other open network architectures. (Open RAN is a nonproprietary, standardized network deployment approach that promotes open networks with interoperable equipment and virtualized network operations.)</p><p>The NTIA must also conduct outreach and provide assistance to small providers regarding participation in the Public Wireless Supply Chain Innovation Fund,&nbsp;a competitive grant program that funds efforts to accelerate the development, deployment, and adoption of Open RAN.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -292,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "C001125"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -303,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:57:24.002723Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

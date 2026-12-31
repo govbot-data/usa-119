@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Customs enforcement",
+    "Drug trafficking and controlled substances",
+    "Health technology, devices, supplies",
+    "Jurisdiction and venue",
+    "Manufacturing",
+    "Retail and wholesale trades",
+    "U.S. Sentencing Commission"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -418,7 +427,8 @@
     ],
     "sponsor_bioguides": [
       "M001240"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -429,6 +439,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:10Z",
     "text_extraction_latest_update": "2026-12-12T15:34:15.708352Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

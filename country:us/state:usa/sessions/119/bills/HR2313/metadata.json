@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Government studies and investigations",
+    "Space flight and exploration",
+    "Spacecraft and satellites",
+    "Time and calendar"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -147,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "M001227"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -158,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:39:35.220978Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

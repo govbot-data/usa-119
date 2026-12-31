@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Civil actions and liability",
+    "Criminal investigation, prosecution, interrogation",
+    "Fraud offenses and financial crimes",
+    "Infectious and parasitic diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Recover Fraudulent COVID Funds Act</strong></p><p>This bill extends the statute of limitations (i.e., time limit for bringing a legal action) to 10 years for criminal and civil&nbsp;violations involving specified COVID-19 pandemic relief programs, such as violations involving fraudulent activity.  Under current law, the statute of limitations is generally five years for violations concerning&nbsp;these pandemic-era programs. The Paycheck Protection Program and the Economic&nbsp;Injury Disaster Loan Program currently have 10-year statutes of limitations relating to program&nbsp;fraud.</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -252,7 +263,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -263,6 +275,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:21:26.605954Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

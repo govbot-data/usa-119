@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Corporate finance and management",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Amendment for Crowdfunding Capital Enhancement and Small-business Support Act of 2025 or the ACCESS Act of 2025 </strong></p><p>This bill expands the exemption from certain disclosures applicable to crowdfunding issuers with specified target offering amounts. (Crowdfunding is used to raise capital through a large number of individuals investing potentially small amounts of money.) Under current law, crowdfunding issuers that have target offering amounts of $100,000 or less are not required to make available financial statements reviewed by an independent public accountant. The bill increases that amount to $250,000 and allows the Securities and Exchange Commission to increase this amount to no more than $400,000 upon recommendation of the Office of the Advocate for Small Business Capital Formation and the Office of the Investor Advocate.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Amendment for Crowdfunding Capital Enhancement and Small-business Support Act of 2025"
+      "title": "To amend the Securities Act of 1933 to raise the offering amount threshold for when issuers using the crowdfunding exemption are required to file financial statements reviewed by a public accountant who is independent of the issuer, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Securities Act of 1933 to raise the offering amount threshold for when issuers using the crowdfunding exemption are required to file financial statements reviewed by a public accountant who is independent of the issuer, and for other purposes."
+      "title": "Amendment for Crowdfunding Capital Enhancement and Small-business Support Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -214,7 +223,8 @@
     ],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T20:24:15.364175Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Regional Leadership in Wildland Fire Research Act of 2025</strong></p><p>This bill provides for the establishment of at least seven regional wildland fire research centers to improve the understanding of wildland fire through coordinated research and development.&nbsp;</p><p>Specifically, the Department of Commerce, in coordination with the National Oceanic and Atmospheric Administration and the Forest Service, must establish regional centers at institutions of higher education and land-grant colleges and universities in seven specified regions. Institutions must be selected to host regional centers through a competitive process. Among other priorities, regional centers must develop technologies and tools to understand, monitor, and predict wildland fire, test and operate models to support land management decision-making, and improve the understanding of post-fire risks (e.g., flash flooding). Regional centers must coordinate their research with one another and with other wildland fire research entities, and must make their work and data fully and openly available.&nbsp;</p><p>The bill also establishes a national coordination board to develop technological research priorities and science, data management, and sharing protocols in cooperation with each regional center. The national board must&nbsp;coordinate the activities of regional centers and other research institutions to avoid unnecessary duplication.&nbsp;</p><p>Further, the bill establishes an advisory board at each regional center to advise on research goals and activities, assist with dissemination of research outputs, and ensure coordination of research between regional centers and federal and state land management agencies in the relevant region.&nbsp;</p><p>Finally, the bill sets forth certain reporting requirements with respect to the regional centers\u2019 progress.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:03:41.100870Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

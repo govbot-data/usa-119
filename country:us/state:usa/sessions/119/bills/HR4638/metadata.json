@@ -6,20 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Border security and unlawful immigration",
+    "Crimes against animals and natural resources",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bill to Outlaw Wounding of Official Working Animals Act or the BOWOW Act</strong></p><p>This bill establishes that a&nbsp;non-U.S. national (<em>alien</em> under federal law) convicted of, or who admits to having committed, an offense related to harming animals used in law enforcement is inadmissible and deportable.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
       "title": "BOWOW Act"
-    },
-    {
-      "note": "",
-      "title": "To amend the Immigration and Nationality Act to provide that an alien who has been convicted of harming animals used in law enforcement is inadmissible and deportable, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "BOWOW Act of 2025"
     },
     {
       "note": "",
@@ -28,6 +30,14 @@
     {
       "note": "",
       "title": "Bill to Outlaw Wounding of Official Working Animals Act of 2025"
+    },
+    {
+      "note": "",
+      "title": "BOWOW Act of 2025"
+    },
+    {
+      "note": "",
+      "title": "To amend the Immigration and Nationality Act to provide that an alien who has been convicted of harming animals used in law enforcement is inadmissible and deportable, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -526,7 +536,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -537,6 +548,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:20:06.517825Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

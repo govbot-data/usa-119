@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Mining",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution opens public land for oil and gas leasing in the Arctic National Wildlife Refuge. Specifically, the joint resolution nullifies the <a href=\"https://eplanning.blm.gov/Documents/?id=d90765c9-a7f2-f011-8407-001dd80c29f3&amp;spid=09e2fa78-a8f2-f011-8407-001dd80db62a\">record of decision</a> (ROD) issued by the Bureau of Land Management on December 9, 2024, for the program that leases, develops, produces, and transports oil and gas in and from the Coastal Plain program area within the Arctic National Wildlife Refuge.</p><p>The 2024 ROD that is being nullified by this resolution replaced the 2020 ROD that made all of the approximately 1.6 million acres of the program area available for oil and gas leasing. The 2024 ROD made approximately 1.2 million acres unavailable for leasing or exploration in order to protect and conserve resources and certain uses in these areas. However, the 2024 ROD requires the statutory minimum of 400,000 acres to be made available for oil and gas leasing in a specified lease sale, subject to certain stipulations and operating procedures. Under current law, those acres must be located in the areas with the highest potential for the discovery of hydrocarbons.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This joint resolution opens public land for oil and gas leasing in the&nbsp;Arctic National Wildlife Refuge. Specifically, the joint resolution nullifies the <a href=\"https://eplanning.blm.gov/Documents/?id=d90765c9-a7f2-f011-8407-001dd80c29f3&amp;spid=09e2fa78-a8f2-f011-8407-001dd80db62a\">record of decision</a> (ROD)&nbsp;issued by the Bureau of Land Management&nbsp;on December 9, 2024, for the program that leases, develops, produces, and transports oil and gas in and from the Coastal Plain program area within the Arctic National Wildlife Refuge.</p><p>The 2024 ROD that is being nullified by this resolution replaced the 2020 ROD that made all of the approximately 1.6 million acres of the program area available for oil and gas leasing. The 2024 ROD made approximately 1.2 million acres unavailable for leasing or exploration in order to protect and conserve resources and certain uses in these areas. However, the 2024 ROD requires the statutory minimum of 400,000 acres to be made available for oil and gas leasing in a specified lease sale, subject to certain stipulations and operating procedures. Under current law, those acres must be located in the areas with the highest potential for the discovery of hydrocarbons.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -352,7 +367,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -363,6 +379,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:29:36.602176Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

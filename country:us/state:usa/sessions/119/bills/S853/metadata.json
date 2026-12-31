@@ -6,9 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Economic performance and conditions",
+    "Espionage and treason",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Military procurement, research, weapons development",
+    "Performance measurement",
+    "Product development and innovation",
+    "Public contracts and procurement",
+    "Small business",
+    "Subversive activities",
+    "Technology transfer and commercialization",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Investing in National Next-Generation Opportunities for Venture Acceleration and Technological Excellence"
+    },
     {
       "note": "",
       "title": "This Act may be cited as the"
@@ -16,10 +39,6 @@
     {
       "note": "",
       "title": "A bill to improve the SBIR and STTR programs under the Small Business Act, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "Investing in National Next-Generation Opportunities for Venture Acceleration and Technological Excellence"
     }
   ],
   "other_identifiers": [
@@ -105,7 +124,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:39:46.803630Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

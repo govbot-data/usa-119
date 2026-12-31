@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employment and training programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health programs administration and funding",
+    "Health technology, devices, supplies",
+    "Medical education",
+    "Rural conditions and development",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Obstetrics Readiness Act</strong></p><p>This bill creates and expands federal grant programs within the Health Resources and Services Administration (HRSA) to increase capacity to provide emergency obstetric health services in rural areas or areas without practitioners or facilities specializing in obstetric services.&nbsp;</p><p>Specifically,&nbsp;HRSA must establish a program for providing grants to certain hospitals or&nbsp;consortiums that include hospitals in rural areas or areas with maternal health care professional shortages for training, developing a workforce, and purchasing equipment relating to obstetric emergencies. In addition, the bill requires&nbsp;HRSA\u2019s Alliance for Innovation on Maternal Health Capacity program to provide grants for training on emergency obstetric services for practitioners in rural health care facilities without dedicated obstetric units. HRSA must also establish a pilot program to provide grants to government entities for developing or improving telehealth access programs to support urgent maternal health care in rural facilities without a dedicated obstetric unit.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -555,7 +571,8 @@
     ],
     "sponsor_bioguides": [
       "K000385"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -566,6 +583,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:52:51.026029Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

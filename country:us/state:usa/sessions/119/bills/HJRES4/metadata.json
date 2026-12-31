@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Constitution and constitutional amendments",
+    "Legislative rules and procedure",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -121,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:44:02.320133Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

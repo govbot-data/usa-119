@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Alice Cogswell and Anne Sullivan Macy Act </strong></p><p>This bill expands special education and related services for children and youth who are deaf, hard of hearing, deafdisabled, blind, visually impaired, or&nbsp;deafblind.</p><p>For example, the bill requires states to more specifically identify and evaluate children who are deaf, hard of hearing, deafdisabled, blind, visually impaired, or deafblind to better allow for the provision of appropriate services.</p><p>In addition, a state's closure of a specialized&nbsp;school serving children who are blind or deaf shall result in a reduction of its financial support for special education and related services.</p><p>The bill also authorizes support, including grants for training special education personnel, to prepare individuals to become qualified teachers and early intervention specialists for children who are deaf, hard of hearing,&nbsp;deafdisabled, blind, visually impaired, or deafblind.</p><p>Finally, the bill establishes within the Department of Education the Anne Sullivan Macy Center on Visual Disability and Educational Excellence to better support students with visual disabilities receiving special education and related services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:25:14.741861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

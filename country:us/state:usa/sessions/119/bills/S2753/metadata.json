@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Dams and canals",
+    "Emergency planning and evacuation",
+    "Urban and suburban affairs and development",
+    "Water resources funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -161,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T17:17:57.468568Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

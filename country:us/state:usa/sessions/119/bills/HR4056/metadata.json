@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Repair Abuses of MSP Payments Act or the RAMP Act</b></p> <p>This bill restricts the private right of action against insurance plans that do not provide appropriate primary payment in cases in which Medicare is a secondary payer.</p> <p>Current law allows for a private right of action against primary plans that do not provide appropriate primary payment in cases in which Medicare is a secondary payer; this provision applies to group health plans, workers' compensation plans, automobile or liability insurance plans, and no-fault insurance plans. The bill limits this provision to group health plans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:32:55.668461Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

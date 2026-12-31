@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Repeal CFPB Act</strong></p><p>This bill repeals the Consumer Financial Protection Act of 2010, which established the Consumer Financial Protection Bureau.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "D000032"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:33:48.088584Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

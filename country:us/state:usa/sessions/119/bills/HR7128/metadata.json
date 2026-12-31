@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Insurance industry and regulation",
+    "Life, casualty, property insurance",
+    "State and local government operations",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>TRIA Program Reauthorization Act of 2026</strong></p><p>This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk.</p><p>The bill also increases the amount of property and casualty insurance losses required for certification under the program beginning in 2029 and provides statutory authority for Department of the Treasury public notification requirements regarding the determination process for whether an act qualifies as an act of terrorism under this program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -323,7 +334,8 @@
     ],
     "sponsor_bioguides": [
       "F000474"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -334,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:23:50.544813Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

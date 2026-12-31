@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Data collection, sharing, protection",
+    "Internet, web applications, social media",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T19:46:53.044233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,16 +6,56 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Chemical and biological weapons",
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Conflicts and wars",
+    "Congressional oversight",
+    "Currency",
+    "Detention of persons",
+    "Digital media",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Egypt",
+    "Foreign and international banking",
+    "Foreign loans and debt",
+    "Foreign property",
+    "Human rights",
+    "Immigration status and procedures",
+    "International organizations and cooperation",
+    "Manufacturing",
+    "Middle East",
+    "Militias and paramilitary groups",
+    "Mining",
+    "Multilateral development programs",
+    "Presidents and presidential powers, Vice Presidents",
+    "Reconstruction and stabilization",
+    "Religion",
+    "Rule of law and government transparency",
+    "Sanctions",
+    "Saudi Arabia",
+    "Smuggling and trafficking",
+    "Sovereignty, recognition, national governance and status",
+    "Subversive activities",
+    "Sudan",
+    "Supply chain",
+    "Terrorism",
+    "United Arab Emirates",
+    "United Nations",
+    "Violent crime",
+    "Visas and passports",
+    "War crimes, genocide, crimes against humanity"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Preventing External Aggression and Conflict Escalation in Sudan Act of 2026"
+      "title": "A bill to promote efforts to bring about stability and security in Sudan, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to promote efforts to bring about stability and security in Sudan, and for other purposes."
+      "title": "Preventing External Aggression and Conflict Escalation in Sudan Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -182,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T16:24:35.143583Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

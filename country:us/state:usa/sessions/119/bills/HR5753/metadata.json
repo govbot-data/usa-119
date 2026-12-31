@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Healthy Meals Help Kids Learn Act of 2025</strong></p><p>This bill permanently increases the federal reimbursement rates for the school lunch and breakfast programs of the Department of Agriculture.</p><p>Specifically, beginning&nbsp;November 1, 2025,&nbsp;the bill provides an additional 45 cents per lunch served in the National School Lunch Program and an additional 28 cents per breakfast served in the School Breakfast Program. These amounts must be adjusted annually for inflation beginning July 1, 2026.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -294,7 +299,8 @@
     ],
     "sponsor_bioguides": [
       "M000312"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -305,6 +311,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:42:55.016894Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

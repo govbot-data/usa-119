@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Aquatic ecology",
+    "Biological and life sciences",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Intergovernmental relations",
+    "Marine and coastal resources, fisheries",
+    "Navigation, waterways, harbors",
+    "Pest management",
+    "Research and development",
+    "Technology transfer and commercialization"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -189,7 +202,8 @@
     ],
     "sponsor_bioguides": [
       "H001090"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +214,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-12-12T17:13:03.662616Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

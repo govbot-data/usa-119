@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Digestive and metabolic diseases",
+    "Health promotion and preventive care"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -137,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-01T23:23:59Z",
     "text_extraction_latest_update": "2026-12-12T15:43:20.981771Z",
-    "text_extraction_from_logs_update": "2026-12-01T23:23:59Z"
+    "text_extraction_from_logs_update": "2026-12-01T23:23:59Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

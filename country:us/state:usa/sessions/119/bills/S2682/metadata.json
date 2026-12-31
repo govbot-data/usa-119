@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Veterans' medical care",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Captain Paul W. \u201cBud\u201d Bucha VA Medical Center Act of 2025</strong></p><p>This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul&nbsp;W. \u201cBud\u201d Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. \u201cBud\u201d Bucha VA Medical Center.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -161,6 +171,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:31Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:48Z"
+      }
     }
   ],
   "sponsorships": [
@@ -261,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -270,8 +293,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:31Z",
+    "logs_latest_update": "2026-12-31T13:57:48Z",
     "text_extraction_latest_update": "2026-12-22T13:22:16.412259Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

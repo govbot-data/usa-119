@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Creating Opportunities Now for Necessary and Effective Care Technologies (CONNECT) for Health Act of 2025 or the CONNECT for Health Act of </strong><strong>2025</strong></p><p>This bill expands coverage of telehealth services under Medicare.</p><p>Among other provisions, the bill</p><ul><li>permanently removes geographic restrictions on originating sites (i.e., the location of the beneficiary) and allows the home of the beneficiary to serve as the originating site for all services;</li><li>permanently allows federally qualified health centers and rural health clinics to serve as the distant site (i.e., the location of the health care practitioner); and</li><li>allows the Centers for Medicare &amp; Medicaid Services (CMS) to generally waive coverage restrictions during any public health emergency.</li></ul><p>Additionally, the CMS must post&nbsp;certain information about the effects of Medicare telehealth services on its website, including information about utilization, costs, and the outcome of services.&nbsp;The CMS must also (1) provide resources to health care professionals about&nbsp;the requirements for furnishing telehealth services under Medicare, including with respect to payment, patient privacy, and support for underserved populations; and (2)&nbsp;ensure certain quality measures are applied to telehealth services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -755,7 +760,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -766,6 +772,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:52:01.589742Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

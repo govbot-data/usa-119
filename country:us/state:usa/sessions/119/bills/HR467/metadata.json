@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Health care coverage and access",
+    "Public contracts and procurement",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Foreign Medical Program Modernization Act of 2025</strong></p><p>This bill expands eligibility for care under the Foreign Medical Program of the Department of Veterans Affairs (VA) by removing certain eligibility requirements. The program authorizes the VA to furnish care and services to veterans abroad (i.e., outside any state) for the treatment of service-connected disabilities or as part of a Veteran Readiness and Employment rehabilitation program. The bill expands eligibility for care by removing the requirement that a veteran have a service-connected disability or be participating in a rehabilitation program.</p><p>The bill also requires the VA to update its payment system to allow for reimbursements through electronic fund transfer.</p><p>Under the bill, the VA must assess the feasibility and implications of contracting with an appropriate non-VA entity to build a network of non-VA entities to provide hospital care and medical services abroad under the Foreign Medical Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:29:54.067399Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

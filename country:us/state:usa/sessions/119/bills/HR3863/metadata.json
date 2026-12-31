@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Mental health",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>VA Mental Health Outreach and Engagement Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to offer an annual mental health consultation to veterans who are receiving compensation for a service-connected disability relating to a mental health diagnosis. Additionally, the VA must conduct outreach regarding the availability of such consultations and other mental health services unless a veteran opts out of outreach.</p><p>The bill requires the VA to utilize specified methods in its outreach efforts and to provide annual reports for the four years following the enactment of the bill regarding the outreach methods used to inform veterans about mental health consultations and services.</p><p>The Government Accountability Office must report on the effect of this bill, including by reporting on the number of veterans who received mental health consultations and which outreach methods were most successful in reaching such veterans.</p><p>The bill also extends certain higher loan fee rates through May 12, 2035, under the VA's home loan program. Such rates currently last through June 9, 2034.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,7 +221,8 @@
     ],
     "sponsor_bioguides": [
       "B001315"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -221,6 +233,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:23:41.411289Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

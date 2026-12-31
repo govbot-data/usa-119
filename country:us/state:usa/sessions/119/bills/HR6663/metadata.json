@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Campus Free Speech Restoration Act</strong></p><p>This bill addresses expressive activities (e.g., peacefully assembling, distributing literature, or carrying signs) on college campuses.</p><p>First, the bill generally prohibits a public institution of higher education (IHE) that participates in federal student&nbsp;aid programs from restricting noncommercial expressive activities on campus.</p><p>Further, the bill prohibits a public IHE from receiving federal funds if the Department of Education determines that the public IHE (1) maintains a policy that infringes upon the expressive rights of students; or (2) maintains or enforces time, place, or manner restrictions on expressive activities, except in limited circumstances.</p><p>In addition, the bill prohibits retaliation against an individual because the individual reported or complained about restrictions on expressive activities or participated in an investigation or hearing.</p><p>The bill also requires a private IHE that receives federal funds to provide students with its policies related to expressive rights.</p><p>The bill also establishes a framework for investigating complaints and for IHEs to regain eligibility for federal funds.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001210"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:45:26.097087Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

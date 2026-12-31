@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "State and local courts",
+    "Texas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Local Access to Courts Act or LACA</strong></p><p>This bill adds College Station to the list of places where court must be held in the Galveston Division of the Southern District of Texas.</p><p>Additionally, the bill adds El Centro to the list of places where court must be held in the Southern District of California.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -19,11 +28,11 @@
     },
     {
       "note": "",
-      "title": "Local Access to Courts Act of 2026"
+      "title": "Local Access to Courts Act"
     },
     {
       "note": "",
-      "title": "Local Access to Courts Act"
+      "title": "Local Access to Courts Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -194,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "M001157"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:50Z",
     "text_extraction_latest_update": "2026-12-12T19:08:51.364881Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

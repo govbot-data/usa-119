@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health care coverage and access"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -174,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "G000601"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:33:29.060773Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

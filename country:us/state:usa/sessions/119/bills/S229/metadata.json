@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Civil actions and liability",
+    "Department of Health and Human Services",
+    "Health care costs and insurance",
+    "Marketing and advertising",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title XI of the Social Security Act to require that direct-to-consumer advertisements for prescription drugs and biological products include an appropriate disclosure of pricing information."
+      "title": "Drug-price Transparency for Consumers Act of 2025"
     },
     {
       "note": "",
-      "title": "Drug-price Transparency for Consumers Act of 2025"
+      "title": "A bill to amend title XI of the Social Security Act to require that direct-to-consumer advertisements for prescription drugs and biological products include an appropriate disclosure of pricing information."
     }
   ],
   "other_identifiers": [
@@ -179,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:46:22.120125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

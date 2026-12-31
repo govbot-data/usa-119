@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Government trust funds",
+    "Land use and conservation",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Wyoming Education Trust Modernization Act</strong></p><p>This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest.</p><p>By way of background, Congress created the fund when Wyoming became a state by granting certain federal lands to be held in a trust for the state. Proceeds from school trust land sales, exchanges, or disposals are deposited into the fund to support public schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,6 +221,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:30Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:45Z"
+      }
     }
   ],
   "sponsorships": [
@@ -338,7 +360,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -347,8 +370,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:30Z",
+    "logs_latest_update": "2026-12-31T13:57:45Z",
     "text_extraction_latest_update": "2026-12-22T13:20:54.622581Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

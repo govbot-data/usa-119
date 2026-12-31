@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employee leave",
+    "Government employee pay, benefits, personnel management",
+    "Health personnel",
+    "National and community service"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill entitles officers of the U.S. Public Health Service (USPHS) Commissioned Corps to the same leave benefits provided to officers of the armed forces.</p><p>Specifically, the bill expands the leave available to USPHS officers with respect to parental leave, emergency leave, and rest and&nbsp;recuperation leave.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -395,7 +405,8 @@
     ],
     "sponsor_bioguides": [
       "H001085"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -406,6 +417,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:10Z",
     "text_extraction_latest_update": "2026-12-25T12:52:56.194965Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

@@ -6,7 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Connecticut",
+    "Crimes against animals and natural resources",
+    "Department of the Interior",
+    "Economic performance and conditions",
+    "Georgia",
+    "Intergovernmental relations",
+    "Land use and conservation",
+    "Legal fees and court costs",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "New Hampshire",
+    "New Jersey",
+    "New York State",
+    "North Carolina",
+    "Parks, recreation areas, trails",
+    "Pennsylvania",
+    "Public-private cooperation",
+    "Social work, volunteer service, charitable organizations",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -150,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "B001292"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:50:16.149234Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

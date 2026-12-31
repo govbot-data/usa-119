@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Community life and organization",
+    "Congressional tributes",
+    "Louisiana",
+    "Religion"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +98,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:08Z",
     "text_extraction_latest_update": "2026-12-12T19:52:50.542831Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

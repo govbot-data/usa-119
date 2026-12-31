@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong></strong>This joint resolution proposes a constitutional amendment authorizing Congress and the states to (1) regulate and impose reasonable viewpoint-neutral limitations on the raising and spending of money by candidates and others to influence elections; and (2) regulate and enact public campaign financing systems, including those designed to restrict the influence of private wealth by offsetting the raising and spending of money by candidates and others with increased public funding. </p> <p>The amendment grants Congress and the states the power to implement and enforce this amendment by legislation. They are allowed to distinguish between natural persons and corporations or other artificial entities created by law, including by prohibiting such entities from spending money to influence elections.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1158,7 +1163,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1169,6 +1175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T20:44:31.751524Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Building construction",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Clean Air and Building Infrastructure Improvement Act</strong></p><p>This bill requires the Environmental Protection Agency (EPA) to publish timely guidance related to regulations on national ambient air quality standards (NAAQS) and exempts certain preconstruction permits from the 2024 fine particulate matter standard under the Clean Air Act.</p><p>First, the bill requires the EPA to concurrently publish final regulations and guidance on the implementation of the regulations when it publishes any final rule establishing or revising&nbsp;NAAQS. If the EPA fails to publish the final regulations and guidance for the new or revised NAAQS, the updated standard must not apply to the review and disposition of a preconstruction permit application until the EPA publishes the final regulations and guidance. (A preconstruction permit is a permit required under the Clean Air Act for the construction or modification of a stationary source and includes permits issued by the EPA or a state, local, or tribal permitting authority.)</p><p>Further, the bill exempts the review and disposition of&nbsp;preconstruction permit applications from the 2024 fine particulate matter standard if (1) an application is complete on or before the date the area involved is officially designated as a nonattainment, attainment, or unclassifiable area; or (2) the permitting authority publishes notice of a draft permit before the date that is 60 days after a final area designation is made.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -250,7 +265,8 @@
     ],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -261,6 +277,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:30:02.146668Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

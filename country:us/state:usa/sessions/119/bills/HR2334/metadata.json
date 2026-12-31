@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal preemption",
+    "Military personnel and dependents",
+    "Property rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill amends the Servicemembers Civil Relief Act to preempt state laws that establish squatter\u2019s rights for premises owned by a servicemember in situations where the premises is occupied by a squatter during a period of military service of the servicemember.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Servicemembers Civil Relief Act to preempt any squatter's rights established by State law regarding real property owned by a member of the uniformed services."
+      "title": "To amend the Servicemembers Civil Relief Act to preempt any squatter\u2019s rights established by State law regarding real property owned by a member of the uniformed services."
     },
     {
       "note": "",
-      "title": "To amend the Servicemembers Civil Relief Act to preempt any squatter\u2019s rights established by State law regarding real property owned by a member of the uniformed services."
+      "title": "To amend the Servicemembers Civil Relief Act to preempt any squatter's rights established by State law regarding real property owned by a member of the uniformed services."
     }
   ],
   "other_identifiers": [
@@ -316,7 +325,8 @@
     ],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -327,6 +337,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:27:54.407507Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

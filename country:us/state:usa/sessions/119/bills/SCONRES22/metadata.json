@@ -6,7 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Budget deficits and national debt",
+    "Budget process",
+    "Disability assistance",
+    "Government information and archives",
+    "Government trust funds",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Postal service",
+    "Senate",
+    "Social security and elderly assistance",
+    "U.S. Postal Service"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -112,7 +124,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:42:50.626107Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

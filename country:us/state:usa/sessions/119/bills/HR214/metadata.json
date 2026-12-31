@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "District of Columbia",
+    "Intergovernmental relations",
+    "Legislative rules and procedure",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>District of Columbia Legislative Home Rule Act</strong></p><p>This bill eliminates the authority of Congress to nullify recently enacted laws of the District of Columbia (DC).</p><p>Current law generally provides Congress with a 30-day period in which to review and nullify measures enacted by the DC Council (60 days for measures involving criminal law).&nbsp;An enacted measure is nullified if Congress passes and&nbsp;the President signs a joint resolution of disapproval. If there is no congressional action during the review period, the measure becomes law.</p><p>The bill eliminates this&nbsp;congressional review period and process.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +116,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:32:14.599972Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

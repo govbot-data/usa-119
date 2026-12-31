@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Government studies and investigations",
+    "Health personnel",
+    "Health promotion and preventive care",
+    "Medicaid",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Nursing",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Kids' Access to Primary Care Act of 2025</strong><strong></strong></p><p>This bill modifies payments for Medicaid primary care services. Specifically, the bill applies a Medicare payment rate floor to Medicaid primary care services that are provided after the date of enactment of the bill and extends the payment rate to additional types of practitioners (e.g., obstetricians).</p><p>The Centers for Medicare &amp; Medicaid Services must conduct a study on the number of children enrolled in Medicaid, the number of providers receiving payment for primary care services, and associated payment rates before and after the bill's implementation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -195,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "S001216"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -206,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:08:37.151687Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

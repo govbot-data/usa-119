@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "California",
+    "Congressional oversight",
+    "Ecology",
+    "Environmental assessment, monitoring, research",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intergovernmental relations",
+    "Lakes and rivers",
+    "Land use and conservation",
+    "Livestock",
+    "Motor vehicles",
+    "Parks, recreation areas, trails",
+    "Pedestrians and bicycling",
+    "Public utilities and utility rates",
+    "Solid waste and recycling",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -111,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -122,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:42:37.005006Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Labor market"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "AI Workforce Assessment and Research Enhancement Act"
+      "title": "To direct the Bureau of Labor Statistics to report on the usage of artificial intelligence in the workplace."
     },
     {
       "note": "",
-      "title": "To direct the Bureau of Labor Statistics to report on the usage of artificial intelligence in the workplace."
+      "title": "AI Workforce Assessment and Research Enhancement Act"
     }
   ],
   "other_identifiers": [
@@ -160,7 +165,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-12-12T19:14:18.468888Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

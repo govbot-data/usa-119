@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Business investment and capital",
+    "Financial services and investments",
+    "Higher education",
+    "Marketing and advertising",
+    "Securities",
+    "Securities and Exchange Commission (SEC)",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Helping Angels Lead Our Startups Act of 2025 or the HALOS Act of 2025</strong></p><p>This bill directs the Securities and Exchange Commission (SEC) to exempt presentations and communications (e.g., product demonstrations) made at certain events from advertising and solicitation restrictions under Regulation D. (Regulation D exempts certain securities offerings from SEC registration requirements but prohibits general solicitation or general advertising with respect to such offerings.)</p><p>Under the bill, this prohibition does not apply to events where presentations or communications are made by or on behalf of an issuer, if</p><ul><li>the advertising does not refer to any specific offering of securities by the issuer;</li><li>the event sponsor does not provide investment recommendations or advice to attendees, engage in investment negotiations with attendees, charge certain fees, or receive certain compensation; and</li><li>no specific information regarding a securities offering is communicated beyond&nbsp;the type and amount of securities being offered, the unsubscribed amount, and the intended use of proceeds from the offering.</li></ul><p>Exempt events must involve participation by more than one issuer and must be sponsored by specified entity types, including <em>angel investor groups</em> unconnected to broker dealers or investment advisors. Such events generally may not be held in facilities owned or operated by a religious organization. If such an event is virtual, online participation must be limited to investors associated with the sponsor organization, accredited investors, or individuals invited to the event based on industry or investment experience.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Helping Angels Lead Our Startups Act of 2025"
+      "title": "To require the Securities and Exchange Commission to revise rules relating to general solicitation or general advertising to allow for presentations or other communication made by or on behalf of an issuer at certain events, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Securities and Exchange Commission to revise rules relating to general solicitation or general advertising to allow for presentations or other communication made by or on behalf of an issuer at certain events, and for other purposes."
+      "title": "Helping Angels Lead Our Startups Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -289,7 +303,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +315,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:36:47.715541Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

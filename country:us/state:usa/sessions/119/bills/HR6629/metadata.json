@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Building construction",
+    "Congressional oversight",
+    "Historic sites and heritage areas",
+    "Military education and training",
+    "Military facilities and property"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -110,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "E000301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:48:25.667693Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

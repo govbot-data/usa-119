@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Deregulating Restrictions on Interstate Vehicles and Eighteen-wheelers Act or the DRIVE Act</strong></p><p>This bill prohibits the Federal Motor Carrier Safety Administration (FMCSA) from issuing any rule or regulation to require a commercial motor vehicle to be equipped with a speed limiting device set to a maximum speed.&nbsp;The&nbsp;FMCSA issued an advance notice of supplemental proposed rulemaking on this subject on May 4, 2022.</p><p>A commercial motor vehicle includes a vehicle operating in interstate commerce that&nbsp;(1) has a gross vehicle weight of 10,001 pounds or more, (2) is designed or used to transport more than 8 passengers&nbsp;for compensation,  (3) is designed or used to transport more than 15 passengers and is not used to transport passengers for compensation, or (4) is used to transport certain quantities of hazardous materials.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit the Administrator of the Federal Motor Carrier Safety Administration from issuing a rule or promulgating a regulation requiring certain commercial motor vehicles to be equipped with speed limiting devices, and for other purposes."
+      "title": "Deregulating Restrictions on Interstate Vehicles and Eighteen-wheelers Act"
     },
     {
       "note": "",
-      "title": "Deregulating Restrictions on Interstate Vehicles and Eighteen-wheelers Act"
+      "title": "A bill to prohibit the Administrator of the Federal Motor Carrier Safety Administration from issuing a rule or promulgating a regulation requiring certain commercial motor vehicles to be equipped with speed limiting devices, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -173,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:41:28.618761Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

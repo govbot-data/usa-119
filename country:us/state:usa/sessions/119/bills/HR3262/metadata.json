@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nurses for Under-Resourced Schools Everywhere Act or the NURSE Act</strong></p><p>This bill establishes a demonstration grant program through which the Department of Education&nbsp;must award matching funds to increase the number of school nurses in public elementary and secondary schools served by a local educational agency in which at least 20% of students are eligible to participate in the National School Lunch Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "T000468"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:39:27.214872Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

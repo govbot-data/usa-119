@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tech to Save Moms Act</strong></p><p>This bill supports the use of technology to improve, and address disparities in, maternal health outcomes.</p><p>Specifically, the Center for Medicare and Medicaid Innovation may test telehealth models to screen and treat common pregnancy-related complications for Medicaid enrollees.</p><p>In addition, the Department of Health and Human Services (HHS) must award grants to</p><ul><li>evaluate and expand the use of technology-enabled collaborative learning models by entities that provide services to pregnant and postpartum individuals in medically underserved areas or from certain populations, and</li><li>reduce racial and ethnic disparities in maternal health outcomes by increasing access to digital tools.</li></ul><p>HHS must also contract with the National Academies of Sciences, Engineering, and Medicine to study the use of technology in maternal health care.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -331,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -342,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:47:09.948888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

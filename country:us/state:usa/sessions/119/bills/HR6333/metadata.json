@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Consumer affairs",
+    "Digital media",
+    "Family relationships",
+    "Federal preemption",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Product safety and quality",
+    "State and local government operations",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -135,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "A000148"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:32:32.462982Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

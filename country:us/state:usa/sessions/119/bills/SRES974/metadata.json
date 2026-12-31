@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Accidents",
+    "Commemorative events and holidays",
+    "Motor vehicles",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "W000790"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-01T23:23:48Z",
     "text_extraction_latest_update": "2026-12-12T17:29:39.241364Z",
-    "text_extraction_from_logs_update": "2026-12-01T23:23:48Z"
+    "text_extraction_from_logs_update": "2026-12-01T23:23:48Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

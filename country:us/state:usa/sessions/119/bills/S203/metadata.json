@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Family planning and birth control",
+    "Health facilities and institutions",
+    "Health programs administration and funding",
+    "Sex and reproductive health",
+    "Social work, volunteer service, charitable organizations",
+    "Tax-exempt organizations",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Defund Planned Parenthood Act</strong></p><p>This bill prohibits providing federal funding to Planned Parenthood Federation of America or its affiliates.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -196,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -207,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T20:40:04.207210Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Health facilities and institutions",
+    "Higher education",
+    "Rural conditions and development",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Rural Hospital Cybersecurity Enhancement Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to create a workforce development strategy to address the need for cybersecurity professionals in rural hospitals.</p><p>Among other topics, the strategy must consider (1) partnerships&nbsp;between rural hospitals, hospitals that are not rural hospitals, educational institutions, and private nonprofit or for-profit entities; and (2)&nbsp;the development of a cybersecurity curriculum for use in rural educational institutions.&nbsp;HHS must annually brief Congress on the strategy and any programs or initiatives established thereunder.</p><p>Additionally,&nbsp;HHS must disseminate free materials that rural hospitals may use to train staff about cybersecurity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:23:19.562845Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

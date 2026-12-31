@@ -6,9 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Detention of persons",
+    "Licensing and registrations",
+    "Transportation employees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill directs the Transportation Security Administration (TSA) to develop guidelines to improve access to a Transportation Worker Identification Credential (TWIC) for prisoners prior to their release.</p><p>Specifically,&nbsp;TSA must develop guidelines to assist individuals in federal, state, and local prisons in (1) pre-applying or preparing an application for&nbsp;a TWIC card; and (2) requesting an appeal or waiver of a preliminary determination of ineligibility for a TWIC card.</p><p>As background, a TWIC card is required by the Maritime Transportation Security Act for workers who need access to secure areas of U.S. maritime facilities and vessels. TSA conducts a background check to determine a person\u2019s eligibility and issues the credential.</p>"
+    }
+  ],
   "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Administrator of the Transportation Security Administration to develop certain guidelines to improve access to the Transportation Worker Identification Credential program."
+    },
     {
       "note": "",
       "title": "TWICE Act"
@@ -16,10 +31,6 @@
     {
       "note": "",
       "title": "To require the Administrator of the Transportation Security Administration of the United States to develop guidelines to improve returning citizens' access to the Transportation Worker Identification Credential program, to assist individuals in custody of Federal, State, and local prisons in pre-applying or preparing applications for Transportation Worker Identification Credential cards, and to assist individuals requesting an appeal or waiver of preliminary determination of ineligibility, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "To require the Administrator of the Transportation Security Administration to develop certain guidelines to improve access to the Transportation Worker Identification Credential program."
     }
   ],
   "other_identifiers": [
@@ -384,7 +395,8 @@
     ],
     "sponsor_bioguides": [
       "C001125"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -395,6 +407,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:34Z",
     "text_extraction_latest_update": "2026-12-12T16:19:16.563690Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:34Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:34Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

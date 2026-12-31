@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Freedom of information",
+    "Government studies and investigations",
+    "Higher education",
+    "Human rights",
+    "Internet, web applications, social media",
+    "Iran",
+    "Middle East",
+    "Performance measurement",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -331,7 +346,8 @@
     ],
     "sponsor_bioguides": [
       "M001243"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -342,6 +358,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T15:39:06.875120Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

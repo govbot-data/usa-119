@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional Budget Office (CBO)",
+    "Congressional oversight",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health programs administration and funding",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Healthy Equipping And Lending Technical Help Panel Act or the HEALTH Panel Act</strong></p><p>This bill provides statutory authority for the Panel of Health Advisors within the Congressional Budget Office (CBO). The panel provides expertise and recommendations to the CBO to support&nbsp;its analysis and cost estimates relating to health and healthcare.</p><p>The bill requires the panel to&nbsp;report to&nbsp;the House and Senate Budget Committees on&nbsp;the recommendations the panel provided to the CBO and how the CBO utilized such recommendations. The CBO must publish this report on its website.</p><p>The bill also requires&nbsp;the panel to consist of 15 members serving three-year terms. The respective chairs and ranking minority members of the House and Senate Budget Committees, and the director of the CBO, must&nbsp;each appoint three members to the panel.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Congressional Budget and Impoundment Control Act of 1974 to codify the Panel of Health Advisors within the Congressional Budget Office, and for other purposes."
+      "title": "Healthy Equipping And Lending Technical Help Panel Act"
     },
     {
       "note": "",
-      "title": "Healthy Equipping And Lending Technical Help Panel Act"
+      "title": "To amend the Congressional Budget and Impoundment Control Act of 1974 to codify the Panel of Health Advisors within the Congressional Budget Office, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -109,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:13:49.769147Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

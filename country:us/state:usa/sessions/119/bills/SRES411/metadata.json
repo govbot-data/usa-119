@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Higher education",
+    "School administration",
+    "School athletics"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution supports the designation of the week of September 22-September 26, 2025, as National Hazing Awareness Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:24Z",
     "text_extraction_latest_update": "2026-12-22T13:19:57.122363Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

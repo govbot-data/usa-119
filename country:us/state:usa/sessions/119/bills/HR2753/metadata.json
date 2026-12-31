@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Hands Off Medicaid and SNAP Act of 2025</strong></p><p>This bill establishes a budget point of order against considering budget reconciliation legislation in the House or the Senate that (1) reduces enrollment or benefits for individuals enrolled in the Medicaid program, or (2) reduces eligibility or benefits for households that participate in the Supplemental Nutrition Assistance Program (SNAP).</p><p>(Under current law, reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.)</p><p>The point of order expires on January 20, 2029.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -474,7 +479,8 @@
     ],
     "sponsor_bioguides": [
       "B001296"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -485,6 +491,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:58:17.477463Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Teaching, teachers, curricula",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of Career and Technical Education Month to celebrate career and technical education across the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -540,7 +552,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -551,6 +564,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:07Z",
     "text_extraction_latest_update": "2026-12-12T18:10:24.117377Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:07Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:07Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

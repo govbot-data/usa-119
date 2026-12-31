@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Wildfire Grid Resiliency Act</b></p> <p>This bill requires the Office of Cybersecurity, Energy Security, and Emergency Response of the Department of Energy (DOE) to carry out a Resilience Accelerator Demonstration Program. Under the program, the office must make awards to DOE's National Laboratories for projects that demonstrate innovative technologies to improve the electric grid's resilience to wildfires, such as technologies for monitoring vegetation management or enhancing the safety of first responders who respond to electric grid emergencies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:01:29.534421Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Building construction",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Electric power generation and transmission",
+    "Energy prices",
+    "Government information and archives",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Public participation and lobbying",
+    "Public utilities and utility rates"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This bill makes a variety of changes to permitting requirements under the&nbsp;<a href=\"https://www.congress.gov/bill/119th-congress/house-bill/2347/text\">Bipartisan American Affordability and Jobs Act of 2026</a>, including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers)&nbsp;pay more for electricity infrastructure.</p><p>The bill exempts facilities or equipment that are primarily used to provide certain internet access, cable access, or telecommunications services from ratepayer protections that require large computational load sites (rather than consumers) to pay for grid infrastructure.</p><p>The bill also (1) allows the Federal Energy Regulatory Commission (FERC) to&nbsp;condition permits for constructing electric transmission facilities on permit holders restoring land following construction; (2) directs FERC to require corrective action if permit holders fail to comply with land preservation, restoration, or mitigation requirements or conditions; and (3) establishes standards of conduct that permit applicants must follow when communicating with affected landowners, including holding public meetings.</p><p>The bill requires federal authorizations or permits under the National Environmental Policy Act (NEPA) to be made public.</p><p>Finally, the bill&nbsp;aligns the standards for what triggers review under NEPA and the National Historic Preservation Act (NHPA) by further narrowing the types of actions or projects subject to review under NHPA to those within an agency's control.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -364,7 +380,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -375,6 +392,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:30Z",
     "text_extraction_latest_update": "2026-12-22T13:22:18.803788Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

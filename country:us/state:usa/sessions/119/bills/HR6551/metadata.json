@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Financial crises and stabilization",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>New Bank Application Numbers Knowledge Act of 2025 or the New BANK Act of 2025</strong></p><p>This bill requires annual reporting on new banks, credit unions, and other similar financial institutions. Specifically, various federal regulatory authorities must publish reports on the number of applications received for new institutions, the number of applications approved or denied, the mean and median length of time for approval, and common reasons for unsuccessful application outcomes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -179,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:44:05.513626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

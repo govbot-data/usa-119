@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Currency",
+    "Museums, exhibitions, cultural centers",
+    "Terrorism",
+    "U.S. history",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>25th Anniversary of 9/11 Commemorative Coin Act</strong></p><p>This bill directs the Department of the Treasury to mint and issue coins to commemorate the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and the establishment of the National September 11 Memorial and Museum at the World Trade Center.</p><p>The sale of all coins issued under this bill must include a surcharge to be paid to the National September 11 Memorial and Museum at the World Trade Center to support operations and maintenance. However, if the issuance of this commemorative coin exceeds certain annual limits, no surcharge may be included.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,6 +191,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:29Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:48Z"
       }
     }
   ],
@@ -3005,7 +3028,8 @@
     ],
     "sponsor_bioguides": [
       "G000599"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -3014,8 +3038,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:29Z",
+    "logs_latest_update": "2026-12-31T13:57:48Z",
     "text_extraction_latest_update": "2026-12-22T13:22:53.815363Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

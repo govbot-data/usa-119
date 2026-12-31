@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional officers and employees",
+    "Legislative rules and procedure",
+    "Members of Congress"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Citizen Legislature Anti-Corruption Reform of Congress Act"
+      "title": "To prohibit a single bill or joint resolution presented by Congress to the President from containing multiple subjects and to require the equal application of laws to Members of Congress."
     },
     {
       "note": "",
-      "title": "To prohibit a single bill or joint resolution presented by Congress to the President from containing multiple subjects and to require the equal application of laws to Members of Congress."
+      "title": "Citizen Legislature Anti-Corruption Reform of Congress Act"
     }
   ],
   "other_identifiers": [
@@ -93,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:21:12.617200Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

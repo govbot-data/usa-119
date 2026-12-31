@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil disturbances",
+    "Congressional-executive branch relations",
+    "Government buildings, facilities, and property",
+    "Government ethics and transparency, public corruption",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Presidents and presidential powers, Vice Presidents",
+    "Protest and dissent",
+    "Subversive activities",
+    "U.S. Capitol"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expunges the January 13, 2021, impeachment of President Trump.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -182,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "G000596"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:18:23.817343Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

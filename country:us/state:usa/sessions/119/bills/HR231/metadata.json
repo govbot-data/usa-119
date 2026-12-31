@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arizona",
+    "California",
+    "Colorado",
+    "Congressional oversight",
+    "Nevada",
+    "New Mexico",
+    "Utah",
+    "Water resources funding",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Colorado River Basin System Conservation Extension Act of 2025</strong></p><p>This bill extends through FY2026 the Bureau of Reclamation's pilot projects&nbsp;to increase water levels in the Upper Colorado River Basin and Lake Mead due to drought conditions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -204,7 +219,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:18Z",
     "text_extraction_latest_update": "2026-12-29T14:45:52.379116Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:18Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:18Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

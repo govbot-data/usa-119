@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Wetlands Conservation and Access Improvement Act of 2025</strong></p><p>This act extends until FY2033 a requirement for the interest earned on certain funds held in the Federal Aid to Wildlife Restoration Fund to be distributed to states for carrying out certain wildlife conservation and restoration programs. Specifically, the act extends the period in which the interest earned on revenue generated from excise taxes on certain firearms, ammunition, and archery equipment must be used for wildlife conservation and restoration programs established under the North American Wetlands Conservation Act. This requirement was set to expire at the beginning of FY2026. In the absence of this requirement, this funding would be distributed to states, according to a formula, for (1) wildlife restoration, (2) hunter education and safety, (3) multistate conservation grants, and (4) administrative costs.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Wetlands Conservation and Access Improvement Act of 2025</strong></p><p>This act extends until FY2033 a requirement for the interest earned on&nbsp;certain funds&nbsp;held in the Federal Aid to Wildlife Restoration Fund to be distributed to&nbsp;states for carrying out certain&nbsp;wildlife conservation and restoration programs. Specifically, the act extends the period in which the interest earned on revenue generated from&nbsp;excise taxes on certain firearms, ammunition, and archery equipment must be used for&nbsp;wildlife conservation and restoration programs established under the North American Wetlands Conservation Act. This requirement was set to expire at the beginning of FY2026. In the absence of this requirement, this funding would be distributed&nbsp;to states, according to a formula,&nbsp;for (1) wildlife restoration, (2) hunter education and safety, (3) multistate conservation grants, and (4) administrative costs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -443,7 +454,8 @@
     ],
     "sponsor_bioguides": [
       "H001100"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -454,6 +466,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:48:37.548121Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

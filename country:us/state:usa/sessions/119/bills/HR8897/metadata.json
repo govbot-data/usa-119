@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Child safety and welfare",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Travel for American Families Act</strong></p><p>This bill directs the Transportation Security Administration (TSA) to establish a pilot program to implement alternative security screenings for passengers traveling with children who are 12 years old and younger.&nbsp;&nbsp;</p><p>Specifically,&nbsp;TSA must implement alternative security screening lanes and security screening approaches for passengers traveling with children in order to&nbsp;support and facilitate the ease of travel for these passengers.</p><p>TSA must implement the pilot program at a minimum of five airports, with priority given to airports that have a high volume of passengers traveling with children.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -319,7 +328,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -330,6 +340,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:37:54.951926Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

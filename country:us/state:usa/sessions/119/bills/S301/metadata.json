@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Border security and unlawful immigration",
+    "Department of Defense",
+    "Executive agency funding and structure",
+    "Intelligence activities, surveillance, classified information",
+    "Military personnel and dependents",
+    "Military procurement, research, weapons development",
+    "Motor vehicles"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -87,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:31:03.984230Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

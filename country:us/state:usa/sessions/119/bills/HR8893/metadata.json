@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Data collection, sharing, protection",
+    "Digital media",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Consumers from Deceptive AI Act</strong></p><p>This bill requires the National Institute of Standards and Technology (NIST) to establish task forces to support the development of technical standards and guidelines for identifying content created using artificial intelligence (AI).</p><p>Specifically, the task forces must address (1) identifying and labeling audio, visual, or text-based content created or substantially modified using generative AI; and (2) providing content provenance metadata, watermarking, digital fingerprinting, and other relevant technical measures. (<em>Content provenance</em> is information about the origin and history of digital content.)</p><p>The task forces must consider issuing guidance for online platforms on storing and displaying content provenance data and metadata in a manner that preserves privacy (e.g., by informing users when they are sharing content that contains content provenance data or metadata).</p><p>To the extent possible, the output of these task forces should inform the development of technical standards by private, consensus organizations.</p><p>The task forces must report to NIST within a specified period with recommendations related to relevant technical standards and guidance. They must also periodically report to Congress on their activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -179,7 +195,8 @@
     ],
     "sponsor_bioguides": [
       "F000477"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:02:13.814999Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

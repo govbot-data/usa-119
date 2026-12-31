@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Congressional oversight",
+    "Crime prevention",
+    "Crime victims",
+    "Crimes against children",
+    "Government information and archives",
+    "Human trafficking",
+    "Smuggling and trafficking"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Preventing Child Trafficking Act of 2025</strong></p><p>This bill requires the Office for Victims of Crime (OVC) within the Department of Justice, in coordination with the Office on Trafficking in Persons (OTIP) within the Department of Health and Human Services, to continue implementing the anti-trafficking recommendations contained in the Government Accountability Office's report titled <em>Child Trafficking: Addressing Challenges to Public Awareness and Survivor Support</em>.</p><p>Specifically, the bill requires the OVC and OTIP to collaborate to (1) develop and implement strategies to prevent child trafficking and support child trafficking survivors; and (2) establish achievable performance goals and targets for anti-trafficking programs for children.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -182,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:36:39.028460Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

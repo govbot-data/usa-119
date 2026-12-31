@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Commerce",
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "BIS Strategic Talent Recruitment to Enhance National Guardrails for Technological Handling Act"
+      "title": "To authorize the Under Secretary of Commerce for Industry and Security to appoint certain personnel in order to attract highly qualified experts, and for other purposes."
     },
     {
       "note": "",
-      "title": "To authorize the Under Secretary of Commerce for Industry and Security to appoint certain personnel in order to attract highly qualified experts, and for other purposes."
+      "title": "BIS Strategic Talent Recruitment to Enhance National Guardrails for Technological Handling Act"
     }
   ],
   "other_identifiers": [
@@ -171,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "S001229"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:33:13.449292Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Family relationships",
+    "Higher education",
+    "Student aid and college costs",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Purple Heart Veterans Education Act of 2025</strong></p><p>This bill authorizes certain Purple Heart recipients to elect to transfer to one or more eligible dependents (e.g., a spouse or child) unused portions of such recipients\u2019 entitlement to Post-9/11 GI Bill educational assistance. This authority specifically applies to veterans who are awarded the Purple Heart for service in the Armed Forces occurring on or after September 11, 2001, and who have been discharged or released from active service.</p><p>Under the bill, the total number of months of entitlement transferred by a Purple Heart recipient may not exceed 36 months. Additionally, the Purple Heart recipient may modify or revoke any unused portion of the transferred entitlement by submitting written notice.</p><p>A transferred entitlement may not be treated as marital property or marital assets in divorce or other civil proceedings.</p><p>The death of the Purple Heart recipient must not affect the use of the entitlement by the individual who receives the transferred entitlement.</p><p>In the event of an overpayment of educational assistance, the Purple Heart recipient and the transferee of the entitlement must be held jointly and severally liable for the amount.</p><p>The bill requires the VA and DOD to coordinate to facilitate the transfer of entitlements under the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -253,7 +264,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -264,6 +276,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:38:01.693126Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

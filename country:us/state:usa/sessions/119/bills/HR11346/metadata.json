@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Criminal procedure and sentencing",
+    "District of Columbia",
+    "Firearms and explosives",
+    "Intergovernmental relations",
+    "Juvenile crime and gang violence",
+    "State and local government operations",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -161,7 +170,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000603"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:23Z",
     "text_extraction_latest_update": "2026-12-22T13:21:15.723698Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

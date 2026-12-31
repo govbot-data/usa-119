@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Department of Transportation",
+    "Government studies and investigations",
+    "Pipelines",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -206,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "J000310"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:56:43.710084Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

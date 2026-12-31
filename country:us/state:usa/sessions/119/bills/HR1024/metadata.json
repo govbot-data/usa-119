@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Kazakhstan",
+    "Normal trade relations, most-favored-nation treatment",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>US-Kazakhstan Trade Modernization Act</strong></p><p>This bill addresses trade between the United States and&nbsp;Kazakhstan.&nbsp;</p><p>Specifically, the bill authorizes the President to determine that&nbsp;Section 402 of the Trade Act of 1974 (commonly known as the Jackson-Vanik amendment) does not apply to Kazakhstan. The Jackson-Vanik amendment&nbsp;denies normal trade relations (NTR) status to some current and former&nbsp;nonmarket economy countries unless they comply with certain freedom-of-emigration requirements. Under a provision of this amendment, the President may&nbsp;extend NTR status to a country affected by the amendment by waiving the freedom-of-emigration requirements or determining that the country is not in violation of those requirements, subject to an annual review.&nbsp;Kazakhstan has received temporary NTR status since 1992.</p><p>Additionally, the bill authorizes the President to extend&nbsp;permanent NTR status to  Kazakhstan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -441,7 +451,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -452,6 +463,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:44:07.082787Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

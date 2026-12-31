@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer affairs",
+    "Consumer credit",
+    "Detention of persons",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fair Credit for American Hostages Act&nbsp;of 2025</strong></p><p>This bill prohibits a consumer reporting agency from including adverse credit information on a consumer's credit report from an event that occurred during a time when that consumer was held hostage or wrongfully detained abroad.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -148,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:43:04.431049Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

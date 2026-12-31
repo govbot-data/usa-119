@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Repeal the NFA Act </strong></p><p>This bill repeals the National Firearms Act (NFA), as codified and amended in Chapter 53 of the Internal Revenue Code. Among other requirements, the NFA</p><ul><li>requires the registration of certain firearms, including short-barreled shotguns and rifles, machine guns,&nbsp;silencers, destructive devices (e.g., bombs, grenades, and rockets), and other specified weapons;</li><li>requires the registration of the manufacturers, dealers, and importers of such items;</li><li>imposes taxes on the making and transfer of such items;</li><li>imposes an occupational tax on the manufacturers, dealers, and importers of such items;</li><li>requires background checks for prospective purchasers of such items;&nbsp;and</li><li>imposes penalties for violations of the requirements&nbsp;imposed by the NFA.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "B001316"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:39:36.310678Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

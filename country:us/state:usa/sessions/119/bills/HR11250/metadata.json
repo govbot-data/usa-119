@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Southwestern Oregon Watershed and Salmon Protection Act of 2026</strong></p><p>This bill withdraws specified federal land in Curry and Josephine Counties in Oregon from (1) entry, appropriation, or disposal under the public land laws; (2) location, entry, and patent under the mining laws; and (3) operation under the mineral leasing and geothermal leasing laws.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -115,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "H001094"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:07Z",
     "text_extraction_latest_update": "2026-12-12T16:53:29.031637Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:07Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:07Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

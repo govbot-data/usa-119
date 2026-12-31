@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization",
+    "Space flight and exploration",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill restates current law concerning specified U.S. space programs and related activities. Those provisions are consolidated into title 51 of the United States Code (National and Commercial Space Programs).</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -156,7 +165,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -308,7 +317,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001130"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -319,6 +329,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:46:19.809129Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

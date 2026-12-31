@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Racial and ethnic relations",
+    "Sex, gender, sexual orientation discrimination",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution celebrates the 96th anniversary of the birthday of Dr. Martin Luther King Jr.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -701,7 +712,8 @@
     ],
     "sponsor_bioguides": [
       "B001313"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -712,6 +724,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:43:47.052508Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

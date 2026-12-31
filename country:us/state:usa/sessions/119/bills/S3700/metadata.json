@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Aviation and airports",
+    "Congressional oversight",
+    "Employee performance",
+    "Employment and training programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Transportation safety and security",
+    "Travel and tourism"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -219,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "C000127"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -230,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T20:02:05.286670Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Property tax",
+    "State and local finance",
+    "State and local taxation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -290,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:01Z",
     "text_extraction_latest_update": "2026-12-12T20:21:03.704311Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:01Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:01Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

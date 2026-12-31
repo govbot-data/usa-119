@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Firearms and explosives",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ethan's Law</strong></p> <p>This bill establishes a framework to regulate the storage of firearms on residential premises at the federal, state, and tribal levels.</p> <p>At the federal level, the bill establishes statutory requirements for firearms on residential premises to be safely stored if a minor is likely to gain access without permission or if a resident is ineligible to possess a firearm.</p> <p>An individual who violates the requirements is subject to criminal penalties. A firearm stored in violation of the requirements is subject to seizure and forfeiture.</p> <p>At the state and tribal levels, the bill requires the Department of Justice to award grants to implement functionally identical requirements for the safe storage of firearms. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1943,7 +1953,8 @@
     ],
     "sponsor_bioguides": [
       "D000216"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1954,6 +1965,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:52:56.586832Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

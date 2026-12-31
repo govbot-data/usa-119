@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Child Suicide Prevention Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to establish grant programs and set up a website to reduce suicide rates among youth and young adults (those under age 26), including by addressing the use of firearms in suicides and suicide attempts.</p><p>Specifically, HHS must award grants to states, Indian tribes, health departments, hospitals, or other organizations to train health care providers on lethal means safety (e.g., safe storage of firearms), relevant laws concerning the use and possession of firearms, and other suicide prevention and intervention strategies for youth and young adults. Grantees may use a portion of funds to make secure gun storage or safety devices available to residences with an individual under age 26 who is at risk of suicide.</p><p>In addition, HHS must award grants to health professional schools to integrate content into their curricula and continuing education programs about suicide prevention strategies and interventions to reduce suicide rates among youth and young adults.</p><p>The bill also requires HHS to develop and maintain a website that contains information for individuals under age 26, their families, health care providers, and health professional schools concerning suicide prevention and the use of firearms in suicide attempts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "U000040"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:33:05.727178Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

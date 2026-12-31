@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Due process and equal protection",
+    "Judicial procedure and administration",
+    "Supreme Court",
+    "Television and film"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Cameras in the Courtroom Act</strong></p><p>This bill requires the Supreme Court to permit television coverage of all open sessions of the Court unless it decides by majority vote that allowing such coverage in a particular case would violate the due process rights of any of the parties before the Court.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:13:21.572861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

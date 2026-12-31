@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Government information and archives",
+    "Land use and conservation",
+    "Motor vehicles",
+    "Parks, recreation areas, trails",
+    "Roads and highways"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "C001137"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:31:24.217639Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

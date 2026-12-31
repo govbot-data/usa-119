@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Patient Matching And Transparency in Certified Health IT Act of 2025 or the MATCH IT Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to establish a definition and standards for patient matching (i.e., the process of&nbsp;accurately matching patients with their medical records, including when records are exchanged between health care providers). It also requires the development of&nbsp;(1)&nbsp;a minimum data set for technology standards&nbsp;to increase patient matching, and (2) incentives for patient matching under Medicare.</p><p>Specifically, the bill requires HHS to develop a uniform definition and standards for patient matching to track patient match rates and document improvement over time. The definition and standards must account for certain situations, including duplicate records and multiple matches.</p><p>The bill also requires the Office of the National Coordinator for Health Information Technology (ONC) to adopt a minimum data set to help health care providers or health information systems achieve&nbsp;a patient match rate of 99.9%. The&nbsp;minimum data set and related standards must be incorporated&nbsp;into the U.S. Core Data for Interoperability and the Medicare Promoting Interoperability Program&nbsp;for&nbsp;health information technology.  </p><p>Additionally, the Centers for Medicare &amp;&nbsp;Medicaid Services (CMS) must&nbsp;establish a voluntary bonus measure within the Medicare Promoting Interoperability Program to allow&nbsp;health care providers who have a patient match rate over a certain percentage to receive a payment adjustment.&nbsp;The ONC and CMS&nbsp;must develop a voluntary reporting program for providers to anonymously submit patient matching data to HHS.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Patient Matching And Transparency in Certified Health IT Act of 2025"
+      "title": "To amend title XXX of the Public Health Service Act to establish standards and protocols to improve patient matching."
     },
     {
       "note": "",
-      "title": "To amend title XXX of the Public Health Service Act to establish standards and protocols to improve patient matching."
+      "title": "Patient Matching And Transparency in Certified Health IT Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -253,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -264,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:59:51.904202Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

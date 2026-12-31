@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Fentanyl Awareness Day to bring attention to the impact of fake or counterfeit fentanyl pills.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -146,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:57:51.481783Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

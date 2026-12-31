@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Giving Increased Variety to Ensure Milk Into the Lives of Kids Act or the</strong> <strong>GIVE MILK Act </strong></p><p>This bill revises the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) to allow WIC participants (or the parent or guardian of such participants) to elect to be issued nonfat milk, 1% low-fat milk, 2% reduced-fat milk, or whole milk.&nbsp;Current WIC regulations restrict the milk choices for most women and children who are at least two years old&nbsp;to nonfat or 1% milk, with exceptions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:15:47.735466Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>WWII Nurses Congressional Gold Medal Act</strong></p> <p>This bill provides for the award of a Congressional Gold Medal to World War II Army and Navy Nurse Corps members in recognition of their critical military service and devotion to duty.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -303,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "S001196"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -314,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:49:47.343995Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

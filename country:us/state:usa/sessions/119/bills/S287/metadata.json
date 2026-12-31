@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "South Dakota"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Marcella LeBeau Recognition Act</strong></p><p>This bill designates the federal building located at 225 South Pierre Street in Pierre, South Dakota, as the Marcella LeBeau Federal Building.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -154,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:11:32.219267Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

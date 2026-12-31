@@ -6,16 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>COVID Fraud Transparency Act of 2025</strong></p><p>This bill requires the Small Business Administration's Office of Inspector General to report quarterly about fraud cases involving certain COVID-19 loans (e.g., Paycheck Protection Program loans).</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>COVID Fraud Transparency Act of 2026</strong></p><p>This bill requires the Small Business Administration's Office of Inspector General to report quarterly to Congress about fraud cases involving certain COVID-19 loans (e.g., Paycheck Protection Program loans).</p><p>The report must include the</p><ul><li>number and total dollar amount of such loans,</li><li>number of new cases of fraud and suspected fraud,</li><li>number of fraud cases resolved, and</li><li>types of such cases of fraud.</li></ul><p>The reporting requirements terminate two years after this bill is enacted.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Inspector General of the Small Business Administration to submit a quarterly report on fraud relating to certain COVID-19 loans."
+      "title": "COVID Fraud Transparency Act of 2025"
     },
     {
       "note": "",
-      "title": "COVID Fraud Transparency Act of 2025"
+      "title": "To require the Inspector General of the Small Business Administration to submit a quarterly report on fraud relating to certain COVID-19 loans."
     },
     {
       "note": "",
@@ -313,7 +328,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -324,6 +340,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:16:53.416738Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

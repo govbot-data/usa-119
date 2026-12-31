@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fracturing Responsibility and Awareness of Chemicals Act of 2025</strong></p><p>This bill modifies drinking water requirements concerning hydraulic fracturing (fracking) operations, including by giving the Environmental Protection Agency (EPA) the authority to protect groundwater sources (e.g., wells) from certain pollution risks posed by fracking operations.</p><p>The bill also establishes requirements for disclosing the chemicals intended for use in fracking operations as well as the chemicals actually used in the operations. If the proprietary chemical formulas of chemicals used in fracking operations are necessary for treatment in medical emergencies, then the operations must disclose the formulas or the specific chemical identities of trade secret chemicals to the state, the EPA, or the treating physicians or nurses upon request, regardless of whether written statements of need or confidentiality agreements have been provided.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -306,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "D000197"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -317,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:18:05.011855Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

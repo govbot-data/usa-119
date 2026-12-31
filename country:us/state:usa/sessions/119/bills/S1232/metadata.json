@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Assault and harassment offenses",
+    "Business records",
+    "Department of Labor",
+    "Emergency medical services and trauma care",
+    "Employment discrimination and employee rights",
+    "Firearms and explosives",
+    "Government information and archives",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Home and outpatient care",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicare",
+    "Social work, volunteer service, charitable organizations",
+    "Violent crime",
+    "Worker safety and health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -416,7 +433,8 @@
     ],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -427,6 +445,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:23:14.546849Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

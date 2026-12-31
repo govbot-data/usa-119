@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>COLAs Don't Count Act of 2026 </strong></p><p>This bill revises requirements for determining eligibility and benefits under the Supplemental Nutrition Assistance Program (SNAP) to exclude income received from certain (1) cost-of-living adjustments&nbsp;under the Social Security Act and to railroad retirement and veterans' benefits, and (2) supplementary payments under the&nbsp;Social Security Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T17:47:06.176416Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

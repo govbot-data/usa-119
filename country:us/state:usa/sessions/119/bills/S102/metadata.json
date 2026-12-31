@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Lease and rental services"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require Federal agencies to impose in-person work requirements for employees of those agencies and to occupy a certain portion of the office space of those agencies, and for other purposes."
+      "title": "Reinforce Occupancy Obligations for Maximized Interagency Efficiency Act"
     },
     {
       "note": "",
-      "title": "Reinforce Occupancy Obligations for Maximized Interagency Efficiency Act"
+      "title": "A bill to require Federal agencies to impose in-person work requirements for employees of those agencies and to occupy a certain portion of the office space of those agencies, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -91,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:10:02.496804Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

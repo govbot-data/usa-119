@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Housing and community development funding",
+    "Public housing"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -160,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:26:00.372837Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Constitution and constitutional amendments",
+    "Judicial review and appeals"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Separation of Powers Restoration Act</strong> <strong>of 202</strong><strong>5 or the SOPRA</strong></p><p>This bill modifies the scope of judicial review of agency actions to authorize courts reviewing agency actions to decide de novo (i.e., without giving deference to the agency's interpretation) all relevant questions of law, including the interpretation of (1) constitutional and statutory provisions, and (2) rules made by agencies.</p><p>No law may exempt a civil action from the standard of review required by this bill except by specific reference to such provision.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -165,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:39:30.784430Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

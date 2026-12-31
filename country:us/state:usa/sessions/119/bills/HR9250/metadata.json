@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Infrastructure development",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Sports and recreation facilities",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -2626,7 +2641,8 @@
     ],
     "sponsor_bioguides": [
       "W000821"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2637,6 +2653,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:56:00Z",
     "text_extraction_latest_update": "2026-12-18T11:59:17.420462Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:56:00Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:56:00Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

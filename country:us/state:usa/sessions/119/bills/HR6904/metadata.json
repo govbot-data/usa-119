@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal justice information and records",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' pensions and compensation",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000135"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:07:29.358037Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

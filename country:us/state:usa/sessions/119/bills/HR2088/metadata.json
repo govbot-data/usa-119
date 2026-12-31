@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Housing and community development funding",
+    "Infrastructure development",
+    "Regional and metropolitan planning"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:43:59.985940Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

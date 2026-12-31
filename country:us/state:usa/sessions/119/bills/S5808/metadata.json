@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Re-Entry Support Through Opportunities for Resources and Essentials Act of 2026 or the RESTORE Act of 2026</strong></p><p>This bill repeals a prohibition barring an individual with certain felony drug convictions from participating in the Supplemental Nutrition Assistance Program (SNAP). Under current law, a state may opt out of enforcing the ban on participation.</p><p>The bill also allows an individual who is incarcerated to apply for SNAP benefits before their release date. Specifically, the bill amends the definition of household to include incarcerated individuals who are scheduled to be released from an institution within 30 days. Currently, a state agency may apply to the Food and Nutrition Service for an administrative waiver in order to allow individuals to apply for SNAP benefits up to 30 days prior to release.&nbsp;&nbsp; &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Re-Entry Support Through Opportunities for Resources and Essentials Act of 2026"
+      "title": "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to allow individuals with drug offenses to receive benefits under the supplemental nutrition assistance program, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to allow individuals with drug offenses to receive benefits under the supplemental nutrition assistance program, and for other purposes."
+      "title": "Re-Entry Support Through Opportunities for Resources and Essentials Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -179,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-12-12T19:28:51.700371Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

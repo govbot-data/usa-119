@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Digital media",
+    "Federal preemption",
+    "Fraud offenses and financial crimes",
+    "Internet, web applications, social media",
+    "Product safety and quality",
+    "Right of privacy",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Safer Guarding of Adolescents from Malicious Interactions on Network Games Act"
+      "title": "To require online video game providers to provide certain safeguards for minors, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require online video game providers to provide certain safeguards for minors, and for other purposes."
+      "title": "Safer Guarding of Adolescents from Malicious Interactions on Network Games Act"
     }
   ],
   "other_identifiers": [
@@ -142,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:55:09.827498Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

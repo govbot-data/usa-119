@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Family relationships",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ernest Peltz Accrued Veterans Benefits Act</strong></p><p>This bill establishes procedures for the Department of Veterans Affairs (VA) to issue a pension that was due but unpaid at the time of a veteran\u2019s death. Specifically, if the VA issues a decision awarding entitlement to a pension to a veteran prior to the veteran\u2019s death but issues the payment after the veteran dies, the pension must be paid to the first available recipient on the following list:&nbsp;(1) the veteran\u2019s living spouse; (2) the veteran\u2019s living children; (3) the veteran\u2019s living dependent parents; or (4) the estate of the veteran, unless the estate will escheat&nbsp;(i.e., transfer to the state).&nbsp;To be eligible for such pension payments, a claimant of accrued benefits must file an application within one year after the veteran's death.</p><p>If no application for accrued benefits is filed within one year following the death of the veteran, the pension must be paid to the veteran\u2019s estate unless the estate will escheat.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -340,7 +348,8 @@
     ],
     "sponsor_bioguides": [
       "S001196"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -351,6 +360,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:18:49.311973Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

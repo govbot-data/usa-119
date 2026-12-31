@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reducing Obesity in Youth Act of </strong><strong>2025</strong></p><p>This bill requires the Centers for Disease Control and Prevention, in coordination with the Administration for Children and Families, to award grants to nonprofits, institutions of higher education, or consortia of these entities to promote healthy eating and physical activity and address food insecurity among children from birth through age five in early care and education settings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:02:51.313268Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

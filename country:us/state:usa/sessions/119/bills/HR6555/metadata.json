@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Financial crises and stabilization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Enhancing Bank Resolution Participation Act</strong></p><p>This bill requires the Office of the Comptroller of the Currency and the Federal Deposit Insurance Corporation to study and report on the use of shelf charter approvals and modified bidder qualification processes. These processes are used in the acquisition of failed banks by&nbsp;nonbank entities.</p><p>Specifically, the report must detail whether these processes were used in connection with the receivership of any insured depository institutions in 2023. The report must also identify any barriers to the use and effectiveness of these processes in the resolution of failed banks.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:32:13.360687Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

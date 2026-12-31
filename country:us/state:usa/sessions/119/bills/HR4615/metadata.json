@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Building construction",
+    "Performance measurement",
+    "Public contracts and procurement",
+    "Small business",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Small Business Payment for Performance Act of 2025"
+      "title": "To amend the Small Business Act to provide interim partial payment to small business contractors that request an equitable adjustment due to a change in the terms of a construction contract, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Small Business Act to provide interim partial payment to small business contractors that request an equitable adjustment due to a change in the terms of a construction contract, and for other purposes."
+      "title": "Small Business Payment for Performance Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -307,7 +313,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -318,6 +325,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:44Z",
     "text_extraction_latest_update": "2026-12-12T16:48:53.115407Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:44Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:44Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

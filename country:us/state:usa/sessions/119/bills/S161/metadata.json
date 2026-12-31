@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accidents",
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of Transportation",
+    "Motor vehicles",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>She Develops Regulations In Vehicle Equality and Safety Act or the She DRIVES Act</strong></p><p>This bill directs the Department of Transportation (DOT) to revise motor vehicle&nbsp;safety standards to require the use of certain anthropomorphic test devices (i.e., crash test dummies) and testing on female crash test dummies.</p><p>Specifically, DOT must issue final rules to revise the current testing regulations to include specific adult male and adult female frontal impact and side impact crash test dummies. </p><p>The final rules must establish or update the testing injury criteria based on real-world injuries and the greatest potential to increase safety. The injury criteria must include head, neck, chest, abdomen, pelvis,&nbsp;upper leg, and lower leg criteria for the crash test dummies.</p><p>The final rules must also establish crashworthiness frontal and side impact tests for adult female occupants in all front seating positions that are currently tested for adult male occupants (as of the date of the bill's enactment).</p><p>Further, DOT must promulgate a final decision notice to update the testing procedures for the &nbsp;New Car Assessment Program of the National Highway Traffic Safety Administration to require the use of these crash test dummies&nbsp;for frontal and side impact&nbsp;crashworthiness testing.</p><p>Finally, DOT must submit reports to Congress that, among other things, identify timelines for DOT to incorporate additional types of crash test dummies into the regulations and identify testing devices used in other countries for similar&nbsp;crashworthiness standards.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require the Secretary of Transportation to issue rules relating to the testing procedures used under the New Car Assessment Program of the National Highway Traffic Safety Administration, and for other purposes."
+      "title": "She Develops Regulations In Vehicle Equality and Safety Act"
     },
     {
       "note": "",
-      "title": "She Develops Regulations In Vehicle Equality and Safety Act"
+      "title": "A bill to require the Secretary of Transportation to issue rules relating to the testing procedures used under the New Car Assessment Program of the National Highway Traffic Safety Administration, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -277,7 +289,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:32:29.666573Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

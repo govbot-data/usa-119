@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "First responders and emergency personnel",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h7031_rh_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Making National Parks Safer Act</strong></p><p>This bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems&nbsp;at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>Making National Parks Safer Act</strong></p><p>This bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems&nbsp;at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9-1-1 systems, and for other purposes."
+      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9\u20131\u20131 systems, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9\u20131\u20131 systems, and for other purposes."
+      "title": "To direct the Secretary of the Interior to upgrade existing emergency communications centers in units of the National Park System to Next Generation 9-1-1 systems, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -377,7 +391,8 @@
     ],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -388,6 +403,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:15Z",
     "text_extraction_latest_update": "2026-12-24T13:09:28.020244Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:15Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:15Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

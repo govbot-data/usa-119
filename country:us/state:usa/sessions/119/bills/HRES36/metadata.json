@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "Congressional operations and organization",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Finding Federal Savings Committee Resolution</strong></p> <p>This resolution establishes the House Committee on the Elimination of Nonessential Federal Programs to analyze underperforming or nonessential federal programs and recommend actions to modify or eliminate those programs. The resolution also establishes expedited procedures for legislation reported by the committee to eliminate programs or rescind funding.</p> <p>The committee shall cease to exist at the end of the 120th Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -142,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:35:07.675722Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

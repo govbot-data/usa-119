@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Health care coverage and access",
+    "Intergovernmental relations",
+    "Medicaid",
+    "Performance measurement",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Due Process Continuity of Care Act</b></p> <p>This bill allows an otherwise eligible individual who&nbsp;is in custody pending disposition of charges (i.e., pretrial detainees) to receive Medicaid benefits at the option of the state. The bill also provides for state planning grants to support the provision of such benefits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:12:33.404983Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

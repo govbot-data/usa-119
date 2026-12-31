@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Child safety and welfare",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Digital media",
+    "Family relationships",
+    "Internet, web applications, social media",
+    "Licensing and registrations",
+    "Mental health",
+    "Product safety and quality",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sammy\u2019s Law</strong></p><p>This bill requires large social media platforms to permit certain providers of safety software to monitor and manage the activity of children under the age of 17 on such platforms.</p><p>Specifically, large social media platforms must make available a mechanism by which a child or their parent or guardian may permit a provider of safety software to (1) manage the child\u2019s interactions, content, and account settings on the platform; and (2) regularly access the child\u2019s user data.</p><p>A software provider may only disclose a child\u2019s data under limited circumstances, including to the child\u2019s parent or guardian if the child is experiencing or is at foreseeable risk of experiencing specified harms. Such harms include suicide, eating disorders, sexual abuse, harassment, and academic dishonesty. The provider may only share data necessary for a reasonable parent or caregiver to understand that the child is experiencing or is at risk of harm.</p><p>To participate, a software provider must register with the Federal Trade Commission, undergo a security review, and demonstrate that, among other requirements, the provider is based in the United States and will use a child's data solely to protect them from harm.</p><p>Under the bill, a <em>large social media platform</em> is generally a service that enables a child to share content through the internet with other users that the child has become aware of solely through the platform, and which has more than 100 million monthly global active users or generates more than $1 billion in gross annual revenue.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -324,7 +342,8 @@
     ],
     "sponsor_bioguides": [
       "W000797"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -335,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:34:14.565062Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

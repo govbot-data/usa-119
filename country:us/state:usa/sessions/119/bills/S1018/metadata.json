@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Cybersecurity for Rural Water Systems Act </strong></p><p>This bill directs the Department of Agriculture (USDA) to establish a cybersecurity circuit rider program to&nbsp;provide cybersecurity technical assistance for rural water and wastewater systems.</p><p>The program must be structured similarly to the USDA Circuit Rider Program. Under this program, USDA&nbsp;provides technical assistance to rural water systems that serve areas with populations of 10,000 or fewer people and are experiencing day-to-day operational, financial, or managerial issues.</p><p>Specifically, the cybersecurity circuit rider program must provide technical assistance to rural water or wastewater systems to</p><ul><li>provide rapid assessments of the system's current ability or inability to respond to cybersecurity&nbsp;threats and&nbsp;protect cyber infrastructure,</li><li>develop reasonable protocols to enhance&nbsp;cybersecurity protection,</li><li>provide assistance to address inadequate cyber protection plans, and</li><li>document a system's current state of water supply cyber protection.</li></ul><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:45:18.162681Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

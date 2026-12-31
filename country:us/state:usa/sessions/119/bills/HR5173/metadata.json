@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Computers and information technology",
+    "Educational facilities and institutions",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "C001119"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:31:47.351675Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

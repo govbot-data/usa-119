@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Research administration and funding",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Uterine Fibroid Intervention and Gynecological Health Treatment Act of 2025</strong></p><p>This bill&nbsp;authorizes grants to support early detection of and intervention for&nbsp;uterine fibroids. Uterine fibroids are tumors in the wall of the uterus that are usually benign but can cause painful and heavy menstrual bleeding and other symptoms.</p><p>The bill requires the Department of Health and Human Services (HHS) to (1) conduct or support research on increasing early detection of and medical intervention for uterine fibroids, and (2) formulate strategies to increase early detection based on such research.&nbsp;</p><p>Also, the bill authorizes HHS to provide grants to states to increase early detection of and intervention for uterine fibroids (e.g., screenings) and to carry out public awareness campaigns. Additionally, the bill authorizes&nbsp;HHS to provide grants to states for research relating to (1) disparities in pain management in uterine fibroid surgical treatment; or (2) uterine health conditions, as determined appropriate by HHS.</p><p>HHS must report to Congress every two years on the activities funded by grants under the bill, including findings from the research conducted by states.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -134,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:21:54.014572Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

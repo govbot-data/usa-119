@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Afghanistan TPS Act of 2026</strong></p><p>This bill grants Temporary Protected Status (TPS) to eligible nationals of Afghanistan. TPS makes protected individuals eligible for work authorization, prevents their detention on the basis of their immigration status, and precludes their removal from the United States.</p><p>To be eligible for&nbsp;TPS, an Afghan national must</p><ul><li>remain continuously present in the United States after the date of enactment of this bill;&nbsp;</li><li>be admissible as an immigrant;&nbsp;and&nbsp;</li><li>register for&nbsp;TPS using established procedures, such as by submitting biometric and biographic data and completing criminal and national security background checks.</li></ul><p>In order to travel abroad, a&nbsp;TPS recipient under this bill must receive prior consent from the Department of Homeland Security by&nbsp;establishing that emergency and extenuating circumstances beyond the individual\u2019s control require a brief, temporary trip abroad.</p><p>This designation begins on the date of enactment of this bill and ends on July 1, 2029.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -528,7 +533,8 @@
     ],
     "sponsor_bioguides": [
       "C001121"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -539,6 +545,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T16:31:17.994804Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

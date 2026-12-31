@@ -6,16 +6,53 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Advisory bodies",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business ethics",
+    "Business records",
+    "Congressional oversight",
+    "Consumer Financial Protection Bureau",
+    "Corporate finance and management",
+    "Credit and credit markets",
+    "Currency",
+    "Data collection, sharing, protection",
+    "Economic performance and conditions",
+    "Federal Deposit Insurance Corporation (FDIC)",
+    "Federal Reserve System",
+    "Financial crises and stabilization",
+    "Financial services and investments",
+    "Foreign and international banking",
+    "Fraud offenses and financial crimes",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Judicial review and appeals",
+    "Monetary policy",
+    "National Credit Union Administration",
+    "Performance measurement",
+    "Rural conditions and development",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Main Street Capital Access Act or the Main Street Act</strong></p><p>This bill lessens and otherwise modifies banking regulations, including those regarding institution formation, supervision by federal financial regulators, and bank merger requirements.&nbsp;</p><p>Under the bill, new banks have a three-year phase-in period to meet certain capital requirements. The bill also reduces the leverage ratio for certain rural community banks.</p><p>Financial regulators must (1) tailor regulatory actions to limit burdens on financial institutions and must consider the institutions' risk profiles and business models, and (2) review their regulations more frequently and expand the scope of these reviews.&nbsp;</p><p>The bill eases requirements regarding bank mergers, for example, by allowing financial regulators to approve certain bank mergers without considering if the merger is noncompetitive or monopolistic.</p><p>The bill increases the dollar asset thresholds for various fees, reporting requirements, and other regulatory requirements so that more financial companies and banks are exempt from these requirements.&nbsp;For example, the bill&nbsp;increases the total asset threshold above which financial holding companies need Federal Reserve Board approval to acquire a company, thereby allowing for more acquisitions without board approval. The bill also raises certain asset thresholds so as to allow additional small bank holding companies to operate&nbsp;with higher debt levels  and additional small banks to qualify for a longer examination cycle.</p><p>The bill also provides flexibilities regarding the use of reciprocal deposits, the resolution of failed banks, and other regulated activities. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To make improvements to the Federal banking laws, and for other purposes."
+      "title": "Main Street Act"
     },
     {
       "note": "",
-      "title": "Main Street Act"
+      "title": "To make improvements to the Federal banking laws, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -827,7 +864,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -838,6 +876,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T19:23:22.038357Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commodities markets",
+    "Family relationships",
+    "Financial services and investments",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Members of Congress",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Transparent Representation Upholding Service and Trust in Congress Act or the TRUST in Congress Act</b></p> <p>This bill requires a Member of Congress, as well as any spouse or dependent child of a Member, to place specified investments into a qualified blind trust (i.e., an arrangement in which certain financial holdings are placed in someone else's control to avoid a possible conflict of interest) until 180 days after the end of their tenure as a Member of Congress. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Transparent Representation Upholding Service and Trust in Congress Act"
+      "title": "To require Members of Congress and their spouses and dependent children to place certain assets into blind trusts, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require Members of Congress and their spouses and dependent children to place certain assets into blind trusts, and for other purposes."
+      "title": "Transparent Representation Upholding Service and Trust in Congress Act"
     }
   ],
   "other_identifiers": [
@@ -1021,7 +1034,8 @@
     ],
     "sponsor_bioguides": [
       "M001223"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1032,6 +1046,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T19:22:14.104671Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

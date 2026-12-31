@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nurse Overtime and Patient Safety Act of 2026</strong></p><p>This bill requires certain providers, as a condition of Medicare participation, to limit mandatory overtime for nurses.</p><p>Specifically, the bill prohibits hospitals, ambulatory surgical centers, home health agencies, rural health clinics, federally qualified health centers, and other specified providers from requiring nurses to work (1) more than a previously scheduled shift, 48 hours in a workweek, or 12 consecutive hours in a 24-hour period; or (2) during the 10 hours immediately following the 12th hour worked in a shift during a 24-hour period.</p><p>Qualifying work hours include time spent in training, on call, and on standby. The bill's provisions do not apply during declared emergencies or disasters, subject to specified conditions, and do not preclude voluntary overtime.</p><p>The bill also establishes (1) certain protections for nurses who file complaints against providers, (2) documentation and notice requirements for providers, and (3) potential civil penalties for violations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T17:38:50.177552Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

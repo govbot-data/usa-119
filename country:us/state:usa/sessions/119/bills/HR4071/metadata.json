@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Customs enforcement",
+    "Department of Homeland Security",
+    "Drug trafficking and controlled substances",
+    "Executive agency funding and structure",
+    "Foreign aid and international relief",
+    "Homeland security",
+    "Human trafficking",
+    "Law enforcement officers",
+    "Smuggling and trafficking",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Combatting International Drug Trafficking and Human Smuggling Partnership Act of 2025</strong></p><p>This bill expands permitted U.S. Customs and Border Protection (CBP) activities in foreign countries and provides for tort claims against the United States for certain CBP operations in foreign countries.</p><p>The bill allows officers and agents of the Air and Marine Operations of CBP to provide specified support to the government of foreign countries. In particular, officers and agents may provide support for</p><ul><li>monitoring, locating, and deterring the smuggling of illegal drugs, persons, or goods into the United States;</li><li>tracking terrorist or other threats to the United States;</li><li>emergency humanitarian efforts; and</li><li>law enforcement capacity-building efforts.</li></ul><p>The bill also allows CBP to expend appropriated funds to pay claims for&nbsp;money damages made against the United&nbsp;States&nbsp;that arise in a foreign country in connection with CBP operations. This includes money damages for injury, loss of property, personal injury, or death caused by certain acts or omissions of an employee of the agency while acting within the scope of his or her office or employment. Under current law, acts occurring in foreign countries are excepted from the Federal Tort Claims Act.</p><p>Claims made under the bill must be made no more than two years after the date of the incident. The authority to expend funds for such damages expires five years after the date of enactment of the bill.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -320,7 +337,8 @@
     ],
     "sponsor_bioguides": [
       "G000591"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -331,6 +349,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:56:13.176773Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

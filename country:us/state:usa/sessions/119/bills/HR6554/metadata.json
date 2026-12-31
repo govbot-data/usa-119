@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Economic performance and conditions",
+    "Federal Reserve System"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Community Bank Representation Act</strong></p><p>This bill revises the role of the member of the Federal Reserve Board with community bank experience. Currently, this member is appointed by the President and must have demonstrated primary experience working in or supervising community banks with less than $10 billion in total assets.</p><p>Under the bill, as under current law, the President must appoint a member with community bank experience. However, the bill removes the asset limit, thus allowing an individual with experience at a larger community bank to meet the experience&nbsp;requirement.</p><p>Furthermore, the Chairman of the board must select one board member with demonstrated primary experience working in or supervising community banks to develop policy recommendations for the board regarding supervision and regulation of banking organizations having less than $17 billion in total assets (adjusted annually) and to oversee the supervision and regulation of these community banks. This member must appear semiannually before&nbsp;Congress and testify regarding the efforts, activities, objectives, and plans of the board with respect to the conduct of supervision and regulation of community banks.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +202,8 @@
     ],
     "sponsor_bioguides": [
       "D000594"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +214,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:43:42.058439Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

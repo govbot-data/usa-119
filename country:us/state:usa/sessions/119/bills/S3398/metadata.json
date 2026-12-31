@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop Sextortion Act</strong></p><p>This bill criminalizes threats to distribute child sexual abuse material to intimidate, coerce, extort, or cause substantial emotional distress. This practice is commonly referred to as <em>sextortion</em>. The bill also increases criminal penalties for related offenses that involve the use of child sexual abuse material to intimidate, coerce, extort, or cause substantial emotional distress.</p><p>Specifically, the bill establishes new federal criminal offenses for threatening to distribute child pornography or a visual depiction of a minor engaging in sexually explicit conduct with intent to intimidate, coerce, extort, or cause substantial emotional distress. An offense, or an attempt or conspiracy to commit the offense, is subject to criminal penalties.</p><p>Additionally, the bill increases the maximum prison term for various offenses involving the sexual exploitation of children if those offenses involve the use of child pornography or a visual depiction of a minor engaged in sexually explicit conduct with intent to intimidate, coerce, extort, or cause substantial emotional distress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -266,7 +271,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -277,6 +283,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:00:58.567953Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

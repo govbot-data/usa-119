@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -140,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:38:26.397163Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

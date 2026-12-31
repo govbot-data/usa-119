@@ -6,8 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Crime victims",
+    "Department of Defense",
+    "First responders and emergency personnel",
+    "Government buildings, facilities, and property",
+    "Military personnel and dependents",
+    "Monuments and memorials",
+    "Museums, exhibitions, cultural centers",
+    "New York City",
+    "Social work, volunteer service, charitable organizations",
+    "Terrorism",
+    "User charges and fees",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>9/11 Memorial and Museum Act</strong></p><p>This bill directs the Department of Homeland Security to award to the nonprofit organization that operates the National September 11 Memorial &amp; Museum in New York, New York,&nbsp;a one-time grant to be used solely for the purposes of the operation, security, and maintenance of the memorial and museum.</p><p>As a condition of receiving the grant, the organization must</p><ul><li>provide for free admission to all facilities and museums associated with the memorial and museum for active and retired members of the Armed Forces, individuals who were registered first responders to the terrorist attacks of September 11, 2001, and family members of victims of such attacks;</li><li>provide for dedicated free admission hours for the general public at least once a week; and</li><li>allow for annual federal audits of its financial statements.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -386,7 +406,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -397,6 +418,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:48:28.116231Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

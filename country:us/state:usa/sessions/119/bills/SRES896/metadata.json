@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "First Amendment rights",
+    "Historical and cultural resources",
+    "Religion"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes religious freedom as a bedrock and central constitutional liberty for every person.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T11:01:25Z",
     "text_extraction_latest_update": "2026-12-12T19:42:25.039725Z",
-    "text_extraction_from_logs_update": "2026-09-25T11:01:25Z"
+    "text_extraction_from_logs_update": "2026-09-25T11:01:25Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

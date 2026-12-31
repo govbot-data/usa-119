@@ -6,16 +6,38 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Department of State",
+    "Energy storage, supplies, demand",
+    "Europe",
+    "Federal officials",
+    "International law and treaties",
+    "Licensing and registrations",
+    "Marine and inland water transportation",
+    "Military assistance, sales, and agreements",
+    "Oil and gas",
+    "Pipelines",
+    "Presidents and presidential powers, Vice Presidents",
+    "Russia",
+    "Sanctions",
+    "Supply chain",
+    "Trade restrictions",
+    "Ukraine",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026"
+      "title": "A bill to impose sanctions with respect to the shadow fleet of the Russian Federation, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to impose sanctions with respect to the shadow fleet of the Russian Federation, and for other purposes."
+      "title": "Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026"
     },
     {
       "note": "",
@@ -364,7 +386,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -375,6 +398,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:33:34.623061Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

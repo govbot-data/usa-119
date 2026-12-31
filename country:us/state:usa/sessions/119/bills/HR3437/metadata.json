@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Insurance Data Protection Act</strong></p><p>This bill limits the ability of federal entities to compel insurance companies to share information.</p><p>Specifically, the bill eliminates the subpoena power of the Federal Insurance Office. Under current law, the office has the power to subpoena information from insurers to, among other purposes, identify issues that could contribute to a systemic crisis in the insurance industry or the U.S. financial system.</p><p>The bill also eliminates the ability of the Office of Financial Research to subpoena insurance companies.</p><p>When seeking to collect insurance company data under specified consumer protection laws, a financial regulator must obtain the data from other regulators or from publicly available sources if possible. Otherwise, the financial regulator may only collect this data directly from the insurance company if the regulator complies with the Paperwork Reduction Act.&nbsp; &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -321,7 +326,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -332,6 +338,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:31:03.963570Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

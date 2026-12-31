@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Restore Agricultural Investment, Stability, and Expansion Act of 2026 or the RAISE Act of 2026</strong></p><p>This bill allows the Department of Agriculture (USDA) to provide payments to producers of high-value crops (including citrus) for revenue losses or losses of crop quality or production that are a consequence of specific events. These events include a drought, wildfire, hurricane, flood, tornado, winter storm, and smoke exposure. USDA may implement this program by providing block grants to states and territories.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "W000797"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:22Z",
     "text_extraction_latest_update": "2026-12-12T18:27:21.359684Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:22Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:22Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

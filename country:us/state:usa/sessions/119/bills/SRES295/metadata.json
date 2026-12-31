@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "School athletics",
+    "Women's rights"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -207,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:14:18.031090Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

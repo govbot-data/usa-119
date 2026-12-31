@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Common-Sense Law Enforcement and Accountability Now in DC Act or the CLEAN DC Act</strong></p><p>This bill repeals the Comprehensive Policing and Justice Reform Amendment Act of 2022, enacted by the Council of the District of Columbia.</p><p>Any provision of law amended or repealed by that act is restored or revived as if it had not been enacted.</p><p>(The act sets forth a variety of measures that focus on policing, including measures prohibiting the use of certain neck restraints by law enforcement officers, requiring additional procedures related to body-worn cameras, and expanding access to police disciplinary records.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to repeal the Comprehensive Policing and Justice Reform Amendment Act of 2022 enacted by the District of Columbia Council."
+      "title": "Common-Sense Law Enforcement and Accountability Now in DC Act"
     },
     {
       "note": "",
-      "title": "Common-Sense Law Enforcement and Accountability Now in DC Act"
+      "title": "A bill to repeal the Comprehensive Policing and Justice Reform Amendment Act of 2022 enacted by the District of Columbia Council."
     }
   ],
   "other_identifiers": [
@@ -197,7 +202,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +214,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:37:10.207142Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

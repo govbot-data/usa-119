@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Dismantle Iran\u2019s Proxy Act of 2025</strong></p><p>This bill requires the President to take actions against Ansarallah, the Iran-backed movement in Yemen also known as the Houthis.</p><p>Specifically, the bill requires the President to designate Ansarallah as a foreign terrorist organization. (Among other things, such a designation allows the Department of the Treasury to require U.S. financial institutions to block transactions involving the organization.) &nbsp;</p><p>The President must also (1) impose property blocking sanctions on Ansarallah and any foreign person who is an official, agent, or affiliate of the organization; (2) submit to Congress a determination as to whether three specified individuals are officials, agents, or affiliates of Ansarallah; and (3) submit to Congress a strategy to degrade the offensive capabilities of Ansarallah and to restore freedom of navigation in the Red Sea and nearby waterways.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -268,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -279,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:22:29.598495Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

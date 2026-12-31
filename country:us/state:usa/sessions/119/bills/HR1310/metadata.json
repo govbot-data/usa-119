@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government buildings, facilities, and property",
+    "Postal service",
+    "U.S. Postal Service"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To limit the closure or consolidation of any United States Postal Service processing and distribution center in States, and for other purposes."
+      "title": "Postal Operations Stay Timely And Local Act"
     },
     {
       "note": "",
-      "title": "Postal Operations Stay Timely And Local Act"
+      "title": "To limit the closure or consolidation of any United States Postal Service processing and distribution center in States, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -103,7 +107,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:54:59.481011Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

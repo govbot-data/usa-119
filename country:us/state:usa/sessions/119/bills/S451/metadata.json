@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Coal",
+    "Land transfers",
+    "Mining",
+    "Oil and gas",
+    "State and local finance",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Restoring State Mineral Revenues Act</strong></p><p>This bill increases payments states receive for specified revenue generated from&nbsp;oil, gas, geothermal steam, coal, and certain&nbsp;other natural resources&nbsp;on onshore federal land. Specifically, the bill eliminates the 2% administrative fee that the&nbsp;Bureau of Land Management currently deducts from a state's payment for such natural resources developed within the state.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -152,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:58:12.159803Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

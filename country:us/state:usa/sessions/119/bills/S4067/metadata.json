@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Land Grant Research Prioritization Act of 2026</strong></p><p>This bill includes additional priorities as Department of Agriculture (USDA) high-priority research and extension areas.</p><p>Under the bill, USDA may award&nbsp;grants for developing and evaluating (1) technologies to mechanize agricultural processes (and may emphasize processes for harvesting specialty crops), and (2) agricultural uses of artificial intelligence (and may emphasize uses for improving specialty crop production).</p><p>Further, USDA may award grants&nbsp;to support research projects at land-grant colleges and universities to develop and apply</p><ul><li>methods to manage and eradicate invasive species of plants and animals, including through methods of biocontrol; and</li><li>aquaculture methods, including through the propagation and rearing of economically and ecologically valuable aquatic and marine species.&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -131,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:32:46.237840Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

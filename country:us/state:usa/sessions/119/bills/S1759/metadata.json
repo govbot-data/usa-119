@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aviation and airports",
+    "Department of Transportation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Supersonic Aviation Modernization Act</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States&nbsp;under certain conditions.</p><p>Specifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States.</p><p>Current&nbsp;regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA.</p>"
+    },
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Supersonic Aviation Modernization Act</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at supersonic speeds (i.e., faster than the speed of sound) under certain conditions.</p><p>Specifically, the FAA must issue&nbsp;a final rule creating a noise-based certification standard for the operation of civil supersonic aircraft.&nbsp;Under the standard,&nbsp;takeoff and landing noise levels may not exceed the limits that apply to subsonic aircraft currently in operation.</p><p>In creating the standard, the FAA must&nbsp;consult with the National Aeronautics and Space Administration. The FAA must also establish a process for periodically reviewing and updating the standard. The updates must reflect advances in aircraft noise reduction technology, research and testing on sonic boom impacts and acceptable sound levels, and relevant regulatory&nbsp;changes.</p><p>As background, a June 6, 2025,&nbsp;<a href=\"https://www.federalregister.gov/documents/2025/06/11/2025-10800/leading-the-world-in-supersonic-flight\">executive order</a> directed the FAA to (1) repeal existing regulations that prohibit civil aircraft from operating at supersonic speeds over land in the United States without a special flight authorization from&nbsp;the FAA, and (2) propose a rule to establish&nbsp;a standard for supersonic aircraft noise certification. On July 2, 2026, the FAA issued a <a href=\"https://www.federalregister.gov/documents/2026/07/02/2026-13440/enabling-supersonic-\">Notice of Proposed Rulemaking</a> that proposed repealing those regulations and replacing them with a noise-based certification standard.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,6 +214,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:29Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -375,7 +400,8 @@
     ],
     "sponsor_bioguides": [
       "B001305"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -384,8 +410,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:29Z",
+    "logs_latest_update": "2026-12-31T13:58:09Z",
     "text_extraction_latest_update": "2026-12-22T13:19:32.869565Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

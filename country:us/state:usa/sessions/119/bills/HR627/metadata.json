@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Child health",
+    "Family planning and birth control",
+    "Government information and archives",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Medicaid",
+    "Sex and reproductive health",
+    "State and local government operations",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -159,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "N000190"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:02:10.278861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

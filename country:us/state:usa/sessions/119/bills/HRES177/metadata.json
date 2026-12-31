@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides for the House of Representatives to consider the following measures:</p><ul><li>H.J. Res.42, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to <em>Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment</em>;&nbsp;</li><li>H.J. Res. 61, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to<em> National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing</em>; and</li><li>S.J. Res. 11, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to <em>Protection of Marine Archaeological Resources</em>.</li></ul><p>Under the resolution, all points of order against consideration of each measure are waived; the measures shall be considered as read; and all points of order against provisions in the measures are waived. The resolution further provides that the previous question shall be considered as ordered on each measure (and any amendment thereto) to final passage without intervening motion except one hour of debate and one motion to recommit.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -215,7 +223,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:00:52.386130Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

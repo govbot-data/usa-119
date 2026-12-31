@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "New York State",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the facility of the U.S. Postal Service located at 298 Route 292 in Holmes, New York, as the Sheriff Adrian \"Butch\" Anderson Post Office Building.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,6 +224,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:39Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:13Z"
       }
     }
   ],
@@ -575,7 +597,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -584,8 +607,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:39Z",
+    "logs_latest_update": "2026-12-31T13:58:13Z",
     "text_extraction_latest_update": "2026-12-22T13:21:34.042520Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

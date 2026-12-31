@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aviation and airports",
+    "Civil actions and liability",
+    "Department of Transportation",
+    "Transportation safety and security"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -145,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "G000607"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:46Z",
     "text_extraction_latest_update": "2026-12-12T17:29:09.793548Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

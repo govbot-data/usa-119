@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stronger Schools Act</strong></p><p>This bill requires the Department of Education to award competitive grants to local educational agencies (LEAs) to make physical improvements at elementary and secondary schools.</p><p>Grant funds must be used to ensure that each elementary and secondary school served by the LEA (1) hires a school resource officer who carries a firearm, and (2) establishes a single point of entry that includes a locked anteroom with metal detectors  where the school resource officer inspects all guests prior to entry into another area of the school.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:54:09.708780Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

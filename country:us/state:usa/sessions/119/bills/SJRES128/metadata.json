@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Consumer Financial Protection Bureau",
+    "Consumer affairs",
+    "Contracts and agency"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution reinstates the Consumer Financial Protection Bureau\u2019s (CFPB\u2019s) guidance on unlawful and unenforceable contract terms published in a June 2024 circular. The circular states that consumer financial service providers that include unlawful or unenforceable terms in contracts with consumers (such as a contract that contains an unlawful waiver of the consumer\u2019s right to sue) may be in violation of the Consumer Financial Protection Act's ban on deceptive acts or practices.</p><p>The&nbsp;CFPB withdrew this circular on May 12, 2025. This joint resolution disapproves of the rule that withdraws this circular.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -133,7 +144,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:44:30.293621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

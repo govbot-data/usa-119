@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Dams and canals",
+    "Electric power generation and transmission",
+    "Environmental assessment, monitoring, research",
+    "Research and development",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -128,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:12:25.406413Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

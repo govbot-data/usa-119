@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes technical and conforming changes to the <em>U.S. Code</em> that are related to the enactment of Title 41 (Public Contracts) into positive law.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -174,7 +181,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T20:00:08.952711Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

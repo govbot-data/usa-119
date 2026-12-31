@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>See the Board Act</strong></p><p>This bill directs the Department of Health and Human Services to award grants to support&nbsp;nonprofit organizations in&nbsp;providing eye&nbsp;care services free of charge to students in public elementary or secondary schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "H001081"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:23:31.960821Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

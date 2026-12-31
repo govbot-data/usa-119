@@ -6,16 +6,41 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Census and government statistics",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Employment and training programs",
+    "First responders and emergency personnel",
+    "Government information and archives",
+    "Health information and medical records",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Law enforcement officers",
+    "Medical education",
+    "Medical tests and diagnostic methods",
+    "Mental health",
+    "Neurological disorders",
+    "Right of privacy",
+    "Social work, volunteer service, charitable organizations",
+    "Tax-exempt organizations",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Helping Emergency Responders Overcome Act</strong> <strong>or the HERO Act</strong></p><p>This bill establishes a series of programs relating to the behavioral health of law enforcement officers, first responders, 9-1-1 operators, and other public safety officers and health care providers.</p><p>The programs include</p><ul><li>a public safety officer suicide-reporting system at the Centers for Disease Control and Prevention,</li><li>a grant program for peer-support behavioral health and wellness programs within fire departments and emergency medical services agencies, and</li><li>a grant program for behavioral health and wellness programs for health care providers.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes."
+      "title": "Helping Emergency Responders Overcome Act"
     },
     {
       "note": "",
-      "title": "Helping Emergency Responders Overcome Act"
+      "title": "To require the Secretary of Health and Human Services to improve the detection, prevention, and treatment of mental health issues among public safety officers, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -535,7 +560,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -546,6 +572,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:14:52.418522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

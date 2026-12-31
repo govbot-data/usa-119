@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "First Amendment rights",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Protest and dissent",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>No Student Loans for Campus Criminals Act</strong></p><p>This bill prohibits an individual who is convicted of any federal or state offense related to the individual's conduct at or during the course of a protest at an institution of higher education from receiving certain federal student loan benefits.</p><p>Specifically, an individual who is convicted of such an offense shall not be eligible to have any covered loan forgiven, cancelled, waived, or modified under the Higher Education Act of 1965, under any executive order, or through any action taken by the Department of Education.&nbsp;<em>Covered loans</em> refer to Federal Family Education Loans, Federal Direct Loans, Federal Perkins Loans, and loans under the Health Education Assistance Loan Program.</p><p>Additionally, an individual who is convicted of such an offense shall not be eligible to receive Federal Direct Loans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T20:07:50.583079Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

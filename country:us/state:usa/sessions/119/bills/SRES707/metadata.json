@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses commitment to countering the influence of China in Latin America and the Caribbean and emphasizes the importance of U.S. investment and engagement&nbsp;in&nbsp;the region. The resolution also encourages countries in Latin America and the Caribbean to review foreign investments in strategic sectors that risk undermining their security.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +95,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:33:15.126241Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

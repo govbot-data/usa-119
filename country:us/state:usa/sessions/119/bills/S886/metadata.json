@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Foreign Agricultural Restrictions to Maintain Local Agriculture and National Defense Act of 2025 or the FARMLAND Act of 2025</strong></p><p>This bill expands federal authority and oversight over foreign investments in the U.S. agricultural industry.</p><p>The bill expands the authority of the Committee on Foreign Investment in the United States (CFIUS) to include the review of land transactions (involving foreign entities) that exceed $5 million or 320 acres of land over the preceding three years. This applies to land that is primarily used for agriculture, the extraction of energy sources, or the extraction of critical precursor materials for biological technology industries, information technology components, or national defense technologies. Further, the bill adds the Secretary of Agriculture and the Commissioner of&nbsp;Food and Drugs to CFIUS membership.&nbsp;As background, CFIUS is an interagency committee that oversees the national security risks of certain foreign direct investment&nbsp;in the U.S. economy, including by reviewing certain real estate transactions.</p><p>Further, the bill expands&nbsp;enforcement of the Agricultural Foreign Investment Disclosure Act (AFIDA). The Department of Agriculture (USDA) must appoint a Chief of Operations of Investigative Actions to&nbsp;(1)&nbsp;monitor AFIDA compliance, and (2)&nbsp;conduct&nbsp;investigations on efforts to steal agricultural knowledge and technology and to disrupt the U.S. agricultural base.</p><p>The bill prohibits foreign persons who own or operate land from participating in Farm Service Agency programs and establishes penalties for&nbsp;violators.</p><p>The bill also requires USDA and the Department of Homeland Security to jointly develop a&nbsp;database of agricultural land owned by foreign persons.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:46:14.077420Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

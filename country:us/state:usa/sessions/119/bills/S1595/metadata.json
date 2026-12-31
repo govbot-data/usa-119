@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency medical services and trauma care",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Improving Police Critical Aid for Responding to Emergencies Act or the Improving Police CARE Act</strong></p><p>This bill requires the Bureau of Justice Assistance (BJA) within the Department of Justice to develop and publish performance standards for trauma kits that are eligible to be purchased using funds under the Edward Byrne Memorial Justice Assistance Grant program.</p><p>Additionally, the BJA must develop and publish best practices for the use, deployment, and maintenance of trauma kits by law enforcement agencies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Improving Police Critical Aid for Responding to Emergencies Act"
+      "title": "A bill to establish standards for trauma kits purchased using funds provided under the Edward Byrne Memorial Justice Assistance Grant Program."
     },
     {
       "note": "",
-      "title": "A bill to establish standards for trauma kits purchased using funds provided under the Edward Byrne Memorial Justice Assistance Grant Program."
+      "title": "Improving Police Critical Aid for Responding to Emergencies Act"
     }
   ],
   "other_identifiers": [
@@ -292,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -303,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:29:12.744357Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

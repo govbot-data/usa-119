@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Books and print media",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Criminal procedure and sentencing",
+    "Drug therapy",
+    "Family planning and birth control",
+    "Marketing and advertising",
+    "Postal service",
+    "Prescription drugs",
+    "Sex and reproductive health",
+    "Trade restrictions"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -356,7 +369,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -367,6 +381,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:31:58.529752Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

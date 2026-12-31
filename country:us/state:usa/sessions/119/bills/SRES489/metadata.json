@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Higher education",
+    "Mississippi"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution commends Delta State University for its 100 years of service to Mississippi and the United States. It also recognizes Delta State University for its academic, cultural, and athletic excellence.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:18:14.061760Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

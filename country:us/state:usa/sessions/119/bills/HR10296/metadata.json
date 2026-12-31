@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 4650 East Rosedale Street in Fort Worth, Texas, as the \"Dionne Phillips Bagsby Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "V000131"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-05T11:42:33Z",
     "text_extraction_latest_update": "2026-12-12T18:35:28.639977Z",
-    "text_extraction_from_logs_update": "2026-09-05T11:42:33Z"
+    "text_extraction_from_logs_update": "2026-09-05T11:42:33Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

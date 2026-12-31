@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Endangered and threatened species",
+    "Fishes",
+    "Government studies and investigations",
+    "Idaho",
+    "Indian lands and resources rights",
+    "Licensing and registrations",
+    "Mammals",
+    "Marine and coastal resources, fisheries",
+    "Oregon",
+    "Seashores and lakeshores",
+    "Washington State",
+    "Wetlands"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -184,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001322"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:09Z",
     "text_extraction_latest_update": "2026-12-29T14:45:49.459197Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

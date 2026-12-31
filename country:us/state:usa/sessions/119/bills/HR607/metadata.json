@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Department of Justice",
+    "Firearms and explosives",
+    "Judicial review and appeals",
+    "Licensing and registrations",
+    "Manufacturing",
+    "Retail and wholesale trades"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -126,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:24:51.571072Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

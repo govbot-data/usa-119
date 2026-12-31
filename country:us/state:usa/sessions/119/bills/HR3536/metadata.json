@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Countering Russian Innovation and Safeguarding Individual Scientists Act of 2025 or the CRISIS Act of 2025</strong></p><p>This bill makes certain Russian nationals with degrees in science, technology, engineering, and mathematics (STEM) eligible to become permanent residents of the United States.</p><p>Under the bill, special immigrant status may be given to Russian nationals (and their spouse and children) who have a U.S. doctoral degree or a foreign equivalent in a STEM field and are seeking work in a STEM field in the United States. Candidates must satisfy vetting and interview requirements set by the Department of Homeland Security.</p><p>Up to 3,000 individuals may be admitted under this bill each fiscal year FY2026 through FY2029. Individuals&nbsp;admitted under this bill do not count towards other statutory numerical limitations for immigration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "F000454"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:17:18.314417Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

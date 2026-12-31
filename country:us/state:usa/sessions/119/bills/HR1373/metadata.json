@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government ethics and transparency, public corruption",
+    "Tennessee Valley Authority"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tennessee Valley Authority Transparency Act of 2025</strong></p><p>This bill revises the duties of the Tennessee Valley Authority (TVA) Board of Directors to include holding public meetings at least four times each year. The board must provide public notice at least six days before such a meeting, unless the meeting is designated as an emergency.  TVA,&nbsp;a federally owned electric utility corporation, provides low-cost electricity in Alabama, Georgia, Kentucky, Mississippi, North Carolina, Tennessee, and Virginia. It also provides flood control, navigation, and land management for the Tennessee River system.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -310,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:13:14.954127Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

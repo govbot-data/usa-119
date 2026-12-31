@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Criminal justice information and records",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Firearms and explosives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Office of Gun Violence Prevention Act of 2025</strong></p><p>This bill establishes an Office of Gun Violence Prevention within the Department of Justice's (DOJ's) Office of Legal Policy.</p><p>Among its duties, the office must coordinate various gun violence prevention efforts that are administered by DOJ, recommend policy options to promote evidence-based gun violence prevention strategies, and promote related data collection.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1339,7 +1352,8 @@
     ],
     "sponsor_bioguides": [
       "F000476"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1350,6 +1364,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:09:21.885806Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

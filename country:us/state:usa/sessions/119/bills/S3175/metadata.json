@@ -6,9 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Intergovernmental relations",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025</strong></p><p>This bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries. The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments.</p><p>Under the bill, if USPS denies an SLT government request, it&nbsp;must provide a written explanation of the reasons for the denial. The explanation must indicate whether USPS financial costs&nbsp;were a factor in the denial and, if so, provide an estimate of those costs.</p><p>The bill also establishes a pilot program under which USPS may enter into agreements with&nbsp;SLT governments to receive money, property, or services from them to defray the costs of ZIP code boundary changes or realignments. If USPS denies a&nbsp;request because of cost to USPS, it must notify the requesting government of the estimated costs and of the pilot program. If these costs are the only factor in the denial, and the requesting&nbsp;government is able to defray those costs under a pilot program agreement, then USPS must accept the agreement and approve the requested modification.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025"
+    },
     {
       "note": "",
       "title": "A bill to establish a pilot program for ZIP Code boundary changes, and for other purposes."
@@ -16,10 +29,6 @@
     {
       "note": "",
       "title": "Community Involvement in Zone Improvement Plans Act of 2025"
-    },
-    {
-      "note": "",
-      "title": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -209,6 +218,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:26Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -327,7 +348,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -336,8 +358,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:26Z",
+    "logs_latest_update": "2026-12-31T13:58:15Z",
     "text_extraction_latest_update": "2026-12-22T13:22:15.981877Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

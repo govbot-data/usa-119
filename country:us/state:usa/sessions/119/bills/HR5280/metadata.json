@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Farmers from Natural Disasters Act of 2025</strong></p><p>This bill amends the Emergency Watershed Protection (EWP) Program to allow the Department of Agriculture (USDA) to provide for certain restoration activities.&nbsp;The EWP Program offers technical and financial assistance, including the purchase of floodplain easements, to safeguard people and property from floods, drought, fires, windstorms, and other natural disasters that impair a watershed.</p><p>Under the bill, USDA may&nbsp;allow restoration above pre-disaster conditions if that restoration is in the best interest of the long-term health and protection of the watershed.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:27:49.756554Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

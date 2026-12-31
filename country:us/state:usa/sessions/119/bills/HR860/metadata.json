@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Congressional Award Program Reauthorization Act</strong></p><p>This bill reauthorizes through FY2028 the board that administers the Congressional Award Program, which promotes and recognizes service, initiative, and achievement in America's youth. The reauthorization is effective as if enacted on October 1, 2023. The bill also removes a requirement for program medals to consist of gold-plate over bronze, rhodium over bronze, or bronze.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "H001067"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T20:31:53.135608Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

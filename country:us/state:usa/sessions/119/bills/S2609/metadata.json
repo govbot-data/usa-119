@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Financial Technology Protection Act of 2025 </strong></p><p>This bill establishes the Independent Financial Technology Working Group to Combat Terrorism and Illicit Financing. The working group must study and report on terrorist and illicit use of digital assets and other related emerging technologies and develop proposals to improve anti-money laundering and counterterrorist financing efforts.</p><p>The working group terminates four years after the bill's enactment or after the working group completes any ongoing activities, whichever is later.</p><p>In addition, the Department of the Treasury must  (1) report on the potential use of digital assets and other emerging technologies by states, nonstate actors, and terrorist groups for the purpose of evading sanctions to threaten the national security of the United States; and (2) describe a strategy to mitigate and prevent this usage.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "B001305"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:11:42.924626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

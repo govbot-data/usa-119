@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Criminal procedure and sentencing",
+    "Emergency communications systems",
+    "First responders and emergency personnel",
+    "Fraud offenses and financial crimes",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preserving Safe Communities by Ending Swatting Act of 2025</strong></p><p>This bill makes it a crime to intentionally convey false or misleading information in circumstances where the information may reasonably be expected to cause an emergency response and the information indicates the occurrence of criminal conduct or a threat to health or safety (commonly referred to as <em>swatting</em>).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -363,7 +375,8 @@
     ],
     "sponsor_bioguides": [
       "K000392"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -374,6 +387,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:34:20.663084Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

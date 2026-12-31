@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget deficits and national debt",
+    "Congressional operations and organization",
+    "Members of Congress",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Pay for Congress During Default or Shutdown Act</strong></p><p>This bill withholds or eliminates the pay of Members of Congress for any day that the public debt limit is reached or there is a government shutdown.</p><p>During the 119th Congress, any salary earned by Members during these events must be held in escrow and released on the last day of that Congress. For subsequent Congresses, a Member shall not be paid for any day that these events occur. (Some exceptions apply.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -222,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "V000138"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -233,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:31:37.824449Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

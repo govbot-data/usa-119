@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Georgia",
+    "Government buildings, facilities, and property",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the multispecialty clinic of the Department of Veterans Affairs in Marietta, Georgia, as the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic or the Colonel Michael H. Boyce VA Clinic.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -195,6 +205,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:28Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:56Z"
       }
     }
   ],
@@ -413,7 +435,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -422,8 +445,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:28Z",
+    "logs_latest_update": "2026-12-31T13:57:56Z",
     "text_extraction_latest_update": "2026-12-22T13:21:10.728380Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

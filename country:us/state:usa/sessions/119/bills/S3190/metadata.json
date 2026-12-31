@@ -66,6 +66,11 @@
       "identifier": "HR 6094",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11576",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

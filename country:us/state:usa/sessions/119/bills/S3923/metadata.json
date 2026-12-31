@@ -6,8 +6,52 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Aquatic ecology",
+    "Atmospheric science and weather",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Earth sciences",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Environmental assessment, monitoring, research",
+    "Environmental health",
+    "Environmental technology",
+    "Fires",
+    "First responders and emergency personnel",
+    "Floods and storm protection",
+    "Food supply, safety, and labeling",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Great Lakes",
+    "Hazardous wastes and toxic substances",
+    "Higher education",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Lakes and rivers",
+    "Marine and coastal resources, fisheries",
+    "Marine pollution",
+    "National Science Foundation",
+    "Performance measurement",
+    "Public-private cooperation",
+    "Research administration and funding",
+    "Research and development",
+    "State and local government operations",
+    "Technology assessment",
+    "Telephone and wireless communication",
+    "Water quality",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Weather Research and Forecasting Innovation Reauthorization Act of 2026</strong></p><p>This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research.&nbsp;</p><p>The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the&nbsp;Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA).</p><p>The bill also requires NOAA to establish programs that support weather forecasting technology, including improvements to radar accuracy, weather forecasting in underserved areas, and coastal flooding forecasting. The bill provides statutory authority for NOAA to contract with the private sector to obtain weather-related data and a pilot program to test the compatibility of this data with NOAA infrastructure.&nbsp;</p><p>In addition, NOAA must improve weather-related communication systems, including those related to hazardous weather events, through system upgrades that use more modern technology (e.g., cloud-based services) and that allow for expanded coverage (e.g., in rural areas).</p><p>NOAA must also administer programs that support weather forecasting for agricultural and water management, including pilot programs to improve precipitation forecasts in the western and central states and a soil moisture monitoring network.&nbsp;</p><p>Finally, the bill requires (1) additional research and coordinated action to address harmful algal blooms, floods, droughts, landslides, and wildfires; and (2) actions to improve cybersecurity&nbsp;for the U.S. Academic Research Fleet. It also authorizes administrative actions for certain personnel and programs (e.g., a relocation allowance for National Weather Service employees).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -491,7 +535,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -502,6 +547,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:46:00.977195Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

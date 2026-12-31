@@ -6,8 +6,43 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alabama",
+    "Aquaculture",
+    "Arkansas",
+    "Birds",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Lakes and rivers",
+    "Louisiana",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "New Jersey",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Wildlife conservation and habitat protection",
+    "Wisconsin"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Cormorant Relief Act of 2025</strong></p><p>This bill requires the Department of the Interior to reissue the depredation order for double-crested cormorants <em></em>at aquaculture facilities in certain states. (The previous order was vacated in 2016 by court order.)</p><p>Depredation orders allow for the taking (i.e., capturing, killing, dispersing, or transport of the carcass) of a specified species without a permit, generally to reduce damage caused by the species or to protect interests like health or property. Reissuing this order authorizes landowners, operators, tenants, and employees of entities engaged in aquaculture to take double-crested cormorants that are causing or threatening harm at aquaculture facilities and state and federal fish hatcheries.</p><p>Interior must reissue the depredation order with updates, including an expansion of (1) the number of states covered by the order, and (2) the entities to whom the order applies (i.e., private lake and pond managers who are licensed by the state).</p><p>Under the bill, Interior must renew the depredation order every five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -335,7 +370,8 @@
     ],
     "sponsor_bioguides": [
       "E000235"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +382,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:40:26.960990Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

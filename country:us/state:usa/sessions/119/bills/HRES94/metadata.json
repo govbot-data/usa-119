@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Education",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Executive agency funding and structure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports federal investment in public K-12 schools, affirms that the Department of Education (ED) plays a vital role in the public education system, and states that public education funding should not be diverted (e.g., through the use of vouchers) to privately run K-12 schools.&nbsp;</p><p>The resolution also rejects any claim that the executive branch has the legal authority to (1) dismantle or relocate ED or any of its major offices; or (2) reduce federal funding for public education, block federal grants for education, or transfer funding burdens for education to state and local governments.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -980,7 +990,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -991,6 +1002,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T15:33:15.077376Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

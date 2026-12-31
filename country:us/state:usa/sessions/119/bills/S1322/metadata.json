@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong></strong><strong>Family Notification of Death, Injury, or Illness in Custody Act of 2025</strong></p><p>This bill requires the Department of Justice (DOJ) to develop policies and procedures for notifying next-of-kin or other emergency contacts in the event of the death, or serious illness or serious injury, of an individual in custody.</p><p>The bill requires DOJ to implement the policies and procedures at its detention agencies. Further, the bill requires DOJ to distribute model policies and procedures to state, territorial, tribal, and local detention agencies. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:31:27.664336Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

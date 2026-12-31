@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Federal Purchasing Efficiency Act</strong></p><p>This bill requires the Federal Acquisition Regulatory Council to adjust certain acquisition-related dollar thresholds for inflation every three years instead of every five years.</p><p>For example, the federal government uses less complex procedures for the purchase of property and services valued below the <em>simplified acquisition threshold</em>. Under the bill, this threshold would be adjusted for inflation&nbsp;every three years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -255,7 +262,8 @@
     ],
     "sponsor_bioguides": [
       "F000246"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -266,6 +274,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T17:59:38.346593Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

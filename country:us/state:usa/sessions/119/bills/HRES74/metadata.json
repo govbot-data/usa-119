@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Elementary and secondary education",
+    "Religion",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the goals of National Catholic Schools Week, an event cosponsored by the National Catholic Educational Association and the U.S. Conference of Catholic Bishops and established to recognize the contributions of Catholic elementary and secondary schools in the United States. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -207,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:49Z",
     "text_extraction_latest_update": "2026-12-12T15:44:01.998156Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:49Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:49Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

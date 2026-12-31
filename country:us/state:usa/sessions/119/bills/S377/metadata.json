@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Higher education",
+    "National and community service",
+    "Teaching, teachers, curricula",
+    "Temporary and part-time employment",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -87,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:29:54.678463Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

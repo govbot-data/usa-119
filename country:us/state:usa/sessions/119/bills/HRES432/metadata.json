@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides for immediate consideration by the House of Representatives of H.R. 2550, the <em>Protect America's Workforce Act</em>, a bill nullifying <a href=\"https://www.federalregister.gov/d/2025-05836\">Executive Order 14251</a>, entitled <em>Exclusions from Federal Labor-Management Relations Programs</em> (issued on March 27, 2025).</p><p>The Executive Order excludes specified federal agencies from substantive and procedural requirements that generally apply to federal employees' labor organizing and collective bargaining, as well as respective management obligations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -267,7 +275,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000592"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +287,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:48:36.477325Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

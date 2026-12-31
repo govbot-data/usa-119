@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Studying NEPA\u2019s Impact on Projects Act</strong></p><p>This bill directs the Council on Environmental Quality (CEQ) to annually report on the impact of the National Environmental Policy Act of 1969 (NEPA) on projects that require NEPA review. CEQ must publish the report on its website and submit it to certain congressional committees. The report must include</p><ul><li>specified information about NEPA litigation, such as the number of cases, the status of cases, and their outcomes;</li><li>the length and costs of the environmental impact statements&nbsp;and environmental assessments prepared; and&nbsp;</li><li>the time it takes to complete environmental reviews under NEPA.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -325,7 +335,8 @@
     ],
     "sponsor_bioguides": [
       "Y000067"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -336,6 +347,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:08:29.249447Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Athletes",
+    "Health technology, devices, supplies",
+    "Outdoor recreation",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Veterans Supporting Prosthetics Opportunities and Recreational Therapy Act or the Veterans SPORT Act</strong></p><p>This bill includes adaptive prostheses and terminal devices for sports and other recreational activities within the definition of <em>medical services</em> under the laws administered by the Department of Veterans Affairs (VA). Under the bill, these artificial limbs must be furnished as medical services to eligible veterans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to include adaptive prostheses and terminal devices for sports and other recreational activities in the medical services furnished to eligible veterans by the Secretary of Veterans Affairs."
+      "title": "Veterans Supporting Prosthetics Opportunities and Recreational Therapy Act"
     },
     {
       "note": "",
-      "title": "Veterans Supporting Prosthetics Opportunities and Recreational Therapy Act"
+      "title": "A bill to amend title 38, United States Code, to include adaptive prostheses and terminal devices for sports and other recreational activities in the medical services furnished to eligible veterans by the Secretary of Veterans Affairs."
     }
   ],
   "other_identifiers": [
@@ -188,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:36:42.575452Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

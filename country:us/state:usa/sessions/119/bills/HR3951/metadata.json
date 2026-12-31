@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health personnel",
+    "Licensing and registrations",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Veterans\u2019 Improved Access to Benefits Act of 2025</strong></p><p>This bill extends and expands the pilot program under which certain non-Department of Veterans Affairs (VA) health care professionals may be contracted to provide disability examinations to veterans, regardless of the jurisdiction of their licensure, for purposes of Department of Veterans Affairs (VA) benefits and care. Specifically, the bill (1) expands the types of health care professionals who may provide such examinations, and (2) extends the authority for such professionals to be contracted for this purpose through January 5, 2031.</p><p>Currently, such examinations may only be contracted to licensed non-VA physicians, physician assistants, nurse practitioners, audiologists, or psychologists. The bill expands the list to include qualified health care professionals who are eligible for appointment to specified positions in the Veterans Health Administration, including hospital or clinic directors, dentists, and pharmacists.</p><p>The VA must report on its use of the expanded authority under this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Veterans\u2019 Benefits Improvements Act of 1996 and the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 to improve the temporary licensure requirements for contract health care professionals who perform medical disability examinations for the Department of Veterans Affairs, and for other purposes."
+      "title": "To amend the Veterans' Benefits Improvements Act of 1996 and the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 to improve the temporary licensure requirements for contract health care professionals who perform medical disability examinations for the Department of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Veterans' Benefits Improvements Act of 1996 and the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 to improve the temporary licensure requirements for contract health care professionals who perform medical disability examinations for the Department of Veterans Affairs, and for other purposes."
+      "title": "To amend the Veterans\u2019 Benefits Improvements Act of 1996 and the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 to improve the temporary licensure requirements for contract health care professionals who perform medical disability examinations for the Department of Veterans Affairs, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -340,7 +351,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -351,6 +363,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:38:11.225385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

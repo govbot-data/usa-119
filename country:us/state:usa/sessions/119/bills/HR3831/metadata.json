@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Fishes",
+    "Florida",
+    "Marine and coastal resources, fisheries"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Florida Safe Seas Act of 2025</strong></p><p>This bill prohibits shark feeding in the U.S.&nbsp;Exclusive Economic Zone (EEZ) seaward of Florida&nbsp;for any purpose other than to harvest sharks, subject to limited exceptions.&nbsp;(Florida state waters generally extend 3 miles from the shore in the Atlantic Ocean and 9 miles from the shore in the Gulf of America.&nbsp;The EEZ is&nbsp;seaward of and adjacent to&nbsp;state waters and generally extends to 200 miles from the U.S. coastline.)</p><p>Specifically, the bill makes it unlawful to introduce, or attempt to introduce, food or any other substance into these waters to attract sharks for any purpose other than to harvest sharks. Exceptions allow shark feeding (1) for research programs funded by federal appropriations, or (2) to the extent that the feeding&nbsp;presents no public health hazard or safety risk (as determined by the National Oceanic and Atmospheric Administration or under state law).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -347,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "W000806"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -358,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T20:27:01.281577Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

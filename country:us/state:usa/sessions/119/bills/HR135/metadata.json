@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Endangered and threatened species",
+    "Mammals"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Manatee Protection Act of 2025</strong></p><p>This bill requires the Department of the Interior to include the West Indian manatee (<em>Trichechus manatus</em>) in the endangered species list and give the species protections provided to endangered species.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -200,7 +209,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +221,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:44:38.697976Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

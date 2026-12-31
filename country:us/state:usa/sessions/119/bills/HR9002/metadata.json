@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Small Practice, Underserved, and Rural Support Program Extension Act of 2023 or the SURS Extension Act</strong></p><p>This bill reauthorizes funds through FY2031 for the Centers for Medicare &amp; Medicaid Services to contract with specified entities (e.g., quality improvement organizations) to provide technical assistance regarding the Merit-based Incentive Payment System (MIPS) and alternative payment models under Medicare, specifically for health professionals in practices with 15 or fewer professionals. (MIPS is an incentive program under Medicare that allows health professionals to receive payment adjustments based on certain performance measures.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Small Practice, Underserved, and Rural Support Program Extension Act of 2026"
+      "title": "To amend title XVIII of the Social Security Act to extend the Quality Payment Program-Small Practice, Underserved, and Rural Support program."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to extend the Quality Payment Program-Small Practice, Underserved, and Rural Support program."
+      "title": "Small Practice, Underserved, and Rural Support Program Extension Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S001218"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T20:23:52.228859Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

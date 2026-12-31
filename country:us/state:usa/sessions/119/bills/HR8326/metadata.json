@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "New Jersey",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -402,7 +412,8 @@
     ],
     "sponsor_bioguides": [
       "C001136"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +424,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-29T14:46:46.692064Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

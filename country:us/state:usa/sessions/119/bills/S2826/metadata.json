@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency communications systems",
+    "Mental health",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>988 LGBTQ+ Youth Access Act of 2025</strong></p><p>This bill reestablishes&nbsp;specialized services for youth who are lesbian, gay, bisexual, transgender, queer, or questioning (LGBTQ+) and seeking help from the 9-8-8 Suicide &amp; Crisis Lifeline. This lifeline, which is administered by the Substance Abuse and Mental Health Services Administration (SAMHSA), is a three-digit number that connects callers in suicidal crisis or mental health distress to a national network of crisis centers.</p><p>Previously, callers under the age of 25 could call the lifeline and press 3 to access specialized support for LGBTQ+ youth, but this subnetwork closed in 2025. The bill requires SAMHSA to reestablish and maintain these specialized services for LGBTQ+ youth seeking help from the lifeline. Also, the bill requires a certain minimum percentage of the funds appropriated for implementing the lifeline to be reserved for these services to&nbsp;LGBTQ+ youth.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -113,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:52:38.319402Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

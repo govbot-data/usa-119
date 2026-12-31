@@ -6,8 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Art, artists, authorship",
+    "Assault and harassment offenses",
+    "Civil disturbances",
+    "Congressional agencies",
+    "Congressional officers and employees",
+    "Congressional tributes",
+    "Crimes against property",
+    "District of Columbia",
+    "Government buildings, facilities, and property",
+    "Historical and cultural resources",
+    "Law enforcement officers",
+    "Museums, exhibitions, cultural centers",
+    "Photography and imaging",
+    "Protest and dissent",
+    "Subversive activities",
+    "Terrorism",
+    "U.S. Capitol",
+    "U.S. history",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Capitol Remembrance Act</strong></p><p>This bill requires the Architect of the Capitol (AOC) to design and install in a prominent location in the U.S. Capitol a permanent exhibit that depicts the January 6, 2021, attack on the Capitol.</p><p>To the extent possible, the AOC must preserve property that was damaged during the attack and include it in the exhibit. The AOC must also include (1) existing photographic records relating to the attack; and (2) a plaque to honor the U.S. Capitol Police and other law enforcement agencies that protected the Capitol, the individuals who died or sustained injuries to protect the Capitol, and the staff who helped restore the Capitol complex after the attack.</p><p>The&nbsp;exhibit shall be installed within two years after the bill's enactment.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -504,7 +529,8 @@
     ],
     "sponsor_bioguides": [
       "C001121"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -515,6 +541,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:04:49.787417Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

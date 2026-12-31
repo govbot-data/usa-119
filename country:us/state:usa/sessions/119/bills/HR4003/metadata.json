@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Economic Opportunity for Border Communities Act</strong></p><p>This bill requires the Department of Commerce to develop a national strategy for supporting economic opportunity in border communities. The goals of the strategy include increasing the number of jobs in border communities, strengthening U.S. competitiveness in manufacturing, reducing the costs of exports and imports, and increasing opportunities for workforce development.</p><p>Border communities are municipalities located not more than 15 miles from a land port of entry. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "V000136"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:13:05.232052Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

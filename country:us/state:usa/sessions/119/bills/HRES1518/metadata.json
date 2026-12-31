@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Campus Sexual Assault Awareness Month.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -110,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-10T10:11:05Z",
     "text_extraction_latest_update": "2026-12-12T19:22:19.705673Z",
-    "text_extraction_from_logs_update": "2026-09-10T10:11:05Z"
+    "text_extraction_from_logs_update": "2026-09-10T10:11:05Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Industrial facilities",
+    "Licensing and registrations",
+    "Nuclear power",
+    "Supply chain"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -233,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "K000377"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:18Z",
     "text_extraction_latest_update": "2026-12-12T17:04:04.315229Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

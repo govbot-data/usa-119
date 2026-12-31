@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Specialty Crop Domestic Market Promotion and Development Program Act of 2025</strong></p><p>This bill directs the Agricultural Marketing Service to establish a grant program to encourage the development, maintenance, and expansion of the commercial domestic market for domestically produced specialty crop commodities (e.g., for advertising or other demand-oriented, generic domestic promotion activities).</p><p>Organizations eligible&nbsp;for the grant program include&nbsp;those that promote U.S. produced and grown specialty crop sales and are (1) U.S. agricultural trade organizations or regional state-related organizations that do not profit directly from U.S. specialty crop sales, (2) cooperative organizations or state agencies, or (3) certain private organizations. Specialty crop organizations operating under federal marketing orders are also eligible for the grant program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:38:54.602097Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

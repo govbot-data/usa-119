@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Government studies and investigations",
+    "International organizations and cooperation",
+    "Metals",
+    "Mining",
+    "Strategic materials and reserves"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Critical Minerals Security Act of 2025</strong></p><p>This bill establishes requirements for the Department of the Interior related to securing U.S. access to critical minerals and rare earth element (REE) resources.&nbsp;<em>Critical minerals</em> mean any mineral, element, substance, or material designated as critical by the U.S. Geological Survey.&nbsp;<em>REEs</em> mean cerium, dysprosium, erbium, europium, gadolinium, holmium, lanthanum, lutetium, neodymium, praseodymium, promethium, samarium, scandium, terbium, thulium, ytterbium, and yttrium.&nbsp;</p><p>First, Interior must report on the critical mineral and&nbsp;REE resources, including recyclable or recycled materials containing those resources, around the world. Among other information, the&nbsp;report must include an assessment of the&nbsp;global ownership and supply of critical mineral and&nbsp;REE resources. Interior must submit the report within a year and every two years thereafter.</p><p>Next, Interior must establish a process to assist a U.S. person\u2014a U.S. citizen, a non-U.S. National (alien under federal law) lawfully admitted for permanent residence, or an entity organized under U.S. laws\u2014seeking to divest stock in mining, processing, or recycling operations for critical minerals and&nbsp;REEs in a foreign country with finding a purchaser that is not under the control of North Korea, China, Russia, or Iran.</p><p>Finally, Interior must develop (1) a strategy to collaborate with U.S. allies and partners to develop advanced mining, refining, separation, processing, and recycling technologies; and (2) a method for sharing related&nbsp;intellectual property with U.S. allies and partners to enable those countries to license those technologies and develop their resources.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -215,7 +227,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +239,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-12-12T15:51:25.269731Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

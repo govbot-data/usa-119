@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Military Installations and Ranges Act of 2025</strong></p><p>This bill places restrictions on the purchase of certain property by a foreign person (e.g., an individual or entity)&nbsp;who is owned or controlled by, is acting for or on behalf of, or receives subsidies from Russia, China, Iran, or North Korea.</p><p>Specifically, the Committee on Foreign Investment in the United States (CFIUS) must review a purchase or lease by, or a concession to, any such foreign person of private or public real estate in the United States that is within (1) 100 miles of a military installation; or (2) 50 miles of a military training route, special use airspace, a controlled firing area, or a military operations area.</p><p>Further, the Department of Defense and the Department of Transportation may not issue final determinations regarding specified projects (e.g., energy projects) that involve a transaction under review by CFIUS until CFIUS concludes its action.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:52:27.524517Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

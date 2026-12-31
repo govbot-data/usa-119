@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Emergency communications systems",
+    "First responders and emergency personnel",
+    "Technology assessment",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Public Safety Communications Act</strong></p><p>This bill provides statutory authority for the Office of Public Safety Communications within the National Telecommunications and Information Administration to support efforts related to public safety communications. The duties of the office include (1) administering federal grant programs for Next Generation 9-1-1 systems, which are interoperable Internet Protocol-based systems for receiving 9-1-1 calls; and (2) managing and auditing the First Responder Network Authority (known as FirstNet), which oversees the communications network for emergency responders and the public safety community.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -125,7 +136,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:32:30.075341Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

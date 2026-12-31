@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicaid Fraud Prevention Act</strong></p><p>This bill requires state Medicaid programs to regularly assess their programs for fraud and take corrective actions.&nbsp;</p><p>Specifically, states must complete a fraud risk assessment on at least an annual basis, implement a corrective action plan to address any identified vulnerabilities, and report on the results to the Centers for Medicare &amp; Medicaid Services (CMS). The CMS must analyze this information and annually report the information to Congress.</p><p>The fraud risk assessments must include a comprehensive assessment of the risks of fraud across the entirety of a state's Medicaid program, including with respect to managed care entities and eligibility and enrollment systems. The assessments must, to the extent practicable, utilize data from specified existing program integrity systems (e.g., Medicaid fraud control units). The CMS must issue guidelines on how states may identify areas that are at the highest risk of fraud.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "R000619"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-29T13:41:59Z",
     "text_extraction_latest_update": "2026-12-12T16:28:14.836448Z",
-    "text_extraction_from_logs_update": "2026-09-29T13:41:59Z"
+    "text_extraction_from_logs_update": "2026-09-29T13:41:59Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

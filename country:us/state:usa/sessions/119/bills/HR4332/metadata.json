@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Africa",
+    "Community life and organization",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Employment and training programs",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Higher education",
+    "Performance measurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a comprehensive United States Government initiative to build the capacity of young leaders and entrepreneurs in Africa, and for other purposes."
+      "title": "Young African Leaders Initiative Act of 2025"
     },
     {
       "note": "",
-      "title": "Young African Leaders Initiative Act of 2025"
+      "title": "To establish a comprehensive United States Government initiative to build the capacity of young leaders and entrepreneurs in Africa, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -321,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -332,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:38:03.458806Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

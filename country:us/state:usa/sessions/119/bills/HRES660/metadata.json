@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that the federal government should begin a large-scale effort to reduce incarceration rates and reshape the American legal system by</p> <ul> <li>consulting with communities and individuals directly impacted by the justice system;</li> <li>decriminalizing certain behaviors, increasing diversion opportunities, revising sentencing laws, and reducing practices that contribute to recidivism;</li> <li>ending practices that advantage the wealthy and prohibiting private companies from profiting from the criminal justice system; and</li> <li>ending militarized policing practices, investing in other safety services, and implementing policies that address the needs of communities most affected by high rates of incarceration. </li> </ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000617"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:09:50.875681Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

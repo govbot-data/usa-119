@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safer Neighborhoods Gun Buyback Act of 2025&nbsp;</strong></p><p>This bill authorizes the Department of Justice's Bureau of Justice Assistance (BJA) to make grants to state, local, or tribal governments, or gun dealers, to conduct gun buyback programs.&nbsp;Gun dealers must turn over any collected firearms to the appropriate government agency, as specified.</p><p>The BJA may distribute smart prepaid cards for&nbsp;a state, local, or tribal government, or gun dealer, to load funds to compensate individuals who dispose of firearms.</p><p>Additionally, the bill establishes a new criminal offense for using or accepting a smart prepaid card in the acquisition or transfer of a firearm or ammunition. A violator is subject to a fine.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -369,7 +374,8 @@
     ],
     "sponsor_bioguides": [
       "M001229"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -380,6 +386,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:40:41.247266Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

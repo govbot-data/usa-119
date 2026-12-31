@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Licensing and registrations",
+    "Public participation and lobbying"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Lobbying Disclosure Improvement Act</strong></p><p>This bill requires registered lobbyists to disclose whether they are exempt from having to register as foreign agents due to their lobbying activities and status as registered lobbyists.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -229,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:13:00.551471Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

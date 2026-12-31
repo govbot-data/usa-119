@@ -6,7 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Department of Veterans Affairs",
+    "Drug therapy",
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use",
+    "Family relationships",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health facilities and institutions",
+    "Health information and medical records",
+    "Health personnel",
+    "Higher education",
+    "Hospital care",
+    "Marriage and family status",
+    "Medicaid",
+    "Medical education",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Mental health",
+    "Neurological disorders",
+    "Prescription drugs",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -145,7 +168,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:22:16.896604Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

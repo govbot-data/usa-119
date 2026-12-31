@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fixing Exemptions for Networks Choosing to Enable Illegal Migration Act or the FENCE Act</strong></p><p>This bill denies federal tax-exempt status under Internal Revenue Code (IRC) Section 501(c)(3) to an organization that engages in a pattern or practice of providing financial assistance, benefits, services, or other material support to individuals that such organization knows or reasonably should know are unlawfully present in the United States. However, the bill does not require an organization to verify an individual\u2019s citizenship or immigration status, or act in violation of religious beliefs.</p><p>As background, an organization may be exempt from federal income tax under IRC Section 501(c)(3) if it is organized and operated exclusively (1) for religious, charitable, scientific, literary, or educational purposes; (2) for testing for public safety; (3)&nbsp;for the prevention of cruelty to children or animals; or (4) to foster national or international amateur sports competition (subject to limitations). However, under current law, a tax-exempt organization may not be organized for an illegal purpose or engage in substantial illegal activity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -91,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H000601"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:58:35.944482Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

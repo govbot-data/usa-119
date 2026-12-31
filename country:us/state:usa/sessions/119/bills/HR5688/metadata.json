@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Immigration status and procedures",
+    "Licensing and registrations",
+    "Motor carriers",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -898,7 +903,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -909,6 +915,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:21Z",
     "text_extraction_latest_update": "2026-12-24T13:10:37.366724Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:21Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:21Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

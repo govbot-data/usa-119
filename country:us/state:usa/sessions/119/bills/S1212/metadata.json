@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Livestock Owned by Communities to Advance Local Foods Act of 2025 or the LOCAL Foods Act of 2025</strong></p><p>This bill provides statutory authority for expanding the personal use exemption&nbsp;from inspection requirements for&nbsp;livestock that are slaughtered and prepared by the owner or at custom animal slaughter facilities for meat products intended for personal consumption.</p><p>Under current law, the personal use exemption from certain Food Safety and Inspection Service meat inspection requirements&nbsp;applies to a person who raises an animal and slaughters the animal exclusively for personal, household, guest, or employee uses.</p><p>The bill applies the exemption&nbsp;to any person who meets these requirements and is the owner of an animal, in whole or in part. This allows for an animal to have multiple owners (e.g., a community or a group of people buying shares in livestock).</p><p>Further, the owner may designate an agent to assist in the slaughter, preparation, or transportation of the carcasses (or parts thereof)&nbsp;or meat and meat food products. If the owner designates an agent, the owner must maintain custody and specific identification of the carcasses or meat.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:17:24.317670Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

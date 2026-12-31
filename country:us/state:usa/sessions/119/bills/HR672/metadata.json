@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Florida",
+    "Iowa",
+    "Postal service",
+    "Wisconsin",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires the U.S Postal Service to designate a single, unique ZIP Code for each of the following 14 communities:</p><ul><li>Eastvale, California</li><li>Scotland, Connecticut</li><li>Castle Pines, Colorado</li><li>Silver Cliff, Colorado</li><li>Hollywood, Florida</li><li>Miami Lakes, Florida</li><li>Ocoee, Florida</li><li>Urbandale, Iowa</li><li>Franklin, Wisconsin</li><li>Greenfield, Wisconsin</li><li>Village of Caledonia, Wisconsin</li><li>Village of Mount Pleasant, Wisconsin</li><li>Village of&nbsp;Somers, Wisconsin</li><li>Mills, Wyoming</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -332,7 +346,8 @@
     ],
     "sponsor_bioguides": [
       "D000600"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -343,6 +358,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:57:13.859541Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

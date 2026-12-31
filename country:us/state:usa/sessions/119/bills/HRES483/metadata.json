@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Military history",
+    "Military personnel and dependents",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the historic significance of the 250th anniversary of the U.S. Army and expresses the appreciation of the people of the United States to the Army and soldiers who have served.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -496,7 +507,8 @@
     ],
     "sponsor_bioguides": [
       "C001121"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -507,6 +519,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:03:33.709228Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

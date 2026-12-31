@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Telehealth and Education Enhancement Act of 2025</strong></p><p>This bill reauthorizes the Distance Learning and Telemedicine Program through FY2030. This&nbsp;Department of Agriculture&nbsp;program provides grants to help rural communities gain the technology and training necessary to engage in telemedicine and distance learning.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +168,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:37:41.210939Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

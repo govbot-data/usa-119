@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>ICE Security Reform Act of 2025</strong></p><p>This bill requires the Department of Homeland Security (DHS) to operate Homeland Security Investigations (HSI) as a separate entity within DHS. The functions of HSI remain the same. HSI is a law enforcement agency that currently operates under U.S. Immigration and Customs Enforcement.</p><p>In addition, U.S. Immigration and Customs Enforcement is redesignated as U.S. Immigration Compliance Enforcement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000598"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:46:48.635830Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Fires",
+    "Forests, forestry, trees",
+    "Hazardous wastes and toxic substances",
+    "Land use and conservation",
+    "Livestock"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Strategic Grazing to Reduce Risk of Wildfire Act</strong></p><p>This bill directs the Department of Agriculture and the Department of the Interior to develop and post online a strategy to&nbsp;utilize livestock grazing as a wildfire risk reduction tool.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T15:30:52.900929Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

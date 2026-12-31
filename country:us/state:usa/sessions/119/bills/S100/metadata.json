@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Corporate finance and management",
+    "Department of the Treasury",
+    "Fraud offenses and financial crimes",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Repealing Big Brother Overreach Act</strong></p><p>This bill repeals the Corporate Transparency Act. The act requires existing companies and newly created companies to report beneficial ownership information to the Department of the Treasury\u2019s Financial Crimes Enforcement Network for purposes of addressing the financing of terrorism and money laundering.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -409,7 +421,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -420,6 +433,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:07:19.368708Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

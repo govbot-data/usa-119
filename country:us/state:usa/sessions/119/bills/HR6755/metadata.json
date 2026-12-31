@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional-executive branch relations",
+    "Government employee pay, benefits, personnel management",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +103,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:40:26.926429Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

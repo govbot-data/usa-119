@@ -6,12 +6,48 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Detention of persons",
+    "Digital media",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Evidence and witnesses",
+    "Fraud offenses and financial crimes",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Income tax credits",
+    "Internal Revenue Service (IRS)",
+    "Internet, web applications, social media",
+    "Judges",
+    "Judicial procedure and administration",
+    "Judicial review and appeals",
+    "Lawyers and legal services",
+    "Licensing and registrations",
+    "Performance measurement",
+    "Poverty and welfare assistance",
+    "Right of privacy",
+    "Specialized courts",
+    "Tax administration and collection, taxpayers",
+    "Tax treatment of families",
+    "Taxation of foreign income",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tax Court Improvement Act</strong></p><p>This bill expands the authority of the U.S. Tax Court to issue subpoenas, authorizes the Tax Court to extend certain petition deadlines, and makes other changes related to Tax Court procedures.</p><p>The bill authorizes the Tax Court to issue subpoenas compelling the production of documents and other items from a litigant or witness for evidentiary or discovery purposes (whether or not it is in connection with a scheduled hearing). (Under current law, the Tax Court may issue subpoenas only to compel the attendance and testimony of witnesses and the production of evidence at a scheduled hearing or deposition.)</p><p>The bill authorizes the Tax Court to extend (or toll) the deadline to file a Tax Court petition contesting an Internal Revenue Service (IRS) deficiency notice if it is&nbsp;equitable to do so (known as equitable tolling). Further, under the bill, the dismissal of a petition contesting an IRS deficiency notice because the petition is not filed before the deadline and equitable tolling is denied is not treated as a decision of the Tax Court. This allows a subsequent claim to be filed in U.S. district court if certain conditions are met.</p><p>The bill also</p><ul><li>expands the type of Tax Court proceedings for which special trial judges may be appointed,</li><li>authorizes Tax Court special trial judges to impose fines up to $5,000 and up to 30 days in jail for contempt of court, and</li><li>requires Tax Court judges and special trial judges to recuse themselves in certain circumstances.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to improve services provided to taxpayers by the Internal Revenue Service by providing greater judicial review."
+      "title": "Tax Court Improvement Act"
     },
     {
       "note": "",
@@ -19,11 +55,11 @@
     },
     {
       "note": "",
-      "title": "Tax Court Improvement Act"
+      "title": "Taxpayer Assistance and Service Act"
     },
     {
       "note": "",
-      "title": "Taxpayer Assistance and Service Act"
+      "title": "To amend the Internal Revenue Code of 1986 to improve services provided to taxpayers by the Internal Revenue Service by providing greater judicial review."
     }
   ],
   "other_identifiers": [
@@ -248,6 +284,11 @@
       "identifier": "HR 9496",
       "legislative_session": "119",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11405",
+      "legislative_session": "119",
+      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -390,7 +431,8 @@
     ],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -401,6 +443,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:05Z",
     "text_extraction_latest_update": "2026-12-12T15:37:36.186469Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

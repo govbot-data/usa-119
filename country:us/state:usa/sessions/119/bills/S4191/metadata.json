@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Extending WIC for New Moms Act</strong></p><p>This bill extends the eligibility periods for breastfeeding&nbsp;and postpartum women under&nbsp;the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC).&nbsp;</p><p>Specifically, a state program may elect to certify a breastfeeding woman for up to 24 months (currently 1 year) postpartum. The bill also expands the eligibility period for postpartum women<em> </em>to up to 24 months after termination of pregnancy (currently 6 months).</p><p>The Department of Agriculture must submit a report to Congress evaluating the effect of these changes to the WIC program on (1) maternal and infant health outcomes, (2) breastfeeding rates, and (3) qualitative evaluations of family experiences under&nbsp;WIC.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -140,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:48:10.449156Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

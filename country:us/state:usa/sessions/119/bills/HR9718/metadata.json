@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Internet, web applications, social media",
+    "Manufacturing",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Reshoring American Manufacturing Act of 2026</strong></p><p>This bill requires the Office of Manufacturing and Trade of the Small Business Administration (SBA) to establish and maintain a&nbsp;webpage with a list of resources and information related to onshoring to the United States all or part of the manufacturing capacity of small businesses. In general, onshoring involves transitioning the manufacture of goods by U.S. companies from overseas to domestic production.</p><p>The webpage must include (1) contact information for relevant offices of the SBA and partner organizations, (2) a free tool designed to help small businesses identify entities that could assist with&nbsp;onshoring the business's manufacturing capacity, and (3) other information the office determines is appropriate.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:22Z",
     "text_extraction_latest_update": "2026-12-12T17:06:43.702964Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

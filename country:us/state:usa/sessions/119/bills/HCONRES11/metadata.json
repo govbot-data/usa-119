@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution provides for a joint session of Congress on Tuesday, March 4, 2025, to receive a message from the President.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -192,7 +200,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:11Z",
     "text_extraction_latest_update": "2026-12-12T17:24:24.935327Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

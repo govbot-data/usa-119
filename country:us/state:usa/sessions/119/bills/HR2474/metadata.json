@@ -6,9 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Rural conditions and development",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Expanding Appalachia\u2019s Broadband Access Act</strong></p><p>This bill requires the Government Accountability Office to study and report to Congress on the Appalachian Regional Commission\u2019s capability to incorporate low-orbit satellites in broadband projects. Specifically, the study must review and analyze the capacity and cost-effectiveness of using satellite broadband service for business purposes and economic development.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
+    {
+      "note": "",
+      "title": "To require the Comptroller General of the United States to conduct a study on the capability of the Appalachian Regional Commission to include low-orbit satellites in broadband projects, and for other purposes."
+    },
     {
       "note": "",
       "title": "To require the Comptroller General of the United States to conduct a study on the capability of the Appalachian Regional Commission to include satellites in broadband projects, and for other purposes"
@@ -16,10 +31,6 @@
     {
       "note": "",
       "title": "To require the Comptroller General of the United States to conduct a study on the capability of the Appalachian Regional Commission to include satellites in broadband projects, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "To require the Comptroller General of the United States to conduct a study on the capability of the Appalachian Regional Commission to include low-orbit satellites in broadband projects, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -315,7 +326,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +338,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:18:45.004862Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

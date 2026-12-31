@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Access to Ground Ambulance Medical Services Act of 2025</strong></p><p>This bill extends the specialized rate increase for Medicare payment of ground ambulance services in rural areas for an additional three years (until January 1, 2028).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -576,7 +581,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -587,6 +593,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:54:10.734279Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

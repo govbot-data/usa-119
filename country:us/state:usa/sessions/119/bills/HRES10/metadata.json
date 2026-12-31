@@ -6,16 +6,31 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Centers for Disease Control and Prevention (CDC)",
+    "Congressional committees",
+    "Congressional operations and organization",
+    "Congressional oversight",
+    "Food and Drug Administration (FDA)",
+    "Health programs administration and funding",
+    "House Committee on Education and Workforce",
+    "House Committee on Energy and Commerce",
+    "House of Representatives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>House Endeavor to Accelerate a Legislative Transformation of Healthcare Act or the HEALTH Act</strong></p><p>This resolution establishes the Committee on Health, a standing committee of the House of Representatives, and specifies the subjects within its jurisdiction.&nbsp;</p><p>The Committee on Health is responsible for all legislation and other matters relating to biomedical research and development (including the Food and Drug Administration); health, health facilities, and health care supported by general revenues (except veterans\u2019 hospitals, medical care, and treatment); and public health and quarantine (including the Centers for Disease Control and Prevention). The resolution also removes these topics from the jurisdiction of the Committee on Education and the Workforce and the Committee on Energy and Commerce.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "House Endeavor to Accelerate a Legislative Transformation of Healthcare Act"
+      "title": "Amending the Rules of the House of Representatives to establish a Committee on Health as a standing committee of the House."
     },
     {
       "note": "",
-      "title": "Amending the Rules of the House of Representatives to establish a Committee on Health as a standing committee of the House."
+      "title": "House Endeavor to Accelerate a Legislative Transformation of Healthcare Act"
     }
   ],
   "other_identifiers": [
@@ -91,7 +106,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:12:14.900219Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Civil actions and liability",
+    "Domestic violence and child abuse",
+    "Emergency medical services and trauma care",
+    "Family relationships",
+    "Health personnel"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong><strong>Parental Notification and Intervention Act of 2025</strong></strong></p><p>This bill restricts the performance of an abortion on an unemancipated minor under 18 years of age.</p><p>Specifically, it prohibits a person or organization from performing, facilitating, or assisting with an abortion on an unemancipated minor without first complying with certain requirements, including parental notification and a 96-hour waiting period.</p><p>It establishes penalties\u2014a fine, up to one year in prison, or both\u2014for each willful violation.</p><p>A parent who is required to be notified of an abortion of an unemancipated minor may sue in federal court to prohibit the abortion.</p><p>Parental notification requirements may be waived in a medical emergency or in a case of physical abuse.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "M001211"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -212,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:29:53.552853Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

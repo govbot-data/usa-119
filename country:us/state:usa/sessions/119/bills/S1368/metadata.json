@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>TSP Fiduciary Security Act</strong> <strong>of 2025</strong></p><p>This bill incorporates national security interests into management of the Thrift Savings Fund.</p><p>Specifically, the bill requires fiduciaries that are responsible for managing the fund (i.e., the Federal Retirement Thrift Investment Board) to prevent fund investments and associated votes that harm the national security of the United States, including investments in entities on certain lists maintained by the Department of Defense and the Department of Commerce (e.g., Chinese military companies). The Department of Labor must issue implementing regulations that include these and other standards for compliance.</p><p>Beginning January 1, 2027, fiduciaries may be held personally liable for monetary damages and may be assessed civil penalties for failing to meet these requirements.</p><p>The bill also&nbsp;prohibits mutual funds that are accessible through an authorized mutual fund window from investing in any entity that is based in China or any subsidiary of such an entity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:18:08.056038Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

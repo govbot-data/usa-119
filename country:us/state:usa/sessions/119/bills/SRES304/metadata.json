@@ -6,7 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military readiness",
+    "North Korea",
+    "South Korea",
+    "U.S. history",
+    "World history"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -113,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:15:09.674471Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

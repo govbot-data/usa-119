@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Aquatic ecology",
+    "Ecology",
+    "Environmental assessment, monitoring, research",
+    "Intergovernmental relations",
+    "Marine and coastal resources, fisheries",
+    "Pacific Ocean",
+    "Seashores and lakeshores",
+    "State and local government operations",
+    "Washington State",
+    "Water quality",
+    "Wetlands",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025</strong></p><p>This bill revises and reauthorizes for seven years the Northwest Straits Marine Conservation Initiative and its Northwest Straits Advisory Commission. The initiative and the commission work to protect and restore marine waters, habitats, and species of the Northwest Straits region (i.e., the waters of the Strait of Juan de Fuca and of Puget Sound from the Canadian border to the south end of Snohomish County in Washington state).</p><p>Among other duties, the commission must provide resources and technical support for marine resources committees, develop scientifically sound restoration and protection recommendations, and serve as a public forum for informal policy discussions about the marine ecosystem of the Northwest Straits region.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -397,7 +416,8 @@
     ],
     "sponsor_bioguides": [
       "L000560"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -408,6 +428,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:20:52.225531Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

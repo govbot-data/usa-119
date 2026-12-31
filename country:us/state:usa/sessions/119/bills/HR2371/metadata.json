@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Geography and mapping",
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -100,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000607"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:00:41.587889Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

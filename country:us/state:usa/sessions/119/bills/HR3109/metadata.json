@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Electric power generation and transmission",
+    "Energy efficiency and conservation",
+    "Government information and archives",
+    "Industrial facilities",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Researching Efficient Federal Improvements for Necessary Energy Refining Act or the REFINER Act</strong></p><p>This bill requires the Department of Energy to direct the National Petroleum Council to publish a report on petrochemical refineries located in the United States. The report must include information concerning (1) the contributions of such refineries to U.S. energy security, (2) analyses and&nbsp;projections with respect to opportunities for expanding the capacities of the refineries and the risks to such refineries, (3) any federal or state executive actions that have contributed to a decline in their capacities, and (4) any recommendations to increase such capacities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -374,7 +385,8 @@
     ],
     "sponsor_bioguides": [
       "L000566"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -385,6 +397,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:50:28.274579Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

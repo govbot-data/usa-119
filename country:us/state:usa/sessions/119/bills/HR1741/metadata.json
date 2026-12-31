@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Disability assistance",
+    "Government information and archives",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veteran Appeals Transparency Act of 2025</strong></p><p>This bill requires the Board of Veterans Appeals to publish a weekly notice of the docket dates of the cases assigned to a board member for a decision that week. The requirement does not apply to cases that have been advanced or remanded. The notice must include a statement that a case assignment appearing on the notice does not require the board to issue a decision regarding the case during that week.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:55:20.361748Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

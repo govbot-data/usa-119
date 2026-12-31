@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Higher education",
+    "Military personnel and dependents",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fairness in Veterans\u2019 Education Act of 2025</strong></p><p>This bill modifies the process for repaying service members and veterans who paid to keep benefits under the Montgomery GI Bill, but later chose to utilize Post-9/11 GI Bill benefits. Specifically, the bill removes the requirement for the Department of Veterans Affairs (VA) to issue the repayments with the last monthly housing stipend under the Post-9/11 GI Bill. This requirement has limited the repayments to individuals who are receiving stipends. Under the bill, the VA must make such a repayment before the exhaustion of the individual's entitlement to education assistance.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +193,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:03:50.256197Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

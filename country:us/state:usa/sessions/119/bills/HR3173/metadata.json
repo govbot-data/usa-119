@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Reserve Financial Accountability and Transparency Act</strong></p><p>This bill adds additional reporting requirements to&nbsp;the annual operations report made by the Board of Governors of the Federal Reserve System. In particular, the board must report on certain annual expenditures and full-time equivalent employees at each Federal Reserve bank, including resources dedicated to supervision activities, legal functions, bank operations, and&nbsp;financial stability operations. In addition, the board and each bank must report on the three areas of research receiving the most resources annually.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:37:57.190711Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

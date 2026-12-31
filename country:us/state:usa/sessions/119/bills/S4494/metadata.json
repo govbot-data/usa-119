@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>American Cures Act </strong></p><p>This bill permanently funds several federal agencies and programs that perform biomedical research.</p><p>The bill provides specified funding for</p><ul><li>the National Institutes of Health,</li><li>the Centers for Disease Control and Prevention,</li><li>the Department of Defense health program, and</li><li>the Department of Veterans Affairs medical and prosthetics research program.</li></ul><p>The bill exempts the funding from sequestration, which is a process of automatic, usually across-the-board spending reductions under which budgetary resources are permanently cancelled to enforce specific budget policy goals.</p><p>It also exempts the budgetary effects of the funding from the Statutory Pay-As-You-Go (PAYGO) Act of 2010 and the Senate PAYGO rule.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:35:47.267568Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

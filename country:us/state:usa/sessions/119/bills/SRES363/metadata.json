@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Presidents and presidential powers, Vice Presidents",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -344,7 +348,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -355,6 +360,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:40:44.587719Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

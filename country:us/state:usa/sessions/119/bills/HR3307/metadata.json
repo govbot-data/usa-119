@@ -6,8 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Cyprus",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Egypt",
+    "Energy storage, supplies, demand",
+    "Europe",
+    "European Union",
+    "France",
+    "Germany",
+    "Government studies and investigations",
+    "Greece",
+    "India",
+    "International organizations and cooperation",
+    "International scientific cooperation",
+    "Israel",
+    "Italy",
+    "Middle East",
+    "Multilateral development programs",
+    "Saudi Arabia",
+    "United Arab Emirates"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Eastern Mediterranean Gateway Act</strong></p><p>This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region. It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has&nbsp;a bilateral strategic dialogue,&nbsp;including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel.</p><p>Additionally, the bill requires the State Department&nbsp;to (1)&nbsp;report on the steps necessary to create or expand bilateral programs (e.g., relating to science and technology) with Eastern Mediterranean and&nbsp;IMEC countries modeled after programs between the United States and Israel; (2) analyze insights from the joint activities of the United States and Cyprus relating to the Cyprus Center for Land, Open Seas, and Port Security (CYCLOPS); and (3) brief Congress on each multilateral initiative between the United States and&nbsp;IMEC countries. Also, the Department of Energy must report on the bill's implementation and effects, including updates on energy projects and defense cooperation relating to the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -151,7 +177,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Voice Vote. (consideration: CR S6840)",
+      "description": "Passed Senate without amendment by Voice Vote.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -695,7 +721,8 @@
     ],
     "sponsor_bioguides": [
       "S001190"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -706,6 +733,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:46:09.239068Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

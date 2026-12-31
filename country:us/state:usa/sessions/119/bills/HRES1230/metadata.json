@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution honors the service and sacrifice of the&nbsp;armed forces of the United Kingdom, Australia, and other partner nations that fought alongside U.S. troops in Afghanistan, Iraq, and other collective security and counterterrorism missions. The resolution expresses concern that retrospective, politically motivated accusations and investigations of war crimes against the forces of U.S. allies are harmful to alliance unity and servicemember&nbsp;confidence.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -88,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001101"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T19:52:35.887168Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

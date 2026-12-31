@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Military history",
+    "Parks, recreation areas, trails",
+    "U.S. history",
+    "Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill designates the General George C. Marshall House in Leesburg, Virginia, as an affiliated area of the National Park System (NPS). (George Catlett Marshall, Jr. served as Army Chief of Staff during World War II, and later as Secretary of State, president of the American Red Cross, and Secretary of Defense.)</p><p>The bill designates the George C. Marshall International Center as the management entity for the affiliated area. The Department of the Interior must enter into an agreement with the center that delineates the roles and responsibilities for management of the affiliated area that are in accordance with policies and standards applicable to NPS. Further, Interior may provide technical assistance and enter into cooperative agreements with the center for the purpose of providing financial assistance for the marketing, marking, interpretation, and preservation of the affiliated area.&nbsp;</p><p>Interior must complete a management plan for the affiliated area within three years of funds being made available to carry out this bill.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -277,7 +289,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:36:10.819135Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

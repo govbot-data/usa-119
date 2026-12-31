@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Library of Congress",
+    "Public contracts and procurement",
+    "Scientific communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To secure Federal access to scientific literature and other subscription services by requiring Federal agencies and legislative branch research arms to make recommendations on increasing agency library access to serials, and for other purposes."
+      "title": "Well-Informed, Scientific, & Efficient Government Act of 2025"
     },
     {
       "note": "",
-      "title": "Well-Informed, Scientific, & Efficient Government Act of 2025"
+      "title": "To secure Federal access to scientific literature and other subscription services by requiring Federal agencies and legislative branch research arms to make recommendations on increasing agency library access to serials, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -121,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "F000454"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:13:30.660695Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

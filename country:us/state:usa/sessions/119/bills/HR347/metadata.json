@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sea Turtle Rescue Assistance and Rehabilitation Act of 2025</strong></p><p>This bill expands the John H. Prescott Marine Mammal Rescue and Response Grant Program to include separate grants to rescue sea turtles for the next seven years. The grants must be used for</p><ul><li>the recovery, care, or treatment of sick, injured, or entangled sea turtles;</li><li>responses to rescue stranded sea turtles;</li><li>the collection of data and samples from living or dead stranded sea turtles for scientific research or health assessments;</li><li>facility operating costs that are directly related to activities to assist sea turtles; or&nbsp;</li><li>development of stranding network capacity where facilities do not exist or are sparse.</li></ul><p>In addition, the bill establishes the Sea Turtle Rescue, Rehabilitation, and Rapid Response Fund.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -339,7 +344,8 @@
     ],
     "sponsor_bioguides": [
       "K000375"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -350,6 +356,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:19:33.384462Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

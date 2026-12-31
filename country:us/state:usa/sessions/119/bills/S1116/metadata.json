@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ensuring Veterans\u2019 Final Resting Place Act of 2025</strong></p><p>This bill provides that the provision of an urn or commemorative plaque does not prohibit an individual from receiving a headstone or marker or other burial benefits (i.e., interment at a national cemetery) from the Department of Veterans Affairs. Under current law, individuals who request an urn or plaque do so in lieu of being furnished a headstone or burial benefit.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -173,6 +181,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S. Rept. 119-183",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/srpt183/CRPT-119srpt183.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -193,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-18T11:59:31.992184Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

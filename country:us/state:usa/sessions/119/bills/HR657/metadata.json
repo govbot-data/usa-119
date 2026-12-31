@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Adult education and literacy",
+    "Department of Veterans Affairs",
+    "Health personnel",
+    "Medical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -185,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -196,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:32:52.056946Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

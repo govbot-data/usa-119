@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Affordable Insulin Now Act</strong> <strong>of 2026</strong></p><p>This bill limits cost-sharing for insulin under private health insurance and establishes a program to provide insulin to individuals without insurance.</p><p>Specifically, the bill caps cost-sharing under private health insurance for a month's supply of selected insulin products at $35 or 25% of a plan's negotiated price (after any price concessions), whichever is less, beginning in 2027.</p><p>Further, the Department of Health and Human Services (HHS) must enter into agreements with pharmacies or health care providers to provide insulin to individuals without insurance. HHS must pay such pharmacies or providers an amount equal to the difference between the out-of-pocket cost to the individual for a 30-day supply of such insulin products and $35.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:09:48.853213Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

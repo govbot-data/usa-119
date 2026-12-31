@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Blood and blood diseases",
+    "Drug therapy",
+    "Health care costs and insurance",
+    "Manufacturing",
+    "Medicare",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to provide a phase-in for plasma-derived products under the manufacturer discount program."
+      "title": "Preserving Life-saving Access to Specialty Medicines in America Act"
     },
     {
       "note": "",
-      "title": "Preserving Life-saving Access to Specialty Medicines in America Act"
+      "title": "To amend title XVIII of the Social Security Act to provide a phase-in for plasma-derived products under the manufacturer discount program."
     }
   ],
   "other_identifiers": [
@@ -145,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "H001067"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:01:10.003795Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

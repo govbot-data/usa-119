@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Seedlings for Sustainable Habitat Restoration Act of 2025</strong></p><p>This bill provides support for the collection and maintenance of native seeds and production of tree seedlings.</p><p>First, the bill expands the Infrastructure Investment and Jobs Act to allow the Forest Service to enter into contracts, grants, or agreements with state forestry agencies, institutions of higher education, Indian tribes, and other entities for the (1) collection and maintenance of native seeds, including material from managed seed orchards; and (2) production of seedlings for revegetation.</p><p>Second, the bill modifies requirements for forest landscape restoration proposals for funding under the Collaborative Forest Landscape Restoration Program. Specifically, the bill adds institutions of higher education to the list of entities that may provide employment or training opportunities under a proposal and allows the employment or training opportunities to include the collection and maintenance of native seeds for revegetation or the production of seedlings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:42:26.381270Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

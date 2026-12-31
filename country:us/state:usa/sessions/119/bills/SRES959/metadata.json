@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Members of Congress",
+    "Senate",
+    "West Virginia"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -974,7 +979,8 @@
     ],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -985,6 +991,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:17Z",
     "text_extraction_latest_update": "2026-12-12T18:44:50.202318Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

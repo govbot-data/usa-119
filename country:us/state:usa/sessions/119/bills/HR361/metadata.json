@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Make Greenland Great Again Act</strong></p><p>This bill authorizes the President to seek to enter into negotiations with Denmark to acquire Greenland.</p><p>If such an agreement is reached, the President must transmit the agreement and related materials to Congress within five calendar days.&nbsp;The agreement shall go into effect 60 calendar days after such transmission unless Congress enacts a joint resolution of disapproval.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -234,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "O000175"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:05:13.348627Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Birds",
+    "Commemorative events and holidays",
+    "Community life and organization",
+    "Endangered and threatened species",
+    "Environmental education",
+    "Federal-Indian relations",
+    "Hunting and fishing",
+    "Outdoor recreation",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Wildlife Refuge Week.</p><p>The resolution acknowledges the importance of national wildlife refuges for their recreational opportunities and contribution to local economies.</p><p>Finally, the resolution reaffirms the support of the House of&nbsp;Representatives for wildlife conservation and the National Wildlife Refuge System.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -141,7 +157,8 @@
     ],
     "sponsor_bioguides": [
       "T000460"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:23:52.836688Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

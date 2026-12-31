@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the area in front of the Cuban embassy in the District of Columbia as Oswaldo Pay\u00e1 Way. (Oswaldo Pay\u00e1 was a pro-democracy activist in Cuba.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -160,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "D000600"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:54:03.220462Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

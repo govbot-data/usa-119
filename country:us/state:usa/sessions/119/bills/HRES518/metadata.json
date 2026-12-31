@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides&nbsp;for the consideration of&nbsp;H.R. 2913, the Ukraine Support Act. It also provides that the Clerk of the House&nbsp;shall transmit to the Senate a message that the House has passed H.R. 2913 no later than one week after the bill's passage.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -277,7 +285,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +297,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:03:21.758410Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

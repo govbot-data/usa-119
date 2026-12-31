@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget process",
+    "Congressional operations and organization",
+    "Congressional oversight",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides for the consideration of the Senate amendment to H.R. 4 (Rescissions Act of 2025).&nbsp;</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This resolution adopts H.R. 4, the Rescissions Act of 2025, as amended by the Senate. Specifically, upon the resolution's passage, the House is deemed to have agreed to the Senate amendment and passed H.R. 4.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -179,7 +195,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:47:16.255860Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

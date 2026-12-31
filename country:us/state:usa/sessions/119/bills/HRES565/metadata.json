@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Tire Safety Week. The resolution also encourages people to educate themselves and others on the importance of regularly inspecting and maintaining a vehicle's tires.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -209,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "M001236"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:26:26.550202Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

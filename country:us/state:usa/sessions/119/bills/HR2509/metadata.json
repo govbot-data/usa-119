@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Connecting Our Medical Providers with Links to Expand Tailored and Effective Care or the COMPLETE Care Act</strong></p><p>This bill increases payments and establishes certain requirements&nbsp;to support integrated behavioral health services under Medicare.</p><p>Specifically, the bill increases payments for integrated behavioral health services that are provided by physicians under Medicare for 2027-2029, with payments increased by 175% in 2027, 150% in 2028, and 125% in 2029.</p><p>The bill provides funds for FY2025-FY2029 for the Centers for Medicare &amp; Medicaid Services to contract with entities to provide technical assistance to primary care practices that want to adopt models for behavioral health integration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -388,7 +393,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -399,6 +405,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:40:44.876644Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

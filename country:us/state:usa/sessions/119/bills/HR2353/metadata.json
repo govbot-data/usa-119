@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safer Skies Act of 2025</strong></p><p>This bill directs the Transportation Security Administration (TSA) to require that certain small public charter air carrier operations comply with the Aircraft Operator Standard Security Program (AOSSP).</p><p>As background, the TSA has different types of security programs based on the nature of the air carrier\u2019s operations.&nbsp;Currently, the AOSSP requirements apply to all scheduled passenger service&nbsp;with a seating capacity of 61 or more seats that operate into or out of a TSA-controlled sterile area.</p><p>The TSA also has other security programs that have less stringent security requirements than the AOSSP. These programs are designed for different types of aircraft operators, including operations under Part 135 (e.g., scheduled commuter flights in smaller aircraft)&nbsp;and Part 380 (e.g., public charter flights)&nbsp;of the&nbsp;Department of Transportation\u2019s regulations.</p><p>This bill applies the AOSSP requirements to air carriers operating under Part 135 and Part 380 that (1) operate scheduled public charter service, (2) operate airplanes configured with 10 or more passenger seats, and (3) do not enplane or deplane in a TSA-managed checkpoint.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -568,7 +573,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -579,6 +585,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:12:51.682269Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health care coverage and access",
+    "Medicaid",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -112,7 +116,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:56:00.005315Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

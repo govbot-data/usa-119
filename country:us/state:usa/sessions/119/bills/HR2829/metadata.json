@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening Efforts for Relief and Vital Incentives for Community Service and Engagement Act or the SERVICE Act</strong></p><p>This bill&nbsp;makes changes to the Public Service Loan Forgiveness (PSLF) program.</p><p>Under the current PSLF program, the Department of Education (ED) must cancel the balance of interest and principal due on a borrower's Federal Direct Loans after the borrower makes 120 monthly loan payments while employed in a public service job and, at the time of loan forgiveness, the borrower is employed in a public service job.</p><p>Among other changes to the PSLF program, this bill&nbsp;</p><ul><li>reduces from 120 to 96 the number of monthly payments required for loan forgiveness;</li><li>expands qualifying monthly payments, deferments, and forbearances allowed under the PSLF program;</li><li>removes the requirement that a borrower must be employed in a public service job at the time of loan forgiveness;</li><li>establishes a reconsideration process&nbsp;for&nbsp;borrowers who have their initial PSLF application denied; and</li><li>prohibits interest capitalization on loans after deferment or forbearance.</li></ul><p>The bill directs ED to (1) establish an online portal that provides borrowers with information on loans and the&nbsp;PSLF program, and (2) establish and regularly update a database listing public service jobs.</p><p>The bill allows an eligible teacher to use the same teaching service to qualify for both the Teacher Loan Forgiveness program and the PSLF program.</p><p>The Government Accountability Office must study and report on the feasibility of establishing data matching agreements for PSLF that&nbsp;allows borrowers to forgo requesting employment certification from their employer.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -154,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "C001069"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:02:19.744818Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

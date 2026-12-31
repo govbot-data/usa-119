@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Building construction",
+    "Business investment and capital",
+    "Climate change and greenhouse gases",
+    "Energy efficiency and conservation",
+    "Income tax credits",
+    "Solid waste and recycling"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -117,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "S001221"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:45:16.290191Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

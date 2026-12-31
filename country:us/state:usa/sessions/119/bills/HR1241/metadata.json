@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Security And Fairness Enhancement for America Act of 2025 or SAFE for America Act of 2025</strong></p><p>This bill eliminates the diversity visa program. This program provides up to 55,000 visas annually to individuals from countries with low rates of immigration to the United States.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -625,7 +630,8 @@
     ],
     "sponsor_bioguides": [
       "C001129"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -636,6 +642,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:33:24.419464Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Illinois",
+    "Postal service",
+    "U.S. Postal Service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Due\u00f1ez Jr. Post Office Building\"."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,6 +220,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:30Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:00Z"
       }
     }
   ],
@@ -492,7 +514,8 @@
     ],
     "sponsor_bioguides": [
       "U000040"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -501,8 +524,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:30Z",
+    "logs_latest_update": "2026-12-31T13:58:00Z",
     "text_extraction_latest_update": "2026-12-22T13:20:50.618843Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:30Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

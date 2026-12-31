@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Health care coverage and access",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop the Wait Act of 2025</strong></p><p>This bill phases out the initial waiting period for Social Security Disability Insurance (SSDI) benefits and eliminates the waiting period for certain disabled individuals to become eligible for Medicare.&nbsp;</p><p>Under current law, individuals generally must wait five months after the onset of disability to begin receiving SSDI benefits. The bill would gradually reduce this waiting period before eliminating it entirely in the year 2030.&nbsp;</p><p>Further, the bill would eliminate the 24-month waiting period for certain disabled workers and other individuals to become eligible for Medicare. Under current law, individuals under the age of 65 may generally enroll in Medicare after they have been eligible for SSDI or Social Security child\u2019s, widow\u2019s, or widower\u2019s benefits by reason of disability for 24 months. The bill would eliminate this waiting period for individuals for whom the annual cost of certain medical insurance would exceed a specified percentage of their household income (i.e., those who cannot afford minimum essential coverage). Medicare eligibility for these individuals must be available retroactively to the first month that an individual qualified for SSDI or Social Security child\u2019s, widow\u2019s, or widower\u2019s benefits by reason of disability.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -888,7 +897,8 @@
     ],
     "sponsor_bioguides": [
       "D000399"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -899,6 +909,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:29:05.605607Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

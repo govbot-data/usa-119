@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>NCAA Accountability Act of 2025</strong></p><p>This bill establishes due process and notice requirements for the investigations carried out by certain intercollegiate athletic associations and related organizations.</p><p>Specifically, the requirements apply to interstate athletic associations, conferences, or other organizations with authority over intercollegiate athletics or that administer intercollegiate athletics and that have at least 900 member institutions. Such organizations must establish and administer due process requirements for the investigation of any member institution, student athlete enrolled in such member institution, or other individual for infractions of the athletic association's bylaws or failure to meet the conditions and obligations of membership.</p><p>The Department of Justice must establish procedures for (1) individuals and entities to file complaints, (2) the investigation of complaints that have a substantial probability of validity, and (3) the investigation of other violations of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:53:15.011770Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

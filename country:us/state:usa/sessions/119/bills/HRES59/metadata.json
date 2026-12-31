@@ -6,8 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Religion"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses (1) the sense of the House of Representatives that the sermon given at the National Prayer Service on January 21st, 2025, at the National Cathedral was a display of political activism, and (2)&nbsp;that the House condemns the message of&nbsp;Right Reverend&nbsp;Mariann Edgar Budde.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -281,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "B001317"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:19:30.713717Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

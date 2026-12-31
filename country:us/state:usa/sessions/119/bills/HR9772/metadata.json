@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Charitable contributions",
+    "Congressional oversight",
+    "Tax-exempt organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Foreign Funding Transparency Act</strong></p><p>This bill requires certain organizations exempt from federal income tax to report to the Internal Revenue Service (IRS) information related to contributions received from foreign nationals.</p><p>The bill applies to tax-exempt organizations described in Section 501(c) of the Internal Revenue Code (e.g., charities, social welfare organizations, labor organizations, and business or civics leagues) with (1) gross receipts for the preceding tax year of $200,000 or more, or (2) assets (determined at the close of the preceding tax year) of $500,000 or more.&nbsp;</p><p>Such tax-exempt organizations that are required to file a Form 990 series information return with the IRS must report (1) the aggregate amount of contributions received during the tax year from foreign nationals, and (2) the portion of those contributions received from foreign nationals from China, Iran, Korea, or Russia.&nbsp;</p><p>Under the bill, a tax-exempt organization may rely on the representation of the donor as to nationality unless the organization knows or should know that such representation is false.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "S001183"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:58Z",
     "text_extraction_latest_update": "2026-12-12T18:04:54.831479Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:58Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:58Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

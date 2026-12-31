@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Ecology",
+    "Environmental assessment, monitoring, research",
+    "Forests, forestry, trees",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Post-Disaster Reforestation and Restoration Act of 2025</strong></p><p>This bill directs the Department of the Interior to carry out a program for post-disaster reforestation and restoration.&nbsp;</p><p>Interior must identify covered lands requiring reforestation and restoration following unplanned disturbances that are unlikely to experience natural regeneration without assistance. <em>Covered land </em>means (1) any federal land or interest in land administered by the National Park Service, the U.S. Fish and Wildlife Service, the Bureau of Land Management, the Bureau of Reclamation, the Forest Service, or the Bureau of Indian Affairs; and (2) any Indian Forest Land or Rangeland.</p><p>Interior must propose a list that prioritizes&nbsp;projects for reforestation and restoration for each fiscal year. Interior may (1) carry out priority projects through grants, contracts, or cooperative agreements; and (2) support any grant contract or cooperative agreement that may be necessary to ensure adequate and appropriate seed and seedling availability to further the objectives of priority projects.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Post-Disaster Reforestation and Restoration Act of 2025"
+      "title": "To require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, and for other purposes."
+      "title": "Post-Disaster Reforestation and Restoration Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -344,7 +355,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -355,6 +367,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:13Z",
     "text_extraction_latest_update": "2026-12-12T15:38:41.874186Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:13Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aging",
+    "Alternative treatments",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Acupuncture for Our Seniors Act of 2025</strong><strong></strong></p><p>This bill provides for Medicare coverage of acupuncturist services, including those provided by a physician (as authorized under state law).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -335,7 +346,8 @@
     ],
     "sponsor_bioguides": [
       "C001080"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +358,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:27:03.543948Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

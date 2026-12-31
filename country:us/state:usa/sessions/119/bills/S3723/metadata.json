@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government information and archives",
+    "Missouri River",
+    "Rural conditions and development",
+    "South Dakota",
+    "Water resources funding",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Western South Dakota Water Supply Project Feasibility Study Act</strong></p><p>This bill directs the Bureau of Reclamation to study the feasibility of the Western South Dakota Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Western Dakota Regional Water System.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:58Z",
     "text_extraction_latest_update": "2026-12-12T15:43:10.106000Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:58Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:58Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

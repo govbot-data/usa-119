@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Elementary and secondary education",
+    "School administration",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Strategy for School Security Act of 2025</strong></p><p>This bill requires the Department of Homeland Security (DHS) to develop a national strategy to secure elementary and secondary schools from acts of terrorism. DHS must submit this strategy to Congress, annually update the strategy (if appropriate) through 2033, and provide annual briefings to Congress on those updates.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -389,7 +399,8 @@
     ],
     "sponsor_bioguides": [
       "G000594"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -400,6 +411,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:38:51.474543Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

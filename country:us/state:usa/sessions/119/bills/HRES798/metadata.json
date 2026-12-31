@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of Rail Safety Week. It also&nbsp;encourages the people of the United States to educate themselves and others on how to be safe around railroad tracks and grade crossings.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000808"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:21:16.732902Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

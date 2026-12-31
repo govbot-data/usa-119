@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Public Health Nursing Act</strong></p><p>This bill establishes a grant program within the Department of Health and Human Services to support a public health nursing workforce in state, territorial, and local public health departments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "S001218"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:25:59.015572Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

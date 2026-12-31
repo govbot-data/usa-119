@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Child Interstate Abortion Notification Act</b></p> <p>This bill creates new federal crimes related to transporting a minor across state lines for an abortion.</p> <p>Specifically, the bill makes it a crime to knowingly transport a minor across a state line to obtain an abortion without satisfying the requirements of a parental involvement law in the minor's resident state. A parental involvement law requires parental consent or notification, or judicial authorization, for a minor to obtain an abortion.</p> <p>The bill prohibits an individual who has committed incest with a minor from knowingly transporting the minor across a state line to receive an abortion.</p> <p>Finally, the bill makes it a crime for a physician to knowingly perform or induce an abortion on an out-of-state minor without first notifying the minor's parent.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -259,7 +264,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -270,6 +276,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:34:35.500904Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

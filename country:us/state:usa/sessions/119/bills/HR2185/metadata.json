@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mink: Vectors for Infection Risk in the United States Act or the Mink VIRUS Act</strong></p><p>This bill prohibits the farming of mink for their fur beginning one year after the bill's enactment and establishes a compensation program.</p><p>Beginning 90 days after the bill's enactment, any termination of farmed mink must be done in a manner that (1) meets the definition of<em> euthanasia</em> specified in Department of Agriculture (USDA) regulations&nbsp;(i.e., the humane destruction of an animal accomplished by a method that produces rapid unconsciousness and subsequent death without evidence of pain or distress, or that utilizes anesthesia that causes painless loss of consciousness and subsequent death); and (2) is classified as acceptable by the American Veterinary Medical Association Guidelines for the Euthanasia of Animals.</p><p>This prohibition and these requirements do not preempt or limit any state law or regulation that is more restrictive. Further, any person in violation of this prohibition or these requirements is subject to civil penalties.</p><p>USDA must establish a payment program to compensate fur farm owners whose operations involve the farming of mink. Under the program, USDA must provide payments&nbsp;for (1) the reasonable costs incurred to comply with this bill, and (2) the market value of the portion of the&nbsp;farm involving mink farming (exclusive of the land). Fur farm owners may not use payment funds for fur farm operations. Further, the owner must provide USDA with a permanent property easement that prohibits the operation of any fur farm on the easement area.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -158,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "E000297"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -169,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:36:14.850330Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

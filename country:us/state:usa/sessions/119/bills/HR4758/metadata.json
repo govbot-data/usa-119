@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Building construction",
+    "Energy efficiency and conservation",
+    "Income tax credits",
+    "Lighting, heating, cooling",
+    "Residential rehabilitation and home repair",
+    "State and local finance"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Homeowner Energy Freedom Act </strong></p><p>This bill repeals the Department of Energy's (1) high-efficiency electric home rebate program for certain electrification projects in low- or moderate-income households, (2) state-based home energy efficiency contractor training grants, and (3) assistance for states and local governments to adopt specified building energy codes. It also rescinds any unobligated balances available for the rebates or adopting the building energy codes. (The unobligated balances for the contractor training grants&nbsp;were previously rescinded by the 2025 reconciliation act.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -415,7 +428,8 @@
     ],
     "sponsor_bioguides": [
       "G000601"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -426,6 +440,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:33:25.984929Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

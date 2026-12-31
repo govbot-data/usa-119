@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Transportation costs",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Driver Reimbursement Increase for Veteran Equity Act of 2025 or the DRIVE Act of 2025</strong></p><p>This bill increases the mileage reimbursement rate available to beneficiaries for travel to or from Department of Veterans Affairs (VA) facilities in connection with vocational rehabilitation, required counseling, or for the purpose of examination, treatment, or care. Specifically, the bill makes the reimbursement rate for such travel equal to or greater than the mileage reimbursement rate for government employees using private vehicles when no government vehicle is available.</p><p>The bill also requires the VA to ensure that an allowance based on mileage is paid not later than 90 days after the request is properly submitted to the VA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Driver Reimbursement Increase for Veteran Equity Act of 2025"
+      "title": "To amend title 38, United States Code, to increase the mileage rate offered by the Department of Veterans Affairs through their Beneficiary Travel program for health related travel, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to increase the mileage rate offered by the Department of Veterans Affairs through their Beneficiary Travel program for health related travel, and for other purposes."
+      "title": "Driver Reimbursement Increase for Veteran Equity Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -605,7 +615,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -616,6 +627,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:39:14.346297Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

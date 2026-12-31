@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child care and development",
+    "Commemorative events and holidays",
+    "Elementary and secondary education",
+    "Family services"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for Lights On Afterschool, a national celebration of after-school programs held on October 23, 2025.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -122,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:07:37.819115Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

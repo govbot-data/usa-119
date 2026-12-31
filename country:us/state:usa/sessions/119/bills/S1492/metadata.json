@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Broadcasting, cable, digital technologies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Digital media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -190,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:44:17.126938Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

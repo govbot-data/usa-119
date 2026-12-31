@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Criminal investigation, prosecution, interrogation",
+    "Fraud offenses and financial crimes",
+    "Immigrant health and welfare",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Deporting Fraudsters Act of 2026</strong></p><p>This bill makes certain acts related to public benefits fraud grounds for (1) barring a&nbsp;non-U.S. national (<em>alien</em> under federal law) from admission into the United States, or (2) deporting the individual. The bill also makes such an individual ineligible for immigration enforcement relief, including relief for an individual in danger of subjection to torture.</p><p>Specifically, this bill applies to individuals who have been convicted of, admit to having committed, or admit to acts which constitute certain offenses. Offenses covered by this bill include (1) fraud involving Supplemental Nutrition Assistance Program (SNAP) benefits, (2) fraud involving Social Security benefits, (3) fraud involving programs that receive federal funds, and (4) the production of fraudulent identification documents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Immigration and Nationality Act to clarify that aliens who have been convicted of defrauding the United States Government or the unlawful receipt of public benefits are inadmissible and deportable."
+      "title": "Deporting Fraudsters Act of 2025"
     },
     {
       "note": "",
-      "title": "Deporting Fraudsters Act of 2025"
+      "title": "To amend the Immigration and Nationality Act to clarify that aliens who have been convicted of defrauding the United States Government or the unlawful receipt of public benefits are inadmissible and deportable."
     }
   ],
   "other_identifiers": [
@@ -648,7 +659,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -659,6 +671,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:06:57.218970Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

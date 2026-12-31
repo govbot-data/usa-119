@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Feeding Our Rural Kids Act of 2026 or the FORK Act of 2026</strong></p><p>This bill establishes a summer meal delivery vehicle pilot program as part of the&nbsp;Summer Food Service Program (SFSP).&nbsp;(The&nbsp;SFSP is a federally funded, state-administered program that reimburses providers that serve no-cost, healthy meals and snacks to children and teens at summer sites in low-income communities.)</p><p>Under the bill, the Department of Agriculture (USDA)&nbsp;must award one-year grants of up to $100,000 for service institutions (e.g., school food authorities) to purchase,&nbsp;retrofit, or repair vehicles to facilitate noncongregate meal distribution. This is meal distribution outside of the typically required group, or congregate, setting (e.g., grab-and-go meal service).</p><p>Among other things, USDA must give priority to service institutions located in an area&nbsp;in which poor economic conditions exist&nbsp;and that serve a high proportion of students from socially disadvantaged backgrounds. USDA must also ensure, to the maximum extent practicable, that service institutions receiving grants are located in&nbsp;different states.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -116,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:11Z",
     "text_extraction_latest_update": "2026-12-12T18:21:31.411244Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

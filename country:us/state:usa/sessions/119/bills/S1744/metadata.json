@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Congressional oversight",
+    "Licensing and registrations",
+    "Military assistance, sales, and agreements",
+    "Taiwan"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act</strong></p><p>This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products. The bill also&nbsp;authorizes the reduction of charges for the nonrecurring costs of major defense equipment&nbsp;that would significantly advance U.S. interests in standardization with the armed forces of Taiwan.</p><p>Among other elements, the bill</p><ul><li>provides that the consent of the President is not needed for the transfer of U.S.-sold defense articles, services, or certain equipment by a foreign country or organization if the recipient is Taiwan;</li><li>provides for 15-day certification for the transfer of U.S. defense articles, services, or equipment of certain value for Taiwan;</li><li>includes Taiwan in free reciprocal quality assurance, inspection, contract administrative services, contract audit defense services, and cataloging services in connection with contracts or subcontracts for defense articles, services, or design and construction services;</li><li>provides for a 15-day certification process for licenses for export to Taiwan; and</li><li>specifies that only leases or loans to Taiwan of certain value are subject to congressional review.</li></ul><p>The Department of State must assess the feasibility of establishing an expedited decision-making process for third party transfers of defense articles and services to Taiwan from NATO member countries, Japan, Australia, South Korea, New Zealand, or Israel.</p><p>The policies and requirements of this bill terminate after seven years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,6 +216,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:27Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
+      }
     }
   ],
   "sponsorships": [
@@ -377,7 +400,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -386,8 +410,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:27Z",
+    "logs_latest_update": "2026-12-31T13:57:49Z",
     "text_extraction_latest_update": "2026-12-22T13:19:30.554326Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

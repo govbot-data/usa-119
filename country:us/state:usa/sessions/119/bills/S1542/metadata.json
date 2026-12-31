@@ -6,16 +6,41 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Albania",
+    "Asia",
+    "Canada",
+    "China",
+    "Congressional oversight",
+    "Congressional tributes",
+    "Department of State",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Executive agency funding and structure",
+    "Foreign aid and international relief",
+    "Foreign language and bilingual programs",
+    "Germany",
+    "Government information and archives",
+    "Human rights",
+    "International exchange and broadcasting",
+    "International organizations and cooperation",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "Refugees, asylum, displaced persons",
+    "Religion",
+    "Turkey",
+    "United Nations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Uyghur Policy Act of 2025"
+      "title": "A bill to support the human rights of Uyghurs and members of other minority groups residing primarily in the Xinjiang Uyghur Autonomous Region, to safeguard their distinct identity, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to support the human rights of Uyghurs and members of other minority groups residing primarily in the Xinjiang Uyghur Autonomous Region, to safeguard their distinct identity, and for other purposes."
+      "title": "Uyghur Policy Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -167,7 +192,8 @@
     ],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +204,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T15:49:14.159642Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

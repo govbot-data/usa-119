@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "American Samoa",
+    "Citizenship and naturalization",
+    "U.S. territories and protectorates"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -95,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000600"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:33:15.846334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

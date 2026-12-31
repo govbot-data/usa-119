@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Department of Homeland Security",
+    "House of Representatives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the importance of fully funding the Department of Homeland Security (DHS).</p><p>The resolution also (1) cautions that Americans are at greater risk each day&nbsp;DHS is subject to a lapse in appropriations, and (2) expresses gratitude to DHS employees for their commitment to protect the United States.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -412,7 +421,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -423,6 +433,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:50:06.886113Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Emergency planning and evacuation",
+    "Energy efficiency and conservation",
+    "Energy prices",
+    "Fires",
+    "Intergovernmental relations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -158,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "G000601"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -169,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T17:00:02.877655Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

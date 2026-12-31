@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tar Sands Tax Loophole Elimination Act</strong></p><p>This bill expands the definition of <em>crude oil</em> for purposes of the federal excise tax on crude oil received at a U.S. refinery and&nbsp;imported petroleum&nbsp;to include bitumen or bituminous mixtures or oil derived from such mixtures (including tar sands) and oil derived from&nbsp;kerogen-bearing sources (including oil shale). As background, a federal excise tax is imposed on crude oil received at a U.S. refinery&nbsp;and&nbsp;imported petroleum&nbsp;in the amount of $0.26 per barrel (in 2025). The excise tax funds (1) the&nbsp;Hazardous Substance Superfund Trust Fund, which finances the remediation of certain environmentally contaminated sites; and (2) through 2025, the Oil Spill Liability Trust Fund, which finances certain costs associated with the cleanup of oil spills.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:39:20.606585Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

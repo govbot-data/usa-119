@@ -6,7 +6,10 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Ethics"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +95,8 @@
     ],
     "sponsor_bioguides": [
       "G000591"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:58Z",
     "text_extraction_latest_update": "2026-12-12T15:35:08.322049Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:58Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:58Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

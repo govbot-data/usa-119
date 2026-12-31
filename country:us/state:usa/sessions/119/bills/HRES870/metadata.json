@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution honors and remembers the victims of the crash of American Airlines Flight 587 in Rockaway Queens, New York.</p><p>It also (1) honors and thanks the families, friends, and loved ones of the victims of the crash; (2) conveys the condolences of U.S. citizens to the families, friends, and communities of the victims; and (3) solemnly marks the 24<sup>th </sup>anniversary of the crash.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "E000297"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:04:22.684343Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

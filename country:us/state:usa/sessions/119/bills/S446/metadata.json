@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Florida",
+    "Parks, recreation areas, trails",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill prohibits the Big Cypress National Preserve in Florida from being designated as wilderness or as a component of the National Wilderness Preservation System. The National Park Service currently manages Big Cypress National&nbsp;Preserve, which is a freshwater swamp ecosystem of 729,000 acres.&nbsp;</p><p>In general, development activities, commercial activities, permanent structures, and roads are prohibited in wilderness areas. In contrast, natural preserves typically allow some&nbsp;development activities, such as hunting or oil and gas exploration.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -120,7 +129,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:41:14.027466Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill increases the adoption tax credit to $25,000 (from $17,280 in 2025) and establishes a nonrefundable tax credit for qualified in vitro fertilization expenses.</p><p>Under current law, the adoption tax credit is allowed for (1) qualified expenses incurred to adopt an eligible child up to the maximum statutory amount, or (2) the statutory maximum amount (regardless of actual expenses) if adopting an eligible child with special needs. The statutory maximum amount is $17,280 (per eligible child) in 2025, which is adjusted for inflation. Further, under current law, the adoption tax credit begins to&nbsp;phase out for individuals with a modified adjusted gross income exceeding $259,190 (in 2025 and adjusted for inflation), such that the tax credit completely phases out (in 2025) for individuals with a modified adjusted gross income of $299,190 or more.</p><p>The bill increases the adoption tax credit statutory maximum amount to $25,000. Further, under the bill, such amount continues to be adjusted annually for inflation.</p><p>Finally, under the bill, an individual is allowed a nonrefundable tax credit for expenses paid (or incurred) for medical care (e.g., treatment, insurance, and transportation) related to in vitro fertilization for the individual (or the individual\u2019s spouse if filing a joint federal income tax return). However, an individual may not claim the in vitro fertilization tax credit and other allowed tax deductions or credits (e.g., medical expense tax deduction) for the same expenses.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:56:04.671523Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

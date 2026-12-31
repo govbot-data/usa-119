@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alaska",
+    "Animal protection and human-animal relationships",
+    "Mammals",
+    "Supply chain"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -104,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:26:42.809792Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Arizona",
+    "Congressional tributes",
+    "Members of Congress",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -974,7 +979,8 @@
     ],
     "sponsor_bioguides": [
       "K000377"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -985,6 +991,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T11:01:22Z",
     "text_extraction_latest_update": "2026-12-12T18:39:10.480795Z",
-    "text_extraction_from_logs_update": "2026-09-25T11:01:22Z"
+    "text_extraction_from_logs_update": "2026-09-25T11:01:22Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

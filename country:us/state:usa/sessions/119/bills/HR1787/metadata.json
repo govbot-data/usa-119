@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Roberto Clemente Commemorative Coin Act</strong></p><p>This bill directs the Department of the Treasury to mint and issue coins in recognition of the life of Roberto Clemente, baseball player and human rights activist.&nbsp;All sales of coins issued under this bill must include a surcharge to be paid to the Roberto Clemente Foundation.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -2085,7 +2090,8 @@
     ],
     "sponsor_bioguides": [
       "E000297"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2096,6 +2102,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:31:43.407757Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

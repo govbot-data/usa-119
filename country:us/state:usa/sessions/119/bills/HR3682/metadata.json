@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Financial crises and stabilization",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Financial Stability Oversight Council Improvement Act of 2025</strong></p><p>This bill requires the Financial Stability Oversight Council, prior to determining that a U.S. nonbank financial company shall be supervised by the Federal Reserve Board and therefore subject to certain prudential standards, to first determine that certain alternative actions would not mitigate the threat the company may pose to U.S. financial stability.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -447,7 +456,8 @@
     ],
     "sponsor_bioguides": [
       "F000454"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -458,6 +468,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T20:25:18.908724Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Members of Congress",
+    "Monuments and memorials",
+    "Museums, exhibitions, cultural centers",
+    "Racial and ethnic relations",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Francis G. Newlands Memorial Removal Act </strong></p><p>This bill directs the Department of the Interior to remove or permanently conceal the name of Francis Newlands on the grounds of the memorial fountain located at Chevy Chase Circle in the District of Columbia and take other specified actions.</p><p>Specifically, Interior must</p><ul><li>remove the brass plaque bearing the name <em>Senator Francis G. Newlands</em> from the grounds of the memorial fountain located at Chevy Chase Circle in the District;</li><li>remove from the south end of the memorial fountain's face, the stone, tablet-like projection bearing the name of <em>Francis Griffith Newlands</em> and a related inscription;</li><li>remove or permanently conceal the name <em>Newlands </em>carved into the upper face of the memorial fountain's coping stones; and</li><li>offer the items removed to the descendants of Francis Griffith Newlands for a 60-day period, and if not claimed within that period, direct the removed items to be maintained by the National Park Service as federal property and accessioned into the Rock Creek Park museum collection.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:50:56.951321Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

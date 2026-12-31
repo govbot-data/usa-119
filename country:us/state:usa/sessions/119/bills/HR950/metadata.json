@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Contracts and agency",
+    "Drug safety, medical device, and laboratory regulation",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care costs and insurance",
+    "Prescription drugs",
+    "Retail and wholesale trades"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -114,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "L000601"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:33:34.934231Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

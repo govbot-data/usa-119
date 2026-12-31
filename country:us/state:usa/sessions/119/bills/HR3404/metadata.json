@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employee leave",
+    "Marriage and family status",
+    "Military personnel and dependents"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -156,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "M001238"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -167,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:44:42.862807Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

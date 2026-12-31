@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Latin America",
+    "Military operations and strategy",
+    "Military personnel and dependents",
+    "Presidents and presidential powers, Vice Presidents",
+    "Venezuela"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from Venezuela unless a declaration of war or authorization to use military force for such purpose has been enacted.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1325,7 +1338,8 @@
     ],
     "sponsor_bioguides": [
       "M000312"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1336,6 +1350,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:50:06.810901Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

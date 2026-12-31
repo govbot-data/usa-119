@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Firearms and explosives"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Law-Enforcement Innovate to De-Escalate Act</strong></p><p>This bill removes less-than-lethal projectile devices (e.g., certain TASERs) from regulation under the Gun Control Act.</p><p>The term <em>less-than-lethal projectile device</em> means a device that (1) is not designed or intended to expel (and may not be readily converted to discharge) commonly used ammunition or projectiles exceeding a velocity of 500 feet per second; (2) is designed and intended to be used in a manner not likely to cause death or serious bodily injury; and (3) does not accept (and cannot be readily modified to accept) an ammunition feeding device.</p><p>The bill also requires the Bureau of Alcohol, Tobacco, Firearms and Explosives to determine whether a device satisfies the definition of a <em>less-than-lethal projectile device</em> within 90 days of a request.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Law-Enforcement Innovate to De-Escalate Act"
+      "title": "Law-Enforcement Innovate to De-Escalate Act of 2025"
     },
     {
       "note": "",
-      "title": "Law-Enforcement Innovate to De-Escalate Act of 2025"
+      "title": "Law-Enforcement Innovate to De-Escalate Act"
     },
     {
       "note": "",
@@ -1213,7 +1221,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1224,6 +1233,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:29:42.783277Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

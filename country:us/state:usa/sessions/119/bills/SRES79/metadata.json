@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Crime victims",
+    "Elementary and secondary education",
+    "Emergency medical services and trauma care",
+    "Florida",
+    "Health personnel",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -110,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:46:45.935200Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

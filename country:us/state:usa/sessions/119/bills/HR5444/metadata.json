@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medical Laboratory Personnel Shortage Relief Act of 2025</strong></p><p>This bill adds medical laboratory professionals to the National Health Service Corps (NHSC) and establishes a grant program to fund education programs for medical laboratory professionals.</p><p>Specifically, it makes medical laboratory professionals eligible to participate in the NHSC, which provides scholarships and student loan repayment awards to health care providers who agree to work in areas with health care provider shortages. The bill also authorizes the Department of Health and Human Services to award grants to, or enter into contracts with, certain hospitals, schools, and nonprofits to develop and operate accredited education programs that award degrees or certificates to medical laboratory professionals. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "R000305"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:28:13.045479Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Payment Choice Act of 2025</strong><strong></strong></p><p>This bill requires retail businesses to accept cash as a form of payment for on-site sales of $500 or less and it prohibits them from charging cash-paying customers a higher price compared to customers not paying with cash. Businesses covered by this bill are those engaged in the business of selling or offering goods or services at retail to the public that accept in-person payments at a physical location.</p><p>The bill establishes exceptions for this requirement, including by allowing a business to provide a device to provide prepaid cards on site for customers to use as payment. Among other requirements, such a card must not have a fee associated with its use and must not require a minimum payment of more than $1.</p><p>The bill provides for enforcement through preventative relief, damages, and civil penalties.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "R000612"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:43:34.519046Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

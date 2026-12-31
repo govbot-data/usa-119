@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Genetics",
+    "Hereditary and development disorders",
+    "Medical research",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>DeOndra Dixon INCLUDE Project Act of 2025</strong></p><p>This bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to&nbsp;co-occurring conditions and improving the quality of life of affected individuals. The NIH must implement the program in consultation with relevant stakeholders and avoid duplicating existing NIH Down syndrome research.</p><p>Biennially, the&nbsp;NIH must submit to Congress a report cataloging the research, including results that may be used in medical care or clinical research.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,6 +221,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:40Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:46Z"
       }
     }
   ],
@@ -516,7 +539,8 @@
     ],
     "sponsor_bioguides": [
       "D000197"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -525,8 +549,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:40Z",
+    "logs_latest_update": "2026-12-31T13:57:46Z",
     "text_extraction_latest_update": "2026-12-22T13:22:01.981627Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:40Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

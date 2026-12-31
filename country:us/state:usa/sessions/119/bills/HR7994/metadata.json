@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Drug, alcohol, tobacco use",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Emergency medical services and trauma care",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Helping Educators Respond to Overdoses Act or the HERO Act</strong></p><p>This bill establishes a grant program to provide schools with opioid overdose reversal drugs and requires reporting related to the distribution of such drugs.</p><p>First, the bill requires the Substance Abuse and Mental Health Services Administration to award competitive grants to eligible entities for (1) purchasing approved opioid overdose reversal drugs; and (2) developing and implementing educational programming or resources to promote student and community knowledge of cardiopulmonary resuscitation, drug-use prevention and intervention, and emergency responses to drug overdoses. Eligible entities include private elementary and secondary schools, local educational agencies (LEAs), charter schools that are LEAs, and consortia of LEAs.</p><p>Second, the bill requires a covered educational institution (i.e., a private school, LEA, or charter school that is an LEA) that receives federal funds to submit a description of any distribution of an opioid overdose reversal drug by such institution to the National Emergency Medical Services Information System and the Overdose Detection Mapping Application Program of the Washington/Baltimore High Intensity Drug Trafficking Area.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "R000599"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:12Z",
     "text_extraction_latest_update": "2026-12-12T15:33:29.641747Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

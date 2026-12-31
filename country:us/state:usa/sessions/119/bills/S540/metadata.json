@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ensuring Continuity in Veterans Health Act</strong></p><p>This bill requires the consideration of continuity of care when determining whether care through the Veterans Community Care Program is in the best medical interest of a veteran.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -158,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -169,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:33:39.563246Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

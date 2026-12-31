@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Criminal procedure and sentencing",
+    "Firearms and explosives",
+    "Judicial review and appeals",
+    "Legal fees and court costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Firearm Due Process Protection Act of 2025</strong></p><p>This bill expands the grounds for pursuing judicial remedies related to the denial of certain firearm transfers. Additionally, the bill establishes procedural rules applicable to actions for judicial remedies.</p><p>Current law authorizes judicial remedies for an individual who is erroneously denied a firearm (e.g., an individual is denied a firearm but the individual is eligible to receive or possess a firearm). This bill authorizes remedies for an individual who experiences an extended delay (i.e., a delay of more than 60 days) on a firearm transfer.</p><p>Additionally, the bill requires an expedited hearing on an action for judicial remedies and places the burden of proof on the respondent (i.e., the government) to show that the individual was ineligible to receive or possess a firearm.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To enforce the requirement that the National Instant Criminal Background Check System make a final disposition of requests to correct its records within 60 days, and for other purposes."
+      "title": "Firearm Due Process Protection Act"
     },
     {
       "note": "",
-      "title": "Firearm Due Process Protection Act"
+      "title": "To enforce the requirement that the National Instant Criminal Background Check System make a final disposition of requests to correct its records within 60 days, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -399,7 +410,8 @@
     ],
     "sponsor_bioguides": [
       "E000294"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -410,6 +422,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:32:24.689221Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

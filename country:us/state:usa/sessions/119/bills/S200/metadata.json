@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Refugees Using Legal Entry Safely Act or RULES Act</strong></p><p>This bill requires&nbsp;non-U.S. nationals (<em>aliens</em> under federal law) applying for asylum to arrive and apply at a U.S. port of entry. Applicants are prohibited from being paroled into the U.S. pending approval of such application. Further, individuals apprehended in the U.S. without legal immigration status are ineligible for asylum. Applicants rejected for asylum are barred from applying for asylum in the future. Under current law, an applicant may reapply in changed or extraordinary circumstances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:57:43.180445Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

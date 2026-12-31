@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Hazardous wastes and toxic substances",
+    "Hunting and fishing",
+    "Land use and conservation",
+    "Metals",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Access for Hunters and Anglers Act of 2025</strong></p><p>This bill bars the Fish and Wildlife Service (FWS), the&nbsp;Bureau of Land Management (BLM), and the Forest Service  from prohibiting or regulating the use of lead ammunition or tackle on federal land or water. The bill makes exceptions for specified existing regulations and where the FWS, the BLM, or the Forest Service&nbsp;determines that a decline in wildlife population at the specific unit of federal land or water is primarily caused by the use of lead in ammunition or tackle, based on the field data from such unit, and the state approves the regulations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1175,7 +1186,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1186,6 +1198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:10:58.360198Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

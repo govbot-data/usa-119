@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Eliminating Leftover Expenses for Campaigns from Taxpayers (ELECT) Act of 2025</strong></p><p>This bill terminates (1) the taxpayer election (on the federal income tax form) to designate $3 of income tax liability&nbsp;to be paid to the Presidential Election Campaign Fund (which would otherwise go into the general fund of the Treasury)&nbsp;for financing of presidential election campaigns, (2) the Presidential Election Campaign Fund, and (3) the Presidential Primary Matching Payment Account. The bill also requires funds remaining in the Presidential Election Campaign Fund to be transferred to the general fund of the Treasury for the sole purpose of reducing the deficit.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:59:15.893231Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

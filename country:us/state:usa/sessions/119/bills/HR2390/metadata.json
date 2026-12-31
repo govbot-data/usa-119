@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Computers and information technology",
+    "Infrastructure development",
+    "Marine and inland water transportation",
+    "Navigation, waterways, harbors",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Maritime Supply Chain Security Act</strong></p><p>This bill authorizes the Maritime Administration&nbsp;to competitively award grants under the Port Infrastructure Development Program (PIDP) to upgrade or replace port cranes or parts of port cranes&nbsp;maintained, installed, provided, controlled, or sponsored&nbsp;by China or any of its departments, ministries, centers, agencies, or instrumentalities. The bill further specifies that grant funds may be used to upgrade or replace port cranes' hardware or software.&nbsp;</p><p>PIDP grants fund eligible projects that aim to improve&nbsp;the safety, efficiency, or reliability of the movement of goods through U.S. ports.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +304,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +316,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:29:42.085502Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

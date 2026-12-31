@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Higher education",
+    "Racial and ethnic relations",
+    "Religion"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "College Oversight and Legal Updates Mandating Bias Investigations and Accountability Act of 2025"
+      "title": "To require the Secretary of Education to establish a program to provide for antisemitism monitors at institutions of higher education."
     },
     {
       "note": "",
-      "title": "To require the Secretary of Education to establish a program to provide for antisemitism monitors at institutions of higher education."
+      "title": "College Oversight and Legal Updates Mandating Bias Investigations and Accountability Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -103,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "T000486"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:32:37.225304Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

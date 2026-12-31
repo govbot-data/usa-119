@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Historical and cultural resources",
+    "South Korea"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution reaffirms the importance of the alliance between the United States and South Korea, particularly with regard to security in the Indo-Pacific. The resolution also celebrates the important contributions of Korean Americans to American society and supports the goals of Korean Culture-Kimchi Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -715,7 +725,8 @@
     ],
     "sponsor_bioguides": [
       "S001201"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -726,6 +737,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:58:24.746462Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

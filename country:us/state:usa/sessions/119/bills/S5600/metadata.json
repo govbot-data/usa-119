@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Internet, web applications, social media",
+    "Neurological disorders",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -194,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "A000383"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:17Z",
     "text_extraction_latest_update": "2026-12-12T18:42:56.231398Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

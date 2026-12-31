@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Equal Opportunity for All Investors Act of 2025</strong></p><p>This bill expands who may be considered an accredited investor for purposes of participating in private offerings of securities. (Certain unregistered securities may only be offered to accredited investors.)</p><p>Specifically, the bill allows an individual to qualify through an examination established by the Securities and Exchange Commission. The examination must</p><ul><li>be designed with an appropriate difficulty level such that an individual with financial sophistication or training would be unlikely to fail,</li><li>include methods to determine competency and knowledge in certain areas&nbsp;such as the disclosure requirements of different securities,&nbsp;and</li><li>be administered by a registered national securities association and offered free of charge to the public.</li></ul><p>Currently, accredited investors must satisfy certain requirements indicating their reduced exposure to financial risk, including those related to income, net worth, or knowledge and experience.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -308,7 +317,8 @@
     ],
     "sponsor_bioguides": [
       "F000474"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -319,6 +329,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:40:40.747826Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

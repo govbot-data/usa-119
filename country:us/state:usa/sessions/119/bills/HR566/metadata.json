@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Community life and organization",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Fires",
+    "Forests, forestry, trees",
+    "Health technology, devices, supplies",
+    "Low- and moderate-income housing",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cleaner Air Spaces Act of 2025</strong></p><p>This bill requires the Environmental Protection Agency to provide grants to air pollution control agencies, including at least one tribal agency with jurisdiction over air quality, to implement cleaner air space programs&nbsp;(i.e., programs to provide clean air to the public during wildland fire smoke events). Generally, such programs must be located in areas at risk of exposure to wildland fire smoke and must help provide educational materials, clean air centers (i.e., one or more clean air rooms in a publicly accessible building), and air filtration systems to certain households. Clean air rooms are rooms designed to keep levels of harmful air pollutants as low as possible during wildland fire smoke events.</p><p>Under the bill, air pollution control agencies must partner with at least one community-based organization in implementing such programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -252,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -263,6 +280,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:47:17.627288Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Belarus",
+    "China",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Estonia",
+    "Europe",
+    "International organizations and cooperation",
+    "Iran",
+    "Latvia",
+    "Lithuania",
+    "Military operations and strategy",
+    "Russia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1031,7 +1048,8 @@
     ],
     "sponsor_bioguides": [
       "B001324"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1042,6 +1060,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:14:34.199794Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

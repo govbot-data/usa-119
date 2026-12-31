@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Land transfers",
+    "South Dakota"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -115,7 +120,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:03Z",
     "text_extraction_latest_update": "2026-12-12T15:46:26.934964Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

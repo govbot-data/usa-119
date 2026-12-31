@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong></strong><strong></strong>This bill temporarily increases the applicable Federal Medical Assistance Percentage (i.e., federal matching rate) under Medicaid for certain approved home- and community-based services that are provided during FY2026-FY2027.</p><p>As a condition for receiving the increased rate, a state must agree to undertake activities to improve the delivery of such services, such as by providing additional benefits to home health workers and by helping individuals who were relocated to nursing facilities move back to their homes.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -145,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:52:24.555762Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

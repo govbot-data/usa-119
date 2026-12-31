@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Family relationships",
+    "Federal preemption",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Product safety and quality",
+    "Right of privacy",
+    "State and local government operations",
+    "Telephone and wireless communication"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Safe Messaging for Kids Act of 2025"
+      "title": "To protect minors from harms associated with ephemeral messaging features and unsolicited direct contact on social media platforms by prohibiting certain ephemeral messaging features for minors and mandating the provision of parental direct messaging controls, and for other purposes."
     },
     {
       "note": "",
-      "title": "To protect minors from harms associated with ephemeral messaging features and unsolicited direct contact on social media platforms by prohibiting certain ephemeral messaging features for minors and mandating the provision of parental direct messaging controls, and for other purposes."
+      "title": "Safe Messaging for Kids Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -133,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:07:58.323005Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

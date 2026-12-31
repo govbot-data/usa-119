@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Area studies and international education",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Cultural exchanges and relations",
+    "Higher education",
+    "International exchange and broadcasting",
+    "Student aid and college costs"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -116,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T17:54:56.042692Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

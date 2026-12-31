@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability assistance",
+    "Drug, alcohol, tobacco use",
+    "Health facilities and institutions",
+    "Homelessness and emergency shelter",
+    "Housing and community development funding",
+    "Mental health",
+    "Performance measurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:40:21.189183Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

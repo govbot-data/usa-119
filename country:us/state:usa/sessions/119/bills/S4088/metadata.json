@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Agricultural Management Assistance Act of 2026 </strong></p><p>This bill expands and revises the Agricultural Management Assistance (AMA) programs, which help agricultural producers manage financial risk through diversification, marketing, or natural resource conservation practices. (AMA is available in 16 designated states where participation in the Federal Crop Insurance Program is historically low.)</p><p>Specifically, the bill expands the eligible uses for financial assistance funds for producers to include</p><ul><li>soil health improvements,</li><li>the development of sustainable water sources and irrigation,</li><li>composting, and</li><li>other conservation practices determined to reduce the risk to a farm of financial loss due to the regional impacts of climate change.</li></ul><p>The&nbsp;bill also specifies that funds provided to mitigate financial risk through production or marketing diversification may be used for food safety certification.</p><p>The bill provides additional funding for the program and changes the payment limitation for farmers to $200,000 over five years (currently $50,000 per year).</p><p>The bill also expands those eligible for assistance under AMA programs to include federal crop insurance providers, in particular providers of Whole-Farm Revenue Protection plans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:53:31.007586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

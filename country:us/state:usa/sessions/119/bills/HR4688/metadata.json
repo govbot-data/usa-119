@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Choosing Our Own Lives Over Fast Firearms Act or the COOL OFF Act</b></p> <p>This bill establishes a three-day waiting period for certain handgun transfers.</p> <p>Specifically, the bill makes it unlawful for a licensed importer, manufacturer, or dealer to sell or transfer a handgun to an unlicensed individual unless three business days have elapsed since the licensee initiated a background check. A violator is subject to criminal penalties\u2014a fine, up to one year in prison, or both.</p> <p>Additionally, the bill makes it unlawful for an unlicensed individual to receive a handgun from another unlicensed individual unless at least three business days have elapsed since the recipient most recently offered to take possession of the handgun. A violator is subject to criminal penalties\u2014a fine, up to five years in prison, or both.</p> <p>The three-day waiting period does not apply to certain handgun transfers, such as for a loan between spouses for a lawful purpose. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide for a 3-day waiting period before a person may receive a handgun, with exceptions."
+      "title": "Choosing Our Own Lives Over Fast Firearms Act"
     },
     {
       "note": "",
-      "title": "Choosing Our Own Lives Over Fast Firearms Act"
+      "title": "To provide for a 3-day waiting period before a person may receive a handgun, with exceptions."
     }
   ],
   "other_identifiers": [
@@ -328,7 +333,8 @@
     ],
     "sponsor_bioguides": [
       "K000391"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -339,6 +345,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:32:14.895092Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

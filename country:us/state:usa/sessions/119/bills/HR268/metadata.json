@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Department of State",
+    "Drug trafficking and controlled substances",
+    "Federal officials",
+    "Foreign property",
+    "Latin America",
+    "Venezuela"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securing Timely Opportunities for Payment and Maximizing Awards for Detaining Unlawful Regime Officials Act of 2025 or the STOP MADURO Act</strong></p><p>This bill authorizes the Department of State to pay a reward of up to $100 million for certain information directly leading to the arrest and conviction of Nicolas&nbsp;Maduro Moros.&nbsp;</p><p>For example,&nbsp;under the bill, the State Department may pay such a reward to one or more individuals who furnish information directly leading to Maduro's arrest and conviction in any country for specified narcotics-related offenses.&nbsp;</p><p>The bill also requires that any such payment come solely from the liquidation of assets that the U.S. President or the Department of the Treasury's Office of Foreign Assets Control has withheld pursuant to specified laws and executive orders from Maduro, officials of the Maduro regime, and their co-conspirators.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "D000600"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:21:35.087824Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Manufacturing",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Made in America Manufacturing Finance Act</strong></p><p>This bill increases the maximum loan amounts available to small manufacturers under the Small Business Administration's 7(a) and 504 loan programs.</p><p>In particular, the bill generally doubles the maximum loan amount for small manufacturers under the 7(a) program and the bill increases the maximum loan amount for small manufacturers under the 504 program from $5.5 million to $10 million.</p><p>Generally, 7(a) loans provide short- and long-term working capital which can be used for expenses such as operational needs. 504 loans provide financing for major fixed assets such as new facilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -435,7 +444,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -446,6 +456,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:26:48.012590Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Libraries and archives",
+    "Military history",
+    "Racial and ethnic relations",
+    "Rhode Island",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>First Rhode Island Regiment Congressional Gold Medal Act</strong></p> <p>This bill provides for the award of a single Congressional Gold Medal to the First Rhode Island Regiment, collectively, in recognition of their dedicated service during the Revolutionary War.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -636,7 +649,8 @@
     ],
     "sponsor_bioguides": [
       "A000380"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -647,6 +661,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:38:57.239223Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

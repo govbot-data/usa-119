@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the commitment of the United States to reducing the cost of prescription drugs for all citizens. The resolution expresses support for policies that align the pricing of drugs in the United States with that of other developed countries, expand Medicare drug pricing negotiations, and promote price competition in the drug market.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +99,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:48:52.877275Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

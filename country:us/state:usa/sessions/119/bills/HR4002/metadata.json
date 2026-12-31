@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Patient Access to Higher Quality Health Care Act of </strong><strong>2025</strong></p><p>This bill repeals provisions under the Stark law (i.e., the Physician Self-Referral Law) that limit,&nbsp;for purposes of&nbsp;Medicare participation,&nbsp;self-referrals by newly constructed or expanded&nbsp;physician-owned hospitals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:43:46.128597Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

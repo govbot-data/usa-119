@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health technology, devices, supplies",
+    "Home and outpatient care",
+    "Medicare",
+    "Prescription drugs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Joe Fiandra Access to Home Infusion Act of 2025</strong></p><p>This bill provides for Medicare coverage of certain home infusion drugs that are administered by health care professionals at a beneficiary\u2019s home.</p><p>Specifically, the bill provides for coverage of external infusion pumps and associated home infusion drugs for which (1) the prescription requires that the drug be administered by or under the supervision of a health care professional, (2) a qualified home infusion therapy supplier administers or supervises the administration of the drug at the beneficiary's home, and (3) the prescription requires that the drug be infused at least 12 times per year in a manner that requires the use of an external infusion pump.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +201,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +213,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-26T12:32:35Z",
     "text_extraction_latest_update": "2026-12-26T12:34:03.446447Z",
-    "text_extraction_from_logs_update": "2026-12-26T12:32:35Z"
+    "text_extraction_from_logs_update": "2026-12-26T12:32:35Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

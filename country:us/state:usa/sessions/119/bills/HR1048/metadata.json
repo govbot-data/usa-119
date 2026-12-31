@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Contracts and agency",
+    "Education programs funding",
+    "Financial services and investments",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Subversive activities",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act or the DETERRENT Act</strong></p><p>This bill expands oversight and disclosure requirements related to foreign sources and institutions of higher education (IHEs).</p><p>Specifically, the bill requires an IHE to annually disclose to the Department of Education (ED) any year in which the IHE</p><ul><li>receives a gift from a foreign country of concern (e.g., China or Russia) or foreign entity of concern of any dollar amount;</li><li>receives a gift or contract from a foreign source (other than a foreign country of concern or foreign entity of concern) that is valued at $50,000 or more, considered alone or in combination with all other gifts or contracts within a calendar year (current disclosure threshold is $250,000 or more), or which has an undetermined monetary value;</li><li>enters into a contract with a foreign country of concern or foreign entity of concern after receiving a waiver for such contract; or</li><li>is substantially controlled by a foreign source.</li></ul><p>Additionally, the bill</p><ul><li>prohibits IHEs from entering into contracts with a foreign country of concern or with a foreign entity of concern without obtaining a waiver,</li><li>requires certain IHEs to disclose gifts or contracts between covered individuals (e.g., researchers) and foreign sources, and</li><li>requires private IHEs with specified assets or investments to file annual investment disclosure reports.</li></ul><p>The bill requires ED to investigate possible violations of this bill and outlines the various penalties for each violation. Penalties may include losing eligibility for federal student financial aid.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +31,11 @@
     },
     {
       "note": "",
-      "title": "To amend the Higher Education Act of 1965 to strengthen disclosure requirements relating to foreign gifts and contracts, to prohibit contracts between institutions of higher education and certain foreign entities and countries of concern, and for other purposes."
+      "title": "Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act"
     },
     {
       "note": "",
-      "title": "Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act"
+      "title": "To amend the Higher Education Act of 1965 to strengthen disclosure requirements relating to foreign gifts and contracts, to prohibit contracts between institutions of higher education and certain foreign entities and countries of concern, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1059,7 +1075,8 @@
     ],
     "sponsor_bioguides": [
       "B001322"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1070,6 +1087,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:25:42.415196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

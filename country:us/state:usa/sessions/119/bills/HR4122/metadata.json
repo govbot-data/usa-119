@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health personnel",
+    "Nursing",
+    "Worker safety and health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -206,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-18T11:57:31.572257Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

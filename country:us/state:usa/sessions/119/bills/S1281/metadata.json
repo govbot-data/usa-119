@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Restoring Industry Development in Entertainment Act or the RIDE Act</strong></p><p>This bill makes certain workers with a traveling carnival or circus eligible for P visas (nonimmigrant visas for athletes, artists, and entertainers).</p><p>Such visas shall be available for workers who perform functions that are integral and essential to the carnival or circus, such as transporting and assembling relevant structures and equipment.</p><p>Such visas shall only be available for a position if (1) there are not sufficient U.S. workers available, and (2) employing a non-U.S. national (<em>alien</em> under federal law) will not adversely affect the wages and working conditions of similarly employed U.S. workers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -146,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:25:05.730881Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

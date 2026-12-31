@@ -6,12 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Africa",
+    "Community life and organization",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Employment and training programs",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Higher education",
+    "Performance measurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to establish a comprehensive United States Government initiative to build the capacity of young leaders and entrepreneurs in Africa, and for other purposes."
+      "title": "Young African Leaders Initiative Act of 2026"
     },
     {
       "note": "",
@@ -19,7 +29,7 @@
     },
     {
       "note": "",
-      "title": "Young African Leaders Initiative Act of 2026"
+      "title": "A bill to establish a comprehensive United States Government initiative to build the capacity of young leaders and entrepreneurs in Africa, and for other purposes."
     },
     {
       "note": "",
@@ -172,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:44:06.274995Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

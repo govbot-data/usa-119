@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>TAP Promotion Act</strong></p><p>This bill requires that pre-separation counseling under the Transition Assistance Program include a presentation that promotes the benefits available to veterans from the Department of Veterans Affairs&nbsp;(VA). The bill also requires the VA to annually report on the presentation to (1) identify veterans service organizations that participate, (2) provide the number of members of the Armed Forces who attend, and (3) provide any recommendations for changes to the presentation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -791,7 +796,8 @@
     ],
     "sponsor_bioguides": [
       "V000135"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -802,6 +808,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:10:46.543151Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

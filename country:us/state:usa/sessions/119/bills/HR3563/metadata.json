@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Collective security",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Foreign aid and international relief",
+    "Legislative rules and procedure",
+    "Military assistance, sales, and agreements",
+    "Taiwan"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -156,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -167,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:32:45.141347Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

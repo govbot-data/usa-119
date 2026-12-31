@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tariff Free Farming Act</strong></p><p>This bill generally prohibits the imposition of additional tariffs or other duties on agricultural inputs imported into the United States from a country with normal trade relations status.</p><p>The bill prohibits the imposition of tariffs or other duties in excess of the rate assessed as of January 19, 2025, with respect to specified agricultural inputs. These inputs include, among others, seed, fertilizer,&nbsp;crop protection chemicals,&nbsp;machinery and equipment, building materials, and other supplies necessary for farm production.</p><p>On January 19, 2025, the tariff rate on agricultural inputs varied, and many of these items had a 0% tariff rate. This bill specifies that the tariff rate must revert to the rate assessed as of January 19, 2025, for each agricultural input listed in the bill that is imported from countries with normal trade relations status.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "T000487"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:53:17.927517Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

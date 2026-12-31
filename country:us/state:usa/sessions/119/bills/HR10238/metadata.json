@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Small business",
+    "Technology assessment"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Cybersecurity for Small Businesses Act of 2026</strong></p><p>This bill requires the Small Business Administration (SBA) to provide cybersecurity information and resources to small businesses, including resources for businesses seeking to contract with the federal government.</p><p>Specifically, the SBA must develop and distribute resources to assist small businesses in strengthening their cybersecurity infrastructure and implementing best practices.</p><p>Further, in coordination with the Department of Defense (DOD) and other appropriate federal agencies, the SBA must provide information and resources on the Cybersecurity Maturity Model Certification (CMMC) program to small businesses seeking to contract with the federal government. (CMMC is a cybersecurity framework for DOD contractors; certification is mandatory for contractors with access to certain controlled information.) The information and resources provided to small businesses must include certain existing DOD resources.</p><p>Finally, the SBA must report annually to Congress with information on small businesses that have contacted the SBA about cybersecurity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -288,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -299,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:23Z",
     "text_extraction_latest_update": "2026-12-12T18:21:02.905989Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

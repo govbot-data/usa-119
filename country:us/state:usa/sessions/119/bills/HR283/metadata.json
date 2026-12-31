@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Panama Canal Repurchase Act of 2025</strong></p><p>This bill authorizes the President to negotiate with the appropriate Panamanian government officials to reacquire the Panama Canal. The President must submit a report to Congress within 180 days of enactment detailing the progress of such negotiations, potential challenges, and anticipated outcomes.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -351,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -362,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:24:06.737263Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

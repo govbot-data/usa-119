@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Credit and credit markets",
+    "Federal Reserve System",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Monetary policy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bringing the Discount Window into the 21st Century Act</strong></p><p>This bill requires the Board of Governors of the Federal Reserve System to review and develop a remediation plan for its discount window lending program, which provides loans to depository institutions to support an institution\u2019s security and liquidity.</p><p>The review must consider topics such as the sufficiency of the technology infrastructure, the effectiveness of the existing operating hours of the discount window, and how the discount window interacts with other liquidity providers during normal operations and in times of financial distress.</p><p>The remediation plan must address any identified deficiencies, establish timelines&nbsp;and milestones for implementation, and be approved by the board.</p><p>The bill requires annual reports to Congress regarding the plan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +303,8 @@
     ],
     "sponsor_bioguides": [
       "D000594"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +315,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:57:21.808959Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

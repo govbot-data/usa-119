@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Smarter Sentencing Act of 2026</strong></p><p>This bill reduces statutory mandatory minimum penalties for certain drug offenses, requires reporting on the impact of cost savings from the reductions, and establishes a public database of federal criminal offenses.</p><p>First, the bill reduces statutory mandatory minimum penalties for two types of offenders: (1) individuals who manufacture, distribute, or possess with intent to distribute a controlled substance; and (2) couriers who import or export a controlled substance.</p><p>Second, the bill requires the Department of Justice (DOJ) to report on how the reduced expenditures on federal corrections and cost savings from the reductions in mandatory minimum sentences help to reduce overcrowding in federal prisons, increase investment in law enforcement and crime prevention, and reduce recidivism.</p><p>Third, the bill requires DOJ and federal agencies to report on and create public databases of all criminal offenses\u2014criminal statutory offenses and criminal regulatory offenses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:59:08.911755Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Crimes against property",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal justice information and records",
+    "Criminal procedure and sentencing",
+    "Firearms and explosives",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding",
+    "Sex offenses",
+    "State and local government operations",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Prosecutors Need to Prosecute Act of 2025&nbsp;</strong></p><p>This bill requires certain state and local prosecutors to report data on criminal referrals and outcomes of cases involving murder or non-negligent manslaughter, forcible rape, robbery, aggravated assault, burglary, larceny, motor vehicle theft, arson, or any offense involving the illegal use or possession of a firearm.</p><p>The reporting requirement applies to state and local prosecutors in a jurisdiction that has 360,000 or more persons and receives funding under the Edward Byrne Memorial Justice Assistance Grant (JAG) program. The report must contain data on</p><ul><li>cases referred for prosecution,</li><li>cases the prosecutor declined to prosecute or refer for diversion,</li><li>cases for which the prosecutor declined to reach a plea agreement,</li><li>cases that resulted in a plea agreement or referral for diversion, and</li><li>offenses the prosecutor did not prosecute due to an internal policy.</li></ul><p>If a state or local prosecutor complies with these requirements, the bill requires (1) the Department of Justice to give priority in disbursing Byrne JAG program funds to the local government served by the prosecutor, and (2) the local government to ensure that the prosecutor receives a portion of the funds.</p><p>Additionally, the bill prohibits states and local governments from receiving funds under the Byrne JAG program if they have in effect a policy that prohibits the use of cash bail for a defendant in a case involving the illegal use or illegal possession of a firearm.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:33:07.805562Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Government information and archives",
+    "Law enforcement administration and funding",
+    "Research and development",
+    "Subversive activities",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Law Enforcement Support and Counter Transnational Repression Act</strong></p><p>This bill requires the Department of Homeland Security (DHS) to take actions to combat transnational repression against individuals inside the United States. The term <em>transnational repression</em> generally refers to actions of a foreign government or agent to harm, intimidate, threaten, harass, or coerce individuals in the United States.</p><p>Specifically, the bill requires&nbsp;DHS to direct the Office of Partnership and Engagement to conduct a public service announcement campaign to educate the public and international allies on the issue of transnational repression and related terrorism threats.</p><p>The bill also requires&nbsp;DHS to conduct research and development into technologies and techniques for enhancing its support to federal, state, local, tribal, and territorial officials in combating transnational repression and related terrorism threats.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -188,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:07:35.334190Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

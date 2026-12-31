@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Inflation and prices",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pell Grant Sustainability Act</strong></p><p>This bill indexes&nbsp;the maximum award amount for&nbsp;Pell Grants to the rate of inflation. The bill also permanently reauthorizes the discretionary statutory authority for the Pell Grant program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -459,7 +467,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -470,6 +479,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:23:17.551122Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

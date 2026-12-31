@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Department of Defense",
+    "Intelligence activities, surveillance, classified information",
+    "Public contracts and procurement"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -84,7 +91,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001116"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +103,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:31:04.609432Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

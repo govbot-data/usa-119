@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Military Access to Reproductive Care and Health for Military Servicemembers Act or the MARCH for Military Servicemembers Act</strong></p><p>This bill allows Department of Defense (DOD) funds and facilities to be used to perform abortions without restrictions on the reason.&nbsp;Currently, DOD funds and facilities may only be used to perform abortions if the abortion is due to rape, incest, or endangerment of the mother.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 10, United States Code, to repeal the restriction on the use of funds and facilities of the Department of Defense for abortion care."
+      "title": "Military Access to Reproductive Care and Health for Military Servicemembers Act"
     },
     {
       "note": "",
-      "title": "Military Access to Reproductive Care and Health for Military Servicemembers Act"
+      "title": "To amend title 10, United States Code, to repeal the restriction on the use of funds and facilities of the Department of Defense for abortion care."
     }
   ],
   "other_identifiers": [
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "H001085"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:58:58.646710Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

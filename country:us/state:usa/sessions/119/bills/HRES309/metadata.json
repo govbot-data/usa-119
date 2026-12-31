@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional elections",
+    "Elections, voting, political campaign regulation",
+    "Texas"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This resolution&nbsp;dismisses (i.e., concludes) the election contest relating to the office of Representative from the 28th Congressional District of Texas.</p><p>As background, the&nbsp;Federal Contested Election Act provides for the House of&nbsp;Representatives to resolve contested general elections.&nbsp;Generally, a contested election entails reexamining election conduct following the jurisdiction's certification of election results.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -159,7 +168,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:32:52.446171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

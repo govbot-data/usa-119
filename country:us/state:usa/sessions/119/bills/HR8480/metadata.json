@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect our Pets Act</strong></p><p>This bill increases federal criminal penalties for animal crushing. The term <em>animal crushing</em> includes conduct to purposely crush, burn, drown, suffocate, or impale living animals. The bill also establishes a new federal criminal offense for abandoning or endangering domesticated animals.</p><p>Current law imposes criminal penalties\u2014a fine, a prison term of up to seven years, or both\u2014for animal crushing. Under this bill, an individual who commits an animal crushing offense is subject to a fine, a prison term of up to 10 years, or both for a first offense; and a fine, a prison term of up to 15 years, or both for a second or subsequent offense.</p><p>Additionally, the bill establishes a new federal criminal offense for knowingly abandoning a domesticated animal or committing an act of violence that endangers a domesticated animal. A violator is subject to criminal penalties\u2014a fine, a prison term of up to 10 years, or both for a first offense; and a fine, a prison term of up to 15 years, or both for a second or subsequent offense. The bill provides exceptions, including for conduct that is (1) the slaughter of animals for food, (2) medical or scientific research, (3) necessary to protect the life or property of a person, or (4) performed as part of euthanizing an animal.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:19:25.000233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

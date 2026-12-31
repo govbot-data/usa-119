@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Digital media",
+    "Right of privacy"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Communications Act of 1934 to increase the penalties related to intentional disclosure of nonconsensual intimate visual depictions, and for other purposes."
+      "title": "Responding to Exploitation and Sharing of Private Explicit Content and Threats Act"
     },
     {
       "note": "",
-      "title": "Responding to Exploitation and Sharing of Private Explicit Content and Threats Act"
+      "title": "To amend the Communications Act of 1934 to increase the penalties related to intentional disclosure of nonconsensual intimate visual depictions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -93,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:18:31.026392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

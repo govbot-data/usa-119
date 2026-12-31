@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preventing Crimes Against Veterans Act of 2025&nbsp;</strong></p><p>This bill establishes a new federal criminal offense for knowingly executing, or attempting to execute, a scheme to defraud an individual of veterans' benefits, or in connection with obtaining veteran's benefits for an individual. A violator is subject to criminal penalties\u2014a fine, a prison term of up to five years, or both.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -287,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:03:43.470438Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

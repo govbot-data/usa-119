@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Inflation and prices",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medal of Honor Act</strong></p><p>This bill increases the monthly special pension for living Medal of Honor recipients from $1,406.73 to $8,333.33 and establishes a rate of $1,406.73 for the monthly special pension for surviving spouses of Medal of Honor recipients. Both amounts must be adjusted annually for inflation.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Medal of Honor Act</strong></p><p>This act increases the monthly special pension for living Medal of Honor recipients. The act also prohibits the Department of Veterans Affairs from increasing the amount of the pension for inflation if the amount was already increased during such year.</p><p>Additionally, the act extends a limitation on the pension paid to veterans who reside in Medicaid nursing homes and have no spouse or child. Currently, such pensions are limited to $90 per month through November 30, 2031. The act extends this limitation through January 31, 2033.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -361,7 +373,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -372,6 +385,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:21:35.140029Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

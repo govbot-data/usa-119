@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Expanding Medical Education Act</strong></p><p>This bill authorizes the Department of Health and Human Services (HHS) to award grants to institutions of higher education, or consortia of such institutions, to establish or expand medical schools.</p><p>In awarding these grants, HHS must prioritize minority-serving institutions or those that propose to establish or expand schools in medically underserved communities or areas with shortages of health professionals where no such schools exist.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "C001059"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:35:54.027039Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

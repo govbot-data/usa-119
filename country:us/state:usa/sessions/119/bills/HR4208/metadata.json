@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Taxpayer Protection Act</strong></p><p>This bill limits the authority of the President (or any other&nbsp;member of the executive branch) to withhold federal funding to certain states. The bill also establishes a fund to provide funding to such states if funding is withheld.&nbsp;</p><p>Specifically, the bill prohibits the President (or any other member of the executive branch) from (1) imposing a general prohibition on awarding federal funding to a donor state (or any political subdivision, hospital, school, or nonprofit entity in such state);&nbsp;or (2) revoking or suspending such federal funding&nbsp;unless the Government Accountability Office determines the donor state (or any political subdivision, hospital,  school, or nonprofit entity&nbsp;in such state) committed fraud, waste, or abuse related to such funding.</p><p>A <em>donor state</em> is any state in which the state\u2019s taxpayers&nbsp;paid more federal income taxes than the state received in federal funding on average over the three-year period preceding the bill's enactment date.</p><p>Finally, the bill establishes and provides specified funds to the Donor State Protection Trust Fund to provide funding to donor states in certain circumstances where federal funds are withheld in violation of&nbsp;this bill. (Conditions and limitations apply.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:11:14.975798Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

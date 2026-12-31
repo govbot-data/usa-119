@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Child health",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Family planning and birth control",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Mental health",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:30:26.901950Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

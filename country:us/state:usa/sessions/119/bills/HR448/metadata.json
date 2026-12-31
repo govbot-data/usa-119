@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Colorado",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Silver Cliff Community Act</strong></p><p>This bill directs the U.S. Postal Service to designate ZIP Code 81249 to the area encompassing only Silver Cliff, Colorado.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +107,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:52:59.750132Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

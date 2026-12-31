@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Corporate finance and management",
+    "Government corporations and government-sponsored enterprises",
+    "Smithsonian Institution"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -160,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:27Z",
     "text_extraction_latest_update": "2026-12-22T13:19:40.600867Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

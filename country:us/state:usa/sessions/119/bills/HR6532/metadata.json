@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Partnering Aspiring Teachers with High-need Schools to Tutor Act of 2025 or the PATHS to Tutor Act of </strong><strong>2025</strong></p><p>This bill expands access to tutoring in hard-to-staff and high-need schools by establishing a grant program.</p><p>Specifically, the bill directs the Department of Education (ED) to award competitive grants to local consortia to carry out high-quality tutoring programs. <em>Local consortia</em> refers to partnerships between teacher preparation programs, local educational agencies or individual schools, and community-based organizations.</p><p>Grant recipients may use these funds for certain activities, including matching and placing tutors, purchasing instructional materials and connectivity resources, and providing transportation and meals to students who attend the tutoring program.</p><p>ED must also enter into an interagency agreement with the Corporation for National and Community Service to include tutor positions as approved national service positions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a grant program for innovative partnerships among teacher preparation programs, local educational agencies, and community-based organizations to expand access to high-quality tutoring in hard-to-staff schools and high-need schools, and for other purposes."
+      "title": "Partnering Aspiring Teachers with High-need Schools to Tutor Act of 2025"
     },
     {
       "note": "",
-      "title": "Partnering Aspiring Teachers with High-need Schools to Tutor Act of 2025"
+      "title": "To establish a grant program for innovative partnerships among teacher preparation programs, local educational agencies, and community-based organizations to expand access to high-quality tutoring in hard-to-staff schools and high-need schools, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "L000590"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:46:39.013515Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management",
+    "Inflation and prices"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Equal COLA Act</strong></p><p>This bill applies a&nbsp;cost-of-living adjustment (COLA)&nbsp;for annuities paid under the Federal Employees Retirement System that is equal to the increase in inflation, regardless of the amount of&nbsp;the increase.</p><p>Specifically, for any year in which the Consumer Price Index (CPI) has increased over the previous year, the COLA amount shall be increased by the change in the CPI&nbsp;from the previous year.&nbsp;</p><p>Current law applies an adjustment equal to the change in CPI only if the change is 2% or less. If the change is between 2% and 3%, the adjustment is limited to 2%. If the change is more than 3%, the adjustment is limited to 1% less than the change.</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -925,7 +933,8 @@
     ],
     "sponsor_bioguides": [
       "C001078"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -936,6 +945,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:42:59.587073Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

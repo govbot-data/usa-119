@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commuting",
+    "Congressional officers and employees",
+    "Family relationships",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Proxy Voting for New Parents Resolution</strong></p><p>This resolution authorizes proxy voting in the House of Representatives for a Member who has given birth or whose spouse has given birth and pregnant Members who are unable to travel safely or have a serious medical condition.</p><p>Under the resolution, a qualifying Member may designate a proxy to cast a vote in a committee, the Committee of the Whole, or on the House floor; however, proxies will not be counted for purposes of establishing a quorum. The proxy designation is valid for up to 12 weeks.</p><p>To designate a proxy for House and Committee of the Whole votes, the Member must submit a signed and dated letter to the Clerk stating the Member\u2019s qualifying circumstances and the name and state of the Member who has agreed to be designated as proxy. A Member who has designated a proxy according to these requirements may also designate a proxy for committee votes. To designate a proxy for committee votes, the Member must provide the committee chair and ranking minority member with a signed and dated letter specifying another member of the committee to cast a proxy vote.&nbsp;</p><p>The resolution&nbsp;further provides that a Member may revoke the proxy authorization by (1) casting the Member\u2019s own vote; (2) recording the Member\u2019s own presence in the House or in the Committee of the Whole; or (3) in a committee, by submitting a signed letter to the chair and ranking minority member.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1663,7 +1675,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1674,6 +1687,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:57:15.284239Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

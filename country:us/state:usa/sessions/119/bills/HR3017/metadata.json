@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Measuring State Healthcare Freedom Act</strong></p><p>This bill temporarily requires studies on health care competition and consolidation at the state level, including collecting information on topics such as licensing of health care professionals and mergers and acquisitions of health care entities (e.g., hospitals and health insurance companies).</p><p>For 10 years&nbsp;after the bill's enactment, the Office of the Assistant Secretary for Planning and Evaluation within the Department of Health and Human Services must annually carry out the studies and report to Congress. The office must consult with the Antitrust Division of the Department of Justice and the Federal Trade Commission on the studies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S000929"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:33:29.786715Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

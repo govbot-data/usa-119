@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Business records",
+    "Consumer affairs",
+    "Fraud offenses and financial crimes",
+    "User charges and fees",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Earned Wage Access Consumer Protection Act</strong></p><p>This bill addresses the regulation of earned wage access products. Earned wage access products provide consumers with access to their earned wages before their scheduled pay day.</p><p>The bill specifies that earned wage access products are not subject to regulation under the Truth in Lending Act (TILA). TILA requires consumer credit products to disclose borrowing costs, finance charges, and the total cost of the loan.</p><p>Under the bill, providers of earned wage access products</p><ul><li>must provide an alternative no-cost option for receiving earned wages if the provider offers an option to receive earned wages for a&nbsp;fee;</li><li>are prohibited from bringing civil suits or from pursuing collection to compel repayment, except in cases of fraud; and</li><li>must reimburse the consumer for overdraft fees or penalties imposed on a consumer by their depository institution if incurred because of an error by&nbsp;the provider.</li></ul><p>Providers must inform consumers of their rights under an agreement for an earned wage access product and disclose all associated fees before the consumer enters into an agreement. Providers must also inform consumers&nbsp;how to obtain earned wages without paying a fee or tip in a clear and conspicuous manner.</p><p>Providers are prohibited from sharing fees or tips with the consumer\u2019s employer. The bill also limits the form of payment providers may accept from consumers and limits certain additional fees for failure to pay.</p><p>A provider may not set a default tip at an amount greater than $0 for such services. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-02T10:11:47Z",
     "text_extraction_latest_update": "2026-12-12T16:10:11.473155Z",
-    "text_extraction_from_logs_update": "2026-09-02T10:11:47Z"
+    "text_extraction_from_logs_update": "2026-09-02T10:11:47Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

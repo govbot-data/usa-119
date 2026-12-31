@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Criminal justice information and records",
+    "Employee benefits and pensions",
+    "Employee performance",
+    "Employment discrimination and employee rights",
+    "Family relationships",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Income tax deferral",
+    "Merit Systems Protection Board",
+    "Office of Personnel Management (OPM)",
+    "Personnel records",
+    "Unemployment",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -310,7 +326,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +338,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:40:52.887052Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

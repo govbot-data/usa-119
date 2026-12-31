@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crime victims",
+    "Criminal procedure and sentencing",
+    "Emergency medical services and trauma care",
+    "Fires",
+    "First responders and emergency personnel",
+    "Health personnel",
+    "Law enforcement officers",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Thin Blue Line Act</b></p> <p>This bill expands the list of statutory aggravating factors in death penalty determinations to also include killing or targeting a law enforcement officer, firefighter, or other first responder.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -508,7 +522,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -519,6 +534,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:15:44.762471Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

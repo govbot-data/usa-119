@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Community Wood Facilities Assistance Act of 2025 </strong></p><p>This bill makes changes to grant programs administered by the Forest Service to promote wood products.</p><p>Specifically, the bill reauthorizes through FY2030, modifies, and renames the Community Wood Facilities Grant program. Currently named the Community Wood Energy and Wood Innovation Program, this program provides competitive grants to fund a portion of the capital costs for installing community wood energy systems or building innovative wood products facilities.</p><p>Modifications to the program include increasing the maximum grant amount per facility, increasing the portion of a project's cost that may be covered by a grant,&nbsp;and changing&nbsp;the grant selection criteria.</p><p>The bill also modifies the&nbsp;Wood Innovation Grant Program, which provides grants to develop and expand the market for innovative wood products. Specifically, the bill increases the portion of a project's cost that may be covered by such a grant.</p><p>The bill also modifies both programs to prioritize grants for the construction, use, or retrofitting of forest products manufacturing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:53:27.637392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

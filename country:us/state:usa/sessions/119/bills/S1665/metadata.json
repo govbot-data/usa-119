@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Maryland",
+    "Military operations and strategy",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to ensure veterans of secrecy oath programs receive the full benefits they have earned, and for other purposes."
+      "title": "Obligations to Aberdeen\u2019s Trusted Heroes Act of 2025"
     },
     {
       "note": "",
-      "title": "Obligations to Aberdeen\u2019s Trusted Heroes Act of 2025"
+      "title": "A bill to amend title 38, United States Code, to ensure veterans of secrecy oath programs receive the full benefits they have earned, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -123,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:54:25.969808Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

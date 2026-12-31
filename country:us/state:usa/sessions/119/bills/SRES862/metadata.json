@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Charitable contributions",
+    "Community life and organization",
+    "Education programs funding",
+    "Music",
+    "Tennessee"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -281,7 +287,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +299,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T18:14:14.256871Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

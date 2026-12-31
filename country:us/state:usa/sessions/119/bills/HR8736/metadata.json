@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability and paralysis",
+    "Educational guidance",
+    "Government information and archives",
+    "Labor standards",
+    "Licensing and registrations",
+    "Vocational and technical education",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Restoration of Employment Choice for Adults with Disabilities Act</strong></p><p>This bill relaxes requirements that allow entities with a special wage certificate to pay subminimum wages to individuals with disabilities.</p><p>Specifically, the bill eliminates a requirement that an individual with a disability who is age 24 or younger receive pre-employment transition services and meet specified vocational rehabilitation criteria before beginning subminimum wage work.</p><p>The bill also relaxes career counseling and service referral requirements that apply to an individual with a disability who is paid at a subminimum wage. Current law requires an entity to ensure that an individual employed at subminimum wage receives periodic career counseling, information, and referrals to other services from the designated state agency. Under the bill, this requirement is met if the employer makes a documented effort to contact the state agency for those resources on behalf of the employee, and the state agency subsequently fails to provide the counseling, information, and referrals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -206,7 +219,8 @@
     ],
     "sponsor_bioguides": [
       "G000576"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +231,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:21Z",
     "text_extraction_latest_update": "2026-12-12T16:10:37.261361Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:21Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:21Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

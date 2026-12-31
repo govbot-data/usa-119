@@ -6,7 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Atmospheric science and weather",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional committees",
+    "Congressional oversight",
+    "Elementary and secondary education",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Higher education",
+    "Infrastructure development",
+    "International organizations and cooperation",
+    "International scientific cooperation",
+    "Research and development",
+    "Retail and wholesale trades",
+    "Science and engineering education",
+    "Student aid and college costs",
+    "Technology assessment",
+    "Technology transfer and commercialization"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -155,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "W000814"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:59:47.540772Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

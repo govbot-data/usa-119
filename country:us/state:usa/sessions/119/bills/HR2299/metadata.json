@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative remedies",
+    "Department of Labor",
+    "Employment discrimination and employee rights",
+    "Labor standards",
+    "Labor-management relations",
+    "Personnel records",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Ensuring Workers Get PAID Act of 2025</strong></p><p>This bill provides statutory authority for the Payroll Audit Independent Determination program, which is administered by the Department of Labor and allows employers to self-report federal minimum wage and overtime compensation violations as an alternative to litigation.</p><p>Employers may apply to the program by submitting certain information from a self-audit that includes calculations of any unpaid minimum or overtime wages. Labor must verify the calculations and, if the application is approved, supervise a settlement with affected employees that provides payment of any unpaid wages. Employees who accept a settlement under the program waive their private right of action to recover the unpaid wages provided under the settlement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -239,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "G000576"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T20:18:40.376105Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

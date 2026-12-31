@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Higher education",
+    "Religion",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Equal Campus Access Act of 2025</strong></p><p>This bill prohibits funding made available under the Higher Education Act of 1965 from being provided to any public institution of higher education (IHE) that denies certain campus rights to religious student organizations. </p><p>Specifically, the bill prohibits a public IHE from receiving these funds if it denies a religious student organization&nbsp;any right, benefit, or privilege that is otherwise afforded to other student organizations at the IHE because of the religious student organization's beliefs, practices, speech, leadership standards, or standards of conduct.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -374,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -385,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:32:57.374112Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

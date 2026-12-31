@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal&nbsp;Carjacking Enforcement Act</strong></p><p>This bill lowers the threshold the government must meet to establish that a defendant committed a federal carjacking offense.</p><p>Under current law, the federal carjacking statute prohibits taking (or attempting to take) a motor vehicle from the presence of another by force and violence or intimidation, with the intent to cause death or serious bodily harm.</p><p>This bill removes the requirement that a defendant take (or attempt to take) a motor vehicle with the specific intent to cause death or serious bodily harm. Under the bill, the government need only prove that a defendant took (or attempted to take) a motor vehicle knowingly.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -312,7 +317,8 @@
     ],
     "sponsor_bioguides": [
       "M001212"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -323,6 +329,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:13:17.525167Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Elementary and secondary education",
+    "Government studies and investigations",
+    "Historical and cultural resources",
+    "Museums, exhibitions, cultural centers",
+    "Religion",
+    "Teaching, teachers, curricula",
+    "War crimes, genocide, crimes against humanity",
+    "World history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Holocaust Education and Antisemitism Lessons Act</b></p> <p>This bill directs the U.S. Holocaust Memorial Museum to study and report on Holocaust education efforts in states, local educational agencies (LEAs), and public elementary and secondary schools. Among other elements, the study must (1) determine whether states and LEAs require Holocaust education as part of the curriculum taught in public elementary and secondary schools, (2) identify the standards and requirements relating to Holocaust education, and (3) identify the types of instructional material used to teach students about the Holocaust.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,7 +235,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +247,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T17:48:23.563416Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

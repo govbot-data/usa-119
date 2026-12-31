@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Commemorative events and holidays",
+    "Health promotion and preventive care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of National Cancer Prevention Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -107,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T15:30:25.171965Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

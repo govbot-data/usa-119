@@ -6,7 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Constitution and constitutional amendments",
+    "Department of the Treasury",
+    "Employment taxes",
+    "Executive agency funding and structure",
+    "Foreign and international corporations",
+    "Fraud offenses and financial crimes",
+    "Gambling",
+    "Games and hobbies",
+    "General taxation matters",
+    "Government information and archives",
+    "Government trust funds",
+    "Income tax credits",
+    "Income tax deductions",
+    "Income tax rates",
+    "Interest, dividends, interest rates",
+    "Intergovernmental relations",
+    "Internal Revenue Service (IRS)",
+    "Medicare",
+    "Poverty and welfare assistance",
+    "Sales and excise taxes",
+    "Small business",
+    "Social security and elderly assistance",
+    "State and local government operations",
+    "State and local taxation",
+    "Tax administration and collection, taxpayers",
+    "Tax reform and tax simplification",
+    "Taxation of foreign income",
+    "Transfer and inheritance taxes"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -216,7 +246,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -227,6 +258,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:45:33.060524Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

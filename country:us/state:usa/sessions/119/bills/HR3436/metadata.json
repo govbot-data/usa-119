@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Law Enforcement Education Grant Program Act of 2025</strong></p><p>This bill establishes a grant program through which the Department of Education may award grants to eligible students attending institutions of higher education to pursue careers in law enforcement.</p><p>A grant recipient must agree to serve as a full-time law enforcement officer for at least four years within eight years after completing the grant recipient's course of study. If the grant recipient completes less than the required years of service, the scholarship must be treated as a Federal Direct Unsubsidized Stafford Loan that is subject to repayment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:09:23.325052Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

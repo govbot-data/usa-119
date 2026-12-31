@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Cardiovascular and respiratory health",
+    "Government studies and investigations",
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Women and Lung Cancer Research and Preventive Services Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services to conduct an interagency review to accelerate lung cancer research, prevention, and awareness with respect to women and underserved populations.</p><p>The review must</p><ul><li>report on the status of existing research and current knowledge gaps;</li><li>identify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and</li><li>provide recommendations for a national lung cancer screening strategy and public education campaign.</li></ul>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Women and Lung Cancer Research and Preventive Services Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women&nbsp;and certain other populations (e.g., individuals aged 50-80 with a history of smoking).</p><p>The review must</p><ul><li>analyze&nbsp;existing research and current knowledge gaps;</li><li>identify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and</li><li>assess current public health strategies for lung cancer screening and diagnosis, including the need for more public awareness.</li></ul><p>HHS must report to Congress on the results of the review, including&nbsp;any identified knowledge gaps, resulting changes to federal activities, and recommendations for other changes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,6 +219,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:33Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -370,7 +400,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -379,8 +410,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:33Z",
+    "logs_latest_update": "2026-12-31T13:57:52Z",
     "text_extraction_latest_update": "2026-12-22T13:20:59.954677Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

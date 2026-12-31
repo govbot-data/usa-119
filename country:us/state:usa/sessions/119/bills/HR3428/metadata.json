@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Delaware",
+    "District of Columbia",
+    "Government studies and investigations",
+    "Lakes and rivers",
+    "Maryland",
+    "New Jersey",
+    "New York State",
+    "Pennsylvania",
+    "Virginia",
+    "Water resources funding",
+    "West Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mid-Atlantic River Basin Commissions Review Act</strong></p><p>This bill directs the Government Accountability Office (GAO) to review and report on the ethics policies, practices used to communicate with the public, and funding of the Mid-Atlantic River Basin Commissions. These commissions are the Susquehanna River Basin Commission, the Delaware River Basin Commission, and the Interstate Commission on the Potomac River Basin.</p><p>The GAO must submit a report to Congress on (1) the findings of the review, and (2) any recommendations to increase the transparency or congressional oversight of the commissions.</p><p>Within 90 days of the GAO submitting its report,&nbsp;and annually thereafter for five years, each commission must submit to Congress a plan detailing actions the commission has taken to comply with the recommendations contained in the GAO's report.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "B001327"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:22:09.527770Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

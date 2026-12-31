@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Indian lands and resources rights",
+    "Land transfers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Pit River Land Transfer Act of 2025</strong></p><p>This bill takes approximately 583.79 acres of specified lands in California into trust for the benefit of the Pit River Tribe.&nbsp;</p><p>Specifically, the bill directs the Department of the Interior to take into trust for the benefit of the tribe approximately 583.79 acres of federal land managed by the Forest Service (but excluding approximately 20.03 acres of roads, highways, and public rights-of-way subject to existing easements). This land shall be part of the tribe's reservation. Further, the bill prohibits gaming on the land taken into trust.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:22:13.913901Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

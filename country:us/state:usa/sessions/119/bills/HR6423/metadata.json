@@ -6,16 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health care costs and insurance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Help Ensure Lower Patient Copays Act"
+      "title": "To amend title XXVII of the Public Health Service Act to apply financial assistance towards the cost-sharing requirements of health insurance plans, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title XXVII of the Public Health Service Act to apply financial assistance towards the cost-sharing requirements of health insurance plans, and for other purposes."
+      "title": "Help Ensure Lower Patient Copays Act"
     }
   ],
   "other_identifiers": [
@@ -712,7 +714,8 @@
     ],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -723,6 +726,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:40:23.356049Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

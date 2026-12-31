@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>No Aid for Ghost Students Act of 2026</strong></p><p>This bill requires the Department of Education (ED) to establish an identity fraud detection system for the Free Application for Federal Student Aid (FAFSA).</p><p>Beginning on October 1, 2026, ED must use an identity fraud detection system to review each submitted application to determine whether the applicant presents a reasonable suspicion of identity fraud. If ED makes such a determination, it must notify the applicant and each institution of higher education (IHE) designated on the application that the applicant  is subject to additional identity verification.</p><p>An IHE may not disburse federal financial aid to an applicant that presents a reasonable suspicion of fraud unless the IHE verifies the applicant's identity  in person or by live video. If the applicant's identity is confirmed, the IHE must notify ED that the applicant's identity has been verified.</p><p>ED must establish guidelines for the identity verification procedures conducted by IHEs.</p><p>(On April 26, 2026, ED began implementing a real-time identity fraud detection process within the FAFSA form that places applicants into one of four risk categories. High-risk applicants must confirm their identity by presenting documentation during the online application process, including via a live camera process. Applicants who are rejected via this automated process must then have their identity verified in person by IHEs.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -412,7 +424,8 @@
     ],
     "sponsor_bioguides": [
       "O000086"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -423,6 +436,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:50:41.652410Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

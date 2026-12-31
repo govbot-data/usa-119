@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Fires",
+    "First responders and emergency personnel",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Medical research",
+    "Medical tests and diagnostic methods"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Firefighter Investments to Recognize Exposure to Cancer Act of 2025 or the FIRE Cancer Act of 2025</strong></p><p>This bill expands the Federal Emergency Management Agency's (FEMA's) Assistance to Firefighters Grant program for fire departments and emergency medical services organizations to include cancer prevention programs (e.g., multi-cancer early detection testing)&nbsp;for firefighting personnel. It also establishes a joint cancer research program between FEMA and the Centers for Disease Control and Prevention (CDC)&nbsp;through which firefighting personnel may voluntarily share the anonymized results of preventative cancer testing so the CDC can study trends or causes of cancer in such personnel.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:21:47.871956Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

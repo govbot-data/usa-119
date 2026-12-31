@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Erie Canal Bicentennial Commemorative Coin Act</strong></p><p>This bill directs the Department of the Treasury to mint and issue coins in recognition of the bicentennial of the Erie Canal.&nbsp;The designs of the coins must be emblematic of the Erie Canal and its impact on the development of the United States and New York.</p><p>All sales of coins issued under this bill must include a surcharge to be paid to the Erie Canalway Heritage Fund, Inc., to support the historic preservation and community development of the Erie Canalway National Heritage Corridor in New York and for educational and commemorative programs. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:02:00.028142Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

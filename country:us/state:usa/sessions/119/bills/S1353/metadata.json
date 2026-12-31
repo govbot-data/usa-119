@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Military history",
+    "Monuments and memorials",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President\u2019s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -589,7 +599,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -600,6 +611,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:22Z",
     "text_extraction_latest_update": "2026-12-24T13:09:49.211000Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:22Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:22Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

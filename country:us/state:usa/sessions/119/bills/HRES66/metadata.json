@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution commends the role of the U.S. government in improving access to quality, inclusive education, and improved learning outcomes for the poorest and most marginalized children and adolescents around the world. The resolution calls on the Department of State and the U.S. Agency for International Development to use all diplomatic, humanitarian, and developmental means to promote access to such quality education.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -362,7 +367,8 @@
     ],
     "sponsor_bioguides": [
       "M001188"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -373,6 +379,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:32Z",
     "text_extraction_latest_update": "2026-12-12T20:21:12.657907Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:32Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:32Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

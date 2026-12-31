@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Aviation and airports",
+    "Computers and information technology",
+    "Military procurement, research, weapons development",
+    "Military readiness"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -82,7 +88,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +100,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:45:03.881395Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

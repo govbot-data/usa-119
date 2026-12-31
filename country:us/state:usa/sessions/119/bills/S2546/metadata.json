@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Art, artists, authorship",
+    "District of Columbia",
+    "First responders and emergency personnel",
+    "Monuments and memorials"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill extends the authority of the National Emergency Medical Services Memorial Foundation to establish a commemorative work in the District of Columbia that honors&nbsp;the commitment and service of emergency medical services.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -210,7 +220,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -221,6 +232,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:12Z",
     "text_extraction_latest_update": "2026-12-12T16:59:07.796704Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Congressional oversight",
+    "Legal fees and court costs",
+    "Licensing and registrations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to require each agency to evaluate the permitting system of the agency, to consider whether permitting by rule could replace that system, and for other purposes."
+      "title": "Full Responsibility and Expedited Enforcement Act"
     },
     {
       "note": "",
-      "title": "Full Responsibility and Expedited Enforcement Act"
+      "title": "A bill to require each agency to evaluate the permitting system of the agency, to consider whether permitting by rule could replace that system, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -143,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:01:37.739136Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,13 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Human rights",
+    "International organizations and cooperation",
+    "Religion",
+    "U.S. Commission on International Religious Freedom"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "United States Commission on International Religious Freedom Reauthorization Act of 2025"
+      "note": "Introduced in House",
+      "abstract": "<p><strong>United States Commission on International Religious Freedom Reauthorization Act of 2025</strong></p><p>This bill reauthorizes the U.S. Commission on International Religious Freedom through FY2028. The commission is an independent federal commission tasked with monitoring international religious freedom conditions, reviewing U.S. government policy, and making policy recommendations.&nbsp;</p>"
     },
+    {
+      "note": "Passed House",
+      "abstract": "<p><strong>United States Commission on International Religious Freedom Reauthorization Act of 2026</strong></p><p>This bill reauthorizes the U.S. Commission on International Religious Freedom through 2028. The commission is an independent federal commission tasked with monitoring international religious freedom conditions, reviewing U.S. government policy, and making policy recommendations. (Under current law, the commission is authorized through FY2026.)</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>United States Commission on International Religious Freedom Reauthorization Act of 2026</strong></p><p>This bill reauthorizes the U.S. Commission on International Religious Freedom through 2028. The commission is an independent federal commission tasked with monitoring international religious freedom conditions, reviewing U.S. government policy, and making policy recommendations. (Under current law, the commission is authorized through December 11, 2026.)</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>United States Commission on International Religious Freedom Reauthorization Act of 2026</strong></p><p>This act reauthorizes the U.S. Commission on International Religious Freedom through 2028. The commission is an independent federal commission tasked with monitoring international religious freedom conditions, reviewing U.S. government policy, and making policy recommendations. (Under current law, the commission is authorized through December 11, 2026.)</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "To extend and authorize annual appropriations for the United States Commission on International Religious Freedom through fiscal year 2026."
@@ -20,6 +38,10 @@
     {
       "note": "",
       "title": "To extend and authorize annual appropriations for the United States Commission on International Religious Freedom through December 31, 2028."
+    },
+    {
+      "note": "",
+      "title": "United States Commission on International Religious Freedom Reauthorization Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -474,7 +496,8 @@
     ],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -485,6 +508,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:26Z",
     "text_extraction_latest_update": "2026-12-12T16:05:33.929259Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:26Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:26Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

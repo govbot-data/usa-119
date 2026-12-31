@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Due process and equal protection",
+    "Immigration status and procedures"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -114,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:58:10.819067Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -6,7 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Blood and blood diseases",
+    "Cardiovascular and respiratory health",
+    "Congressional oversight",
+    "Department of Health and Human Services",
+    "Health care costs and insurance",
+    "Health technology, devices, supplies",
+    "Home and outpatient care",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicare"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -84,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001116"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:58:35.306383Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

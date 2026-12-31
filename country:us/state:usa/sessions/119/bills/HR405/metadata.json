@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Keep Every Extra Penny Act of 2025</strong></p><p>This bill excludes from gross income for federal income tax purposes overtime compensation paid for hours worked in excess of 40 hours per week (as required by the Fair Labor Standards Act of 1938).&nbsp;Under current law, overtime compensation paid to a taxpayer is included in gross income for purposes of calculating federal income taxes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:07:26.379782Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

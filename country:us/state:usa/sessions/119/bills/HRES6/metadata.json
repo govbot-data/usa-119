@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization",
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides that, unless otherwise ordered, the hour of daily meeting of the House of Representatives is</p><ul><li>Monday at 2:00 p.m.;&nbsp;</li><li>Tuesday at 12:00 p.m. (noon) or, if no legislative business was conducted on the preceding Monday, at 2:00 p.m.;</li><li>Wednesdays and Thursdays at 12:00 pm (noon); and</li><li>9:00 a.m. on all other days of the week.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -118,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:54:40.982165Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

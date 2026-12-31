@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Iran",
+    "Manufacturing",
+    "Middle East",
+    "Research and development",
+    "Retail and wholesale trades",
+    "Sanctions",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Block the Use of Transatlantic Technology in Iranian Made Drones Act</strong></p><p>This bill requires the Departments of Commerce, State, and Defense to develop plans to prevent Iran from acquiring certain technologies related to unmanned aircraft systems (UAS), also known as drones.</p><p>Specifically, the bill requires Commerce to develop a strategy to prevent the illegal export to Iran of certain technologies (including microcontrollers, voltage regulators, and microprocessors) that can be used in the development and operation of UAS.</p><p>The State Department must develop a strategy to prevent the export of these technologies to Iran from the United States and allied and partner countries.</p><p>Finally, the Department of Defense must develop a range of options that may be employed by the U.S. Armed Forces to counter or deny the ability of Iran to acquire these technologies and other technologies useful for UAS, such as computer-aided design (CAD) software and computer numerical control (CNC) machines.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -289,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "K000375"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:12:39.045520Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

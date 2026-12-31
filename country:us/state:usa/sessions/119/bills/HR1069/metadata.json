@@ -6,12 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Cultural exchanges and relations",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Foreign language and bilingual programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Responsible Oversight To Eliminate Communist Teachings for Our Kids Act or the PROTECT Our Kids Act</strong></p><p>This bill prohibits federal education funding for any elementary or secondary school that directly or indirectly receives support from the Chinese government.</p><p>Specifically, the bill prohibits such funding for any school that (1) has a partnership in effect with a cultural or language institute funded by the Chinese government, including a Confucius Institute; (2) operates a learning center supported by the Chinese government (commonly referred to as a Confucius Classroom); or (3) receives support from an individual or entity acting on behalf of the Chinese government, including support in the form of teaching materials, personnel, funds, or other resources. However, the Department of Education (ED) may issue a waiver of the prohibition if a school has an existing contract with one of these entities and the school demonstrates that the contract is for the benefit of the school and promotes the security, stability, and economy of the United States.</p><p>The bill directs ED to provide notice of the bill's requirements to schools, as well as guidance for achieving compliance with the requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the availability of Federal education funds for elementary and secondary schools that receive direct or indirect support from the Government of the People\u2019s Republic of China."
+      "title": "Promoting Responsible Oversight To Eliminate Communist Teachings for Our Kids Act"
     },
     {
       "note": "",
@@ -19,7 +31,7 @@
     },
     {
       "note": "",
-      "title": "Promoting Responsible Oversight To Eliminate Communist Teachings for Our Kids Act"
+      "title": "To prohibit the availability of Federal education funds for elementary and secondary schools that receive direct or indirect support from the Government of the People\u2019s Republic of China."
     }
   ],
   "other_identifiers": [
@@ -333,7 +345,8 @@
     ],
     "sponsor_bioguides": [
       "H001082"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -344,6 +357,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T20:07:34.404008Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

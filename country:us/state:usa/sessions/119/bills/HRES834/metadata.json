@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Drug, alcohol, tobacco use"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for Red Ribbon Week, which promotes a commitment to healthy, drug-free lifestyles. It also encourages participation in drug prevention activities and the development of drug-free communities.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -95,7 +103,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000071"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:32:54.753886Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

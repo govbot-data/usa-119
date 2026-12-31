@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 83 East Park Street in Alamo, Tennessee, as the \"Kenneth Nolen Davis Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "K000392"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-06T09:56:58Z",
     "text_extraction_latest_update": "2026-12-12T18:00:46.286453Z",
-    "text_extraction_from_logs_update": "2026-09-06T09:56:58Z"
+    "text_extraction_from_logs_update": "2026-09-06T09:56:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

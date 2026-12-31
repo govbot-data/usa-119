@@ -6,16 +6,50 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Books and print media",
+    "China",
+    "Civil actions and liability",
+    "Collective security",
+    "Congressional oversight",
+    "Detention of persons",
+    "Digital media",
+    "Elections, voting, political campaign regulation",
+    "Europe",
+    "European Union",
+    "Federal officials",
+    "Foreign property",
+    "Georgia (Republic)",
+    "Government ethics and transparency, public corruption",
+    "Human rights",
+    "Immigration status and procedures",
+    "Intelligence activities, surveillance, classified information",
+    "Iran",
+    "Political parties and affiliation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Protest and dissent",
+    "Rule of law and government transparency",
+    "Russia",
+    "Sanctions",
+    "Sovereignty, recognition, national governance and status",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mobilizing and Enhancing Georgia\u2019s Options for Building Accountability, Resilience, and Independence Act or the MEGOBARI Act</strong></p><p>This bill requires the President to impose sanctions on certain foreign persons, including Georgian government officials, who are undermining Georgia's security or stability.</p><p>Specifically, the bill requires the President to impose visa-blocking sanctions and authorizes the President to impose property-blocking sanctions on any foreign person the President determines is involved with actions or policies to undermine Georgia's security or stability. Immediate family members of a sanctioned individual are also subject to these sanctions if they benefited from the sanctioned individual's conduct.&nbsp;</p><p>The bill also requires the President to impose visa-blocking sanctions on the following foreign persons if the President determines such persons knowingly engaged in significant acts of corruption or acts of violence or intimidation in relation to the blocking of Euro-Atlantic integration in Georgia:&nbsp;</p><ul><li>any individual who served as a member of the Georgian parliament or as a senior official of a Georgian political party on or after January 1, 2014;</li><li>any individual who is serving as an official in a leadership position on behalf of the Georgian government; and</li><li>any immediate family member of such officials who benefited from their conduct.</li></ul><p>Additionally, for the purpose of potential imposition of sanctions under the International Emergency Economic Powers Act, the President must determine whether there are foreign persons who, on or after the bill's enactment, have engaged in (1) significant corruption in Georgia, or (2) acts to undermine Georgia's security or stability.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Mobilizing and Enhancing Georgia\u2019s Options for Building Accountability, Resilience, and Independence Act"
+      "title": "To counter the influence of the Chinese Communist Party, the Iranian Regime, and the Russian Federation in the nation of Georgia."
     },
     {
       "note": "",
-      "title": "To counter the influence of the Chinese Communist Party, the Iranian Regime, and the Russian Federation in the nation of Georgia."
+      "title": "Mobilizing and Enhancing Georgia\u2019s Options for Building Accountability, Resilience, and Independence Act"
     }
   ],
   "other_identifiers": [
@@ -380,7 +414,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -391,6 +426,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:49:11.953335Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

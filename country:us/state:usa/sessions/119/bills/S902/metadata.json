@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -122,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "S001232"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:21:36.809197Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

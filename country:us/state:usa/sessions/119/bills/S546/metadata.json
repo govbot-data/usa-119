@@ -6,8 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Government trust funds",
+    "Idaho",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Interest, dividends, interest rates",
+    "Nevada",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of </strong><strong>2025</strong></p><p>This bill authorizes deposit of specified interest payments into the Shoshone-Paiute Tribes Water Rights Development Fund. This fund was established in 2009 under the water rights settlement agreement for the Shoshone-Paiute Tribes of the Duck Valley Reservation.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/S546_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives</em> <em>and may</em> <em>differ from the bill text as introduced.</em></p><p><strong>Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025</strong></p><p>This bill authorizes for FY2027-FY2033 deposit of an amount into the Shoshone-Paiute Tribes Water Rights Development Fund. This fund was established in 2009 under the water rights settlement agreement for the Shoshone-Paiute Tribes of the Duck Valley Reservation.&nbsp;(The reservation extends across the Idaho-Nevada state line.)</p><p>Specifically, the bill authorizes the deposit of an amount not to exceed the amount of interest&nbsp;that would have accrued to the fund between March 30, 2009, and January 25, 2016, and compound interest calculated as specified in the bill.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><em></em><em></em><strong>Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025</strong></p><p>This bill authorizes for FY2027-FY2033 deposit of an amount into the Shoshone-Paiute Tribes Water Rights Development Fund. This fund was established in 2009 under the water rights settlement agreement for the Shoshone-Paiute Tribes of the Duck Valley Reservation.&nbsp;(The reservation extends across the Idaho-Nevada state line.)</p><p>Specifically, the bill authorizes the deposit of an amount not to exceed the amount of interest&nbsp;that would have accrued to the fund between March 30, 2009, and January 25, 2016, and compound interest calculated as specified in the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -357,7 +379,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -368,6 +391,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:10Z",
     "text_extraction_latest_update": "2026-12-12T15:42:36.697464Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:10Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:10Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

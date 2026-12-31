@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Combating Rural Inflation Act</b></p> <p>This bill requires the the Bureau of Labor Statistics of the Department of Labor to publish a monthly index of changes in consumer prices for individuals residing in rural communities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "V000136"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:40:57.932530Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

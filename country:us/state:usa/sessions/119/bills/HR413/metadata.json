@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Combating High Inflation Limiting Daycare Act of 2025 or the CHILD Act of 2025</strong></p><p>This bill increases the maximum annual amount that may be contributed to a dependent care assistance program (generally known as a dependent care flexible spending account [FSA]).</p><p>Under the bill, the maximum annual amount that may be contributed to a dependent care&nbsp;FSA increases from $5,000 ($2,500 for married taxpayers who file separate federal tax returns) to $10,000 ($5,000 for married taxpayers who file separate federal tax returns) and is adjusted annually for inflation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "B000740"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:30:17.538714Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

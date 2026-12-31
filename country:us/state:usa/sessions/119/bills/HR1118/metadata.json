@@ -6,12 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Value Over Cost Act of 2025</strong></p><p>This bill specifies that contracts and orders under the multiple award schedule program of the General Services Administration (GSA) may be evaluated on <em>best value</em>, rather than lowest overall cost, if the GSA determines that to be in the best interests of the federal government. (<em>Best value</em> allows consideration of non-cost factors when evaluating contract proposals to determine the offer that provides the greatest overall benefit. The GSA's multiple award schedules provide federal agencies with a simplified process for obtaining commercial supplies and commercial services at prices associated with volume buying.)&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 41, United States Code, to provide best value through the multiple award schedule program, and for other purposes."
+      "title": "Value Over Cost Act of 2025"
     },
     {
       "note": "",
@@ -19,7 +26,7 @@
     },
     {
       "note": "",
-      "title": "Value Over Cost Act of 2025"
+      "title": "To amend title 41, United States Code, to provide best value through the multiple award schedule program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -279,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "D000032"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T16:56:20.571586Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

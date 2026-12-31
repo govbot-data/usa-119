@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Transnational Criminal Organization Illicit Spotter Prevention and Elimination Act</strong></p><p>This bill provides for criminal penalties for certain conduct that interferes with U.S. border control measures.</p><p>Specifically, a person who knowingly transmits the location or activities of law enforcement with the intent to further a crime related to immigration, customs, controlled substances, or other border controls may be imprisoned for a maximum of 10 years. A person who knowingly damages or destroys a device deployed to control the border or a port of entry may be imprisoned for a maximum of 10 years.</p><p>Additionally, the bill provides for enhanced punishment for carrying or using a firearm in connection with certain criminal immigration violations such as assisting a non-U.S. national (<em>alien</em> under federal law) who is inadmissible due to a felony conviction enter the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:22:35.791975Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Higher education",
+    "Mississippi"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +96,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:11Z",
     "text_extraction_latest_update": "2026-12-12T15:41:01.054078Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Food assistance and relief",
+    "Fraud offenses and financial crimes",
+    "Medicaid",
+    "Office of Management and Budget (OMB)",
+    "Poverty and welfare assistance",
+    "State and local government operations",
+    "Unemployment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>PIIA Reform Act</strong></p><p>This bill establishes a federal Overpayment Czar position, requires&nbsp;federal agencies to identify certain programs and activities as susceptible to improper payments (i.e.,&nbsp;payments that should not have been made or were made in an incorrect amount), and imposes financial penalties on agencies for noncompliance with requirements related to reducing improper payments.</p><p>The bill establishes the position of Director of Improper Payment Mitigation,&nbsp;to be known as the Overpayment Czar, within the Office of Management and Budget (OMB). The duties of the Overpayment Czar&nbsp;include assisting federal agencies in preventing improper payments and fraud.<br/>&nbsp;<br/>Under the bill, federal agencies must additionally identify as susceptible to significant improper payments any program or activity that is in the first four years of operation and has or is expected to have outlays exceeding $100 million in any of the first three fiscal years of operation unless, based upon a&nbsp;review of the program or activity,&nbsp;the agency makes a determination to the contrary.&nbsp;<br/>&nbsp;<br/>The bill requires a reduction in certain appropriations accounts for agencies that do not comply with various requirements related to reducing improper payments (such as publishing improper payments estimates and programmatic corrective action plans).<br/>&nbsp;&nbsp;<br/>States receiving funding for certain programs, such as Medicaid and unemployment compensation, must use payment integrity tools approved by OMB to reduce overpayments.</p><p>Each annual&nbsp;governmentwide five-year financial management plan produced by OMB must include a plan to decrease improper payments throughout executive agencies.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +106,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:54:58.782423Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Healthy Minds for a Better Future Act</strong></p><p>This bill establishes the Middle School Mental Health Task Force at the Department of Education and the Department of Health and Human Services. The task force must study and report on the resources that are available to secondary school educators and parents for helping students who are experiencing mental health issues.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-07T12:28:18Z",
     "text_extraction_latest_update": "2026-12-12T19:40:43.514670Z",
-    "text_extraction_from_logs_update": "2026-10-07T12:28:18Z"
+    "text_extraction_from_logs_update": "2026-10-07T12:28:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Goldie's Act</strong></p><p>This bill expands enforcement provisions under the Animal Welfare Act (AWA).</p><p>Specifically, the bill directs the Department of Agriculture (USDA) to document and record detailed descriptions of violations of the act observed during inspections and investigations. USDA must provide a copy of all records documenting violations to state, local, and municipal animal control or law enforcement officials within 24 hours of such inspections or investigations.</p><p>Inspections must be held at least once a year of each research facility, the premises of each animal dealer, and each exhibitor of animals. If violations are found during inspections, then USDA must conduct any necessary follow-up inspections until all the violations are corrected. Inspectors must confiscate or destroy in a humane manner animals found to be suffering physical or psychological harm as a result of failure to comply with the AWA.</p><p>Violators are subject to civil penalties as outlined in the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1101,7 +1106,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1112,6 +1118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:58:36.664448Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

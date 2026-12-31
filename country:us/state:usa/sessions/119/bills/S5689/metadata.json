@@ -6,16 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Department of the Treasury",
+    "Government lending and loan guarantees",
+    "Income tax credits",
+    "Income tax deductions",
+    "Industrial facilities",
+    "Sales and excise taxes",
+    "State and local taxation",
+    "Tax administration and collection, taxpayers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit Federal and State incentives for the development or commercial operations of data centers."
+      "title": "Recapturing Excessive Corporate Largesse through Accountability and Incentive Measures Act"
     },
     {
       "note": "",
-      "title": "Recapturing Excessive Corporate Largesse through Accountability and Incentive Measures Act"
+      "title": "A bill to prohibit Federal and State incentives for the development or commercial operations of data centers."
     }
   ],
   "other_identifiers": [
@@ -91,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:23Z",
     "text_extraction_latest_update": "2026-12-12T17:11:23.820450Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:23Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

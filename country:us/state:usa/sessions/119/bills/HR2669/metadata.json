@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Community First Pretrial Reform Act or the Community First Act</strong></p><p>This bill requires the Bureau of Justice Assistance within the Department of Justice to award grants to partnerships of tribal, territorial, and local governments and nonprofit organizations to reduce the number of individuals in local jails and the duration of their incarceration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Community First Pretrial Reform Act"
+      "title": "To establish a new Justice Department grant program to reduce the number of individuals incarcerated in local jails, reduce the number of days individuals are incarcerated in local jails, and support community-led local justice reinvestment."
     },
     {
       "note": "",
-      "title": "To establish a new Justice Department grant program to reduce the number of individuals incarcerated in local jails, reduce the number of days individuals are incarcerated in local jails, and support community-led local justice reinvestment."
+      "title": "Community First Pretrial Reform Act"
     }
   ],
   "other_identifiers": [
@@ -236,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "B001324"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:27:33.354205Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

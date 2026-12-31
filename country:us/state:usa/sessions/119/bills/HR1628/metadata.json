@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Europe",
+    "Military history",
+    "Military personnel and dependents",
+    "Minority employment",
+    "Museums, exhibitions, cultural centers",
+    "Smithsonian Institution"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>761st Tank Battalion Congressional Gold Medal Act </strong></p> <p>This bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit. </p> <p>Following the award of the gold medal, the gold medal shall be given to the National Museum of African American History and Culture where it shall be available for display and research. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -2887,7 +2901,8 @@
     ],
     "sponsor_bioguides": [
       "P000609"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2898,6 +2913,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:45:47.034692Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

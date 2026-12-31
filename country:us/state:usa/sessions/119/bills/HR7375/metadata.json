@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>End Prison Gerrymandering Act</strong></p><p>This bill requires the Bureau of the Census, beginning with the 2030 decennial census, to attribute an individual incarcerated in a correctional facility or detention center to the individual's last place of residence before incarceration. Further, a state must treat such an individual's last place of residence in the state before incarceration as the individual's place of residence for purposes of congressional redistricting.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "R000305"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:28:09.707908Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

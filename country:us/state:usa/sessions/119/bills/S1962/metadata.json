@@ -6,9 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Internet, web applications, social media",
+    "Licensing and registrations",
+    "Spacecraft and satellites",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Secure Space Act of 2025</strong></p><p>This bill prohibits the Federal Communications Commission (FCC) from granting satellite licenses or earth station authorizations, including U.S. market access for foreign-licensed satellites, to specified foreign entities of concern and their affiliates. (Earth stations, also commonly known as ground stations, are earth-based radio stations that communicate with satellites. A grant of U.S. market access permits one or more foreign-licensed satellites to communicate with one or more U.S.-licensed earth stations.)</p><p>Specifically, the FCC may not grant a satellite license, an earth station authorization, or market access to any entity, or an affiliate thereof, that produces or provides communications equipment or services deemed to pose an unacceptable risk to the national security of the United States. (The FCC maintains a list of such equipment and services, known as the Covered List. Providers of such equipment and services include, for example, Huawei Technologies Company and ZTE Corporation.)&nbsp;</p>"
+    }
+  ],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Secure Space Act of 2025"
+    },
     {
       "note": "",
       "title": "A bill to amend the Secure and Trusted Communications Networks Act of 2019 to prohibit the Federal Communications Commission from granting a license or United States market access for a geostationary orbit satellite system or a nongeostationary orbit satellite system, or an authorization to use an individually licensed earth station or a blanket-licensed earth station, if the license, grant of market access, or authorization would be held or controlled by an entity that produces or provides any covered communications equipment or service or an affiliate of such an entity, and for other purposes."
@@ -16,10 +31,6 @@
     {
       "note": "",
       "title": "A bill to amend the Secure and Trusted Communications Networks Act of 2019 to prohibit the Federal Communications Commission from granting a license or United States market access for a geostationary orbit satellite system or a nongeostationary orbit satellite system, or an authorization to use an individually licensed earth station or a blanket-licensed earth station, if the license, grant of market access, or authorization would be held or controlled by an entity identified on the Covered List or an affiliate of such an entity, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "Secure Space Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -248,7 +259,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +271,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:12Z",
     "text_extraction_latest_update": "2026-12-12T15:47:08.827714Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:12Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:12Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

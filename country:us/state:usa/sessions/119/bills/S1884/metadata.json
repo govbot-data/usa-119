@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Art, artists, authorship",
+    "Civil actions and liability",
+    "Conflicts and wars",
+    "Crime victims",
+    "Historical and cultural resources",
+    "Museums, exhibitions, cultural centers",
+    "War crimes, genocide, crimes against humanity",
+    "World history"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Holocaust Expropriated Art Recovery Act of 2025</strong></p><p>This bill permanently extends and expands judicial authority under the Holocaust Expropriated Art Recovery Act of 2016. The law allows and establishes procedures for civil claims and causes of action to recover artwork and other property lost between 1933 and 1945 because of Nazi persecution. </p><p>Among the changes, the bill removes the deadline for filing civil claims or causes of action. Currently, the filing deadline is December 31, 2026. (Claims must still be filed within six years of the claimant's discovery of the property in question.)</p><p>The bill permits courts to exercise jurisdiction over civil claims or causes of action against a foreign state without regard to the nationality or citizenship of the alleged victim. The art or property at issue must still have a connection to the foreign state's commercial activities in the United States.</p><p>Additionally, the bill authorizes nationwide service of process, which allows courts to exercise personal jurisdiction over defendants in any judicial district where they may be found, reside, have an agent, or transact business.</p><p>Finally, the bill limits the defenses that may be asserted against civil claims or causes of action, including by prohibiting</p><ul><li>defenses based on the passage of time, including equitable defenses such as laches (i.e., unreasonable delays); and</li><li>discretionary bases for dismissal that are unrelated to the merits of the claim, including international comity&nbsp;(i.e., deference to the laws of other countries).</li></ul><p>These changes apply to pending and future civil claims or causes of action.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Holocaust Expropriated Art Recovery Act of 2025</strong></p><p>This act permanently extends and expands judicial authority under the Holocaust Expropriated Art Recovery Act of 2016. The law allows and establishes procedures for civil claims and causes of action to recover artwork and other property lost between 1933 and 1945 because of Nazi persecution.</p><p>Among the changes, the act removes the deadline for filing civil claims or causes of action. Currently, the filing deadline is December 31, 2026. (Claims must still be filed within six years of the claimant's discovery of the property in question.)</p><p>The act permits courts to exercise jurisdiction over civil claims or causes of action against a foreign state without regard to the nationality or citizenship of the alleged victim. The art or property at issue must still have a connection to the foreign state's commercial activities in the United States.</p><p>Additionally, the act authorizes nationwide service of process, which allows courts to exercise personal jurisdiction over defendants in any judicial district where they may be found, reside, have an agent, or transact business.</p><p>Finally, the act limits the defenses that may be asserted against civil claims or causes of action, including by prohibiting</p><ul><li>defenses based on the passage of time, including equitable defenses such as laches (i.e., unreasonable delays); and</li><li>discretionary bases for dismissal that are unrelated to the merits of the claim, including international comity&nbsp;(i.e., deference to the laws of other countries).</li></ul><p>These changes apply to pending and future civil claims or causes of action.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -556,7 +574,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -567,6 +586,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:23:25.067750Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

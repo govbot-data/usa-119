@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Fraud offenses and financial crimes",
+    "Government ethics and transparency, public corruption",
+    "Government lending and loan guarantees",
+    "Poverty and welfare assistance",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns the actions of those seeking to defraud the U.S. government.&nbsp;</p><p>The resolution also expresses&nbsp;the belief of the House of Representatives that (1) legislative and policy reforms to prevent fraud and improper payment will meaningfully improve the continued financial prosperity of the U.S. government and the American taxpayer, and (2) federal program eligibility and spending activities should be verified prior to payments being issued.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -278,7 +290,8 @@
     ],
     "sponsor_bioguides": [
       "F000246"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -289,6 +302,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:01:19.797652Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

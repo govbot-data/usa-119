@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Environmental assessment, monitoring, research",
+    "Financial services and investments",
+    "Small Business Administration",
+    "Small business",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -118,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T19:35:37.676125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

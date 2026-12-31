@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Physician Led and Rural Access to Quality Care Act</strong></p><p>This bill expands flexibilities for physicians and physician-owned hospitals under the Stark law (i.e., the Physician Self-Referral Law).&nbsp;</p><p>The Stark law generally prohibits physicians from referring patients to receive services that are payable under Medicare or Medicaid from entities in which the physician or an immediate family member has a financial relationship. The bill allows physicians or their immediate family members to have financial interests in rural hospitals that are located more than 35 miles (or 15 miles in certain mountainous areas or areas with only secondary roads) from a hospital or critical access hospital.</p><p>The Stark law also generally prohibits physician-owned hospitals from expanding the number of operating rooms, procedure rooms, or beds beyond the number in existence as of March 23, 2010, in order to be excepted under the Stark law. The bill removes this restriction.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +407,8 @@
     ],
     "sponsor_bioguides": [
       "G000568"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +419,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T20:01:29.752896Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

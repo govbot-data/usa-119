@@ -6,16 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Congressional oversight",
+    "Emergency planning and evacuation",
+    "Health technology, devices, supplies",
+    "Infectious and parasitic diseases",
+    "Public contracts and procurement",
+    "Research administration and funding",
+    "Research and development",
+    "Technology transfer and commercialization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fast-Track Logistics for Acquiring Supplies in a Hurry Act of 2025 or the FLASH Act of 2025</strong></p><p>This bill expands federal contracting and other authorities to support the development and acquisition of products and supplies that are necessary for national public health and health security.</p><p>Specifically, the Department of Health and Human Services (HHS) may use noncompetitive procedures to procure medical countermeasures (e.g., vaccines), chemical materials and reagents, manufacturing supplies, and similar items that are needed to develop products for national public health and health security.</p><p>Additionally, HHS may acquire, subject to dollar limits and other conditions, innovative commercial products and services by selecting proposals through a general solicitation and peer review.</p><p>Further, the bill expands the activities of the Biomedical Advanced Research and Development Authority (BARDA) to include supporting the design and development of prototypes for products to diagnose, mitigate, prevent, treat, or otherwise respond to biological, chemical, radiological, or nuclear threats, including pandemics or epidemics. If BARDA enters an initial transaction to design or develop such a test or prototype using competitive procedures, BARDA may use noncompetitive procedures for a follow-on transaction to produce the test or prototype.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Public Health Service Act to authorize the Biomedical Advanced Research and Development Authority to award follow-on production contracts or transactions, procure supplies for experimental or test purposes, and acquire innovative commercial products and commercial services, and for other purposes."
+      "title": "Fast-Track Logistics for Acquiring Supplies in a Hurry Act of 2025"
     },
     {
       "note": "",
-      "title": "Fast-Track Logistics for Acquiring Supplies in a Hurry Act of 2025"
+      "title": "To amend the Public Health Service Act to authorize the Biomedical Advanced Research and Development Authority to award follow-on production contracts or transactions, procure supplies for experimental or test purposes, and acquire innovative commercial products and commercial services, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -93,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000598"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:20:38.434184Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act</strong></p> <p>This bill restricts funding to an institution of higher education (IHE) that has a relationship with a Chinese entity of concern or Confucius Institute. A Confucius Institute is a cultural institute directly or indirectly funded by the Chinese government. </p> <p>Specifically, the Department of Homeland Security (DHS) must ensure that an IHE that has awarded a contract to, entered into an agreement with, or received an in-kind donation or gift from a Chinese entity of concern or Confucius Institute is ineligible to receive any funds from DHS, unless the IHE terminates the relationship. The IHE may regain eligibility for these funds upon termination of the relationship.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:32:58.504091Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

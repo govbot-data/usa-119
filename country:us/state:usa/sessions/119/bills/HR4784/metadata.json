@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Don Young American Grown Act</strong></p><p>This bill prohibits the official display of a cut flower or green in any public area of a building of the Executive Office of the President, the Department of State, or the Department of Defense unless it is grown in the United States.</p><p>The prohibition does not apply to any cut flower or green used by a federal officer or employee for personal display.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:57:14.752857Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

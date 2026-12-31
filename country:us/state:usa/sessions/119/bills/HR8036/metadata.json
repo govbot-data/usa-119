@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Licensing and registrations",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Interagency Coordination in Export Controls Act of 2026</strong></p><p>This bill authorizes specified departments to propose regulations on U.S. export controls. It also directs the Department of State to evaluate China's military-civil fusion strategy (a national strategy to eliminate barriers between China's civilian commercial sector and its military and defense industrial sectors).</p><p>Specifically, the bill authorizes the State Department and the Departments of Defense and Energy to propose new rules or amendments to existing rules under the Export Administration Regulations. These departments may submit proposals directly to the Export Administration Review Board (EARB), which reviews applications for export licenses.&nbsp;The EARB must vote to accept or reject the proposal within 30 days of the proposal's submission, but the bill allows a 30-day extension.</p><p>The Department of Commerce's Bureau of Industry and Securities (BIS) must initiate the rulemaking process for each proposal accepted by a simple majority vote of the EARB.</p><p>BIS must also coordinate (instead of consult) with these departments on activities related to U.S. export controls.</p><p>The bill also requires the State Department, within 30 days of the bill's enactment, to complete a review of the implications of China's military-civil fusion strategy on U.S. export control policy and national security.  The State Department must consider proposing to the&nbsp;EARB (or any successor entity) any change to U.S. export control policy identified pursuant to the review. The EARB must vote on the adoption of each proposal.</p><p>The State Department must report to Congress on the activities required by the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -140,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "B001307"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:41:20.075175Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

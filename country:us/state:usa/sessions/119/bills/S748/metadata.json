@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Federal-Indian relations",
+    "Indian lands and resources rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill applies the Indian Reorganization Act (IRA) to the Lytton Rancheria of California. Additionally, the bill authorizes the Department of the Interior to acquire and take land into trust for the benefit of the tribe under the IRA. Land taken into trust shall be part of the tribe's reservation.</p><p>A 2009 Supreme Court case, <em>Carcieri v. Salazar</em>, decided that Interior could not take land into trust for a specified tribe because that tribe had not been under federal jurisdiction when the IRA was enacted in 1934. This bill (1) affirms the applicability of the IRA to the Lytton Rancheria of California, thereby deeming the tribe to be under federal jurisdiction as of June 18, 1934, for purposes of the IRA; and (2) authorizes&nbsp;Interior to take land into trust for the benefit of the tribe.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -230,7 +239,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -241,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:44:11.604271Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

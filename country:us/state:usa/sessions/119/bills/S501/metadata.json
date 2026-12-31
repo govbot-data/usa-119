@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Chemical and biological weapons",
+    "Congressional oversight",
+    "Emergency planning and evacuation",
+    "Infectious and parasitic diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats</strong></p><p>This bill requires the Department of Health and Human Services to develop a strategy for public health preparedness and response and biodefense that addresses the risks to national health security posed by the misuse of artificial intelligence, such as biological weapons and viruses and bacteria that are resistant to treatment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "B001305"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:46:39.894490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

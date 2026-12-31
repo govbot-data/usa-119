@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alcoholic beverages",
+    "Drug, alcohol, tobacco use",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Protect Our Communities from DUIs Act</b></p> <p>This bill makes driving while intoxicated or impaired a ground for (1) barring a non-U.S. national (<em>alien</em> under federal law) from admission into the United States, or (2) deporting the individual.</p> <p>The bar to admission shall apply to an individual who has been convicted of the offense or has admitted to having committed the acts which constitute the elements of the offense. As a ground for deportability, the individual must have been convicted of the offense.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><strong>Jeremy and Angel Seay and Sergeant Brandon Mendoza Protect Our Communities from DUIs Act of 2025</strong></p><p>This bill makes driving while intoxicated or impaired a ground for (1) barring a non-U.S. national (<em>alien</em> under federal law) from admission into the United States, or (2) deporting the individual.</p><p>The bar to admission shall apply to an individual who has been convicted of the offense or has admitted to having committed the acts which constitute the elements of the offense. As a ground for deportability, the individual must have been convicted of the offense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -538,7 +551,8 @@
     ],
     "sponsor_bioguides": [
       "M001212"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -549,6 +563,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:50:51.732049Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

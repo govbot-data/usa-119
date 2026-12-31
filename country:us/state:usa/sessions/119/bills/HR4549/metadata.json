@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Federal officials",
+    "Rural conditions and development",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Office of Rural Affairs Enhancement Act</strong></p><p>This bill requires the Small Business Administration (SBA) to use a competitive hiring process to select an assistant administrator for the Office of Rural Affairs. The assistant administrator must have experience (1) with rural affairs and issues relating to small businesses, and (2) providing development assistance to rural small businesses.</p><p>Additionally, the bill requires the office to host webinars and regional outreach events for rural small businesses.</p><p>The SBA must report annually about the office's activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -305,7 +315,8 @@
     ],
     "sponsor_bioguides": [
       "G000604"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -316,6 +327,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:46:58.054388Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

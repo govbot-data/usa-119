@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Closing Loopholes for Oil and other Sources of Emissions Act or the CLOSE Act</b></p> <p>This bill amends the Clean Air Act to revise requirements for hazardous air pollutants. Specifically, the bill allows (1) emissions from oil or gas exploration or production wells and emissions from pipeline compressors or pump stations to be aggregated with emissions from other similar sources and regulated as a major source of toxic air pollutants, (2) emissions from those wells to be aggregated for purposes of emissions standards for hazardous air pollutants, and (3) emissions from oil or gas production wells to be regulated as an area source of toxic air pollutants. </p> <p>The Environmental Protection Agency must (1) issue a final rule adding hydrogen sulfide to the list of hazardous air pollutants; and (2) revise the list of air pollution sources within 365 days after issuing the rule to include categories and subcategories of major sources and area sources of hydrogen sulfide, including oil and gas wells.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Closing Loopholes for Oil and other Sources of Emissions Act"
+      "title": "To amend the Clean Air Act to eliminate the exemption for aggregation of emissions from oil and gas sources, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Clean Air Act to eliminate the exemption for aggregation of emissions from oil and gas sources, and for other purposes."
+      "title": "Closing Loopholes for Oil and other Sources of Emissions Act"
     }
   ],
   "other_identifiers": [
@@ -301,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "C001067"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T19:27:49.802952Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

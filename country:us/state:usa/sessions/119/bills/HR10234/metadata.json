@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Business investment and capital",
+    "Consumer affairs",
+    "Insurance industry and regulation",
+    "Licensing and registrations",
+    "Life, casualty, property insurance",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -15,11 +24,11 @@
     },
     {
       "note": "",
-      "title": "Consumer-Led Enhancement of Annuity and insurance Registration Forms Act"
+      "title": "Consumer-Led Enhancement of Annuity and Insurance Registration Forms Act"
     },
     {
       "note": "",
-      "title": "Consumer-Led Enhancement of Annuity and Insurance Registration Forms Act"
+      "title": "Consumer-Led Enhancement of Annuity and insurance Registration Forms Act"
     }
   ],
   "other_identifiers": [
@@ -183,7 +192,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -194,6 +204,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-12-12T19:29:02.238860Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

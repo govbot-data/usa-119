@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stephanie Tubbs Jones Uterine Fibroid Research and Education Act of </strong><strong>2025</strong></p><p>This bill directs the Department of Health and Human Services (HHS) to expand research on, and take other actions to address, uterine fibroids. These are muscular tumors that grow in the wall of the uterus and may cause pain, heavy menstrual bleeding, and reproductive issues.</p><p>In coordination with the National Institutes of Health and appropriate federal agencies, HHS must undertake research activities on uterine fibroids.</p><p>In addition, HHS must establish a database of services furnished to individuals diagnosed with uterine fibroids under Medicaid or the Children's Health Insurance Program and must develop a report on federal and state expenditures for such services.</p><p>Additionally, HHS must disseminate information on uterine fibroids to the public and to health care providers, including information on the&nbsp;elevated risk for minority women and available treatments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -789,7 +794,8 @@
     ],
     "sponsor_bioguides": [
       "C001067"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -800,6 +806,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:10:24.837990Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

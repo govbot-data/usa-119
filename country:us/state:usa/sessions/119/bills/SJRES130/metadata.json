@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Bank accounts, deposits, capital",
+    "Congressional oversight",
+    "Consumer Financial Protection Bureau",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -133,7 +139,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:04:45.248986Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

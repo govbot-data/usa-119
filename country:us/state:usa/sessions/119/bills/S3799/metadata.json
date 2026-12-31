@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Health programs administration and funding",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Healthy Start Reauthorization Act of 2026</strong></p><p>This bill reauthorizes through FY2031 the Healthy Start program, which is administered by the Maternal and Child Health Bureau within the Health Resources and Services Administration. This program provides grants and other support for communities experiencing high rates of infant mortality and adverse maternal health outcomes, including support for case management, medical care, and health education. (For additional information on the Healthy Start program see&nbsp;CRS Insight <a href=\"https://www.congress.gov/crs-product/IN12550?hl=healthy+start&amp;s=4&amp;r=1\">IN12550</a>.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +179,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +191,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:35:24.611081Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

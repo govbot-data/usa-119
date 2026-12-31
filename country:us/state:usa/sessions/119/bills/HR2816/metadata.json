@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business ethics",
+    "Corporate finance and management",
+    "Criminal procedure and sentencing",
+    "Elections, voting, political campaign regulation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Shell Company Abuse Act</b></p> <p>This bill makes it unlawful to establish or use a corporation, company, or other entity with the intent to conceal an election contribution or donation by a foreign national.</p> <p>A violator is subject to criminal penalties\u2014a fine, a prison term of up to five years, or both.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -170,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "B001324"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:59:32.802463Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

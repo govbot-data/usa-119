@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes and thanks the courageous men and women&nbsp;who participated in the Afghanistan evacuation in 2021, rescuing over 17,000 citizens and Afghan allies.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "N000190"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:01:43.642686Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Fires",
+    "Forests, forestry, trees",
+    "Income tax deductions",
+    "Natural disasters"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -140,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:21:06.224342Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Corporate finance and management",
+    "Elections, voting, political campaign regulation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prior Approval Reform Act</strong></p><p>This bill allows a trade association or a separate segregated fund established by a trade association to solicit contributions from a member corporation's stockholders and executive or administrative personnel and their families without the approval of the member corporation. Such a solicitation may be made by more than one trade association in a calendar year.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:31:32.121592Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

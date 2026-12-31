@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Veterans Affairs",
+    "Disability assistance",
+    "Inflation and prices",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans' Compensation Cost-of-Living Adjustment Act of 2026</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to increase the amounts payable for wartime disability compensation, additional compensation for dependents, the clothing allowance for certain disabled veterans, and dependency and indemnity compensation for surviving spouses and children. Specifically, the VA must increase the amounts by the same percentage as the cost-of-living increase in benefits for Social Security recipients that is effective on December 1, 2026. The act requires the VA to publish the amounts payable, as increased, in the Federal Register.</p><p>The VA is authorized to make a similar adjustment to the rates of disability compensation payable to persons who have not received compensation for service-connected disability or death.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -455,7 +466,8 @@
     ],
     "sponsor_bioguides": [
       "L000603"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -466,6 +478,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:08Z",
     "text_extraction_latest_update": "2026-12-12T15:48:08.520158Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:08Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health information and medical records"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To allow individuals to elect to receive contributions to a health savings account in lieu of reduced cost-sharing under health insurance obtained through a health insurance Exchange."
+      "title": "Affordable Care and Comprehensive Economic Support through Savings Act"
     },
     {
       "note": "",
-      "title": "Affordable Care and Comprehensive Economic Support through Savings Act"
+      "title": "To allow individuals to elect to receive contributions to a health savings account in lieu of reduced cost-sharing under health insurance obtained through a health insurance Exchange."
     }
   ],
   "other_identifiers": [
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:08:06.866966Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

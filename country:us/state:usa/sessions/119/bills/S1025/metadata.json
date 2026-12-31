@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>FCC Legal Enforcement Act</strong></p><p>This bill authorizes the Federal Communications Commission (FCC) to pursue certain unpaid fines related to unauthorized telemarketing calls.</p><p>Under current law, the Telephone Consumer Protection Act (TCPA) prohibits certain telemarketing calls made without the recipient\u2019s consent and using automatic dialing technology or artificial or prerecorded voice messages. The Department of Justice (DOJ) has authority to pursue unpaid fines for TCPA violations.</p><p>Under the bill, if DOJ does not pursue an unpaid fine related to a TCPA violation&nbsp;within a specified period, the FCC may do so. The bill directs the FCC to prioritize the collection of unpaid fines over $25 million.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:00:20.024024Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

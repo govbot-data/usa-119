@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Helping Oversee and Ward off Infrastructure Emergencies Act or the HOWIE Act</strong></p><p>This bill directs the Federal Railroad Administration (FRA) to revise current railroad accident reporting requirements to include additional causes of&nbsp;damage.&nbsp;Specifically,&nbsp;FRA must&nbsp;require&nbsp;a railroad to report a train accident that results in damage if the railroad has a reasonable suspicion that an action carried out by the railroad caused the damage. An accident includes any incident that causes a fire, including a brush fire, alongside a railroad track.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:35:58.869028Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

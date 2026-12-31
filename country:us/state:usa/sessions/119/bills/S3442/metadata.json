@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Metastatic Breast Cancer Access to Care Act</strong></p> <p>This bill expedites payment of Social Security Disability Insurance (SSDI) benefits and eligibility for Medicare coverage for those with metastatic breast cancer (i.e., breast cancer that has spread to other sites in the body).</p> <p>Specifically, the bill eliminates the 5-month waiting period for SSDI benefits and the subsequent 24-month waiting period for Medicare coverage for individuals with metastatic breast cancer. Under current law, individuals generally must wait 5 months after the onset of disability to begin receiving SSDI benefits and an additional 24 months to become eligible for Medicare.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -283,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -294,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:16:17.134737Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Voter Purge Protection Act </strong></p><p>This bill prohibits a state from removing registrants from the official list of eligible voters unless it meets certain verification and notice requirements.</p><p>Specifically, the bill prohibits a state from removing a registrant from the official list of eligible voters unless it verifies, on the basis of objective and reliable evidence, that the registrant is ineligible to vote in federal elections. Further, a state is prohibited from considering failure to vote in an election or failure to respond to a notice as evidence of ineligibility to vote.</p><p>Additionally, the bill requires a state to provide individual registrants who are removed with a notice, which must include the grounds for the removal and information on contesting the removal. Public notice must be provided after conducting any general program to remove the names of ineligible voters.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -348,7 +353,8 @@
     ],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -359,6 +365,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:31:42.669410Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

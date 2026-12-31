@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget process",
+    "Office of Management and Budget (OMB)",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Fighting Presidential Budget Waste Act</b></p> <p>This bill requires the President and the Office of Management and Budget (OMB) to consider the Government Accountability Office's (GAO's) annual report on ways to improve the efficiency and effectiveness of the federal government when preparing the President's annual budget. </p> <p>Specifically, the President and OMB must consider the information and recommendations contained in the most recent GAO report titled<i> Additional Opportunities to Reduce Fragmentation, Overlap, and Duplication and Achieve Billions of Dollars in Financial Benefits. </i></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:39:48.904810Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

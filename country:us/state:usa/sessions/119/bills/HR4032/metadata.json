@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Internet, web applications, social media",
+    "Rural conditions and development",
+    "Telephone and wireless communication",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -335,7 +341,8 @@
     ],
     "sponsor_bioguides": [
       "F000446"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +353,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:32:15.929266Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

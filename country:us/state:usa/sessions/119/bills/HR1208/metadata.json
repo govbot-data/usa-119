@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Tax Breaks for Radical Corporate Activism Act</strong></p><p>This bill disallows a business expense tax deduction for reimbursements or other amounts paid by an employer to an employee for travel expenses to obtain an abortion or expenses for any gender transition procedure for a minor child (under 18 years old) of an employee. (Under current law, a tax deduction generally is allowed for costs of operating a trade or business, subject to certain conditions and exceptions.)</p><p>The bill defines <em>gender transition procedure</em> as any medical or surgical service (including physician services, hospital services, and prescription drugs) that seeks to&nbsp;(1) alter or remove physiological or anatomical characteristics or features that are typical for the individual's biological sex, or (2)&nbsp;instill or create physiological or anatomical characteristics that resemble a sex different from the individual's sex at birth.</p><p>However, under the bill,  the term<em> </em><em>gender transition procedure </em>does not include services for  treatment of a medically verified sex development disorder (e.g., the presence of 46 XX chromosomes with virilization, 46 XY chromosomes with undervirilization, or both ovarian and testicular tissue) or for the treatment of any infection, injury, disease, or disorder caused or exacerbated by the performance of any gender transition procedure.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:14:47.215261Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

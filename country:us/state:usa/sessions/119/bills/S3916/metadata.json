@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Gun Owner Registration Information Protection Act</b></p> <p>This bill prohibits federal funding of, or support for, state databases that list (1) firearms lawfully owned or possessed by individuals, or (2) individuals who lawfully own or possess firearms.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -247,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:46:03.827795Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

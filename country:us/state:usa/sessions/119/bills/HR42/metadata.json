@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Disability assistance",
+    "Food assistance and relief",
+    "Indian claims",
+    "Poverty and welfare assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Alaska Native Settlement Trust Eligibility Act</strong></p><p>This bill excludes certain settlement trust payments to an Alaska Native or descendant of an Alaska Native who is aged, blind, or disabled for purposes of determining the individual's eligibility for certain need-based federal programs (e.g., the Supplemental Nutrition Assistance Program).</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Alaska Native Settlement Trust Eligibility Act</strong></p><p>This act excludes certain settlement trust payments to an Alaska Native or descendant of an Alaska Native who is aged, blind, or disabled for purposes of determining the individual's eligibility for certain need-based federal programs (e.g., the Supplemental Nutrition Assistance Program).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -308,7 +323,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -319,6 +335,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:33:39.048016Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

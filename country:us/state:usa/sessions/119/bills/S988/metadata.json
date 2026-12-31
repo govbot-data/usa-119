@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Consumer affairs",
+    "Crime victims",
+    "Crimes against women",
+    "Domestic violence and child abuse",
+    "Employee benefits and pensions",
+    "Family relationships",
+    "Financial literacy",
+    "Financial services and investments",
+    "Government information and archives",
+    "Women's employment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -212,7 +223,8 @@
     ],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:34:55.233326Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

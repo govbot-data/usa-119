@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Biological and life sciences",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Energy",
+    "Earth sciences",
+    "Intergovernmental relations",
+    "National Science Foundation",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>DOE and NSF Interagency Research Act</b></p><p>This bill provides statutory authority for a research and development partnership between the Department of Energy (DOE) and the National Science Foundation (NSF). </p> <p>Specifically, the bill requires DOE and NSF to enter into a memorandum of understanding to support cross-cutting and collaborative research and development that furthers the missions of both agencies. Through the partnership, DOE and NSF may conduct research in a variety of focus areas (e.g., artificial intelligence), promote multi-agency and cross-sector data sharing, support research infrastructure, and organize education and training initiatives.</p> <p>DOE and NSF must jointly report on their collaboration. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -223,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "S001215"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:52:42.827053Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

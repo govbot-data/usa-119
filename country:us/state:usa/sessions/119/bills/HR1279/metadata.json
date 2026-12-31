@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment and training programs",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Medicaid",
+    "National and community service",
+    "State and local government operations",
+    "Temporary and part-time employment"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -121,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "B001314"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:21:07.569874Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

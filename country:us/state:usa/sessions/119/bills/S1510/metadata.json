@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Racial and ethnic relations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Civil Rights Cold Case Records Collection Reauthorization Act</strong></p><p>This bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979.&nbsp;(The board's authority is currently set to expire in January 2027.)</p><p>Further, the bill&nbsp;requires state and local governments to transmit to the National Archives and Records Administration&nbsp;certain cold case records for inclusion in the Civil Rights Cold Case Records Collection.&nbsp;The bill also authorizes the review board to reimburse state or local governments, upon request, for certain expenses related to transmitting these records.</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -181,6 +194,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:21Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -281,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,8 +316,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:21Z",
+    "logs_latest_update": "2026-12-31T13:58:03Z",
     "text_extraction_latest_update": "2026-12-22T13:20:09.219019Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:21Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:21Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

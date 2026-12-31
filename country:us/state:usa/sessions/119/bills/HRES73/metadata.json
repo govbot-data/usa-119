@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns the Belarusian presidential election of January 26, 2025, as neither free nor fair and calls on the Lukashenka regime to hold free and fair elections with credible international monitoring. The resolution also condemns the Lukashenka regime's (1) repression of the Belarusian democratic opposition, (2) support for Russia's war against Ukraine, and (3) complicity in the forcible transfer of Ukrainian children from Ukraine.</p><p>The resolution supports additional sanctions against the regime and calls for continued support to the Belarusian democratic opposition. &nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -173,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "K000375"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:11Z",
     "text_extraction_latest_update": "2026-12-12T16:09:01.158247Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:11Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

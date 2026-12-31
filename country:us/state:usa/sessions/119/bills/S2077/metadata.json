@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Expanded Coverage for Former Foster Youth Act</strong></p><p>This bill modifies provisions relating to the coverage of former foster youths under Medicaid.</p><p>Under current law, a state Medicaid program must cover former foster youths until the age of 26 if the youths were in a state's foster care system at the age of 18 and were enrolled in a state's Medicaid program while in foster care. The bill requires state Medicaid programs to also cover former foster youths who were placed in a legal guardianship with a kinship caregiver or were emancipated from foster care before the age of 18. The bill repeals the provision that requires former foster youths to have been enrolled in a state Medicaid program while in foster care in order to qualify for Medicaid coverage until the age of 26.</p><p>The bill also requires states to establish Medicaid outreach and enrollment programs for former foster youths.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -148,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:11:09.354682Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

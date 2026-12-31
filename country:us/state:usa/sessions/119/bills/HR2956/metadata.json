@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Disclosing Aid Spent to Ensure Relief Act of 2025 or the DISASTER Act of 2025</strong></p><p>This bill requires the Office of Management and Budget to submit an annual report to Congress on all disaster-related assistance provided by the federal government. The report must include all federal obligations related to disaster response, recovery, mitigation efforts, and administrative costs associated with these activities for specified agencies and programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:33:40.621688Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Environmental assessment, monitoring, research",
+    "Intergovernmental relations",
+    "Research administration and funding",
+    "Water resources funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Advancing Water Research and Collaboration Act of 2025"
+      "title": "A bill to amend the Water Resources Research Act of 1984 to reauthorize the water resources research and technology institutes program, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Water Resources Research Act of 1984 to reauthorize the water resources research and technology institutes program, and for other purposes."
+      "title": "Advancing Water Research and Collaboration Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -134,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:56:48.494501Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Education programs funding",
+    "Higher education",
+    "Veterans' education, employment, rehabilitation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -226,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "R000617"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -237,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:29:11.092242Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

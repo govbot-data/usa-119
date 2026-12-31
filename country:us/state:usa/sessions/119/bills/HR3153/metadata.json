@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Understanding the True Cost of College Act of 2025</strong></p><p>This bill requires standardized financial aid terminology and offer forms.</p><p>Specifically, the Department of Education (ED) must develop standard terminology and a format for financial aid offer forms based on recommendations from representatives of certain groups, including students, veterans, and institutions of higher education (IHEs).</p><p>The consumer-friendly form must include specified details and disclosures, including the estimated cost of attendance, the net price that a student or family is estimated to pay, and the terms and conditions of financial aid.</p><p>In addition, ED must (1) test the form with representatives of students, students' families, IHEs, secondary school and postsecondary counselors, and nonprofit consumer groups; and (2) use the results to develop the final form.</p><p>Each IHE that participates in federal student&nbsp;aid programs must (1) use the standard form when offering financial aid to students, and (2) use the standard terminology and definitions developed by ED for all communications related to financial aid offers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T18:51:06.616766Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

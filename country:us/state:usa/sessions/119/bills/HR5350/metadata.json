@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Forced Arbitration Injustice Repeal Act of 2025 or the FAIR Act of 2025</strong></p><p>This bill prohibits a predispute arbitration agreement from being valid or enforceable if it requires arbitration of an employment, consumer, antitrust, or civil rights dispute.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -757,7 +762,8 @@
     ],
     "sponsor_bioguides": [
       "J000288"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -768,6 +774,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:53:43.974339Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

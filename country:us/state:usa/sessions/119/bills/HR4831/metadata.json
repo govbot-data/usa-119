@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Crimes against children",
+    "Criminal procedure and sentencing",
+    "Domestic violence and child abuse",
+    "Pornography",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Enhancing Necessary Federal Offenses Regarding Child Exploitation Act or the ENFORCE Act</strong></p><p>This bill broadens the scope of prohibited conduct and increases criminal penalties for child pornography offenses involving the production or distribution of an adapted or modified depiction of an identifiable minor. The bill also expands federal enforcement of criminal offenses involving the possession, receipt, distribution, or production of obscene visual representations of the sexual abuse of children.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -271,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:37:48.385519Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

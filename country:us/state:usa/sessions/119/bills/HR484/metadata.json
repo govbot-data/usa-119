@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural marketing and promotion",
+    "Drug, alcohol, tobacco use",
+    "Employee hiring",
+    "Food assistance and relief",
+    "Fruit and vegetables",
+    "Government lending and loan guarantees",
+    "Health promotion and preventive care",
+    "Inflation and prices",
+    "Nutrition and diet",
+    "Poverty and welfare assistance",
+    "Retail and wholesale trades",
+    "Urban and suburban affairs and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Food Deserts Act </strong></p><p>This bill establishes a grant program within the Department of Agriculture to reduce food deserts. Under the program, grants are provided to states for revolving funds that support the establishment and operation of grocery stores in underserved communities. <em>Underserved communities</em> are communities that have (1) limited access to affordable, healthy foods, including fresh fruits and vegetables, in grocery retail stores or farmer-to-consumer direct markets; and (2) a high rate of hunger, a high rate of food insecurity, or a high poverty rate.</p><p>The bill requires states to use such funds for loans that support grocery stores in underserved communities, including for opening a store (excluding new construction), or supporting an existing store.</p><p>In order to qualify for loans, grocery stores must meet criteria enumerated in the bill. For example, grocery stores must (1) emphasize unprocessed, healthful foods; (2) provide staple foods and a variety of raw fruits and vegetables; and (3) charge affordable prices at or below market values.</p><p>Further, states must prioritize loan applications from entities that meet criteria related to</p><ul><li>hiring workers from the underserved community,</li><li>providing classes or educational information about a healthful diet,</li><li>sourcing food from local urban farms and gardens, and</li><li>demonstrating existing supply chain relationships in the grocery industry.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -750,7 +768,8 @@
     ],
     "sponsor_bioguides": [
       "C001072"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -761,6 +780,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:26:48.045688Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

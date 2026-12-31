@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Blood and blood diseases",
+    "Government information and archives",
+    "Health care coverage and access",
+    "Hearing, speech, and vision care",
+    "Home and outpatient care",
+    "Internet, web applications, social media",
+    "Medicaid",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Sickle Cell Disease Comprehensive Care Act</strong></p><p>This bill allows state Medicaid programs to establish health homes to provide coordinated care for individuals with sickle-cell disease. (Under current law, state Medicaid programs may establish health homes to provide coordinated care for individuals with specified chronic conditions.) States must ensure that such care includes dental and vision services.</p><p>The Centers for Medicare &amp; Medicaid Services must issue best practices for states on how to design and implement such health homes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -131,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:05:06.292053Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

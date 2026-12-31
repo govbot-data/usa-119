@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Elementary and secondary education",
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Illinois",
+    "Intergovernmental relations",
+    "Land transfers",
+    "Maryland",
+    "Museums, exhibitions, cultural centers",
+    "Parks, recreation areas, trails",
+    "Racial and ethnic relations",
+    "South Carolina",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -164,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "D000096"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:59:44.564550Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

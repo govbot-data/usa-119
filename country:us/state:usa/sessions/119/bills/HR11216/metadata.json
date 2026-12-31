@@ -61,6 +61,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "S 4683",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 4784",
       "legislative_session": "119",
       "relation_type": "companion"
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001085"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "China",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Higher education",
+    "Intellectual property",
+    "Intelligence activities, surveillance, classified information",
+    "Supply chain",
+    "Trade secrets and economic espionage",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:32:14.779803Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

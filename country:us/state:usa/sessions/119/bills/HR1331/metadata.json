@@ -6,8 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Advisory bodies",
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational technology and distance education",
+    "Elementary and secondary education",
+    "Employee performance",
+    "Employment and training programs",
+    "Foreign language and bilingual programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Licensing and registrations",
+    "Minority employment",
+    "Performance measurement",
+    "Preschool education",
+    "School administration",
+    "Special education",
+    "Student aid and college costs",
+    "Student records",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Teacher and School Leader Quality Partnership Grants Act</strong></p><p>This bill reauthorizes through FY2031 and expands the Teacher Quality Partnership program (which provides grants to improve the quality of teachers and enhance professional development activities).</p><p>Specifically, the bill expands the program&nbsp;to include training and professional development opportunities for principals and other school leaders.</p><p>Currently under the program, eligible partnerships must be comprised of (1) a high-need local educational agency; (2) a high-need school or early childhood education program; (3) a partner institution; and (4) certain schools, departments, or programs within a partner institution. The bill requires these partnerships, in their preparation or residency programs, to use evidence-based methods and adhere to an evaluation plan that includes comprehensive performance objectives.</p><p>Additionally, the bill authorizes grants&nbsp;for the establishment of professional development programs for teachers who remain in the classroom while also carrying out formalized leadership responsibilities.</p><p>The bill also establishes an advisory committee within the Department of Education to conduct a feasibility study that, among other things, compiles best practices for educating and training profession-ready teachers and school leaders.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "M001227"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:07:39.883701Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

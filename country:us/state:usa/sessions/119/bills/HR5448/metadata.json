@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Free Vaccines Act</strong></p><p>This bill requires Medicare, Medicaid, the Children's Health Insurance Program (CHIP), and private health insurers to cover, without cost-sharing, vaccines that were recommended by the Centers for Disease Control and Prevention's Advisory Committee on Immunization Practices as of October 25, 2024. The requirement ends on January 1, 2030.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -866,7 +871,8 @@
     ],
     "sponsor_bioguides": [
       "P000034"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -877,6 +883,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:46:19.032543Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

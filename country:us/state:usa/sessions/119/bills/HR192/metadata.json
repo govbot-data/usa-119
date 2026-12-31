@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "National Railroad Passenger Corporation (Amtrak)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Amtrak Executive Bonus Disclosure Act</strong></p><p>This bill requires Amtrak to publicly disclose the annual base pay and&nbsp;bonus compensation paid to an Amtrak executive&nbsp;in a required annual report to Congress.</p><p>Specifically,&nbsp;Amtrak must incorporate into the annual report&nbsp;the annual base pay and any bonus compensation paid to a member of the executive leadership team. This must include the criteria and metrics used to determine any bonus compensation.</p><p>Further, Amtrak must make the annual report available on Amtrak's public website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -233,7 +243,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +255,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:51:11.222901Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Atmospheric science and weather",
+    "Aviation and airports",
+    "Congressional oversight",
+    "Government information and archives",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Airline Resiliency to Reduce Delays and Cancellations Act</strong></p><p>This bill directs the Department of Transportation to require commercial air carriers to develop and regularly update an operational resiliency strategy to prevent or limit the impact of flight disruptions on passengers.</p><p>For example, the strategy must include (1) a description of the current information and technology systems of the carrier, including crew scheduling systems; and (2) the extent to which the carrier addresses known cybersecurity risks and information technology deficiencies and vulnerabilities to prevent potential flight disruptions.</p><p>Within three years of the bill's enactment, the Government Accountability Office (GAO) must initiate an audit to evaluate the effectiveness of the operational resiliency strategies developed by air carriers. The GAO must solicit responses from the carriers on the audit findings and include any responses&nbsp;in a report on the&nbsp;audit to Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "L000560"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:42:28.969246Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

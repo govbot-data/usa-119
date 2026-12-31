@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill limits the amount of coinsurance that may be assessed under Medicare for services performed in ambulatory surgical centers.</p><p>Specifically, if the applicable coinsurance amount exceeds the inpatient hospital deductible, the Centers for Medicare &amp; Medicaid Services must reduce the coinsurance amount so that it is equal to the amount of the deductible and pay the difference to the service provider.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -289,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -300,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:34:50.043339Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

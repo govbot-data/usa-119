@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Health care coverage and access",
+    "Health personnel",
+    "Rural conditions and development"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -287,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:20Z",
     "text_extraction_latest_update": "2026-12-12T15:55:43.593887Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:20Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:20Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

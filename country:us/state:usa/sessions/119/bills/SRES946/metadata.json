@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Mental health",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution supports the designation of September 30, 2026, as National Veterans Suicide Prevention Day.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -371,7 +380,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -382,6 +392,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:12Z",
     "text_extraction_latest_update": "2026-12-12T17:39:32.634975Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:12Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:12Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

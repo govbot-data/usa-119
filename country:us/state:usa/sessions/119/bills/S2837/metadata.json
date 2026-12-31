@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protect America's Workforce Act</strong></p><p>This bill nullifies two executive orders: <em>Exclusions from Federal Labor-Management Relations Programs </em>(issued on March 27, 2025) and <em>Further Exclusions From the Federal Labor- Management Relations Program</em> (issued on August 28, 2025).&nbsp;The executive orders exclude specified executive branch&nbsp;agencies and subdivisions from the Federal Service Labor-Management Relations Statute and the&nbsp;Foreign Service Labor-Management Relations Statute. The statutes authorize federal employees' participation in collective bargaining and enforce collective bargaining rights.&nbsp;</p><p>The bill also&nbsp;specifies that a&nbsp;collective&nbsp;bargaining agreement that is&nbsp;in place as of March 26, 2025, and is between an executive branch agency and any labor organization that is an exclusive representative of federal employees, shall have full force and effect through the stated term of the agreement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -526,7 +531,8 @@
     ],
     "sponsor_bioguides": [
       "W000805"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -537,6 +543,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:46:35.309537Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "District of Columbia",
+    "Legislative rules and procedure",
+    "State and local finance",
+    "State and local government operations",
+    "Tax administration and collection, taxpayers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -311,7 +317,8 @@
     ],
     "sponsor_bioguides": [
       "C001108"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -322,6 +329,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T18:36:28.286080Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

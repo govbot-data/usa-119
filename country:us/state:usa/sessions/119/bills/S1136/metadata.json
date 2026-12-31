@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "Human trafficking",
+    "Law enforcement officers",
+    "Presidential administrations",
+    "Subversive activities",
+    "Terrorism",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Deterring External Threats and Ensuring Robust Responses to Egregious and Nefarious Criminal Endeavors Act or the DETERRENCE Act</strong></p><p>This bill establishes sentencing enhancements for various federal criminal offenses if the offenses are directed by or coordinated with a foreign government.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -224,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "H001076"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:42:55.940173Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

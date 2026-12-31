@@ -6,21 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business ethics",
+    "Employee benefits and pensions",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Protecting Prudent Investment of Retirement Savings Act</strong></p><p>This bill modifies the requirements for fiduciaries of employer-sponsored retirement plans.</p><p>First, the bill generally requires a plan fiduciary to make investment decisions based solely&nbsp;on pecuniary factors (i.e., factors that a fiduciary prudently determines are expected to have a material effect on the risk or return of an investment based on appropriate investment horizons consistent with the plan's policies and objectives).</p><p>The bill allows nonpecuniary factors to be considered in certain situations, such as when selecting investment options for certain participant-directed retirement plans or if the fiduciary is unable to distinguish between investment alternatives on the basis of pecuniary factors alone.</p><p>The bill also prohibits a plan fiduciary from discriminating when selecting, monitoring, and retaining any fiduciary, counsel, employee, or service provider of the plan.</p><p>The bill requires a plan fiduciary to act solely and prudently in accordance with the interests of the plan's&nbsp;participants and beneficiaries when exercising a shareholder right (e.g., voting of proxies). However, the fiduciary duty to manage shareholder rights does not require the voting of every proxy or the exercise of every shareholder right.</p><p>Finally, the bill requires a plan fiduciary to provide specified notices with respect to a pension plan that provides a participant or beneficiary the opportunity to select from designated investment alternatives.</p>"
+    }
+  ],
   "other_titles": [
-    {
-      "note": "",
-      "title": "No Discrimination in My Benefits Act"
-    },
-    {
-      "note": "",
-      "title": "Increase Retirement Earnings Act"
-    },
-    {
-      "note": "",
-      "title": "To amend the Employee Retirement Income Security Act of 1974 to specify requirements concerning the consideration of pecuniary and non-pecuniary factors, and for other purposes."
-    },
     {
       "note": "",
       "title": "Providing Complete Information to Retirement Investors Act"
@@ -28,6 +25,18 @@
     {
       "note": "",
       "title": "Retirement Proxy Protection Act"
+    },
+    {
+      "note": "",
+      "title": "No Discrimination in My Benefits Act"
+    },
+    {
+      "note": "",
+      "title": "To amend the Employee Retirement Income Security Act of 1974 to specify requirements concerning the consideration of pecuniary and non-pecuniary factors, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Increase Retirement Earnings Act"
     }
   ],
   "other_identifiers": [
@@ -443,7 +452,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -454,6 +464,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:58:57.387736Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

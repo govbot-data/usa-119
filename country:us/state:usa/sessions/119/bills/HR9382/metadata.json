@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Computers and information technology",
+    "Family relationships",
+    "Immigration status and procedures",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires U.S. Customs and Border Protection (CBP) to link the applications of family members (parents, legal guardians, children, grandparents, grandchildren, and siblings residing within a single household) throughout the NEXUS application process (an expedited border inspections program between the United-States and Canada).</p><p>CBP must permit a family member to schedule NEXUS interviews for all linked family members and may provide linked family members the option to participate in joint interviews.&nbsp;</p><p>CBP may exempt from the interview process a child under 14 years of age who is linked to an eligible family member.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -283,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "K000402"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -294,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:36Z",
     "text_extraction_latest_update": "2026-12-12T20:31:26.460888Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:36Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:36Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

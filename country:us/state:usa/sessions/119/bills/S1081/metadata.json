@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "National Aeronautics and Space Administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Comprehensive NASA Reporting Act of 2025</strong></p><p>This bill sets forth general requirements for the submission of reports and notices to Congress by the National Aeronautics and Space Administration (NASA).&nbsp;</p><p>The bill also requires NASA to provide Congress with a copy of any international agreement or nonbinding instrument entered into by the United States that concerns NASA\u2019s activities in space.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -165,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:26:42.730871Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

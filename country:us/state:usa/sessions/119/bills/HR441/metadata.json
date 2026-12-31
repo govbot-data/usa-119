@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Drought Assistance Improvement Act</strong></p><p>This bill modifies access to two Farm Service Agency (FSA) administered programs: the Livestock Forage Disaster Program (LFP) and the Emergency Assistance for Livestock, Honey Bees, and Farm-Raised Fish Program (ELAP).</p><p>The bill modifies the LFP to allow for one monthly payment when a county has four consecutive weeks of a D2 rating (severe drought) and two payments for eight consecutive weeks of D2. Currently, one payment is available for eight consecutive weeks of D2. As background, LFP makes payments to eligible livestock producers who have suffered grazing losses on drought-affected pastureland, including cropland planted specifically for grazing.</p><p>The bill also expands coverage under ELAP for losses caused by adverse weather or drought. The bill includes under ELAP the loss of a crawfish harvest due to adverse weather or drought. As background, ELAP provides payments to producers of livestock, honey bees, and farm-raised fish as compensation for losses due to disease, adverse weather, feed or water shortages, or other conditions that are not covered under other programs.</p><p>The FSA must&nbsp;establish ELAP documentation standards for (1) collecting data, (2) the production of crawfish,&nbsp;and (3) defining loss conditions due to drought.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000595"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:19:51.482304Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

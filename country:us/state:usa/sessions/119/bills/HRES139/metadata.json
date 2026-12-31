@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>The resolution urges the E3 (the United Kingdom, France, and Germany) to invoke the snapback of United Nations (UN) sanctions against Iran under UN Security Council Resolution 2231 before the option expires on October 18, 2025.&nbsp;</p><p>This resolution also (1) recognizes that Iran's possession of a nuclear weapon would threaten U.S. and global security, (2) condemns Iran's repeated violations of certain international commitments related to nuclear weapons, and (3) reaffirms that the United States maintains the right to prevent Iran from acquiring nuclear weapons.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -161,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:39Z",
     "text_extraction_latest_update": "2026-12-12T15:47:47.758447Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:39Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:39Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

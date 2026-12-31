@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Business records",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -130,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-12-12T20:04:27.662713Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

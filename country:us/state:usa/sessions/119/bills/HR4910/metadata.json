@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sustaining Our Democracy Act</strong></p><p>This bill establishes and provides funds through FY2035 for the State Election Assistance and Innovation Trust Fund for purposes of promoting election activities.</p><p>Specifically, the bill establishes the Democracy Advancement and Innovation Program, through which the Office of Democracy Advancement and Innovation (also established by this bill) shall make allocations to states for carrying out democracy promotion activities. These activities include improving the administration of federal elections, recruiting and training nonpartisan election officials and poll workers, and increasing voting access.</p><p>The bill requires each state, in order to receive allocated funds, to (1) submit a plan for approval that describes how the state will distribute resources and carry out democracy promotion activities, and (2) establish uniform and nondiscriminatory state-based administrative complaint procedures.</p><p>The bill prohibits states from using funds for certain activities, including any activity that diminishes the ability of any eligible voter to participate in the electoral process.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -609,7 +614,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -620,6 +626,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:24:30.836520Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

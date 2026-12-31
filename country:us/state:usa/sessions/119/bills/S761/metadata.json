@@ -6,8 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adoption and foster care",
+    "Advisory bodies",
+    "Alaska Natives and Hawaiians",
+    "Child care and development",
+    "Child safety and welfare",
+    "Elementary and secondary education",
+    "Family relationships",
+    "Federal-Indian relations",
+    "Hawaii",
+    "Historical and cultural resources",
+    "Human rights",
+    "Indian social and development programs",
+    "Language arts",
+    "Minority education",
+    "Public participation and lobbying",
+    "Racial and ethnic relations",
+    "Religion",
+    "Social work, volunteer service, charitable organizations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Truth and Healing Commission on Indian Boarding School Policies Act of 2025</strong></p><p>This bill establishes the Truth and Healing Commission on Indian Boarding School Policies in the United States within the legislative branch and sets forth its powers, duties, and membership.</p><p>Among other duties, the commission must investigate the impacts and ongoing effects of the Indian Boarding School Policies (federal policies under which American Indian, Alaska Native, and Native Hawaiian children were forcibly removed from their family homes and placed in boarding schools).</p><p>Further, the commission must develop recommendations on ways to (1) protect unmarked graves and accompanying land protections; (2) support repatriation and identify the tribal nations from which children were taken; and (3) discontinue the removal of American Indian, Alaska Native, and Native Hawaiian children from their families and tribal communities by state social service departments, foster care agencies, and adoption agencies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -414,7 +439,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -425,6 +451,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:36:31.078499Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

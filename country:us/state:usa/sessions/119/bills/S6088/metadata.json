@@ -45,7 +45,7 @@
       }
     },
     {
-      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6844-6853)",
+      "description": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -329,7 +329,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

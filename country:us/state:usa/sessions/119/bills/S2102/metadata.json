@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Georgia",
+    "Historic sites and heritage areas",
+    "Parks, recreation areas, trails",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -170,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T20:14:57.220990Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

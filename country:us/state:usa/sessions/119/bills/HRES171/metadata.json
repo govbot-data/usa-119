@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Constitution and constitutional amendments",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution reaffirms that the Twenty-Second Amendment to the U.S. Constitution (1) applies to two terms in the aggregate as President of the United States, and (2) prohibits President Trump from running for another term as President.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -335,7 +343,8 @@
     ],
     "sponsor_bioguides": [
       "G000599"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +355,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:40Z",
     "text_extraction_latest_update": "2026-12-12T17:25:28.596907Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:40Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:40Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

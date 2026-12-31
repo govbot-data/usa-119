@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "Aviation and airports",
+    "China",
+    "Congressional oversight",
+    "Energy storage, supplies, demand",
+    "Europe",
+    "Foreign property",
+    "Government studies and investigations",
+    "Iran",
+    "Middle East",
+    "Military education and training",
+    "Military facilities and property",
+    "Military operations and strategy",
+    "North Korea",
+    "Russia",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -166,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:26:57.266656Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

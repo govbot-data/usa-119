@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Giving Reservists A Valiant Eternity Act or the GRAVE Act</strong></p><p>This bill expands eligibility for government headstones or markers provided by the Department of Veterans Affairs to certain members of the reserve components of the Armed Forces. Specifically, the bill expands eligibility to a member or former member of a reserve component who is not eligible for veteran status solely by reason of not meeting the minimum active-duty service requirements. Under current law, such benefit is only available to reservists who at the time of their death were eligible for retirement pay or who would have been eligible for retirement pay but for the fact they were under 60 years of age.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:14:14.824567Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

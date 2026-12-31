@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Defense",
+    "Executive agency funding and structure",
+    "Military education and training"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Eliminate DEI in the Military Act</b></p> <p>This bill prohibits the use of federal funds for diversity, equity, and inclusion activities (e.g., training) of the Armed Forces, national service academies, or the Department of Defense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T20:18:31.669088Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

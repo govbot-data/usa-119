@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Family Income Supplemental Credit Act or the FISC Act</strong></p><p>This bill replaces the federal child tax credit with monthly payments provided by the Social Security Administration (SSA)&nbsp;to qualified pregnant women and caregivers of&nbsp;eligible children.</p><p>Specifically, the bill provides a monthly payment of</p><ul><li>$800 to a qualified pregnant woman,</li><li>$400 to a qualified caregiver for each eligible child who is under six years old, and</li><li>$250 to a qualified caregiver for each eligible child who is at least&nbsp;six years old.</li></ul><p>The monthly payment increases by 20% if the individual is a married pregnant woman or married to a qualified caregiver of an eligible child.</p><p>Under the bill, the monthly payment begins to phase out for individuals with an adjusted gross income exceeding $125,000 ($250,000 for joint filers) for the most recently ended tax year. (Other limitations apply.)</p><p>The bill defines an <em>eligible child</em> as an individual who</p><ul><li>is under 18 years old;</li><li>is a U.S. citizen, U.S. national, or permanent resident alien; and</li><li>does not provide more than half of their own financial&nbsp;support during the tax year.</li></ul><p>Further, a qualified caregiver must be at least 18 years old, reside with the child, and economically support the child.</p><p>The bill also provides funding for the monthly payments and establishes the Bureau of Family Statistics within the SSA to provide certain information.</p><p>Finally, the bill requires the SSA to issue regulations, establish a system to report marital or caregiver status changes, and report to Congress annually on the payments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000592"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:37:11.060437Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Agency Fiat Enforcement of Guidance Act or the SAFE Guidance Act</strong></p><p>This bill requires federal financial regulators to include a statement on the first page of guidance documents that states that such documents do not have the force and effect of law and are nonbinding.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Stop Agency Fiat Enforcement of Guidance Act"
+      "title": "To require a guidance clarity statement on certain financial agency guidance, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require a guidance clarity statement on certain financial agency guidance, and for other purposes."
+      "title": "Stop Agency Fiat Enforcement of Guidance Act"
     }
   ],
   "other_identifiers": [
@@ -171,7 +178,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:12:49.156658Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

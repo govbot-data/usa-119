@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cartel And Radical Terrorist Enforcement Log Act of 2025 or the CARTEL Act of 2025</strong></p><p>This bill requires U.S. Customs and Border Protection to publish each month statistics related to encounters and arrests. The report must include, for example, the total number of individuals affiliated with transnational criminal organizations who have repeatedly attempted to cross unlawfully into the United States.</p><p>The Department of Homeland Security must report annually on foreign terrorist organizations and transnational criminal organizations attempting to move their members or affiliates into the United States through the southern, northern, or maritime border.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To publicize U.S. Customs and Border Protection operational statistics and report on foreign terrorist organizations."
+      "title": "Cartel And Radical Terrorist Enforcement Log Act of 2025"
     },
     {
       "note": "",
-      "title": "Cartel And Radical Terrorist Enforcement Log Act of 2025"
+      "title": "To publicize U.S. Customs and Border Protection operational statistics and report on foreign terrorist organizations."
     }
   ],
   "other_identifiers": [
@@ -239,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "L000603"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:09:57.499987Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

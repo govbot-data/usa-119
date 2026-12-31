@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Crime prevention",
+    "Government employee pay, benefits, personnel management",
+    "Housing and community development funding",
+    "Juvenile crime and gang violence",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Racial and ethnic relations",
+    "Sports and recreation facilities",
+    "U.S. history",
+    "Urban and suburban affairs and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes technical corrections and other modifications to Title 54 of the <em>U.S. Code</em> and related laws. (Title 54 addresses the National Park Service<em></em>.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -156,7 +173,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -244,7 +261,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000599"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +273,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:45:22.298871Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

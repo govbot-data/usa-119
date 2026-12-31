@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Military personnel and dependents",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>CHAMPVA Children's Care Protection Act of 2025</strong></p><p>This bill provides that a child shall be eligible for medical care under the Civilian Health and Medical Program of the Department of Veterans Affairs (CHAMPVA) until the child's 26th birthday, regardless of the child's marital status.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +242,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +254,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:23:17.660968Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

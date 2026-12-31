@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Alaska",
+    "Aquatic ecology",
+    "Biological and life sciences",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Environmental assessment, monitoring, research",
+    "Fishes",
+    "Government information and archives",
+    "Government trust funds",
+    "Licensing and registrations",
+    "Marine and coastal resources, fisheries",
+    "Pacific Ocean",
+    "Public-private cooperation",
+    "Research and development",
+    "Scientific communication",
+    "Seafood",
+    "Spacecraft and satellites"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -95,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T20:00:26.298772Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

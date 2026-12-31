@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Constitution and constitutional amendments",
+    "Elections, voting, political campaign regulation",
+    "First Amendment rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution proposes a constitutional amendment providing that the rights protected and extended by the Constitution are the rights of natural persons only. Artificial entities, such as corporations, shall have no rights under the Constitution and are subject to regulation.</p> <p>The amendment requires federal, state, and local governments to (1) regulate, limit, or prohibit election contributions and expenditures, including a candidate's own contributions and expenditures, to ensure equal access of citizens to the political process, regardless of economic status; and (2) require that any permissible contributions and expenditures be publicly disclosed. </p> <p>Additionally, the judiciary is prohibited from construing the spending of money to influence elections to be speech under the First Amendment. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -823,7 +832,8 @@
     ],
     "sponsor_bioguides": [
       "J000298"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -834,6 +844,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:40:13.381673Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

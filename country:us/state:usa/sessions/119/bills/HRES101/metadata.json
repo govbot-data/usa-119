@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Public transit",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution  honors the life and legacy of Rosa Parks by nationally recognizing Transit Equity Day. The resolution also  encourages the use of public transportation and the continued work to make public transit accessible for all.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000477"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:02Z",
     "text_extraction_latest_update": "2026-12-12T15:53:35.742589Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:02Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

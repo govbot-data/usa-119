@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "School administration"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide funding for school resource officers, and for other purposes."
+      "title": "Strengthening Our Schools Act of 2025"
     },
     {
       "note": "",
-      "title": "Strengthening Our Schools Act of 2025"
+      "title": "To amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide funding for school resource officers, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -145,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:21:25.343951Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

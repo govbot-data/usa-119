@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Education programs funding",
+    "Higher education",
+    "Research and development",
+    "Research ethics"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Higher Education Loses Payments for Painful Experiments, Tests and Studies Act"
+      "title": "To prohibit the availability of Federal funds to institutions of higher education that conduct painful biomedical research on dogs and cats."
     },
     {
       "note": "",
-      "title": "To prohibit the availability of Federal funds to institutions of higher education that conduct painful biomedical research on dogs and cats."
+      "title": "Higher Education Loses Payments for Painful Experiments, Tests and Studies Act"
     }
   ],
   "other_identifiers": [
@@ -99,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:25:29.643950Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Fraud offenses and financial crimes"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Fraud Enforcement Division Act of 2026</strong></p><p>This bill provides statutory authority for the National Fraud Enforcement Division within the Department of Justice (DOJ). The division investigates and prosecutes fraud against taxpayer dollars and taxpayer-funded programs.</p><p>The National Fraud Enforcement Division was established by DOJ in April 2026.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "F000475"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-24T11:14:10Z",
     "text_extraction_latest_update": "2026-12-12T16:19:45.114421Z",
-    "text_extraction_from_logs_update": "2026-09-24T11:14:10Z"
+    "text_extraction_from_logs_update": "2026-09-24T11:14:10Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill prohibits the Export-Import Bank of the United States from providing financing to a person with seriously delinquent tax debt or for a project in which any participant has seriously delinquent tax debt.</p><p>The bill allows the President to waive this prohibition if the President (1)&nbsp;determines that there are urgent and compelling circumstances significantly affecting U.S. interests that require the financing to be provided; and (2) submits to Congress, within 30 days after making the determination, a report that&nbsp;includes the rationale for the determination and relevant supporting information.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -82,7 +87,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +99,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:33:32.389458Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

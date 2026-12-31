@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop Sports Blackouts Act</strong></p><p>This bill requires cable and satellite broadcast providers to issue rebates to customers who are denied access to video programming included in their subscription because of programming negotiations.&nbsp;</p><p>Specifically, where a provider\u2019s negotiations related to the retransmission or carriage of video programming result in the provider failing to offer access to programming included in a customer\u2019s subscription, the customer must be issued a rebate for the affected period. The Federal Communications Commission is directed to issue rules to this effect, including to establish the appropriate amount for such a rebate. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:07:49.786586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

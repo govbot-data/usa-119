@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Delivering Elderly Lunches and Increasing Volunteer Engagement and Reimbursements Act of 2025 or the DELIVER Act of 2025</strong></p><p>This bill increases the standard mileage rate used in calculating the federal tax deduction for the charitable use of a passenger automobile to deliver meals to homebound individuals who are elderly, disabled, frail, or at risk. The bill increases the rate from the standard charitable rate of 14 cents per mile to the standard business mileage rate, which is 70 cents per mile for 2025.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Delivering Elderly Lunches and Increasing Volunteer Engagement and Reimbursements Act of 2025"
+      "title": "To amend the Internal Revenue Code of 1986 to increase the standard charitable mileage rate for delivery of meals to elderly, disabled, frail, and at-risk individuals."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to increase the standard charitable mileage rate for delivery of meals to elderly, disabled, frail, and at-risk individuals."
+      "title": "Delivering Elderly Lunches and Increasing Volunteer Engagement and Reimbursements Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "M001206"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:12:15.640373Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

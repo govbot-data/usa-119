@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Coal",
+    "Congressional oversight",
+    "Department of Energy",
+    "Energy storage, supplies, demand",
+    "Mining"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -161,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -172,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:27Z",
     "text_extraction_latest_update": "2026-12-12T18:25:23.718368Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:27Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:27Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

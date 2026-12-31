@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of National Triple-Negative Breast Cancer Day. Triple-negative breast cancer is a distinct form of cancer that does not have the hormone and protein receptors commonly found in breast cancer.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -88,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001206"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:35Z",
     "text_extraction_latest_update": "2026-12-12T17:34:47.268772Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:35Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:35Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

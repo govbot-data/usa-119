@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tax Filer Voter Registration Act or the Filer Voter Act</strong></p> <p>This bill treats certain tax return preparers as voter registration agencies. </p> <p>Specifically, the bill requires tax return preparers who prepare at least 100 individual tax returns in a taxable year to provide voter registration application forms to their customers. The form must be made available by (1) displaying copies of the form in the preparer's office for customers who receive in-person services, and (2) providing a hyperlink to the form for customers who receive online services.</p> <p>The bill also outlines the responsibilities of the Department of the Treasury to enable certified volunteer tax preparers to meet the requirements of the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the National Voter Registration Act of 1993 to treat certain tax return preparers as voter registration agencies under such Act for purposes of distributing voter registration application forms, and for other purposes."
+      "title": "Tax Filer Voter Registration Act"
     },
     {
       "note": "",
-      "title": "Tax Filer Voter Registration Act"
+      "title": "To amend the National Voter Registration Act of 1993 to treat certain tax return preparers as voter registration agencies under such Act for purposes of distributing voter registration application forms, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:48:24.183122Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

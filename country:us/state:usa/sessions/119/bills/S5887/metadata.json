@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><em></em><strong>Quindaro Townsite National Historic Landmark Act</strong></p><p>This bill designates the Quindaro Townsite in Kansas City, Kansas, as the Quindaro Townsite National Historic Landmark.</p><p>The Department of the Interior may enter into cooperative agreements with public or private entities for the purposes of (1) protecting historic resources at the landmark, and (2) providing educational and interpretive facilities and programs at the landmark for the public. Interior may provide technical and financial assistance to such entities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:05Z",
     "text_extraction_latest_update": "2026-12-12T17:26:30.924282Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

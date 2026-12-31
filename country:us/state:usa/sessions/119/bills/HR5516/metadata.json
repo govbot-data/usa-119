@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Coffee Tax Act</strong></p><p>This bill generally prohibits the imposition of additional tariffs or other duties on coffee products imported into the United States from a country with normal trade relations status.</p><p>Specifically, the&nbsp;bill prohibits the imposition of tariffs or other duties in excess of the rate assessed as of January 19, 2025, with respect to (1) coffee, whether or not roasted or decaffeinated; (2) coffee husks and skins; or (3) coffee substitutes containing coffee in any proportion.</p><p>On January 19, 2025, the tariff rate on most coffee products was 0%. This bill specifies that the tariff rate must be 0% on most coffee products imported&nbsp;from countries with normal trade relations status (e.g., Brazil).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -195,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "K000389"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -206,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:06:27.126552Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

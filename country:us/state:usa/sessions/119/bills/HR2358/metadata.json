@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Sound Guidance Act of 2025 or the ESG Act of 2025 </strong></p><p>This bill further defines the best interest of a customer for purposes of the standard of conduct for all brokers, dealers, and investment advisers. Currently, these professionals must act in the best interest of the customer without regard to the financial or other interests of the professional providing the advice. The bill adds that the best interest standard must be based on pecuniary factors (i.e., a factor that a fiduciary determines will have a material effect on an investment's performance) unless the customer otherwise directs.</p><p>In addition, the Securities and Exchange Commission must report on (1) municipal bond disclosures regarding climate change and environmental matters, and (2) the effectiveness of specified rules in preventing the payment of government officials or candidates in exchange for government business in connection with the sale or offer of municipal securities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:32:01.733837Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

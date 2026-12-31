@@ -6,7 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Commemorative events and holidays",
+    "Crime victims",
+    "First responders and emergency personnel",
+    "Law enforcement officers",
+    "Military personnel and dependents",
+    "New York State",
+    "Pennsylvania",
+    "Terrorism",
+    "U.S. history",
+    "Veterans' organizations and recognition",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -173,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T19:18:27.665529Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

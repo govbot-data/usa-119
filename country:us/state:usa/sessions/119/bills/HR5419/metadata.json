@@ -6,12 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Government buildings, facilities, and property",
+    "Infrastructure development",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Enhancing Administrative Reviews for Broadband Deployment Act</strong></p><p>This bill requires the Department of the Interior and the Forest Service to study and report on any barriers to and staffing needs for completing timely reviews of requests for communications use authorizations. (These are requests for easements, rights-of-way, leases, licenses, or other authorizations to locate or modify a transmitting device, support structure, or other communications facility on public lands or National Forest System land.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior and the Secretary of Agriculture to develop a plan for ensuring timely review of broadband land use authorizations, and for other purposes."
+      "title": "To direct the Secretary of the Interior and the Secretary of Agriculture to develop a plan for ensuring timely review of broadband land use authorizations, and for other purposes"
     },
     {
       "note": "",
@@ -19,7 +32,7 @@
     },
     {
       "note": "",
-      "title": "To direct the Secretary of the Interior and the Secretary of Agriculture to develop a plan for ensuring timely review of broadband land use authorizations, and for other purposes"
+      "title": "To direct the Secretary of the Interior and the Secretary of Agriculture to develop a plan for ensuring timely review of broadband land use authorizations, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -329,7 +342,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -340,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:34:29.351038Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

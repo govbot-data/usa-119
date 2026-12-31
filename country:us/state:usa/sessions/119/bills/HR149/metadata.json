@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional officers and employees",
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Government employee pay, benefits, personnel management",
+    "Health care costs and insurance",
+    "Health facilities and institutions",
+    "Members of Congress"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:10:49.187610Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

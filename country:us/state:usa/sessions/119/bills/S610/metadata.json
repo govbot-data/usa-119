@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Educational guidance",
+    "Higher education",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ensuring VetSuccess On Campus Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs to ensure that the VetSuccess on Campus (VSOC) program is located in every state. The program supports veterans, servicemembers, and qualified dependents who are transitioning from military service to college life.</p><p>The VA must ensure that at least one VSOC counselor is located in each state.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -239,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:50:35.811549Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

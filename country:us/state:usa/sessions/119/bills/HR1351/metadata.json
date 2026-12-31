@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting American Patriotism In Our Schools Act</strong></p><p>This bill requires local educational agencies (LEAs) to establish, maintain, and enforce policies that require federally funded public elementary and secondary schools to display the U.S. flag, educate students about the U.S. flag, and&nbsp;direct students and staff to recite the Pledge of Allegiance on a daily basis.</p><p>Specifically, LEAs, as a condition of receiving federal elementary and secondary education funds, must require the following activities at each school:</p><ul><li>for all students, teachers, and staff to recite the Pledge of Allegiance at the beginning of each school day (with an exception for religious or personal reasons);</li><li>for the U.S. flag to be prominently displayed in each classroom and gymnasium; and</li><li>for educational materials on the history, significance, and proper display of the U.S. flag to be incorporated into the civics or history curriculum of each grade level.</li></ul><p>The bill includes annual certification requirements. Further, the bill authorizes and directs the Department of Education to issue and secure compliance with rules or orders with respect to an LEA that fails to certify (or certifies in bad faith) compliance with the bill's requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -261,7 +266,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -272,6 +278,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:24:53.219147Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

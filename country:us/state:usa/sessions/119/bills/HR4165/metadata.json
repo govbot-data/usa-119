@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill expands the required components of the National Health Security Strategy (a coordinated strategy among federal, state, local, and tribal entities for public health emergency preparedness and response).</p><p>Specifically, the National Health Security Strategy must address (1) coordination of federal efforts related to biological attribution (i.e., determining the source of biological hazards and pathogens of pandemic potential); and (2) early warning of emerging biological, chemical, and radiological threats, including synthetic drugs and&nbsp;fentanyl.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +99,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:23:20.864235Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

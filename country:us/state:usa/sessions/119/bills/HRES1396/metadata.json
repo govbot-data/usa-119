@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National Post-Traumatic Stress Awareness Month and National Post-Traumatic Stress Awareness Day.</p><p>The resolution supports (1) the education of members of the Armed Forces, veterans, their families, and the public about post-traumatic stress; and (2) efforts by the Department of Veterans Affairs and the Department of Defense to foster cultural change around the issue of post-traumatic stress.</p><p>The resolution also encourages the leadership of the Armed Forces to support treatment of members of the Armed Forces who suffer from post-traumatic stress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -173,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:41:04.507029Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

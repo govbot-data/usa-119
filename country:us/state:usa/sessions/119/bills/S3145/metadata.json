@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Comprehensive Alternative Response for Emergencies Act of 2025 or the CARE Act of 2025</strong></p><p>This bill requires the Center for Medicare and Medicaid Innovation (CMMI) to test a five-year model that provides for Medicare payment for ground ambulance services that do not result in the transport of the patient.&nbsp;</p><p>Under the model, Medicare payment may be furnished for ground ambulance services when an ambulance is dispatched in response to an emergency medical call but the ambulance does not end up transporting the patient. Payment rates under the model must generally align with the payment rates that apply when there is an actual transport.&nbsp;</p><p>The Government Accountability Office must report on the general access of Medicare beneficiaries to emergency medical services, including the impact of the model on beneficiary access and outcomes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Comprehensive Alternative Response for Emergencies Act of 2025"
+      "title": "A bill to amend title XI of the Social Security Act to require the Center for Medicare and Medicaid Innovation to test a comprehensive alternative response for emergencies model under the Medicare program."
     },
     {
       "note": "",
-      "title": "A bill to amend title XI of the Social Security Act to require the Center for Medicare and Medicaid Innovation to test a comprehensive alternative response for emergencies model under the Medicare program."
+      "title": "Comprehensive Alternative Response for Emergencies Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -179,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:15:43.762705Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

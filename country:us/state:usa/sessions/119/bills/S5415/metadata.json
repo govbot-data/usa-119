@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Air Traffic Noise and Pollution Expert Consensus Act of 2026</strong></p><p>This bill requires the Federal Aviation Administration to enter into an arrangement with the National Academies of Sciences, Engineering, and Medicine to examine and report on the various health impacts of air traffic noise and pollution.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T17:45:24.336208Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

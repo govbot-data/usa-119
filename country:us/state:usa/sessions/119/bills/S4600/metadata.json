@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "Brunei",
+    "China",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Indonesia",
+    "Malaysia",
+    "Military operations and strategy",
+    "Navigation, waterways, harbors",
+    "Pacific Ocean",
+    "Philippines",
+    "Taiwan",
+    "Vietnam"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -254,7 +267,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -265,6 +279,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-04T05:51:49Z",
     "text_extraction_latest_update": "2026-12-12T16:49:36.433288Z",
-    "text_extraction_from_logs_update": "2026-12-04T05:51:49Z"
+    "text_extraction_from_logs_update": "2026-12-04T05:51:49Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

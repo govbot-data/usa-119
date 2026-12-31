@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Setting the Table for Transition Act</strong></p><p>This bill expands eligibility and benefits for the Supplemental Nutrition Assistance Program (SNAP) for some households that contain recently separated veterans.</p><p>Under current law, SNAP eligibility and benefits are calculated on a household basis (not individual), and households&nbsp;that meet gross income, net income, and asset limits may qualify for benefits&nbsp;(with exceptions).&nbsp;Further, a&nbsp;household's net income is used to calculate the monthly benefit amount.&nbsp;</p><p>Under the bill, for a household that includes a member who is a recently separated&nbsp;veteran, only the veteran's personal income is considered when determining income for SNAP eligibility and the monthly benefit amount. Specifically, this applies during the 100-day period that begins upon the date a veteran receives documentation of separation from the military.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "K000402"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:39:12.952952Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

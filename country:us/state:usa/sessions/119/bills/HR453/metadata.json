@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Defense",
+    "Intellectual property",
+    "Licensing and registrations",
+    "Religion",
+    "Retail and wholesale trades"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Religious Insignia on Dog Tags Act</b></p> <p>This bill directs the Department of Defense (DOD) to allow trademarks owned or controlled by DOD to be combined with religious insignia on commercial identification tags (i.e., dog tags) and to be sold by lawful trademark licensees.</p> <p>The bill applies retroactively to September 13, 2013. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +101,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +113,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:28:04.897991Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

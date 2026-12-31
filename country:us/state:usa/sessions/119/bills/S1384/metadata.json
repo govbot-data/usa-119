@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Abortion Funding Awareness Act of 2025</strong></p><p>This bill establishes reporting requirements for states regarding certain Medicaid payments to abortion providers.</p><p>Specifically, the bill requires states that make Medicaid payments using&nbsp;federal funds for any items or services furnished by an abortion provider to annually (1) submit a report to the Centers for Medicare &amp; Medicaid Services on all such payments, and (2) publish the report on the state's website. The report must include specified information, including the number of abortions performed by the providers and the gestational age with respect to each such abortion. (Current law restricts the use of federal funds for abortions to cases of rape, incest, or life endangerment of the woman. States may use their own funds to cover abortions in other cases.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:28:57.904203Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

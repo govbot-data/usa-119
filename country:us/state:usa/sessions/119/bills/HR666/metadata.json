@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Marine and inland water transportation",
+    "Transportation costs",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Noncontiguous Shipping Reasonable Rate Act of &nbsp;2024</strong></p><p>This bill provides that a rate for service in noncontiguous domestic ocean trade is reasonable if such rate is within 10% of a rate set by a comparable international ocean rate index recognized by the Federal Maritime Commission. (Under current law, a rate is required to be reasonable, and the Surface Transportation Board generally has the authority to determine whether certain rates are reasonable.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:36:27.246135Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Small Business Disaster Damage Fairness Act of 2025</strong></p><p>This bill increases from $14,000 to $50,000 the threshold loan amount over which the Small Business Administration&nbsp;(SBA) may require collateral for a disaster loan.</p><p>The Government Accountability Office must report on the performance, including the default rate, of such loans.</p><p>Additionally, the SBA must (1) distinguish between rural and urban communities in the outreach and marketing for disaster loans, and (2)&nbsp;incorporate actions to mitigate challenges encountered by rural communities in accessing such loans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:31:07.235903Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

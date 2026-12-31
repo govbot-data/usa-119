@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government trust funds",
+    "North Dakota",
+    "Water resources funding",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -177,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:55Z",
     "text_extraction_latest_update": "2026-12-12T20:27:28.174549Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:55Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:55Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

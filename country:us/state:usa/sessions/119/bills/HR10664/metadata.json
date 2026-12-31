@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Support for Universities and Colleges to Champion the Educational Success of Survivors Act of 2026 or the SUCCESS Act of 2026</strong></p><p>This bill requires the Department of Education to award competitive grants to eligible institutions of higher education for implementing patient-centered academic counseling services and other services for students who are survivors of sexual assault and other violence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:18Z",
     "text_extraction_latest_update": "2026-12-12T15:49:10.534396Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:18Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

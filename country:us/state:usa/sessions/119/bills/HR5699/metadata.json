@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Fishes",
+    "Government information and archives",
+    "Hunting and fishing",
+    "Marine and coastal resources, fisheries",
+    "Outdoor recreation",
+    "Public contracts and procurement",
+    "Research administration and funding",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -227,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "R000609"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:47:27.386226Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

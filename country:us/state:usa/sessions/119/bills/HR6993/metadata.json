@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Mental health",
+    "Neurological disorders",
+    "Public-private cooperation",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -319,7 +328,8 @@
     ],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -330,6 +340,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:39Z",
     "text_extraction_latest_update": "2026-12-12T19:29:33.594821Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:39Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:39Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Florida",
+    "Intergovernmental relations",
+    "Lakes and rivers",
+    "Parks, recreation areas, trails",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -209,7 +215,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-03T10:05:18Z",
     "text_extraction_latest_update": "2026-12-12T17:18:11.985319Z",
-    "text_extraction_from_logs_update": "2026-09-03T10:05:18Z"
+    "text_extraction_from_logs_update": "2026-09-03T10:05:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

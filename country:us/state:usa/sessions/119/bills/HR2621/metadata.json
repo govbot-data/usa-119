@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reward Each American\u2019s Labor And Make Every Rich Individual Contribute Again Act or the REAL AMERICA Act</strong></p><p>This bill establishes new federal tax deductions for cash tips and qualified overtime compensation, excludes Social Security and Tier I railroad retirement benefits from gross income for federal tax purposes, and modifies the taxation of carried interest.</p><p>The bill allows individuals with a modified adjusted gross income (MAGI) of $450,000 or less ($900,000 or less for joint filers) to claim a federal tax deduction for (1) cash tips, and (2) qualified overtime compensation.</p><p>The bill excludes all Social Security and Tier I railroad retirement benefits from gross income. (Currently, a portion of such benefits is included in gross income, depending on the beneficiary\u2019s MAGI.)</p><p>Under the bill, net capital gain and loss attributable to carried interest is recharacterized as ordinary and, thus, taxed at ordinary income tax rates. (Carried interest is currently taxed at capital gains tax rates, which may be lower than applicable ordinary income tax rates. Carried interest is the share of profits received by the general partner in a private equity firm or hedge fund from the assets managed by that general partner.)</p><p>The bill also</p><ul><li>treats as ordinary the money (or fair market value of property) received by a partner in a sale or exchange of carried interest,</li><li>requires distributions of carried interest by a partnership in exchange for interest in other partnership property to be recognized ordinary gain, and</li><li>imposes self-employment taxes on carried interest income.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:09:31.735129Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

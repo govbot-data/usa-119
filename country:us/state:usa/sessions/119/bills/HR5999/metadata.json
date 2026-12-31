@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug therapy",
+    "Drug, alcohol, tobacco use",
+    "Health care coverage and access",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -193,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "C001136"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:43:38.489501Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

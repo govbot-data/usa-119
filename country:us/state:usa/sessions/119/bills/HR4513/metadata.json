@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural conservation and pollution",
+    "Atmospheric science and weather",
+    "Civil actions and liability",
+    "Disaster relief and insurance",
+    "Ecology",
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government trust funds",
+    "Hunting and fishing",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Livestock",
+    "Natural disasters",
+    "Outdoor recreation",
+    "Water use and supply",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -100,7 +118,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001228"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:46:07.913307Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

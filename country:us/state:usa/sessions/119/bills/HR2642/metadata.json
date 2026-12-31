@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Veterans Access to Congressional Services Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to permit a Member of Congress (upon request) to use a VA facility to meet with constituents. The VA and the General Services Administration must jointly identify available spaces in VA facilities for such purposes.</p><p>The VA must prescribe regulations regarding such use of a VA facility by a Member of Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -196,7 +201,8 @@
     ],
     "sponsor_bioguides": [
       "M001199"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -207,6 +213,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:38:14.195404Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

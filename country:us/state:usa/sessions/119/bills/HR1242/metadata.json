@@ -6,8 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Biological and life sciences",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Earth sciences",
+    "Ecology",
+    "Employee hiring",
+    "Employment and training programs",
+    "Fires",
+    "First responders and emergency personnel",
+    "Geography and mapping",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Hydrology and hydrography",
+    "Infrastructure development",
+    "Land use and conservation",
+    "Outdoor recreation",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Hire Veterans Act</strong></p><p>This bill requires the Office of Personnel Management (OPM) to establish a five-year pilot program&nbsp;to recruit veterans with relevant strengths and abilities and refer them to positions in federal land management agencies (e.g., the National Park Service).</p><p>OPM shall conduct tests of certain strengths and abilities for veterans participating in the program. After testing, federal land management agencies may offer non-competitive career-conditional appointments to such veterans demonstrating necessary strengths and abilities. Such agencies may also refer veterans not demonstrating sufficient strengths and abilities in the tests to training programs, and then re-administer such tests until the veteran qualifies for a non-competitive career-conditional appointment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -135,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "C001132"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:53:04.305587Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

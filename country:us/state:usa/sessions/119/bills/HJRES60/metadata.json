@@ -6,8 +6,25 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Arizona",
+    "Department of the Interior",
+    "Land use and conservation",
+    "Motor vehicles",
+    "Parks, recreation areas, trails",
+    "Utah"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the final rule issued by the National Park Service titled<em> Glen Canyon National Recreation Area; Motor Vehicles&nbsp;</em>and published on January 13, 2025. The rule modified regulations concerning the Glen Canyon National Recreation Area, which is located in northern Arizona and southeastern Utah. For example, the rule limited the use of off-road vehicles, such as off-highway vehicles and all-terrain vehicles, in certain areas.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This joint resolution allows off-road vehicles to be used in certain areas of the Glen Canyon National Recreation Area, which is in northern Arizona and southeastern Utah and contains Lake Powell.</p><p>Specifically, the joint resolution nullifies the <a href=\"https://www.federalregister.gov/documents/2025/01/13/2025-00509/glen-canyon-national-recreation-area-motor-vehicles\">rule</a> issued by the National Park Service (NPS) titled<em> Glen Canyon National Recreation Area; Motor Vehicles&nbsp;</em>and published on January 13, 2025. Under the rule, the NPS limited the use of off-road vehicles, such as off-highway vehicles and all-terrain&nbsp;vehicles, in certain areas. For instance, the rule prohibited the use of off-road vehicles on an 8-mile segment of the Poison Spring Loop located on Route 633 proceeding north to Route 730 in the Orange Cliffs Special Management Unit. The rule also eliminated the authority of the NPS to&nbsp;open the upper portion of the Flint Trail in that unit to off-road vehicles. Additionally, the rule limited off-road vehicle&nbsp;use from certain roads to the shoreline of the lake.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -410,7 +427,8 @@
     ],
     "sponsor_bioguides": [
       "M001228"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -421,6 +439,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:27:38.611367Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

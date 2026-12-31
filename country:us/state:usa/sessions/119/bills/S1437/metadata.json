@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Earth sciences",
+    "Photography and imaging",
+    "Space flight and exploration",
+    "Spacecraft and satellites"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Accessing Satellite Capabilities to Enable New Discoveries Act or the ASCEND Act</strong></p><p>This bill provides statutory authority for the Commercial SmallSat Data Acquisition (CSDA) program run by the National Aeronautics and Space Administration (NASA). Through the CSDA program, NASA acquires remote sensing data and imagery from commercial satellites to support its Earth science research. (<em>Remote sensing</em> generally refers to the collection of data by instruments in Earth\u2019s orbit, such as satellites, that can be processed into imagery of Earth\u2019s surface.)</p><p>Under the bill, NASA may establish or modify end-use agreements to allow for broad use of data and imagery acquired under the program, including by individuals outside of NASA (e.g., other federal agencies). The terms of any data or imagery acquisition may not prevent the publication of such data or imagery for scientific purposes or the publication of information derived from it. To the extent practicable, NASA must acquire such data and imagery from U.S. vendors. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Accessing Satellite Capabilities to Enable New Discoveries Act"
+      "title": "A bill to require the Administrator of the National Aeronautics and Space Administration to establish a program to identify, evaluate, acquire, and disseminate commercial Earth remote sensing data and imagery in order to satisfy the scientific, operational, and educational requirements of the Administration, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to require the Administrator of the National Aeronautics and Space Administration to establish a program to identify, evaluate, acquire, and disseminate commercial Earth remote sensing data and imagery in order to satisfy the scientific, operational, and educational requirements of the Administration, and for other purposes."
+      "title": "Accessing Satellite Capabilities to Enable New Discoveries Act"
     }
   ],
   "other_identifiers": [
@@ -249,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "H000273"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -260,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:35:28.712661Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health personnel",
+    "Labor standards",
+    "Rural conditions and development",
+    "Temporary and part-time employment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Reinforcing Underserved, Rural, and Local Healthcare Act"
+      "title": "To classify qualified locum tenens professionals and advanced care practitioners as independent contractors for the purposes of the Fair Labor Standards Act of 1938 and the National Labor Relations Act."
     },
     {
       "note": "",
-      "title": "To classify qualified locum tenens professionals and advanced care practitioners as independent contractors for the purposes of the Fair Labor Standards Act of 1938 and the National Labor Relations Act."
+      "title": "Reinforcing Underserved, Rural, and Local Healthcare Act"
     }
   ],
   "other_identifiers": [
@@ -176,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "O000086"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:30Z",
     "text_extraction_latest_update": "2026-12-12T15:40:42.911740Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:30Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:30Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

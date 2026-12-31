@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Delivering for Rural Seniors Act of 2025</strong></p><p>This bill directs the Food and Nutrition Service (FNS) to award competitive grants to state agencies under a home delivery pilot program for participants in the Commodity Supplemental Food Program (CSFP).&nbsp;</p><p>As background,&nbsp;the&nbsp;CSFP works to improve the health of low-income persons at least 60 years of age by supplementing their diets with nutritious Department of Agriculture foods.</p><p>Under the pilot program, a state agency must distribute grant funds to an eligible entity (i.e., a local agency or subdistributing agency) to operate projects that facilitate home delivery of commodities to CSFP participants. Grant funds may be used for costs associated with</p><ul><li>transportation and distribution of commodities to CSFP participants,</li><li>staffing required to operate home delivery services, and</li><li>home delivery outreach to CSFP participants or potential participants.</li></ul><p>A state agency must prioritize eligible entities that serve CSFP participants who reside in rural areas.</p><p>A state agency must also submit an annual report to FNS about the project, including best practices regarding the use of home delivery to improve the effectiveness of the CSFP.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -353,7 +358,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -364,6 +370,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:03:32.303087Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Maximizing Outcomes for Moms through Medicaid Improvement and Enhancement of Services Act or the MOMMIES Act</b></p> <p>This bill establishes a series of programs and requirements under Medicaid and the Children's Health Insurance Program (CHIP) relating to maternal health. </p> <p>For example, the bill expands eligibility for coverage under Medicaid and CHIP from 60 days to one year after the last day of pregnancy and requires such coverage to include oral health services.</p> <p>The bill also establishes a demonstration program in which states receive grants to implement or expand models for maternity care homes that provide services to Medicaid or CHIP beneficiaries.</p> <p>The Government Accountability Office must report on (1) gaps in coverage under Medicaid and CHIP for pregnant and postpartum women, and (2) the use of telehealth by state Medicaid programs to increase access to maternity care. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend titles XIX and XXI of the Social Security Act to improve Medicaid and the Children's Health Insurance Program for low-income mothers."
+      "title": "Maximizing Outcomes for Moms through Medicaid Improvement and Enhancement of Services Act"
     },
     {
       "note": "",
-      "title": "Maximizing Outcomes for Moms through Medicaid Improvement and Enhancement of Services Act"
+      "title": "To amend titles XIX and XXI of the Social Security Act to improve Medicaid and the Children's Health Insurance Program for low-income mothers."
     }
   ],
   "other_identifiers": [
@@ -280,7 +285,8 @@
     ],
     "sponsor_bioguides": [
       "P000617"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +297,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T16:50:57.103338Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

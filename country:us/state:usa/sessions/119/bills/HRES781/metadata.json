@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of a National Animal Rescue Day to create awareness for animal rescue programs throughout the year and address the challenge of pet overpopulation through continued spaying and neutering.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -292,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "N000188"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -303,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:55:51.759516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

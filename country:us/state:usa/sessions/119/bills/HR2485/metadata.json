@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Art, artists, authorship",
+    "Child care and development",
+    "Community life and organization",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Juvenile crime and gang violence",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Arts Education for All Act</strong></p><p>This bill expands arts education and programming for children in early education, K-12 students, and juveniles and adults in the criminal justice system.</p><p>Specifically, the bill allows Child Care and Development Block Grant funding to be used for additional activities, including arts programming.</p><p>Additionally, the bill addresses arts programming in elementary and secondary schools by</p><ul><li>directing each state educational agency to include information on arts programming in its state plan, including how it will integrate arts education instruction into the curriculum and increase the number of arts teachers in schools;</li><li>requiring state report cards to include information on arts courses;</li><li>requiring local educational agency (LEA) plans to describe how the LEA will encourage the use of arts education to improve student achievement; and</li><li>allowing certain funds to be used for professional development for arts teachers.</li></ul><p>The bill directs the National Center for Education Research to carry out research on the use of arts and arts education in elementary and secondary schools, including in low-performing schools. Further, the National Center for Education Statistics must compile data on arts education.</p><p>The National Assessment of Educational Progress must include a specified arts assessment.</p><p>The bill requires a state's juvenile justice and delinquency plan to describe how the state will coordinate services and activities for juvenile justice and delinquency prevention with arts agencies and arts organizations. Additionally, grants for adult offender reentry demonstration projects may be used for facilitating arts education.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -502,7 +517,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -513,6 +529,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:31:04.489083Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

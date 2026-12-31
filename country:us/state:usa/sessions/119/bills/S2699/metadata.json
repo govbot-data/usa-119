@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aging",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Medical education",
+    "Nursing",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Geriatrics Workforce Improvement Act</strong></p><p>This bill reauthorizes through FY2030 (1) the Geriatrics Workforce Enhancement Program, which provides grants to educate and train health professionals to care for older adults; and (2) the Geriatrics Academic Career Awards, which support the career development of junior faculty at health professions institutions who provide training in geriatrics. These programs are administered by the Health Resources and Services Administration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:51:41.171577Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

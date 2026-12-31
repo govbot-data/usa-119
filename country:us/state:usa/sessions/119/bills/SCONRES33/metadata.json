@@ -6,8 +6,30 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Budget deficits and national debt",
+    "Budget process",
+    "Congressional committees",
+    "House Committee on Homeland Security",
+    "House Committee on the Judiciary",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Postal service",
+    "Senate",
+    "Senate Committee on Homeland Security and Governmental Affairs",
+    "Senate Committee on the Judiciary",
+    "Social Security Administration",
+    "Social security and elderly assistance",
+    "U.S. Postal Service",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This concurrent resolution establishes the congressional budget for the federal government for FY2026, sets forth budgetary levels for FY2027-FY2035, and provides reconciliation instructions for legislation that increases the deficit.&nbsp;</p><p>The resolution recommends levels and amounts for FY2026-FY2035 for</p><ul><li>federal revenues,</li><li>new budget authority,</li><li>budget outlays,</li><li>deficits,</li><li>public debt,</li><li>debt held by the public, and</li><li>the major functional categories of spending.</li></ul><p>It also recommends levels and amounts for Social Security and Postal Service discretionary administrative expenses for the purpose of budget enforcement in the Senate.</p><p>The resolution includes reconciliation instructions that direct the House Homeland Security Committee, the House Judiciary Committee, the Senate Homeland Security and Governmental Affairs Committee, and the Senate Judiciary Committee to submit recommendations for legislation that will increase the deficit over FY2026-FY2035 by not more than $70 billion. Each committee must submit the recommendations to the House or Senate Budget Committee by May 15, 2026.&nbsp;</p><p>(Under current law, reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.)</p><p>In addition, the resolution establishes reserve funds that allow certain adjustments to committee allocations and other budgetary levels to accommodate (1) reconciliation legislation, and (2) legislation that would not increase the deficit over FY2026-FY2035 and supports changes to immigration enforcement and border security policy undertaken by the President.</p><p>Finally, the resolution sets forth budget enforcement procedures that address issues such as&nbsp;budget points of order in the Senate and emergency spending requirements in the House.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -7415,7 +7437,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000359"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -7426,6 +7449,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T17:45:10.935717Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

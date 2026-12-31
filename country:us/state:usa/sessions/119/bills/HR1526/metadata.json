@@ -6,13 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Federal district courts",
+    "Judicial procedure and administration"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "To amend title 28, United States Code, to limit the authority of district courts to provide injunctive relief, and for other purposes."
-    },
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Rogue Rulings Act or NORRA</strong></p><p>This bill limits the authority of federal district courts to issue injunctions.</p><p>Specifically, it prohibits a district court from issuing an injunction unless the injunction applies only to the parties of the particular case before the court. </p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "No Rogue Rulings Act of 2025"
@@ -20,6 +24,10 @@
     {
       "note": "",
       "title": "No Rogue Rulings Act"
+    },
+    {
+      "note": "",
+      "title": "To amend title 28, United States Code, to limit the authority of district courts to provide injunctive relief, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -527,7 +535,8 @@
     ],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -538,6 +547,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:39:29.194968Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

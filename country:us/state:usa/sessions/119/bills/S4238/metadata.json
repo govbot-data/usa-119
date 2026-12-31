@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Historic sites and heritage areas",
+    "Land use and conservation",
+    "Pennsylvania"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Endless Mountains National Heritage Area Act</strong></p><p>This bill designates the Endless Mountains National Heritage Area as a component of the&nbsp;National Heritage Area System. The new heritage area must consist of Bradford, Sullivan, Susquehanna, and Wyoming Counties in Pennsylvania.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -239,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "M001243"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-12-12T18:59:12.627348Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Commemorative events and holidays",
+    "Electric power generation and transmission",
+    "Emergency communications systems",
+    "Pipelines",
+    "Public utilities and utility rates",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution expresses support for National Safe Digging Month and encourages all homeowners and excavators to call 811 to find the location of underground utility lines before digging.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -126,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "Y000064"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:37:05.125601Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Increasing Behavioral Health Treatment Act</strong></p><p>This bill repeals restrictions that generally prohibit federal payment under Medicaid for services provided in institutions for mental diseases (IMDs) for individuals under the age of 65. (Currently, states may receive payment for such services through certain mechanisms, such as through a Medicaid demonstration waiver.)</p><p>The bill also requires state Medicaid programs that cover IMD services to improve patient access to outpatient and community-based behavioral health care, expand crisis stabilization services, facilitate care coordination between providers and first responders, and report specified information relating to IMD utilization and costs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:39:07.714854Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Medicare",
+    "Public contracts and procurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +124,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "O000172"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:51:03.453291Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

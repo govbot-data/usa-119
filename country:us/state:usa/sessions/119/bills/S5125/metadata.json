@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Eleanor Smith Inclusive Home Design Act of 2026</strong></p><p>This bill requires certain newly constructed, federally assisted housing, including single-family homes and town houses, to contain at least one level that complies with specified minimum standards of accessibility for individuals with disabilities.</p><p>The standards include&nbsp;an accessible unit entrance, wheelchair accessible doorways, at least one wheelchair accessible bathroom, and light switches and outlets at reachable heights.</p><p>An aggrieved person may commence a civil action with respect to a violation of this requirement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T16:54:46.177451Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

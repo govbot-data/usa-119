@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child health",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Mental health",
+    "Rural conditions and development",
+    "Teaching, teachers, curricula"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Peer Education and Emergency Response for Mental Health Act of 2025"
+      "title": "To amend the Public Health Service Act to authorize the Secretary of Health and Human Services, acting through the Assistant Secretary for Mental Health and Substance Use, to award grants for peer mental health first aid, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Public Health Service Act to authorize the Secretary of Health and Human Services, acting through the Assistant Secretary for Mental Health and Substance Use, to award grants for peer mental health first aid, and for other purposes."
+      "title": "Peer Education and Emergency Response for Mental Health Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -175,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "B001318"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:30:11.640122Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

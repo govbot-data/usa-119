@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Labor",
+    "Employee benefits and pensions",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Financial Freedom Act of 2025</strong></p><p>This bill prohibits the Department of Labor from limiting the type or range of investments that fiduciaries may offer participants and beneficiaries in certain employer-sponsored retirement plans. The bill applies to certain defined contribution plans that permit participants or beneficiaries to exercise control over the assets in the account, such as a 401(k) plan that allows participants or beneficiaries to select additional investment options through a self-directed brokerage window.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:34:32.158793Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

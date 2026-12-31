@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 1905 Route 112 in Medford, New York, as the \"Gunnery Sergeant Ruben Santos Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -292,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -303,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:48Z",
     "text_extraction_latest_update": "2026-12-12T15:37:14.988765Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:48Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:48Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Crime victims",
+    "Europe",
+    "Germany",
+    "Religion",
+    "U.S. Capitol",
+    "War crimes, genocide, crimes against humanity"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -302,7 +310,8 @@
     ],
     "sponsor_bioguides": [
       "K000392"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -313,6 +322,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:50:51.216961Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Firearms and explosives",
+    "Licensing and registrations",
+    "Retail and wholesale trades"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Second Amendment For Every Registrable Voter Act or the SAFER Voter Act</strong></p> <p>This bill reduces the minimum age\u2014from 21 years to 18 years\u2014at which an individual may obtain a handgun from a federally licensed gun dealer, manufacturer, importer, or collector.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Second Amendment For Every Registrable Voter Act"
+      "title": "To reduce, from 21 years of age to 18 years of age, the minimum age at which a person may obtain a handgun from a Federal firearms licensee."
     },
     {
       "note": "",
-      "title": "To reduce, from 21 years of age to 18 years of age, the minimum age at which a person may obtain a handgun from a Federal firearms licensee."
+      "title": "Second Amendment For Every Registrable Voter Act"
     }
   ],
   "other_identifiers": [
@@ -236,7 +245,8 @@
     ],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +257,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:33:15.269743Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

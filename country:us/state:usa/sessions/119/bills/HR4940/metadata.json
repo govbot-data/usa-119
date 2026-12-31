@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Accommodating Individuals Requesting Familial Assistance in Riding Efficiently Act or the AIRFARE Act</strong></p><p>This bill directs the Transportation Security Administration (TSA) to allow caregivers, parents, and guardians to accompany minors and passengers needing assistance to their flights.</p><p>Specifically, the TSA must establish a system to expedite gate passes and flight access procedures for these individuals.</p><p>The system must ensure that</p><ul><li>air carriers may offer up to two gate passes to caregivers, parents, and guardians who are accompanying a minor or a passenger needing assistance to a departing flight; and</li><li>these individuals may apply their existing&nbsp;TSA PreCheck privileges to such gate passes.</li></ul><p>The&nbsp;TSA&nbsp;PreCheck&nbsp;program expedites traveler screening through participating&nbsp;TSA security checkpoints.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:50:21.006448Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

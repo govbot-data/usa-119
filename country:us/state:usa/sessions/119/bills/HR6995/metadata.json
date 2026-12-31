@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Mississippi",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\"."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,6 +221,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:33Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -369,7 +391,8 @@
     ],
     "sponsor_bioguides": [
       "E000235"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -378,8 +401,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:33Z",
+    "logs_latest_update": "2026-12-31T13:58:07Z",
     "text_extraction_latest_update": "2026-12-22T13:21:27.083128Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

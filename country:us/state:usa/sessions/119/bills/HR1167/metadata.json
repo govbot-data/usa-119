@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Alternative and renewable resources",
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Foreign and international corporations",
+    "Government studies and investigations",
+    "Manufacturing",
+    "Public contracts and procurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -105,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "G000593"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:11:14.363515Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

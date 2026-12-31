@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Hazardous wastes and toxic substances",
+    "Health promotion and preventive care",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates October 2025 as National Military Toxic Exposures Awareness Month and recognizes the impact toxic exposures have had on veterans, members of the Armed Forces, their families, and their survivors. Further, the resolution calls upon the Department of Defense to reinforce the commitment by the federal government to prevent future incidents of toxic exposure among members of the Armed Forces.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -113,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:20:10.706545Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

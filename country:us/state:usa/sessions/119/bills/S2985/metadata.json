@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Preventing Violence Against Female Inmates Act of 2025</strong></p><p>This bill establishes a framework to prohibit correctional institutions at the federal and state levels from housing inmates of one biological sex with inmates of the other biological sex.</p><p>Specifically, the federal Bureau of Prisons may not co-locate inmates in detention facilities if they are not of the same biological sex, other than on a temporary basis that does not include overnight housing. States must certify that they have implemented the same requirements for their detention facilities in order to receive&nbsp;funds under the&nbsp;Edward Byrne Memorial Justice Assistance Grant program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T16:10:38.317893Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

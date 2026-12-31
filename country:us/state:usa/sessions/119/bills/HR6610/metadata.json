@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Government employee pay, benefits, personnel management",
+    "Health care costs and insurance",
+    "Judicial review and appeals",
+    "Prescription drugs",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -542,7 +549,8 @@
     ],
     "sponsor_bioguides": [
       "A000148"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -553,6 +561,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T18:30:58.522828Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

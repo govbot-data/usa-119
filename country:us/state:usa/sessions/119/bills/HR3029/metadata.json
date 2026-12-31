@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Biological and life sciences",
+    "Cell biology and embryology",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nucleic Acid Standards for Biosecurity Act</strong></p><p>This bill explicitly requires the National Institute of Standards and Technology (NIST) to support the development of best practices and technical standards for nucleic acid synthesis.</p><p>Nucleic acids, including deoxyribonucleic acid (DNA) and ribonucleic acid (RNA), carry genetic information within cells. Nucleic acid synthesis is the process of designing and creating custom nucleic acids; it is used in the development of medications and agricultural products. However, this technology also poses a risk of misuse (e.g., the intentional or unintentional creation of dangerous biological agents).</p><p>The bill requires NIST to carry out measurement research to support the development and improvement of biosecurity best practices and technical standards related to nucleic acid synthesis. This effort must address specified topics including nucleic acid synthesis screening, operational security, and conformity assessment. (A 2023 executive order titled <em>Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence</em> directed NIST to develop and refine similar specifications and best practices for use by synthetic nucleic acid providers. NIST's work on this topic is ongoing.)</p><p>In carrying out this effort, NIST must convene stakeholders to develop and periodically update consensus priorities and best practices for synthetic nucleic acid screening mechanisms. Within a specified period, NIST must submit a summary of the stakeholder group\u2019s findings to Congress.</p><p>NIST must also take steps to advance risk management best practices and technical standards for engineering biology and biomanufacturing, including with respect to risks associated with the use of artificial intelligence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -305,7 +314,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -316,6 +326,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T18:05:11.039165Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

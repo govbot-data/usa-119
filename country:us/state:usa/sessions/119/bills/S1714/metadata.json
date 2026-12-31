@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Disabled Veterans Housing Support Act</strong></p><p>This bill excludes compensation received&nbsp;for a military service-connected disability from a veteran's income when determining eligibility for assistance under the&nbsp;Community Development Block Grant (CDBG)&nbsp;program.</p><p>The CDBG program provides grants to urban communities for development activities focused on revitalizing neighborhoods, economic development, and providing improved community facilities and services.</p><p>Additionally, the Government Accountability Office must report on how service-connected disability compensation is treated when determining eligibility for all programs administered by&nbsp;the Department of Housing and Urban Development.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:37:01.424378Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

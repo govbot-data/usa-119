@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Access to Counsel Act of 2025</strong></p><p>This bill provides various protections for covered individuals subject to secondary or deferred inspections when seeking admission into the United States. Covered individuals include U.S. nationals, lawful permanent residents, non-U.S. nationals (<em>aliens </em>under federal law) in possession of a visa, returning asylees, and refugees.</p><p>The Department of Homeland Security must ensure that a covered individual subject to secondary or deferred inspection has a meaningful opportunity to consult with counsel and certain related parties, such as a relative, within an hour of the start of the secondary inspection and as necessary during the inspection process. The counsel and related party must be allowed to advocate on behalf of the covered individual, including by providing evidence and information to the examining immigration officer.</p><p>A lawful permanent resident subject to secondary or deferred inspection may not abandon lawful permanent resident status until the individual has had a meaningful opportunity to seek advice from counsel, unless the individual voluntarily and knowingly waives in writing this opportunity to seek counsel's advice. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -256,7 +261,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -267,6 +273,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:02:00.579853Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

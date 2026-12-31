@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran.</p><p>Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution. (The provision generally requires the President to remove U.S. Armed Forces from hostilities no more than 60 days after the President notifies or is required to notify Congress of such involvement, unless Congress authorizes such use. For more information on the War Powers Resolution, see&nbsp;<a href=\"https://www.congress.gov/crs-product/IF13134\">CRS In Focus 13134</a>.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -275,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-12T15:29:09Z",
     "text_extraction_latest_update": "2026-12-12T16:02:10.208429Z",
-    "text_extraction_from_logs_update": "2026-12-12T15:29:09Z"
+    "text_extraction_from_logs_update": "2026-12-12T15:29:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

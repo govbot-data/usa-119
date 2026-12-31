@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Drug trafficking and controlled substances",
+    "Postal service"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Marc Fischer Memorial Interdiction of Fentanyl in Postal Mail at Federal Prisons Act"
+      "title": "To require the Director of the Bureau of Prisons to develop and implement a strategy to interdict fentanyl and other synthetic drugs in the mail at Federal correctional facilities."
     },
     {
       "note": "",
-      "title": "To require the Director of the Bureau of Prisons to develop and implement a strategy to interdict fentanyl and other synthetic drugs in the mail at Federal correctional facilities."
+      "title": "Marc Fischer Memorial Interdiction of Fentanyl in Postal Mail at Federal Prisons Act"
     }
   ],
   "other_identifiers": [
@@ -1315,7 +1321,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1326,6 +1333,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:49:04.176607Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

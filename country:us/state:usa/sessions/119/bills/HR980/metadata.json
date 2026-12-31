@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Educational guidance",
+    "Higher education",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Modernizing the Veterans On-Campus Experience Act of 2025</strong></p><p>This bill removes the requirement that educational and vocational counseling services provided by the Department of Veterans Affairs (VA) on&nbsp;campus at institutions of higher learning must be provided by VA counselors.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -325,7 +334,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000135"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -336,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:30:40.004575Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

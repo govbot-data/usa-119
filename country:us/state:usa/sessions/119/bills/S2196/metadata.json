@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025</strong></p><p>This bill extends federal restrictions on the receipt, possession, shipment, and transportation of firearms and ammunition to new types of stalking and domestic violence offenders.</p><p>Specifically, the bill extends federal firearms-related restrictions to individuals who are convicted of a misdemeanor crime of stalking. The term <em>misdemeanor crime of stalking</em> means a federal, state, tribal, or local offense involving harassment, intimidation, or surveillance that (1) causes emotional distress; or (2) places a person in reasonable fear of harm to themselves, an immediate family member, a current or former cohabitant, an intimate partner, or a pet.</p><p>Additionally, the bill extends federal firearms-related restrictions to individuals who are subject to a domestic violence protection order that restrains them from harassing, stalking, or threatening a current or former dating partner (regardless of when the relationship occurred) or an individual similarly situated to a spouse. Currently, the restrictions only apply if the domestic violence protection order restrains the individual from harassing, stalking, or threatening a co-parent, a current or former spouse, or a current or former cohabitant.</p><p>Finally, the bill extends federal firearms-related restrictions to individuals who commit a misdemeanor crime of domestic violence against the child of a current or recent former dating partner. Currently, the restrictions only apply if the offense is committed against a current or recent former dating partner.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -247,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:42:41.099691Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

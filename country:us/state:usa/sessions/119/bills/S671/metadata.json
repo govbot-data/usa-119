@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Inspector General for Ukraine Act</strong></p><p>This bill establishes the Office of the Inspector General for Ukraine, led by the Inspector General for Ukraine&nbsp;who shall be appointed by the President with the advice and consent of the Senate.</p><p>The duties of the office include</p><ul><li>conducting, supervising, and coordinating audits and investigations of the amounts appropriated or otherwise made available for the military and nonmilitary support of Ukraine, and of the programs, operations, and contracts carried out utilizing such funds;</li><li>establishing, maintaining, and overseeing such systems, procedures, and controls as the office considers appropriate for such audits and investigations; and</li><li>coordinating with the Offices of Inspector General of the Department of Defense (DOD), the Department of State, and the U.S. Agency for International Development.</li></ul><p>Whenever information or assistance requested by the office is unreasonably refused or not provided, the office shall report the circumstances to the State Department or DOD, as appropriate, and to Congress without delay.</p><p>The office shall submit a report to Congress on a quarterly basis.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:08:43.306499Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

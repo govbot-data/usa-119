@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Indian Programs Advance Appropriations Act </strong><strong>of 2025</strong></p><p>This bill authorizes advance appropriations for several covered appropriations accounts of (1) the Bureau of Indian Affairs and the Bureau of Indian Education within the Department of the Interior, and (2) the Indian Health Service within the Department of Health and Human Services. The advance appropriations provide new budget authority that first becomes available for the first fiscal year after the budget year.</p><p>The covered accounts within the Bureau of Indian Affairs are (1) Operation of Indian Programs, (2) Contract Support Costs, (3) the Indian Guaranteed Loan Program, (4) Construction, and (5) Payments for Tribal Leases.</p><p>The covered accounts within the Bureau of Indian Education are (1) Operation of Indian Education Programs, and (2) Education Construction.</p><p>The covered accounts within the Indian Health Service are (1) Indian Health Services, (2) Contract Support Costs, (3) Payments for Tribal Leases, and (4) Indian Health Facilities.</p><p>The bill also requires the President's budget and the supporting documents submitted to Congress to include detailed estimates related to the advance appropriations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -269,7 +274,8 @@
     ],
     "sponsor_bioguides": [
       "M001143"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +286,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:20:58.232578Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

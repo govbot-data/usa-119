@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative dispute resolution, mediation, arbitration",
+    "Federal-Indian relations",
+    "Government trust funds",
+    "Indian claims"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Quapaw Tribal Settlement Act of 2025</strong></p><p>This bill creates a trust account, funds the account,&nbsp;and establishes a distribution process to settle certain claims between the federal government and the&nbsp;Quapaw Nation (a tribe in Oklahoma).&nbsp;</p><p>Specifically, the bill establishes&nbsp;the&nbsp;Quapaw Bear Settlement Trust Account and directs the Department of the Interior's Bureau of Trust Funds Administration to administer all funds appropriated to the trust account.&nbsp;</p><p>Interior must make payments to the tribe and individual members of the tribe in accordance with the January 2020 recommendation of the review panel of the U.S. Court of Federal Claims.</p><p>The bill outlines the distribution process for the settlement funds in the trust account.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -122,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "M001190"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:47:01.349655Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

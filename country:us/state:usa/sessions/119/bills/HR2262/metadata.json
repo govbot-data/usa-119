@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Labor standards",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Flexibility for Workers Education Act</strong></p><p>This bill modifies the definition of <em>hours worked </em>under the Fair Labor Standards Act&nbsp;to exclude&nbsp;certain voluntary training that occurs outside an employee's regular working hours. Such training does not count as hours worked even if it is offered by the employer, provided that an employee's working conditions are not adversely affected by choosing not to participate and the employee does not perform any work for the employer during the training.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -370,7 +379,8 @@
     ],
     "sponsor_bioguides": [
       "H001091"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -381,6 +391,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T20:05:00.734765Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

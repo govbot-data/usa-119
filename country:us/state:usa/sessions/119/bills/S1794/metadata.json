@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>SNAP Next Step Act of 2025</strong></p><p>This bill allows a state agency to use Supplemental Nutrition Assistance Program (SNAP) administrative funding for certain&nbsp;Workforce Innovation and Opportunity Act (WIOA) programs.</p><p>Specifically, a state agency may recruit eligible SNAP participants for, and carry out employment and training activities under, WIOA programs. Participants must (1) be in a household that is receiving SNAP assistance, (2) meet SNAP participation requirements (e.g., work requirements)&nbsp;or be exempt from those requirements, (3) be unemployed or underemployed, (4) be in a family that is not receiving assistance under a Temporary Assistance for Needy Families (TANF) block grant, and (5) not be enrolled in a&nbsp;state program that is identified as an Employment First program by a state workforce agency.</p><p>Further, a state agency may develop a publicly available employment calculator for the state agency's website to assist SNAP recipients in calculating whether the amount of benefits received would be greater or lesser than income from future employment. Developing the calculator must be considered an administrative cost, which is shared by a state agency and the Department of Agriculture.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:21:41.752430Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

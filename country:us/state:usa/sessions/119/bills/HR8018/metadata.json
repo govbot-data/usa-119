@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Increase Support for Life-saving Endocrine Transplantation Act or the ISLET Act</strong></p><p>This bill removes pancreatic islets that are donated from human cadavers from regulation as a drug or biological product by the Food and Drug Administration (FDA). (Islets are groups of cells, including those that make insulin, in the pancreas, and islet transplantation is an experimental treatment for certain conditions, such as type 1 diabetes.)</p><p>Current FDA guidance treats pancreatic islets as a biological product, which makes them subject to the biological license application process and related standards for manufacturing practices, safety, identity, purity, and potency.</p><p>The bill, instead, treats human cadaveric islets as organs, which makes them subject to the regulatory framework that governs the allocation, safety, and efficacy of organ donation and transplantation. That framework, developed by the Health Resources and Services Administration, is carried out by contract through the Organ Procurement and Transplantation Network. (The network is a public-private partnership that links the professionals involved in the U.S. donation and transplantation system.)</p><p>Specifically, the bill defines human cadaveric islets as organs and excludes them from definitions related to the regulation of drugs and biological products.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Increase Support for Life-saving Endocrine Transplantation Act"
+      "title": "To regulate human cadaveric islets for transplantation as organs."
     },
     {
       "note": "",
-      "title": "To regulate human cadaveric islets for transplantation as organs."
+      "title": "Increase Support for Life-saving Endocrine Transplantation Act"
     }
   ],
   "other_identifiers": [
@@ -154,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "N000190"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:53:18.689108Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

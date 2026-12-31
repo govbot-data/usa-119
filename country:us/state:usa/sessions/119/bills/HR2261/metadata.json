@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management",
+    "Intelligence activities, surveillance, classified information",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Strengthening Oversight of DHS Intelligence Act</strong></p><p>This bill increases privacy protections associated with Department of Homeland Security (DHS) intelligence information.&nbsp;</p><p>Specifically, the bill requires designated DHS officials to ensure that certain intelligence information is shared, stored, and disseminated in a manner consistent with the protection of civil rights, civil liberties, and privacy rights.</p><p>The bill also provides statutory authority for requirements for DHS to train intelligence personnel on civil rights, civil liberties, privacy rights, and privacy-related regulations and information practices. Such training must focus on those who disseminate information analyzed by DHS or who review such information for dissemination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -320,7 +330,8 @@
     ],
     "sponsor_bioguides": [
       "H001103"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -331,6 +342,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:34:15.317200Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

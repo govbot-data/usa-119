@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alabama",
+    "Commemorative events and holidays",
+    "Military facilities and property"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses recognition that the Air Force\u2019s Strategic Basing Action process complied with law and policy and was justified in identifying Huntsville, Alabama, as the preferred permanent location for Space Command Headquarters.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -116,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:34:20.689996Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

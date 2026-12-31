@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Chemical and biological weapons",
+    "Congressional oversight",
+    "Drug safety, medical device, and laboratory regulation",
+    "Infectious and parasitic diseases",
+    "Public contracts and procurement",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>DHS Biodetection Improvement Act</strong></p><p>This bill directs the Department of Homeland Security (DHS) to assess how it has utilized Department of Energy national laboratories and sites for research and development in carrying out DHS missions and to report to Congress a strategy for how DHS will conduct biodetection research and development in coordination with such laboratories and sites.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -233,7 +246,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +258,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:57:18.834519Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

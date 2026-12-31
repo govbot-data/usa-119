@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>No Argentina Bailout Act</strong></p><p>This bill prohibits the use of the Exchange Stabilization Fund (ESF) to provide financial support to Argentina. (The ESF is an emergency reserve fund of the Department of the Treasury originally used for the purpose of maintaining the fixed dollar exchange rate.&nbsp;In October 2025, Treasury announced U.S. financial support for Argentina, including a $20 billion currency swap line financed through the&nbsp;ESF.)</p><p>Specifically, the bill prohibits the use of the ESF to provide&nbsp;direct or indirect financial support to Argentina, including through the establishment of currency swap lines, the purchase of pesos or sovereign debt of Argentina, or the extension of any credit instrument. This prohibition terminates on December 10, 2027.</p><p>Any financial contract or instrument that was entered into before the bill's enactment and violates the prohibition must be sold or terminated&nbsp;within seven days of the bill's enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -259,7 +264,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -270,6 +276,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:09:07.214420Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Uzbekistan Normalized Trade Act</strong></p><p>This bill addresses trade between the United States and&nbsp;Uzbekistan.&nbsp;</p><p>Specifically, the bill authorizes the President to determine that&nbsp;Section 402 of the Trade Act of 1974 (commonly known as the Jackson-Vanik amendment) does not apply to Uzbekistan. The Jackson-Vanik amendment&nbsp;denies normal trade relations (NTR) status to some current and former&nbsp;nonmarket economy countries unless they comply with certain freedom-of-emigration requirements. Under a provision of this amendment, the President may&nbsp;extend NTR status to a country affected by the amendment by waiving the freedom-of-emigration requirements or determining that the country is not in violation of those requirements, subject to an annual review.&nbsp;Uzbekistan has received temporary NTR status since 1992.</p><p>Additionally, the bill authorizes the President to extend&nbsp;permanent NTR status to Uzbekistan.</p><p>The bill shall take effect on the date on which the President certifies to Congress that Uzbekistan has acceded to the Marrakesh Agreement Establishing the World Trade Organization (WTO) and is a WTO member.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "K000388"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:23:27.973582Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

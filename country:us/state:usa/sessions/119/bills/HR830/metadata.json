@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Criminal procedure and sentencing",
+    "Department of Justice",
+    "Drug trafficking and controlled substances",
+    "Government studies and investigations",
+    "International law and treaties",
+    "Licensing and registrations",
+    "Manufacturing",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Save Americans from the Fentanyl Emergency Act or the SAFE Act</strong></p><p>This bill&nbsp;permanently&nbsp;places fentanyl-related substances as a class into schedule I of the Controlled Substances Act. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act. Fentanyl-related substances are currently regulated under schedule I through a temporary order issued by the Drug Enforcement Administration. The temporary order expires on March 31, 2025.</p><p>It limits  mandatory minimum penalties for certain offenses involving fentanyl-related substances, establishes a process to deschedule or remove certain fentanyl-related substances that have a low potential for abuse, and allows federal courts to vacate or reduce sentences for convictions involving a fentanyl-related substance that is descheduled or moved to a schedule other than schedule I or II.</p><p>The bill establishes a new, alternative registration process for schedule I research. It also makes other changes to registration requirements for conducting research with controlled substances, including</p><ul><li>permitting a single registration for related research sites in certain circumstances,</li><li>waiving the requirement for a new inspection in certain situations, and</li><li>allowing a registered researcher to perform certain manufacturing activities with small quantities of a substance without obtaining a manufacturing registration.</li></ul><p>Finally, the bill requires the Government Accountability Office to analyze the implementation and impact of permanently placing fentanyl-related substances into schedule I of the Controlled Substances Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -253,7 +269,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -264,6 +281,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:31:12.982751Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6014",
-  "title": "A bill to amend the Housing and Community Development Act of 1974 to authorize grants to assist in redeveloping abandoned shopping centers, and for other purposes.",
+  "title": "GREATER Revitalization of Shopping Centers Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Grayfield Redevelopment and Economic Advancement Through Effective Repurposing and Revitalization of Shopping Centers Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend the Housing and Community Development Act of 1974 to authorize grants to assist in redeveloping abandoned shopping centers, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6014"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6014is/xml/BILLS-119s6014is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6014is/pdf/BILLS-119s6014is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +102,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:56:00Z",
     "text_extraction_latest_update": "2026-12-18T11:59:19.923348Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:56:00Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:56:00Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

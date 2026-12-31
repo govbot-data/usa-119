@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Infrastructure development",
+    "Metals",
+    "Mining"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Domestic Mining Act of 2025</strong></p><p>This bill provides statutory authority for federal agencies to expedite the environmental review of certain mining infrastructure projects.</p><p>Specifically, the bill permanently makes certain mining infrastructure projects eligible for expedited environmental review under the Fixing America's Surface Transportation Act (FAST Act).&nbsp;This provides statutory authority for similar authorities that were included in&nbsp;the rule titled <em>Adding Mining as a Sector of Projects Eligible for Coverage Under Title 41 of the Fixing America's Surface Transportation Act&nbsp;</em>and issued by the Federal Permitting Improvement Steering Council (Permitting Council) on January 8, 2021. </p><p>The bill also prohibits the Permitting Council from finalizing its proposed rule titled&nbsp;<em>Revising Scope of the Mining Sector of Projects That Are Eligible for Coverage Under Title 41 of the Fixing America\u2019s Surface Transportation Act </em>and issued on September 22, 2023. Among other modifications, the rule proposes to limit the types of mining projects that are eligible for the expedited environmental review process. Specifically, the proposed rule limits the expedited process to critical minerals mining projects.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -419,7 +428,8 @@
     ],
     "sponsor_bioguides": [
       "S001229"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -430,6 +440,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:46Z",
     "text_extraction_latest_update": "2026-12-12T15:33:41.255936Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

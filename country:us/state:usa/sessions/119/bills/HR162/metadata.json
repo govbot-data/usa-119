@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "First Amendment rights",
+    "Government employee pay, benefits, personnel management",
+    "Lawyers and legal services"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>First Amendment Accountability Act</strong></p><p>This bill creates a new federal cause of action for the deprivation of any rights, privileges, or immunities secured by the First Amendment by a federal employee acting under color of any statute, ordinance, custom, or usage of the United States.</p><p>The term <em>federal employee</em> means an individual, other than the President or Vice President, who occupies a position in the Executive Branch.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:42:59.267138Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

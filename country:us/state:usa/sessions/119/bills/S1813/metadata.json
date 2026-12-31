@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Charitable contributions",
+    "Elementary and secondary education",
+    "Income tax credits",
+    "Student aid and college costs",
+    "Tax-exempt organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>High-Quality Charter Schools Act</strong></p><p>This bill establishes a federal tax credit for 75% of the qualified contributions of cash or market securities made by an individual to an eligible charter school organization to create or expand the charter schools operated or managed by the organization. (Limitations apply.)</p><p>The bill limits the tax credit to the greater of $5,000 or 10% of the individual\u2019s adjusted gross income. The tax credit is not refundable, but any amount of the tax credit that exceeds an individual\u2019s tax liability for the tax year may be carried forward for up to five tax years.</p><p>Further, the bill establishes an annual $5 billion volume cap (which must be increased under certain circumstances) from which $10 million must be distributed to each state for allocation of the tax credit to&nbsp;individuals residing in the state. The remaining amount of the volume cap must be allocated to individuals on a first-come, first-serve basis. The bill requires the Internal Revenue Service (IRS)  to develop a system for tracking qualified contributions in real time.</p><p>Under the bill, an eligible charter school organization generally is required to spend all of the qualified contributions (less reasonable administrative expenses) within a certain amount of time. If the IRS determines that&nbsp;an organization has failed to meet such spending requirements, the tax credit is not allowed for contributions to the organization for one year after the date of the determination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -131,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:53:17.680294Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Postal service",
+    "State and local government operations",
+    "U.S. Postal Service"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Mandating Advisable and Informed Locations and Solutions Act"
+      "title": "To improve communication between the United States Postal Service and local communities relating to the relocation and establishment of Postal Service retail service facilities, and for other purposes."
     },
     {
       "note": "",
-      "title": "To improve communication between the United States Postal Service and local communities relating to the relocation and establishment of Postal Service retail service facilities, and for other purposes."
+      "title": "Mandating Advisable and Informed Locations and Solutions Act"
     }
   ],
   "other_identifiers": [
@@ -109,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:39:31.066876Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

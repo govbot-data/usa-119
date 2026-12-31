@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Energy storage, supplies, demand",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Clean Energy Demonstration Transparency Act of 2025</strong></p><p>This bill directs the Department of Energy (DOE) to submit and publish online semiannual reports on the status of certain clean energy demonstration projects that are managed or supported by DOE's Office of Clean Energy Demonstrations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -214,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "C001126"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -225,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:10:25.337835Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

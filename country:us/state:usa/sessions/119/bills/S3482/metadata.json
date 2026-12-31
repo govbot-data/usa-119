@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>First Step Implementation Act of 2025</strong></p><p>This bill relaxes federal sentencing laws for drug offenses in certain situations and for offenses committed by juveniles. It&nbsp;also requires the Department of Justice (DOJ) to establish procedures to ensure the prompt release and accuracy of employment-related background check records.</p><p>The bill</p><ul><li>allows certain reduced mandatory minimum sentences for drug offenses to be applied retroactively to offenders who committed their offenses on or before December 21, 2018;</li><li>permits a court, in certain circumstances, to grant safety valve relief (i.e., impose a sentence without regard to the statutory mandatory minimum penalty for certain drug offenses) for an otherwise eligible defendant who does not meet the requirement pertaining to criminal history;</li><li>permits a court to reduce a sentence imposed on a defendant convicted as an adult for an offense committed as a juvenile if the defendant has served at least 20 years of the sentence;</li><li>establishes a process to seal and expunge certain records of juvenile nonviolent offenses; and</li><li>requires DOJ to establish and enforce procedures to ensure that records exchanged for employment-related background checks are promptly released and accurate.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:31:34.985029Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

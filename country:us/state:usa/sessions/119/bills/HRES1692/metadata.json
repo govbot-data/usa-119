@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "This resolution provides for the consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -188,7 +193,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000311"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:13Z",
     "text_extraction_latest_update": "2026-12-12T20:12:47.198793Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:13Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:13Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

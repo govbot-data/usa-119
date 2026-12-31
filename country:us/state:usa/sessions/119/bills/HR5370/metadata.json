@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pathways to Health Careers Act</strong></p><p>This bill provides funding for, reauthorizes through FY2030, and makes a variety of changes to certain grants administered by the Department of Health and Human Services that provide education and training to low-income individuals for health care occupations, including by establishing a new competitive grant for projects designed to train low-income individuals in allied health professions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -249,7 +254,8 @@
     ],
     "sponsor_bioguides": [
       "D000096"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -260,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:10:43.472876Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

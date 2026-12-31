@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Natural Gas Tax Repeal Act</strong></p><p>This bill eliminates a program administered by the Environmental Protection Agency that provides support for reducing methane emissions from the oil and gas sector. It also repeals a charge on methane emissions from&nbsp;facilities that contain petroleum and natural gas systems and emit 25,000 metric tons or more of greenhouse gases per year.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -247,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:09:13.373700Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Montana",
+    "Rural conditions and development",
+    "Water resources funding",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill reauthorizes through FY2028 the planning, design, and construction of the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System, both located in Montana.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act reauthorizes through FY2028 the planning, design, and construction of the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System, both located in Montana.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -431,7 +445,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -442,6 +457,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:13Z",
     "text_extraction_latest_update": "2026-12-12T15:35:10.090415Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

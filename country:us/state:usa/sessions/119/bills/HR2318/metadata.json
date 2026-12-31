@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of the Interior",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Land use and conservation",
+    "Licensing and registrations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -95,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000381"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:31:16.957676Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

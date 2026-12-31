@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of a National For the Inspiration and Recognition of Science and Technology (FIRST) Robotics Day and its celebration around the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "F000454"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:44Z",
     "text_extraction_latest_update": "2026-12-12T16:20:29.418750Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:44Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:44Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

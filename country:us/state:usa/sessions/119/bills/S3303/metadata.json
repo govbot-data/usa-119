@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Community life and organization",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government information and archives",
+    "Health care coverage and access",
+    "Health information and medical records",
+    "Health promotion and preventive care",
+    "Internet, web applications, social media",
+    "Performance measurement",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' loans, housing, homeless programs",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -133,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:38:21.448457Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

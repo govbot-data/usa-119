@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Racial and ethnic relations",
+    "Religion",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Antisemitism on College Campuses Act</strong></p><p>This bill prohibits an institution of higher education (IHE) that participates in federal student aid programs from authorizing, facilitating, providing funding for, or otherwise supporting any event that promotes anti-Semitism on the IHE's campus.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -267,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:59:40.212349Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

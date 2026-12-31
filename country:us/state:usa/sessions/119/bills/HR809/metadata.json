@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securing America's Land from Foreign Interference Act</strong></p><p>This bill requires the President to take actions as necessary to prohibit members of the Chinese Communist Party (and entities owned, controlled, or influenced by the party) from purchasing real estate located in the United States, U.S. territories, or U.S. possessions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -216,7 +221,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -227,6 +233,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:42:18.943871Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Civil actions and liability",
+    "Climate change and greenhouse gases",
+    "Pollution liability",
+    "State and local government operations",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Foreign Emissions and Nonattainment Clarification for Economic Stability Act or the FENCES Act</strong></p><p>This bill modifies standards under the Clean Air Act to exempt states from penalties for emissions outside of the state\u2019s control.</p><p>The bill provides that certain&nbsp;nonattainment areas (i.e., those classified as severe or extreme for ozone or as serious for particulate matter) are not subject to sanctions for implementation plan deficiencies or for fees for failing to attain national ambient air quality standards (NAAQS)&nbsp;if the state demonstrates it would have avoided deficiencies or attained its standards but for emissions outside of its control (e.g., emissions from an exceptional event like a wildfire).&nbsp;A state must renew its demonstration at least once every five years for exemption from the sanctions or fees to continue to apply.</p><p>The bill specifies that an area within a state may not be designated as a&nbsp;nonattainment area regarding any new or revised NAAQS for a pollutant if the state demonstrates it would be in attainment but for emissions emanating from outside of the country, regardless of whether the emissions resulted from human activity.</p><p>For purposes of approving a state implementation plan or meeting certain NAAQS, current law provides that a state may demonstrate to the Environmental Protection Agency that but for emissions emanating from outside of the country, it would have attained applicable NAAQS by the attainment date for certain pollutants. The bill specifies that such emissions emanating from outside the country may include emissions that result from human activity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Foreign Emissions and Nonattainment Clarification for Economic Stability Act"
+      "title": "To amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Clean Air Act to clarify standards for emissions emanating from outside of the United States, and for other purposes."
+      "title": "Foreign Emissions and Nonattainment Clarification for Economic Stability Act"
     }
   ],
   "other_identifiers": [
@@ -446,7 +458,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -457,6 +470,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:58:17.125576Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

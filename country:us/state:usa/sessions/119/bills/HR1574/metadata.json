@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Realizing Engineering, Science, and Technology Opportunities by Restoring Exclusive Patent Rights Act of 2025 or the RESTORE Patent Rights Act of 2025</strong></p><p>This bill establishes a rebuttable presumption for injunctive relief in patent infringement cases. Specifically, if a court enters a final judgment finding infringement of a right secured by patent, the patent owner shall be entitled to a rebuttable presumption that the court should grant a permanent injunction with respect to that infringing conduct.</p><p>(In 2006, the U.S. Supreme Court held in&nbsp;<em>eBay&nbsp;v. MercExchange</em> that patent holders do not have an automatic right to a permanent injunction in a patent infringement case.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:40:13.901687Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

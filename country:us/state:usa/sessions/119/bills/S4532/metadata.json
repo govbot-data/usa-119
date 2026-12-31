@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Small Business Wildfire Smoke Recovery Act</strong></p><p>This bill includes smoke within the definition of a disaster for the purpose of providing economic injury disaster loans to small businesses, small agricultural cooperatives, and most private nonprofit organizations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -98,7 +103,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:55:42.370424Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

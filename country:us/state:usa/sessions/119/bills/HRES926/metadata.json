@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Realizing Equitable &amp; Sustainable Participation in Emerging Cannabis Trades Resolution or the RESPECT Resolution</strong></p><p>This resolution encourages states and localities to adopt best practices and take bold steps to address disparities in the cannabis marketplace and to address, reverse, and repair the effects of the war on drugs on communities of color. The resolution also expresses the sense that&nbsp;the President should direct the U.S. Mission to the United Nations and the Commission on Narcotic Drugs to seek to treat cannabis as a legal commodity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "C001125"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:25:39.939559Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aviation and airports",
+    "Department of Homeland Security",
+    "Family relationships",
+    "Military personnel and dependents",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Travel for Military Members Act</strong></p><p>This bill allows the Transportation Security Administration (TSA) to establish a pilot program to expedite access to security screening for traveling active-duty military personnel and accompanying family members.</p><p>In selecting airports to participate in the pilot program, TSA must give priority to airports in proximity to certain military installations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "B001325"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:30:02.001110Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "HIV/AIDS",
+    "Monuments and memorials",
+    "New York State"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -100,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:57:12.354508Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Burma",
+    "Foreign aid and international relief",
+    "Multilateral development programs",
+    "Sanctions"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>No New Burma Funds Act</strong></p><p>This bill requires the U.S. Executive Director at the International Bank for Reconstruction and Development (IBRD) to advocate and vote for a continued pause on IBRD disbursements and new financing commitments to Burma unless the Department of the Treasury determines this is not in the national interest.</p><p>The IBRD is one of the two major lending facilities of the World Bank and provides loans, guarantees, risk management products, and advisory services to middle-income countries and some creditworthy low-income countries. The World Bank paused disbursements and new financing to Burma after a 2021 military coup in that country.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -325,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -336,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:37:37.007678Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

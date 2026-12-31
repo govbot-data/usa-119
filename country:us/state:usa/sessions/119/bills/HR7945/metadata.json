@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Consumer affairs",
+    "Drug safety, medical device, and laboratory regulation",
+    "Food supply, safety, and labeling",
+    "Hazardous wastes and toxic substances",
+    "Product safety and quality",
+    "Research and development"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -365,7 +372,8 @@
     ],
     "sponsor_bioguides": [
       "M001225"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -376,6 +384,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T20:24:20.456085Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

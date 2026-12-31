@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Beyond the Box for Higher Education Act of 2026</strong></p><p>This bill requires the Department of Education to issue guidance and recommendations for institutions of higher education to remove criminal and juvenile justice questions from their admission applications.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -125,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:10Z",
     "text_extraction_latest_update": "2026-12-12T15:33:15.660893Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

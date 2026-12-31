@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Use Sovereignty To reduce Rx Act or the USTRx Act</strong></p><p>This bill establishes the role of Chief Pharmaceutical Trade Negotiator within the Office of the U.S. Trade Representative (USTR). The negotiator must conduct trade negotiations, enforce trade agreements relating to U.S. pharmaceutical products, and address acts, policies, or practices of high-income countries that adversely impact the market access of U.S. pharmaceutical manufacturers.</p><p>The USTR must annually compile a list of high-income countries based on official statistics of the International Bank for Reconstruction and Development of the World Bank. Based on that list, the negotiator must submit a report describing (1) such countries' actions and impacts relating to the pharmaceutical trade, and (2) the current status of any responsive actions taken by the United States.</p><p>The bill also requires the USTR to submit to Congress a plan to respond to certain adverse acts, policies, or practices of high-income countries that are related to the trade of pharmaceutical products.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to identify and take action against international trade practices of high income countries that unfairly exploit innovation by deviating from market-based policies and unfairly exploit United States innovation, and for other purposes."
+      "title": "Use Sovereignty To reduce Rx Act"
     },
     {
       "note": "",
-      "title": "Use Sovereignty To reduce Rx Act"
+      "title": "A bill to identify and take action against international trade practices of high income countries that unfairly exploit innovation by deviating from market-based policies and unfairly exploit United States innovation, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -110,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "S001232"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T17:39:42.045945Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

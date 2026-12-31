@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Foreign property",
+    "Human rights",
+    "Medical ethics",
+    "Organ and tissue donation and transplantation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Religion",
+    "Sanctions",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Falun Gong and Victims of Forced Organ Harvesting Protection Act</strong></p><p>This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability.</p><p>The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance.</p><p>The Department of State must report on the organ transplant policies and practices of China.</p><p>The requirement to impose sanctions under the bill terminates five years after the date of enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -200,6 +218,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:39Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:49Z"
       }
     }
   ],
@@ -418,7 +448,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -427,8 +458,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:39Z",
+    "logs_latest_update": "2026-12-31T13:57:49Z",
     "text_extraction_latest_update": "2026-12-22T13:19:42.773003Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

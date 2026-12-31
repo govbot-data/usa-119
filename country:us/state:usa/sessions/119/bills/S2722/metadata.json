@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Competitiveness, trade promotion, trade deficits",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Energy storage, supplies, demand",
+    "Infrastructure development",
+    "Life, casualty, property insurance",
+    "Marine and inland water transportation",
+    "Nuclear power",
+    "Oil and gas",
+    "Taiwan"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -191,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -202,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:37:41.574533Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

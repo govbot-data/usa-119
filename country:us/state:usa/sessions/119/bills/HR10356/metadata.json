@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Family services",
+    "Government information and archives",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Internet, web applications, social media",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Empowering Moms Act</strong></p><p>This bill provides statutory authority for <em>moms.gov</em>, a Department of Health and Human Services (HHS) website providing pregnant and postpartum women and women parenting young children with information on health- and family-related services, opportunities for assistance, and other support. HHS must update the website with location-specific search functions and provide grants to states for coordinating the identification of relevant resources. The bill prohibits the website from including resources offered by certain nonprofits that provide abortions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -209,7 +223,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:44Z",
     "text_extraction_latest_update": "2026-12-12T20:15:45.239038Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:44Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:44Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

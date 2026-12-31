@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional officers and employees",
+    "House of Representatives"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides that Kevin McCumber of Illinois is elected Clerk,&nbsp;William McFarland of Maryland is elected Sergeant-at-Arms, and Catherine Szpindor of Virginia is elected Chief Administrative Officer of the House of Representatives.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -124,7 +132,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001136"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:43:05.046255Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

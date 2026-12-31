@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Child health",
+    "Data collection, sharing, protection",
+    "Drug safety, medical device, and laboratory regulation",
+    "Genetics",
+    "Government information and archives",
+    "Hereditary and development disorders",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Performance measurement",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Newborn Screening Saves Lives Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 and revises several programs and activities relating to newborn screening for certain conditions and  diseases.</p><p>Among its changes, the bill reauthorizes and makes mandatory</p><ul><li>the Hunter Kelly Research Program at the National Institutes of Health, and</li><li>national surveillance activities conducted by the Centers for Disease Control and Prevention.</li></ul><p>The bill also provides statutory authority for current regulations that exempt federally funded research on non-identified newborn blood spots (i.e., residual blood samples used to screen for serious conditions) from regulations that govern research on human subjects. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -192,7 +209,8 @@
     ],
     "sponsor_bioguides": [
       "M001234"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +221,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:37:55.709895Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

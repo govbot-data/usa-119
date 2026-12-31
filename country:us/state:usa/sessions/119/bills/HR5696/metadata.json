@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian lands and resources rights",
+    "Land transfers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To improve Tribal self-governance by streamlining appraisals for on-reservation trust land acquisitions by Indian Tribes with self-governance realty programs."
+      "title": "Strengthening Tribal Real Estate Authority and Modernizing Land for Indigenous Nation Expansion Act"
     },
     {
       "note": "",
-      "title": "Strengthening Tribal Real Estate Authority and Modernizing Land for Indigenous Nation Expansion Act"
+      "title": "To improve Tribal self-governance by streamlining appraisals for on-reservation trust land acquisitions by Indian Tribes with self-governance realty programs."
     }
   ],
   "other_identifiers": [
@@ -113,7 +117,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000578"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:25:26.973404Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

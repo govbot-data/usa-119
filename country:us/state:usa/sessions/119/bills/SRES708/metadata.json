@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commodities markets",
+    "Government ethics and transparency, public corruption",
+    "Members of Congress",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -111,7 +116,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -122,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:45:59.343690Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

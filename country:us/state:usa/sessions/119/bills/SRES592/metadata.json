@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Food supply, safety, and labeling",
+    "Women in business",
+    "Women's employment"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution supports the designation of 2026 as the International Year of the Woman Farmer and recognizes the critical role of women in agriculture.</p><p>The resolution also encourages citizens to celebrate the impact these women have on the&nbsp;food systems and agricultural workforce of the United States by encouraging and empowering women to pursue careers in agriculture and cultivate leadership opportunities.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -476,7 +485,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -487,6 +497,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:56:38.452884Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

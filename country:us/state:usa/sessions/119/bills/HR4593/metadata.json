@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer affairs",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Saving Homeowners from Overregulation With Exceptional Rinsing Act or the SHOWER&nbsp;Act</strong></p><p>This bill&nbsp;provides statutory authority for a revised definition of showerhead for the purpose of federal&nbsp;water&nbsp;efficiency regulations. Specifically, the bill adopts&nbsp;<em></em>the&nbsp;definition of showerhead established by&nbsp;the American Society of Mechanical Engineers (ASME). The bill also requires the Department of Energy (DOE) to revise existing regulations to reflect the new definition.&nbsp;</p><p><a href=\"https://www.govinfo.gov/content/pkg/DCPD-202500457/pdf/DCPD-202500457.pdf\">Executive Order 14264</a> (titled <em>Maintaining Acceptable Water Pressure in Showerheads</em> and&nbsp;issued on April 9, 2025) directed DOE to rescind its regulatory definition of showerhead. This bill provides statutory authority for a new definition that replaces the rescinded regulations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -430,7 +438,8 @@
     ],
     "sponsor_bioguides": [
       "F000478"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -441,6 +450,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:41:46.027612Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

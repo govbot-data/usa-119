@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>John R. Lewis Voting Rights Advancement Act of </strong><strong>2025</strong></p><p>This bill establishes new criteria for determining which states and political subdivisions must obtain preclearance before changes to voting practices may take effect. Preclearance is the process of receiving preapproval from the Department of Justice (DOJ) or the U.S. District Court for the District of Columbia before making legal changes that would affect voting rights.</p><p>A state and all of its political subdivisions shall be subject to preclearance of voting practice changes for a 10-year period if, during the previous 25 years:</p><ul><li>15 or more voting rights violations occurred in the state; or</li><li>10 or more violations occurred, at least 1 of which was committed by the state itself.</li></ul><p>A political subdivision as a separate unit shall also be subject to preclearance for a 10-year period if three or more voting rights violations occurred there during the previous 25 years.</p><p>States and political subdivisions that meet certain thresholds regarding minority groups must preclear covered practices before implementation, such as redistricting.</p><p>States and political subdivisions must notify the public of changes to voting practices.</p><p>The bill authorizes DOJ to require states or political subdivisions to provide certain documents or answers to questions for enforcing voting rights.</p><p>The bill outlines factors courts must consider when hearing challenges to voting practices, such as the extent of any history of official voting discrimination in the state or political subdivision.</p><p>The bill also includes certain protections for election workers, polling places, and election infrastructure.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -512,7 +517,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -523,6 +529,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:39:18.881604Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Data to Save Moms Act</strong></p><p>This bill expands data collection and research on maternal morbidity and mortality among racial and ethnic minority groups.</p><p>Specifically, the bill adds requirements to certain grants awarded by the Centers for Disease Control and Prevention (CDC) for maternal mortality review committees. To the extent practicable, grant-funded committees must</p><ul><li>use the most up-to-date indicators of severe maternal morbidity;</li><li>review deaths caused by suicide, overdose, or other behavioral health conditions attributed to or aggravated by pregnancy or childbirth; and</li><li>consult with representatives of communities disproportionately affected by adverse maternal outcomes about nonclinical factors that may contribute to those outcomes.</li></ul><p>The CDC may also award grants to committees to increase their engagement with local communities, such as by bringing on community representatives as committee members.</p><p>Additionally, the Centers for Medicare &amp; Medicaid Services and the Agency for Healthcare Research and Quality must consult with stakeholders to review maternal health data collection processes and quality measures and make recommendations to improve them.</p><p>The Department of Health and Human Services must also support studies on adverse maternal health outcomes among American Indian and Alaska Native populations and other racial and ethnic minority groups.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -511,7 +516,8 @@
     ],
     "sponsor_bioguides": [
       "D000629"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -522,6 +528,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:28:49.451843Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill provides for the relief of Godfrey Oliver Wade."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -95,6 +100,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:16Z",
     "text_extraction_latest_update": "2026-12-12T17:19:54.772438Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:16Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:16Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

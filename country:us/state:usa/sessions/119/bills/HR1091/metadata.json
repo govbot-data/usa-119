@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Carried Interest Fairness Act of 2025</strong></p><p>This bill taxes income from carried interest at ordinary income tax rates and makes other changes related to carried interest. (Some exceptions apply.)</p><p>As background, a general partner in a private equity firm or hedge fund (typically structured as a partnership) generally receives a share of the profits from the assets managed by the general partner (known as carried interest). Under current law, carried interest is characterized (for federal tax purposes) as an interest in a partnership\u2019s capital and, thus, taxed at capital gains tax rates (which may be lower than the applicable ordinary income tax rates).&nbsp;</p><p>Under the bill, net capital gain and loss attributable to carried interest is recharacterized as ordinary income and loss and, thus, taxed at ordinary income tax rates. (Some exceptions apply.)</p><p>The bill also treats as ordinary the money (or fair market value of property) received by a partner in a sale or exchange of carried interest. (Thus, the bill extends what is known as the&nbsp;hot asset rule to include carried interest.)</p><p>Further, the bill deems distributions of carried interest by a partnership in exchange for interest in other partnership property a sale or exchange of such property and, thus, requires the partner to recognize ordinary gain on the distributed carried interest.</p><p>Finally, the bill imposes self-employment taxes on carried interest income.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "G000600"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:14:27.630490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

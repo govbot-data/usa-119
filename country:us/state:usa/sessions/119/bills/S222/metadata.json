@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Child health",
+    "Department of Agriculture",
+    "Elementary and secondary education",
+    "Food assistance and relief",
+    "Nutrition and diet"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Whole Milk for Healthy Kids Act of 2025</strong></p><p>This bill revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA).</p><p>Currently, schools participating in the program must provide milk that is consistent with the most recent Dietary Guidelines for Americans; USDA regulations require milk to be fat-free or low-fat and allow milk to be flavored or unflavored. The bill modifies these restrictions and instead permits schools to offer students whole, reduced-fat, low-fat, and fat-free flavored and unflavored milk. The milk that is offered may be organic or nonorganic.</p><p>Further, schools&nbsp;currently must provide a substitute for fluid milk, on receipt of a written statement from a licensed physician,&nbsp;for students whose disability restricts their diet. Under the bill, a parent or legal guardian may also provide the written statement.</p><p>In addition, schools currently participating in the program must provide meals that meet certain nutrition requirements;&nbsp;USDA regulations require that the average saturated fat content of the meals offered must be less than 10% of the total calories. Under the bill, fluid milk is excluded from the saturated fat content calculation; milk fat included in any fluid milk provided by the program must not be considered saturated fat for the purposes of measuring compliance with USDA regulations.</p><p></p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Whole Milk for Healthy Kids Act of 2025</strong></p><p>This act revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA) to allow schools to offer students&nbsp;whole and reduced-fat milk. The act also&nbsp;requires that local school food service personnel receive annual training and certification on food allergies.</p><p>The act permits schools to offer students whole, reduced-fat (2%), low-fat (1%), and fat-free flavored and unflavored milk. The milk that is offered may be organic or nonorganic. Currently, USDA regulations require milk to be&nbsp;fat-free or low-fat and allow milk to be flavored or unflavored.&nbsp;The act also removes the requirement that schools participating in the program&nbsp;must provide milk that is consistent with the most recent&nbsp;Dietary Guidelines for Americans.</p><p>The act also expands the nondairy beverages that are included in the program by allowing&nbsp;schools to offer all students nondairy beverages that are nutritionally equivalent to fluid milk and that meet nutritional standards established by USDA.</p><p>Further, schools currently must provide a substitute for fluid milk, on receipt of a written statement from a licensed physician, for students whose disability restricts their diet. Under the act, a parent or legal guardian may also provide the written statement.</p><p>In addition, the act excludes&nbsp;fluid milk from the saturated fat content calculation for school meals. Currently, schools participating in the program must provide meals that meet certain nutrition requirements;&nbsp;USDA regulations require that the average saturated fat content of the meals offered must be less than 10% of the total calories. Under the act, milk fat included in any fluid milk provided by the program must not be considered saturated fat for the purposes of measuring compliance with USDA regulations.</p><p>Finally, the program's mandatory training and certification for local school food service personnel&nbsp;must include&nbsp;a module on food allergies, including information on the best practices to prevent, recognize, and respond to food-related allergic reactions. Food service personnel must receive an annual certification to&nbsp;demonstrate competence in the food allergies training and other training modules that are&nbsp;provided.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -521,7 +537,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -532,6 +549,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:40:26.749156Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

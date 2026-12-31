@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural education",
+    "Agricultural marketing and promotion",
+    "Agricultural prices, subsidies, credit",
+    "Agricultural research",
+    "Food industry and services",
+    "Forests, forestry, trees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Supporting All Producers Act or the SAP Act</strong> <strong></strong></p><p>This bill directs the Department of Agriculture (USDA) to solicit input from maple industry stakeholders with respect to the research and education priorities of the maple industry for the Acer Access and Development Program (Acer). Specifically, the bill amends Acer to require USDA to consider the information provided through consultation with the maple industry when making program grants.</p><p>The bill also extends the program's authorization through FY2030.</p><p>As background, Acer provides competitive grants to states, tribal governments, and research institutions to support their efforts to promote the domestic maple syrup industry through activities&nbsp;associated with, among other things,&nbsp;the promotion of (1) research and education related to maple syrup production, and (2) natural resource sustainability in the maple syrup industry.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:46:35.655446Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

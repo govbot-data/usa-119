@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Family planning and birth control",
+    "Family relationships",
+    "Government employee pay, benefits, personnel management"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1056,7 +1060,8 @@
     ],
     "sponsor_bioguides": [
       "B001326"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1067,6 +1072,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:28:16.495698Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

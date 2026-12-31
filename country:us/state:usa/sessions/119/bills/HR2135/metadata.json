@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Geography and mapping",
+    "Government buildings, facilities, and property",
+    "Land transfers",
+    "Land use and conservation",
+    "New Mexico",
+    "Property rights"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "L000273"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:01:02.217470Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

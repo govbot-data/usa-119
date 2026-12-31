@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Government buildings, facilities, and property"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Federal Building Threat Notification Act</strong></p><p>This bill requires the General Services Administration (GSA) and the Federal Protective Service (FPS) to develop and disseminate emergency communication guidance for building facility security committees to use in life safety events that threaten federal buildings owned and operated by GSA under the protection of FPS. (<em>Life safety events</em> are events to which first responders deploy.)&nbsp;</p><p>The guidance must include best practices and protocols relating to (1) procedures to inform building tenants of threats to the building or its occupants, and (2) instructions for safety practices in response to threats or heightened risk to the building or its occupants.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "S001211"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:57:27.454709Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

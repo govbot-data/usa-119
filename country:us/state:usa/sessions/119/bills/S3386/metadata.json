@@ -6,8 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Child health",
+    "Department of Health and Human Services",
+    "Drug therapy",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Immigration status and procedures",
+    "Income tax credits",
+    "Intergovernmental relations",
+    "Medicaid",
+    "Poverty and welfare assistance",
+    "Sex, gender, sexual orientation discrimination",
+    "State and local finance",
+    "State and local government operations",
+    "Surgery and anesthesia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Health Care Freedom for Patients Act of 2025</strong></p><p>This bill allows certain individuals with health savings accounts (HSAs) to receive federal payments. It also restricts payments under Medicaid and the Children's Health Insurance Program (CHIP) regarding certain noncitizens and restricts coverage of gender-transition procedures.</p><p>Specifically, the bill provides funds for the Department of Health and Human Services to deposit payments into an individual\u2019s HSA during 2026-2027 if the individual has a bronze or catastrophic plan through a health insurance exchange, is between the ages of 18 and 64, and has income up to 700% of the federal poverty level (FPL). Individuals may receive $1,000 or $1,500 annually, depending on age.&nbsp;</p><p>The bill also provides funds, beginning in 2027, for&nbsp;cost-sharing reductions for certain individuals who have&nbsp;a silver plan and income up to 250% of the FPL.</p><p>Beginning in 2027, the bill allows any individual to enroll in a catastrophic plan. Currently, these plans are limited to those under the age of 30 or who have certain exemptions.</p><p>The bill also reduces the enhanced federal matching rate for the Medicaid expansion population in states that provide any health benefits for individuals who are not qualified aliens under federal law. The bill makes Medicaid and CHIP coverage of individuals while their status is being verified optional and conditions federal payment during this period on verification.&nbsp;</p><p>Finally, the bill prohibits exchange plans from covering gender-transition procedures as an essential health benefit and prohibits federal payment under Medicaid and CHIP for these procedures.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -182,7 +206,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +218,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:52:02.319783Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

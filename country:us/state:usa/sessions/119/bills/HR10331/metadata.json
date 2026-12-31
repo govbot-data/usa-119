@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Patient Navigation Assistance Act</strong></p><p>This bill requires state Medicaid programs to cover patient navigator services for enrollees.&nbsp;<em>Patient navigator services</em> are services that help link an individual with medical, social, logistical, financial, or other programs or services to address the individual's needs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000623"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-12T12:23:00Z",
     "text_extraction_latest_update": "2026-12-12T17:57:22.186008Z",
-    "text_extraction_from_logs_update": "2026-09-12T12:23:00Z"
+    "text_extraction_from_logs_update": "2026-09-12T12:23:00Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Criminal investigation, prosecution, interrogation",
+    "Internet, web applications, social media",
+    "Judicial procedure and administration",
+    "Right of privacy",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NDO Fairness Act</strong><br/>&nbsp;<br/>This bill increases the requirements the government must meet to obtain a nondisclosure order (NDO) under the Stored Communications Act (SCA).</p><p>The SCA generally prohibits providers of remote computing services or electronic communication services (providers) from disclosing stored electronic communications or records (e.g., emails) or information pertaining to customers or subscribers. However, the SCA authorizes the government seek a warrant, order, or subpoena to compel providers to disclose electronic communications or records or information pertaining to customers or subscribers during an investigation. Providers may notify customers and subscribers of the warrant, order, or subpoena unless the government obtains a court order\u2014an NDO\u2014that delays the notification.</p><p>This bill raises the standard the government must meet to obtain (or extend) an NDO. The bill also requires the court, before issuing an NDO, to issue a written determination that the standard was met based on specific and articulable facts, and to review the underlying warrant, order, or subpoena. </p><p>The bill requires NDOs to be narrowly tailored. It also limits their duration to 90 days for most investigations, though it permits a duration of up to one year for investigations pertaining to an offense involving child pornography or sexual exploitation of children.</p><p>Finally, the bill requires the Department of Justice to report annually on data related to NDOs, including the number of customers or subscribers targeted; applications for orders; orders granted, extended, or denied; and orders targeting members of the media or conduct related to certain protected activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -233,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T15:30:15.163607Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

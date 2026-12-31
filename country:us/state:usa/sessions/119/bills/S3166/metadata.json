@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Returning Unspent COVID Funds Act</strong></p><p>This bill rescinds certain unobligated funds that were provided to address COVID-19 and requires the funds to be used for deficit reduction.&nbsp;</p><p>Specifically, the bill rescinds unobligated funds that were provided by&nbsp;</p><ul><li>the American Rescue Plan Act of 2021;</li><li>Divisions M and N of the Consolidated Appropriations Act, 2021;</li><li>the Paycheck Protection Program and Health Care Enhancement Act;</li><li>the Coronavirus Aid, Relief, and Economic Security Act (CARES Act);</li><li>the Families First Coronavirus Response Act; and</li><li>the Coronavirus Preparedness and Response Supplemental Appropriations Act, 2020.</li></ul><p>Funds rescinded by this bill must remain in the Treasury to be used for the sole purpose of deficit reduction.</p><p>The bill allows the President to waive the required rescission for an account or program if a notice waiving the rescission for the account or program is submitted to&nbsp;the House Budget Committee and the Senate Finance Committee no later than 60 days after the enactment of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -138,7 +143,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +155,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:42:35.553542Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

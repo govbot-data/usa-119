@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Replacing Exploitative Partisan Estimates with Alternatives by Liquidating Congressional Budget Office Requirements or the REPEAL CBO Requirements Act</strong></p><p>This bill allows&nbsp;certain&nbsp;congressional committees to obtain cost estimates for legislation from private reputable accounting firms rather than the Congressional Budget Office (CBO).</p><p>Under current law, CBO is generally required to produce cost estimates for most bills that are reported by congressional committees. This bill allows chairs of congressional committees (except the appropriations committees) to obtain estimates for reported legislation from a private reputable accounting firm instead of&nbsp;CBO. Under the bill, a <em>private reputable accounting firm</em> means any of the 10 public accounting firms registered with the Public Company Accounting Oversight Board with the largest net revenue during the previous year.</p><p>If a committee chair obtains an estimate from a private accounting firm pursuant to this bill, (1) the estimate must be used for budget enforcement purposes, and (2) CBO may not prepare an estimate for the applicable measure.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:08:56.894031Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

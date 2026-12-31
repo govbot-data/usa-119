@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Providing Real-world Education and Clinical Experience by Precepting Tomorrow's Nurses Act or the PRECEPT Nurses Act</strong></p><p>This bill establishes a new, nonrefundable tax credit for eligible nurse preceptors, subject to limitations. The bill also requires the Internal Revenue Service (IRS) to report to Congress certain information about the tax credit for nurse preceptors.</p><p>Under the bill, a nonrefundable tax credit of $2,000 is allowed for an eligible nurse preceptor through 2032. An <em>eligible nurse preceptor</em> is defined as an individual who provides at least 200 certified hours of supervision and personalized experiential learning, training, instruction, and mentoring in the clinical practice of nursing to a nursing student, advanced practice registered nursing student, or newly hired licensed nurse in a community designated as a health professional shortage area.&nbsp;</p><p>The bill also requires the IRS to report to Congress</p><ul><li>the number of taxpayers that claim the tax credit for nurse preceptors each year and the geographic distribution of such taxpayers,</li><li>aggregated and averaged data on the preceptorships served by taxpayers as an eligible nurse preceptor, and</li><li>the effectiveness of the tax credit  in increasing the number of nurse preceptors in the United States.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to create a tax credit for nurse preceptors."
+      "title": "Providing Real-world Education and Clinical Experience by Precepting Tomorrow\u2019s Nurses Act"
     },
     {
       "note": "",
-      "title": "Providing Real-world Education and Clinical Experience by Precepting Tomorrow\u2019s Nurses Act"
+      "title": "To amend the Internal Revenue Code of 1986 to create a tax credit for nurse preceptors."
     }
   ],
   "other_identifiers": [
@@ -334,7 +339,8 @@
     ],
     "sponsor_bioguides": [
       "K000399"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -345,6 +351,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:06:11.354736Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

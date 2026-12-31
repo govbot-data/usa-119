@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Mammals",
+    "National symbols",
+    "Reptiles"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>National Fossil Act of 2026</strong></p><p>This bill designates the&nbsp;<em>Mammut americanum</em> (the American Mastodon) fossil as the national fossil mammal and the&nbsp;<em>Tyrannosaurus rex</em> fossil as the national fossil dinosaur.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "National Fossil Act"
+      "title": "To amend chapter 3 of title 36, United States Code, to designate the American mastodon as the national fossil mammal and the Tyrannosaurus rex as the national fossil dinosaur of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend chapter 3 of title 36, United States Code, to designate the American mastodon as the national fossil mammal and the Tyrannosaurus rex as the national fossil dinosaur of the United States, and for other purposes."
+      "title": "National Fossil Act"
     }
   ],
   "other_identifiers": [
@@ -357,7 +366,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -368,6 +378,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:56Z",
     "text_extraction_latest_update": "2026-12-12T16:42:31.521591Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:56Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Customs enforcement",
+    "Due process and equal protection",
+    "Evidence and witnesses",
+    "Government trust funds",
+    "Judicial procedure and administration",
+    "Lawyers and legal services",
+    "Legal fees and court costs",
+    "Property rights",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Our Letter Carriers Act of 2025</strong><br/><br/>This bill requires or authorizes certain actions related to the U.S. Postal Service (USPS).<br/><br/>The bill requires the Department of Justice to appoint an assistant U.S. attorney in each judicial district to coordinate and supervise the investigation and prosecution of various crimes related to postal services (for example, assault on a postal service employee, breaking into a post office, or obstruction of mails). <br/><br/>The bill also requires the U.S. Sentencing Commission to amend sentencing guidelines to provide that the assault or robbery of a postal employee shall be treated the same as the assault of a law enforcement officer.</p><p>Additionally, the bill authorizes appropriations for the USPS to install high security collection boxes and replace older versions of the universal mailbox key with electronic versions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -2175,7 +2194,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2186,6 +2206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:04:55.312666Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

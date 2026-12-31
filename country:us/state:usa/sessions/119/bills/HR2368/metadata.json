@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Raise the Age Act of 2025</strong></p><p>This bill establishes new restrictions on the sale or transfer of certain semiautomatic firearms to individuals under 21 years of age.</p><p>Specifically, this bill makes it unlawful for a licensed gun dealer, importer, manufacturer, or collector to sell or deliver a semiautomatic center-fire rifle or semiautomatic center-fire shotgun that has (or has the capacity to accept) an ammunition feeding device with a capacity of more than five rounds to an individual who the licensee knows or has reasonable cause to believe is under age 21.</p><p>The prohibition does not apply if the individual under age 21 is a full-time law enforcement officer or active-duty member of the Armed Forces.</p><p>The bill also requires the Federal Bureau of Investigation to report on the operation of its public access line, including a description of information sharing protocols and recommendations for improving such protocols.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1716,7 +1721,8 @@
     ],
     "sponsor_bioguides": [
       "I000058"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1727,6 +1733,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:04:27.022426Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

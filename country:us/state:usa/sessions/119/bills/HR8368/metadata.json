@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill provides $26.367 billion in FY2026 emergency funding for the Federal Emergency Management Agency's (FEMA's) Disaster Relief Fund.</p><p>The bill provides the funding to FEMA for the necessary expenses&nbsp;to&nbsp;carry out the Robert&nbsp;T. Stafford Disaster Relief and Emergency Assistance Act with respect to major disasters.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +99,8 @@
     ],
     "sponsor_bioguides": [
       "C001125"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:23:03.971479Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

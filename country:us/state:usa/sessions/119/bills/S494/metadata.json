@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Health promotion and preventive care",
+    "Medical research",
+    "Neurological disorders"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>National Plan for Epilepsy Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to establish a national plan, form an advisory council, and take other actions to address epilepsy. The requirements sunset on December 31, 2035.</p><p>Specifically, the bill requires&nbsp;HHS to carry out a National Plan for Epilepsy to prevent, diagnose, treat, and cure epilepsy. In carrying out the plan,&nbsp;HHS must implement activities such as coordinating research and services across all federal agencies and soliciting public comments.</p><p>Also,&nbsp;HHS must establish an Advisory Council on Epilepsy Research, Care, and Services. The advisory council must report to&nbsp;HHS and Congress every two years with an evaluation of federally funded efforts.</p><p>Additionally,&nbsp;HHS must annually report to Congress with recommended actions based on its assessments of the nation\u2019s progress on epilepsy. </p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>National Plan for Epilepsy Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to review and update existing federal activities relating to epilepsy research, prevention, diagnosis, and treatment to address knowledge gaps and improve health outcomes. HHS&nbsp;must regularly convene and solicit input from other federal agencies and stakeholders, as appropriate, to inform the review. HHS&nbsp;must report on the findings of the review, including recommendations for changes to existing programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -200,6 +216,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:37Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:50Z"
       }
     }
   ],
@@ -550,7 +578,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -559,8 +588,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:37Z",
+    "logs_latest_update": "2026-12-31T13:57:50Z",
     "text_extraction_latest_update": "2026-12-22T13:22:47.788220Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Extreme Risk Protection Order Act of 2026</strong></p><p>This bill authorizes and establishes procedures for federal courts to issue federal extreme risk protection orders. Additionally, the bill establishes grants to support the implementation of extreme risk protection order laws at the state and local levels, extends federal firearms restrictions to individuals who are subject to extreme risk protection orders, and expands related data collection.</p><p>Extreme risk protection order laws, or red flag laws, generally allow certain individuals (e.g., law enforcement officers or family members) to petition a court for a temporary order that prohibits an at-risk individual from purchasing and possessing firearms.</p><p>Among its provisions, the bill</p><ul><li>authorizes a family or household member, or a law enforcement officer, to petition for a federal extreme risk protection order with respect to an individual who poses a risk to themselves or others;</li><li>directs the Department of Justice to establish a grant program to help states, local governments, Indian tribes, and other entities implement extreme risk protection order laws;</li><li>extends federal restrictions on the receipt, possession, shipment, and transportation of firearms and ammunition to individuals who are subject to extreme risk protection orders; and</li><li>requires the Federal Bureau of Investigation to compile records from federal, tribal, and state courts and other agencies that identify individuals who are subject to extreme risk protection orders.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1125,7 +1130,8 @@
     ],
     "sponsor_bioguides": [
       "M001208"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1136,6 +1142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:02:18.630236Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

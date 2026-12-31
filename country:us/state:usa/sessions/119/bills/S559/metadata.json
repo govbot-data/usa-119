@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>American Investment in Manufacturing and Main Street Act or the AIMM Act</strong></p><p>This bill increases the amount of interest expenses a business may claim as a tax deduction by permanently excluding tax deductions for depreciation, amortization, or depletion from adjusted taxable income for purposes of calculating the limit on the business interest tax deduction.</p><p>As background, a business may deduct interest expenses in the tax year such expenses are paid or accrued. However, the business interest tax deduction is limited to the sum of the business\u2019s interest income for tax year, 30% of the business\u2019s adjusted taxable income, and the business\u2019s floor-plan financing interest. (Some exceptions apply.) For tax years after 2021, adjusted taxable income includes tax deductions for depreciation, amortization, or depletion, which has the effect of lowering adjusted taxable income and generally decreasing the amount of interest expenses that a business may&nbsp;deduct.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:19:17.685250Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

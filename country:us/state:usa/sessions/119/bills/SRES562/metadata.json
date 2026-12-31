@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses Senate recognition that ozone pollution can cause lung disease, asthma attacks, cardiovascular problems, and reproductive issues. Further, it expresses the sense of the Senate that the Environmental Protection Agency should act to reduce smog pollution.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:19:30.020131Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

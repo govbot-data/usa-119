@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Take Care of America's Veterans Act</strong></p><p>This bill addresses veterans\u2019 benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP).</p><p>The bill modifies various compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, and (4) establishing a supplemental monthly allowance for certain disabled veterans.</p><p>The bill also addresses VA education and training benefits, including by (1) modifying which independent study programs are covered under veterans\u2019 educational assistance benefits, (2) requiring Transition Assistance Program counseling to include a presentation about VA benefits, and (3) increasing the housing allowance rate for individuals pursuing apprenticeships.</p><p>The bill revises health care provisions, including by (1) expanding support and assistance provided to family caregivers, (2) extending the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program, and (3) expanding the scope of VA mental health research.</p><p>Among other elements, the bill</p><ul><li>revises VA disability ratings for sleep apnea and tinnitus;</li><li>expands eligibility for a memorial headstone or marker for the spouse, surviving spouse, child, or dependent of a veteran or member of the Armed Forces;</li><li>addresses the administration of the VCCP and codifies the eligibility standards;</li><li>establishes a standardized screening process for priority or routine admission to certain mental health care programs; and</li><li>addresses VA personnel, hiring, and infrastructure matters.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
+      "title": "Veterans Infrastructure and Transformation Act of 2026"
     },
     {
       "note": "",
-      "title": "Veterans Infrastructure and Transformation Act of 2026"
+      "title": "A bill to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs."
     },
     {
       "note": "",
@@ -362,7 +367,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -373,6 +379,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:44:36.898522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

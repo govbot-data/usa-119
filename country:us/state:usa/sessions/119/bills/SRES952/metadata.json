@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Art, artists, authorship",
+    "Commemorative events and holidays",
+    "Government buildings, facilities, and property",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +97,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-12-12T18:51:36.090788Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

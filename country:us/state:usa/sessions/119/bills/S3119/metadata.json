@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Housing supply and affordability",
+    "Military medicine",
+    "Military personnel and dependents",
+    "Veterans' loans, housing, homeless programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fisher House Availability Act of 2025</strong></p><p>This bill expands eligibility for temporary lodging at a Fisher House to additional individuals receiving medical care or treatment at a Department of Veteran Affairs (VA) or non-VA facility or those accompanying individuals receiving such treatment. (Fisher Houses are where the VA furnishes no-cost lodging to veterans and others when receiving treatment or accompanying an individual receiving treatment.)</p><p>Specifically, the bill authorizes the VA to provide lodging at a Fisher House on a space-available basis to</p><ul><li>members of the Armed Forces, regardless of duty status, or any individual on active duty (i.e., eligible individuals) who must travel a significant distance to receive care or services;</li><li>family members and others accompanying such eligible individuals to receive care or services;</li><li>veterans, members of a veteran's family, and others who must travel a significant distance for a member of a veteran's family to receive care or services; and</li><li>eligible individuals, members of an eligible individual\u2019s family, and others who must travel a significant distance for a member of an eligible individual\u2019s family to receive care or services.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -129,7 +140,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:34:37.381601Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

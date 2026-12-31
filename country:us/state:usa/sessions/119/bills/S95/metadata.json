@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military facilities and property",
+    "South Carolina"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Parris Island Protection Act</strong></p><p>This bill prohibits the use of federal funds to close or realign Marine Corps Recruit Depot, Parris Island in South Carolina, or to conduct any planning or other activity related to such closure or realignment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "G000359"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:39:16.277953Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

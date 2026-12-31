@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Farmland",
+    "Land use and conservation",
+    "Mammals",
+    "Pest management",
+    "State and local government operations",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nutria Eradication and Control Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 the Nutria Eradication and Control Act of 2003, which allows the Department of the Interior to provide financial assistance to states for (1)&nbsp;eradicating or controlling nutria, and (2) restoring marshland damaged by nutria.&nbsp;Nutria are invasive, semi-aquatic rodents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -241,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "H001090"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -252,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:47:50.761349Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

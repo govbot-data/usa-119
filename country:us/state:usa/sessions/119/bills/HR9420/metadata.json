@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reproductive Health Care Training Act of 2026&nbsp;</strong></p><p>This bill establishes a grant program that supports training for providers of abortion care.</p><p>Specifically, the Health Resources and Services Administration must award grants to health professional schools, academic health centers, or other nonprofit health care safety net providers to support training in abortion care, if such training is authorized in the state in which they are located.&nbsp;Funds may be used to train students, residents, and advanced practice clinicians in abortion care and to connect them to appropriate entities to provide such care, among other activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:07:42.993397Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

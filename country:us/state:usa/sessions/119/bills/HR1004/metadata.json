@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Marriage and family status",
+    "Military personnel and dependents",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Love Lives On Act of 2025</strong></p><p>This bill extends entitlement for various benefit programs and services for surviving spouses of deceased members of the Armed Forces or veterans.</p><p>The bill provides that the remarriage of a surviving spouse must not bar the furnishing of dependency and indemnity compensation or special pension benefits to such spouse.</p><p>Additionally, the Department of Defense may not terminate the payment of an annuity for a surviving spouse under the Survivor Benefit Plan solely because the surviving spouse remarries.</p><p>The bill also expands the definition of a dependent under TRICARE to include a remarried widow or widower whose subsequent marriage has ended due to death, divorce, or annulment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1802,7 +1811,8 @@
     ],
     "sponsor_bioguides": [
       "H001067"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1813,6 +1823,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:30:58.989517Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Promoting Agriculture Safeguards and Security Act or the</strong> <strong>PASS Act</strong></p><p>This bill establishes requirements to address the national security risk to the U.S. agricultural sector.</p><p>Specifically, the bill prohibits foreign persons (i.e., individuals or entities)&nbsp;who are acting on behalf of China, Russia, Iran, or North Korea from engaging in certain transactions that would result in the person (1) purchasing or leasing&nbsp;U.S. agricultural land near a military installation or another facility or property that is sensitive for national security reasons, or (2) controlling a U.S. agricultural company.&nbsp;The prohibition does not apply if a party to the transaction voluntarily chooses to abandon the transaction. The President may waive this prohibition, on a case-by-case basis, if the waiver is in the national interest. </p><p>The bill also places the Secretary of Agriculture on the Committee on Foreign Investment in the United States (CFIUS)&nbsp;with respect to transactions (1) related to the purchase of agricultural land or agricultural biotechnology, or (2) otherwise related to the U.S. agricultural industry. The bill also requires&nbsp;CFIUS to review certain transactions involving investments by foreign persons in U.S. agricultural land.</p><p>The&nbsp;President must direct the issuance of regulations to implement these changes. The regulations must take effect not later than one year after&nbsp;the bill's enactment.</p><p>Further,&nbsp;the prohibitions and requirements in&nbsp;this bill (1)&nbsp;take effect 30 days after the effective date of the regulations; and (2)&nbsp;apply to any covered transactions that are proposed, pending, or completed on or after the effective date.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Promoting Agriculture Safeguards and Security Act"
+      "title": "A bill to amend the Defense Production Act of 1950 to require the Committee on Foreign Investment in the United States to review and prohibit certain transactions relating to agriculture."
     },
     {
       "note": "",
-      "title": "A bill to amend the Defense Production Act of 1950 to require the Committee on Foreign Investment in the United States to review and prohibit certain transactions relating to agriculture."
+      "title": "Promoting Agriculture Safeguards and Security Act"
     }
   ],
   "other_identifiers": [
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:55:50.450554Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

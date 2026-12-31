@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional oversight",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill takes approximately 860 acres of&nbsp;land in Riverside County, California, into trust for the benefit of the&nbsp;Pechanga Band of Indians. The land is currently&nbsp;administered by the Bureau of Land Management.</p><p>The land taken into trust shall be (1) part of the tribe's reservation; (2) maintained as an open space; and (3) used only for purposes consistent with the maintenance of the land as open space and for the protection, preservation, and maintenance of the archaeological, cultural, and wildlife resources on the land. Further, the bill prohibits gaming on the land.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -414,7 +425,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -425,6 +437,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:33Z",
     "text_extraction_latest_update": "2026-12-22T13:21:33.534409Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Insurance industry and regulation",
+    "Public-private cooperation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Insure Cybersecurity Act of 2025</strong></p><p>This bill requires the National Telecommunications and Information Administration (NTIA) to establish a working group on cyber insurance policies. Under the bill, these are defined as policies that offer coverage for losses, damages, and costs incurred due to cyberattacks and related incidents.</p><p>The working group is directed to analyze and address issues in the cyber insurance market facing both insurers and their customers. Specifically, the working group must develop information for customers on how to effectively evaluate policy options, and for insurers on how to clearly communicate with customers regarding policy provisions.</p><p>Additionally, the working group is directed to analyze and explain in layman\u2019s terms</p><ul><li>terminology commonly used in cyber insurance policies, including terminology used to include or exclude coverage for losses from cyber incidents;</li><li>how common policy provisions correspond to cyber incidents and potential responses, including ransomware and potential ransom payments; and</li><li>constraints faced by insurers&nbsp;in covering higher losses in cyber risk areas, such as reputational damage and loss of&nbsp;intellectual property.</li></ul><p>At the conclusion of the working group's term, NTIA must publish and disseminate informative resources for cyber insurance stakeholders, including any recommendations formulated by the working group.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -165,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "H000273"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:04:50.727327Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

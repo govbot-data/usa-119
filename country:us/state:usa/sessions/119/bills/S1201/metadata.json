@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Strengthening Immigration Procedures Act of 2025</strong></p><p>This bill allows an individual to raise a claim of ineffective assistance of counsel with respect to an immigration matter, including any matter concerning a non-U.S. national (<em>alien </em>under federal law)&nbsp;pending before the Department of Homeland Security or the Department of Justice. This claim must be based on allegations of deficient performance by the individual\u2019s prior counsel and that the deficient performance prejudiced the immigration proceeding.</p><p>The bill applies to any immigration case or proceeding that is pending as of the date of enactment, has commenced after the date of enactment, or is fully adjudicated before the date of enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T19:56:02.781392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Food assistance and relief",
+    "Nutrition and diet"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates the week beginning on March 16, 2025, as National CACFP Week. It also recognizes the role of the Child and Adult Care Food Program (CACFP) in improving the health of the children and adults in child care centers, family day care homes, emergency shelters, adult day care facilities, and after-school care in the United States by providing nutritious meals and snacks.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -110,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T20:00:05.217027Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

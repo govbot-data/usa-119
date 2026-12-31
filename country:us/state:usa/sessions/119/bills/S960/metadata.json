@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "U.S. Sentencing Commission",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><b>Justice for Murder Victims Act</b></p> <p>This bill allows a prosecution to be instituted for any federal homicide offense without regard to the time that elapsed between the act or omission that caused the death of the victim and the death of the victim. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -176,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:33:52.620569Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

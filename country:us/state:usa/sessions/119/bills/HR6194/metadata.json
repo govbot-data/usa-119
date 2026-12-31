@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Contracts and agency",
+    "Sanctions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Americans from Russian Litigation Act of 2025</strong></p><p>This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts. The prohibition applies if (1) the foreign judgment or arbitration award arose from a claim where actions to comply with U.S. sanctions impeded the performance of a contract, or (2) the foreign court or tribunal asserted jurisdiction based on the imposition of U.S. sanctions or export controls (or a foreign law enacted in response to U.S. sanctions or export controls).</p><p>The bill provides an exception for the federal government, which may continue to file these claims.</p><p>The general prohibition established by this bill applies to claims that are pending on or after this bill's date of enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -191,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "H001095"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -202,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:27:54.238417Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

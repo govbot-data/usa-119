@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Farm Ownership Improvement Act</strong></p><p>This bill directs the Department of Agriculture (USDA) to establish a pilot program to implement a pre-qualification or pre-approval process for farmers and ranchers for direct farm ownership loans. As background, the Farm Service Agency Direct Loan Program provides Farm Ownership Loans to farmers and ranchers for the purchase and development of farm property.</p><p>Under the five-year pilot program, USDA must prioritize outreach to organizations that have demonstrated engagement with beginning farmers or ranchers.</p><p>In addition, USDA may make use of alternative methods, including financial benchmarking, to reliably evaluate the financial viability of a participant in the pilot program and the likelihood of repayment of the applicable loan.</p><p>USDA must submit an annual report to Congress on the pilot program, which must include a description of the program's performance outcomes and a recommendation as to the pilot program's value.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "W000800"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:58:11.345557Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

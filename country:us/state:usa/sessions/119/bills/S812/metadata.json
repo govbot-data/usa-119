@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill requires the Department of Veterans Affairs (VA) to ensure that a veteran may obtain a physical copy of the form needed for travel reimbursements at any VA medical facility or, upon request, by mail. The VA must also ensure a veteran may submit the form to any VA medical facility in person or by mail. Such medical facilities must evaluate the form and process any claim associated with the form.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -170,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:49:30.840750Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,16 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aquatic ecology",
+    "Environmental assessment, monitoring, research",
+    "Environmental health",
+    "Environmental technology",
+    "Food supply, safety, and labeling",
+    "Great Lakes",
+    "Hazardous wastes and toxic substances",
+    "Higher education",
+    "Lakes and rivers",
+    "Marine and coastal resources, fisheries",
+    "Marine pollution",
+    "Research administration and funding",
+    "State and local government operations",
+    "Water quality",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Harmful Algal Bloom and Hypoxia Research and Control Amendments Act of 2025</strong></p><p>This bill extends through FY2030 and modifies the Harmful Algal Bloom and&nbsp;Hypoxia Research and Control Act to address algal blooms and hypoxia (deficiency of oxygen) in U.S. marine, estuarine, and freshwater systems. Harmful algal blooms are high concentrations of algae that may create nuisance or toxic conditions that are harmful to humans, animals, aquatic ecosystems, and the economy.</p><p>The bill directs the Inter-Agency Task Force on Harmful Algal Blooms and Hypoxia to submit to Congress an action strategy for harmful algal blooms at least once every five years. The bill also expands the task force's membership&nbsp;to include the Department of Energy.</p><p>The bill also expands the duties of the National Oceanic and Atmospheric Administration (NOAA) under the National Harmful Algal Bloom and Hypoxia program. NOAA must also carry out a variety of activities related to monitoring, predicting, preventing, mitigating, and responding to marine, coastal, and Great Lakes harmful algal bloom and hypoxia events. For example, NOAA must establish&nbsp;(1) a national network of observing systems for monitoring, detecting, and forecasting harmful algal blooms; and (2) a national-level incubator program to increase the number of strategies, technologies, and measures available to prevent, mitigate, and control harmful algal blooms.</p><p>Additionally, the Environmental Protection Agency must develop and enhance operational freshwater harmful algal bloom monitoring, observing, and forecasting programs in lakes, rivers, and reservoirs and carry out other activities related to researching freshwater harmful algal blooms and hypoxia events.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Harmful Algal Blooms and Hypoxia Research and Control Act of 1998 to address harmful algal blooms, and for other purposes."
+      "title": "A bill to amend the Harmful Algal Bloom and Hypoxia Research and Control Act of 1998 to address harmful algal blooms, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Harmful Algal Bloom and Hypoxia Research and Control Act of 1998 to address harmful algal blooms, and for other purposes."
+      "title": "A bill to amend the Harmful Algal Blooms and Hypoxia Research and Control Act of 1998 to address harmful algal blooms, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -375,7 +396,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -386,6 +408,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:27:39.847268Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

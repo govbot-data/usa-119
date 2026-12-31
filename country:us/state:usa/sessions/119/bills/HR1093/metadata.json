@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Natural Disaster Property Protection Act of 2025 </strong></p><p>This bill increases to $5,000 (from $600) the dollar threshold at which a person engaged in a trade or business is required to file an information return (for federal tax purposes) reporting certain payments related to a natural disaster or extreme weather.</p><p>Under current law, a person engaged in a trade or business (including a corporation, company, partnership, association, individual, estate, and trust) is required to file an information return for certain payments made during the tax year to another person (but generally not to a corporation) if such payments total (in the aggregate) $600 or more (information reporting threshold). Such payments are reported on the IRS Form 1099 series. Specifically, payments made to nonemployees in exchange for services are reported on IRS Form 1099-NEC (nonemployee compensation). (Some exceptions apply.)</p><p>Under the bill, the information reporting threshold increases to $5,000 for (1) expenses incurred to mitigate the risk of damage to real property that may result from a natural disaster or extreme weather, and (2) expenses incurred to repair damage to real property caused by a natural disaster or extreme weather.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:42:15.202277Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

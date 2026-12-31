@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Hot Foods Act of 2025 </strong></p><p>This bill expands the Supplemental Nutrition Assistance Program (SNAP) to permit the use of SNAP benefits to purchase hot foods or hot food products ready for immediate consumption.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -212,7 +217,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +229,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:48:23.144192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

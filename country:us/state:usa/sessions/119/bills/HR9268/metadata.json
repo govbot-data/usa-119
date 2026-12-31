@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Banking and financial institutions regulation",
+    "Consumer affairs",
+    "Currency",
+    "Department of the Treasury",
+    "Digital media",
+    "Federal preemption",
+    "Fraud offenses and financial crimes",
+    "Inflation and prices",
+    "Licensing and registrations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -108,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:54:26.861269Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

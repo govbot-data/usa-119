@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Africa",
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Elections, voting, political campaign regulation",
+    "Europe",
+    "Federal officials",
+    "Foreign aid and international relief",
+    "Foreign loans and debt",
+    "Human rights",
+    "Presidents and presidential powers, Vice Presidents",
+    "Rule of law and government transparency",
+    "Russia",
+    "Sanctions",
+    "Tanzania"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -163,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T15:54:39.334338Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

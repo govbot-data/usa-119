@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong></strong>This bill requires the&nbsp;Department of Agriculture (USDA) to establish the Expanding Childcare in Rural America Initiative to&nbsp;prioritize certain loans and grants that address&nbsp;childcare in rural areas. Under the bill, childcare includes eligible programs that provide quality care and early education for children who have not yet entered first grade.</p><p>Under the initiative, USDA must give priority to applicants that propose to use certain&nbsp;loans or grants to address the availability, quality, or costs of childcare in rural areas.&nbsp;In addition, USDA must&nbsp;ensure a balanced geographical distribution of the benefits.</p><p>USDA must conduct a comprehensive quantitative and qualitative evaluation of the projects carried out under the initiative and submit a report to Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -116,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:22:59.902848Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

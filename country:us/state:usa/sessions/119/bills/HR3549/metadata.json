@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Critical Businesses Preparedness Act</strong></p><p>This bill establishes a new tax credit, as part of the general business tax credit, for a percentage of the costs for&nbsp;certain businesses that are critical in the aftermath of a flood or hurricane to purchase and install an electric generator. </p><p>Specifically, under the bill, hospitals, nursing homes, grocery stores, gas stations, and other businesses determined to be critical in the aftermath of a flood or hurricane are allowed a tax credit for 30% of the costs paid (or incurred) to purchase and install an electric generator in an area at high risk of flooding or hurricanes.</p><p>The bill requires taxpayers to reduce the basis (cost for federal tax purposes) of an electric generator by the amount for which the tax credit is claimed. Further, taxpayers may not claim other federal tax benefits in addition to the&nbsp;tax credit for the same electric generator expenses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000603"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:49:03.120012Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

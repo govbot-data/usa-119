@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Veterans Affairs",
+    "Federal preemption",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Lawyers and legal services",
+    "Legal fees and court costs",
+    "User charges and fees",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -675,7 +689,8 @@
     ],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -686,6 +701,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T20:22:44.466562Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

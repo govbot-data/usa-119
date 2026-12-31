@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cybersecurity in Agriculture Act of 2025</strong></p><p>This bill directs the National Institute of Food and Agriculture (NIFA) to establish an agriculture cybersecurity program.</p><p>Under the program,&nbsp;NIFA must provide grants to or enter into cooperative agreements with eligible&nbsp;colleges or universities. These institutions must&nbsp;establish a network of five Regional Agriculture Cybersecurity Centers to carry out research, development, and education on agriculture cybersecurity related to seed agriculture, horticulture, animal agriculture, and the agriculture supply chain.</p><p>An eligible college or university must have programs in food and agriculture sciences and cybersecurity that coordinate regional industry partners, cooperatives, government authorities, and other stakeholders to (1) strengthen security, privacy, and resiliency; (2) bolster the independent networks; and (3) develop a skilled workforce.</p><p>The program must also establish a national network of such regional centers and designate one college or university to coordinate the national network's activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:04:50.996817Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

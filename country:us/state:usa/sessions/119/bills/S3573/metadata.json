@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Indian claims",
+    "Indian lands and resources rights",
+    "New Mexico"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -118,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:24Z",
     "text_extraction_latest_update": "2026-12-12T15:40:17.576939Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:24Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:24Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

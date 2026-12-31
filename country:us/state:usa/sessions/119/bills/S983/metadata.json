@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health technology, devices, supplies",
+    "Hearing, speech, and vision care",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Hearing Device Coverage Clarification Act</strong></p><p>This bill requires the Centers for Medicare &amp; Medicaid Services to specify that implanted active middle ear hearing devices are prosthetics (not hearing aids) and are covered under Medicare.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:41:40.080792Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

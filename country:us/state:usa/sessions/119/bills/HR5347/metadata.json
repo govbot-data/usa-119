@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Government information and archives",
+    "Health care quality",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Care Efficiency Through Flexibility Act</strong></p><p>This bill delays certain requirements relating to the reporting of quality measures by accountable care organizations (ACOs) under the Medicare Shared Savings Program. It also requires the Centers for Medicare &amp; Medicaid Services (CMS) to establish a pilot program that tests alternative digital reporting methods for ACOs.</p><p>The Medicare Shared Savings Program enables ACOs to receive payments for savings stemming from care coordination and management. In 2024, the CMS issued a rule requiring ACOs to report on quality measures using a certain electronic system beginning in 2025.&nbsp;</p><p>The bill allows ACOs to continue to use prior methods of reporting quality measures through 2029. Additionally, the CMS must establish a pilot program to test other digital reporting methods from 2028-2032; ACOs that participate in the pilot program are exempt from using other methods. The CMS must publicly post an analysis of the program and any related recommendations for using the tested methods.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "B001260"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:38:45.045102Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

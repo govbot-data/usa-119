@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Evidence and witnesses",
+    "Federal appellate courts",
+    "Federal district courts",
+    "Judicial procedure and administration",
+    "Photography and imaging",
+    "Sound recording",
+    "Supreme Court",
+    "Television and film"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Sunshine in the Courtroom Act of 2025</strong></p><p>This bill establishes a framework to allow federal court proceedings\u2014in district courts, in circuit courts, and at the Supreme Court\u2014to be photographed, recorded, broadcast, or televised. Specifically, it authorizes the presiding judge to permit media coverage of court proceedings, subject to requirements and limitations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -178,7 +193,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -189,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:53:23.246220Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

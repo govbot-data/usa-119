@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Constitution and constitutional amendments",
+    "U.S. Capitol",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -267,7 +271,8 @@
     ],
     "sponsor_bioguides": [
       "S000168"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +283,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:59:34.399418Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

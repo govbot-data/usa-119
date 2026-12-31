@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Land use and conservation",
+    "New Mexico"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Albuquerque Indian School Act of 2025</strong></p><p>This bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico. (These three tracts of land were historically part of the Albuquerque Indian School, which was an Indian boarding school until 1981.)</p><p>The land is currently administered by the General Services Administration (GSA). Within 90 days of this bill's enactment, the GSA must (1) relocate all federal tenants on the land, and (2) transfer administrative jurisdiction over the land to the Department of the Interior.</p><p>Within 90 days after the relocation of federal tenants and transfer of administrative jurisdiction, the bill requires (1) Interior to take the land into trust for the benefit of the 19 Pueblos, and (2) the federal government to convey its ownership interests in buildings and other structures located within Tract 1 to the Indian Pueblo Cultural Center to own in fee. (Tract 1, which is approximately 3.57 acres, contains a warehouse that is 76,682 square feet.)</p><p>The bill requires the land taken into trust to be used for the educational, health, cultural, business, and economic development of the 19 Pueblos. Further, the land must remain subject to existing private and municipal encumbrances, rights-of-way, restrictions, easements of record, and utility service agreements.</p><p>The bill prohibits gaming on the land taken into trust.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +302,8 @@
     ],
     "sponsor_bioguides": [
       "S001218"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +314,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:42:51.742019Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

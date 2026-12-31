@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Licensing and registrations",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>BIS Licensing Efficiency Act of 2026</strong></p><p>This bill establishes a timeline for the Department of Commerce's Bureau of Industry and Security (BIS) to make decisions on applications for export licenses and establishes certain reporting requirements.</p><p>Specifically, the bill directs&nbsp;BIS to make a decision on whether to approve an application for an&nbsp;export license and notify the applicant of the decision within 90 days of receiving the application.</p><p>If no licensing decision is made within 120 days of submission of the application, BIS must notify the applicant of the status of the application, the reason a decision has not been made, and request any additional information necessary to make a decision.</p><p>BIS must submit quarterly reports to specified congressional committees on the processing of license applications and other requests for authorization for the export, reexport, release, and in-country transfer of controlled items.</p><p>The bill also requires the Government Accountability Office to audit and report to specified congressional committees on the license review process of BIS.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -149,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:35:11.119728Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

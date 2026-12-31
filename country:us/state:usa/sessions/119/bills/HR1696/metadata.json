@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Disaster relief and insurance",
+    "Housing supply and affordability",
+    "Low- and moderate-income housing",
+    "Public housing",
+    "Puerto Rico"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "H001103"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:54:36.446435Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

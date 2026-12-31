@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes Liturgical Dance Day and the International Dance Commission and its contributions to the creative arts and worship in communities across Georgia.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "J000288"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:24:31.668522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

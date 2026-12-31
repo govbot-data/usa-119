@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Parks, recreation areas, trails",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>American Battlefield Protection Program Amendments Act of 2026</strong></p><p>This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation.</p><p>Specifically, the bill extends through FY2036 grant programs for the acquisition, interpretation modernization, and restoration of certain U.S. battlefields. (Under current law, the grants are authorized through FY2028.)</p><p>The bill also requires the&nbsp;NPS to prepare or certify studies of locations tied to significant events during the French and Indian War (1754-1763) and the Mexican-American War (1846-1848) for potential preservation.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,6 +302,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:26Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:59Z"
+      }
     }
   ],
   "sponsorships": [
@@ -508,7 +531,8 @@
     ],
     "sponsor_bioguides": [
       "K000399"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -517,8 +541,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:26Z",
+    "logs_latest_update": "2026-12-31T13:57:59Z",
     "text_extraction_latest_update": "2026-12-22T13:21:07.421994Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

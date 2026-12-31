@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of ALS Awareness Month. Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease, also known as Lou Gehrig's disease, that affects nerve cells in the brain and spinal cord.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "C001121"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:49:22.731621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

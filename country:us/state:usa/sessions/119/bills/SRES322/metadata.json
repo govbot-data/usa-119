@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Department of Veterans Affairs",
+    "Emergency medical services and trauma care",
+    "Health promotion and preventive care",
+    "Mental health",
+    "Military medicine",
+    "Military personnel and dependents",
+    "Neurological disorders",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates June 2025 as National Post-Traumatic Stress Awareness Month and June 27, 2025, as National Post-Traumatic Stress Awareness Day. The resolution also supports the efforts of the Department of Veterans Affairs (VA), Department of Defense (DOD), and the medical community to educate people about the causes, symptoms, and treatment of post-traumatic stress. Additionally, it supports efforts by the VA and DOD to foster cultural change around post-traumatic stress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -268,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -279,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T20:23:50.984593Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

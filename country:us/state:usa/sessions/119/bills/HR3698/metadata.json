@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Living Organ Donor Tax Credit Act</strong></p><p>This bill establishes a refundable tax credit of up to $5,000 for expenses related to the removal and donation of all or part of a kidney, liver, lung, pancreas, intestine, or bone marrow by a living individual for transplant into another individual.&nbsp;</p><p>Expenses that may be included in the calculation of this tax credit include travel, lodging, medical expenses related to donation and follow-up care, paperwork and legal costs, lost wages, and any other costs paid by the taxpayer in connection with the transplant.&nbsp;</p><p>Expenses related to the transplant that are reimbursed by any person or entity (public or private) may not be included in the calculation of the credit amount.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:54:14.502971Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

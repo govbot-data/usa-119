@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill authorizes the Department of Agriculture to waive the matching funds requirement for grants under the Specialty Crop Research Initiative. Currently, entities that receive grants under the initiative must provide nonfederal matching funds (including funds from an agricultural promotion, research, and information program) equal to not less than the amount of the grant.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -211,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "S001216"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:29:50.361407Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

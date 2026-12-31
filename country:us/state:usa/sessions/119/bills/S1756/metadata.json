@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Administrative law and regulatory procedures",
+    "Civil actions and liability",
+    "Department of Health and Human Services"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Conscience Protection Act of 2025</strong></p><p>This&nbsp;bill explicitly prohibits penalizing health care entities (e.g., health care providers, insurers) for declining to participate in or facilitate abortion services. It also allows&nbsp;individuals to bring civil actions&nbsp;for violations of certain federal conscience laws, and it specifically authorizes Department of Health and Human Services (HHS)&nbsp;rulemaking and enforcement relating to such laws. (In&nbsp;general, the existing federal conscience laws referenced in the bill prohibit entities that receive federal funds from requiring providers or patients to participate in health care services they find religiously or morally objectionable.)</p><p>Specifically, the bill prohibits the federal government and entities receiving federal health-related funding (e.g., states)&nbsp;from penalizing health care entities that decline to provide, refer for, provide insurance coverage for, or facilitate abortions. The&nbsp;bill does not (1) affect federal requirements for providing emergency stabilizing treatment for pregnant women or unborn children, or (2) prevent health care entities from voluntarily participating in or providing coverage for abortions where not prohibited by law.&nbsp;</p><p>Also, the bill authorizes individuals or entities adversely affected by a violation of a federal conscience law to bring a civil action for relief, including against state governmental entities.</p><p>Additionally, the bill provides broad statutory authority for&nbsp;HHS to induce compliance with federal conscience laws by terminating HHS funding or referring violations to the Department of Justice for civil actions. It&nbsp;also explicitly authorizes HHS&nbsp;to issue regulations and resolve complaints under such laws. (HHS' Office for Civil Rights currently handles such complaints.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -311,7 +321,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -322,6 +333,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T18:22:54.594681Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

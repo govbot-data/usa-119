@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Country of Origin Labeling Requirement Act or the COOL Online Act</b><br/> <br/> This bill requires sellers of imported products online to conspicuously disclose the country of origin of the products and the country where the seller's principal place of business is located. </p><p>This requirement does not apply to specified products, such as agricultural commodities, food or drugs, or previously owned items.</p><p>The Federal Trade Commission must enforce violations of this requirement as unfair or deceptive trade practices.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Country Of Origin Labeling Online Act"
+      "title": "To require origin and location disclosure for new products of Foreign origin offered for sale on the internet."
     },
     {
       "note": "",
-      "title": "To require origin and location disclosure for new products of Foreign origin offered for sale on the internet."
+      "title": "Country Of Origin Labeling Online Act"
     }
   ],
   "other_identifiers": [
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "G000593"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-12T12:23:02Z",
     "text_extraction_latest_update": "2026-12-12T15:38:11.547414Z",
-    "text_extraction_from_logs_update": "2026-09-12T12:23:02Z"
+    "text_extraction_from_logs_update": "2026-09-12T12:23:02Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Labor",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Michael Enzi Voluntary Protection Program Act of 2025</strong></p><p>This bill provides statutory authority for the Voluntary Protection Programs (VPP) within the Occupational Safety and Health Administration (OSHA). </p><p>Under VPP, an employer that has established an OSHA-approved comprehensive safety and health management system (SHMS) is exempt from programmed&nbsp;inspections (i.e., OSHA-initiated inspections relating to enforcement priorities). A participating employer's SHMS must include&nbsp;hazard assessment and control measures; management and employee participation; and employee safety and health training. Participating employers must conduct annual self-evaluations and are also subject to onsite evaluations by OSHA.</p><p>The bill prohibits the Department of Labor from requiring payment for employers to qualify for or participate in VPP.&nbsp;It also directs Labor to develop a plan for modernizing VPP technology. OSHA must also dedicate at least 5% of annual fiscal year appropriations to funding VPP.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -187,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:29:34.180261Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

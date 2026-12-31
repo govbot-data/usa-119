@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alliances",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intelligence activities, surveillance, classified information",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Major Non-NATO Ally Terror Threat Assessment Act</strong></p><p>This bill requires the Department of Homeland Security to provide Congress with an assessment of terrorism threats to the United States posed by foreign terrorist organizations (FTOs) and Specially Designated Global Terrorists (SDGTs) present in countries operating or designated as major non-NATO allies.</p><p>The assessment must include various elements, including (1) an identification of each FTO or SDGT present in each ally, (2) a description of all activities of each such&nbsp;FTO or SDGT within each ally, and (3) a description of efforts by the government of each ally to disrupt or degrade the activities of each such&nbsp;FTO or SDGT.&nbsp;</p><p>There are currently 19 countries designated as major non-NATO allies (Argentina, Australia, Bahrain, Brazil, Colombia, Egypt, Israel, Japan, Jordan, Kenya, Kuwait, Morocco, New Zealand, Pakistan, Philippines, Qatar, South Korea, Thailand, and Tunisia). Additionally, while Taiwan is not designated as a major non-NATO ally, federal law provides that it be treated as one for certain purposes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +302,8 @@
     ],
     "sponsor_bioguides": [
       "V000139"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +314,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:10:42.391072Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

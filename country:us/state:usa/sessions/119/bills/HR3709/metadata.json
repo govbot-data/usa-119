@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Corporate finance and management",
+    "Employment and training programs",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong></strong><strong>Advancing the Mentor-Prot\u00e9g\u00e9 Program for Small Financial Institutions Act</strong></p><p>This bill establishes the Financial Agent Mentor-Prot\u00e9g\u00e9 Program within the Department of the Treasury. The program provides participating minority and rural depository institutions and small financial institutions with mentorship from large financial institutions or from financial agents designated by Treasury. This mentorship prepares prot\u00e9g\u00e9&nbsp;institutions to improve service capacity or to perform as financial agents for the federal government.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -266,7 +275,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -277,6 +287,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:29:30.297749Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

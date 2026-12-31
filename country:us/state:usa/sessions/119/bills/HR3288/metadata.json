@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Access to Prescription Digital Therapeutics Act of </strong><strong>2025</strong></p><p>This bill provides for Medicare and Medicaid coverage of prescription digital therapeutics (i.e., software applications that are used to prevent, manage, or treat medical conditions). The Centers for Medicare &amp; Medicaid Services must establish a Medicare payment methodology for payments to manufacturers that takes into account certain factors (e.g., ongoing use); manufacturers must report specified information about private payors, subject to civil penalties.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -186,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "H001082"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -197,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:15:12.886578Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

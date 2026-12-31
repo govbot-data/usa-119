@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reclaim Trade Powers Act</strong></p><p>This bill repeals the statute that directs the President to take certain actions, such as imposing a tariff of up to 15% for up to 150 days on articles imported into the United States, when necessary to address large and serious U.S. balance-of-payments deficits or certain other situations that present fundamental international payments problems.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:05:22.596667Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Medical tests and diagnostic methods",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill reauthorizes and revises programs of the Centers for Disease Control and Prevention (CDC) that support services and education addressing breast and cervical cancer.</p><p>The bill reauthorizes through FY2030 and makes changes to the&nbsp;CDC\u2019s National Breast and Cervical Cancer Early Detection Program. This program provides grants to states for breast and cervical cancer screening, diagnostic, and treatment services for individuals who have low incomes, are uninsured, or otherwise lack access to such services. The bill increases flexibility in how states may spend grant funds under the program.</p><p>The Government Accountability Office must report to Congress on the work of the National Breast and Cervical Cancer Early Detection Program, including the number of individuals served and barriers to accessing screenings.</p><p>Also, the bill reauthorizes through FY2031 CDC programs relating to young women\u2019s awareness of breast health and breast cancer. These programs include campaigns to educate young women and health care professionals, research on preventing breast cancer in younger women, and grants for resources and services to young women diagnosed with breast cancer and precancerous conditions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Screening for Communities to Receive Early and Equitable Needed Services for Cancer Act of 2025"
+      "title": "SCREENS for Cancer Act of 2025"
     },
     {
       "note": "",
-      "title": "SCREENS for Cancer Act of 2025"
+      "title": "Screening for Communities to Receive Early and Equitable Needed Services for Cancer Act of 2025"
     },
     {
       "note": "",
@@ -529,7 +541,8 @@
     ],
     "sponsor_bioguides": [
       "W000797"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -540,6 +553,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T18:36:15.813835Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Failed Bank Executives Clawback Act </strong></p><p>This bill requires the Federal Deposit Insurance Corporation (FDIC) to recover (or claw back) compensation from specific responsible parties in the case of a large insured depository institution's insolvency, resolution, or receivership. This clawback requirement applies to an entity (including a director, shareholder, or other person who participates in the conduct of the institution's affairs) that caused more than a minimal financial loss to, or a significant adverse effect on, the insured depository institution. The compensation subject to the clawback requirement includes salary, bonuses, awards, and any profits realized from the buying or selling of securities during the preceding three years.</p><p>The bill also expands the purpose of the FDIC's orderly liquidation authority. Specifically, FDIC is allowed to claw back the compensation of parties responsible for the condition of a failed financial company regardless of the process by which FDIC is appointed the receiver of such financial company.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:33:31.458329Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

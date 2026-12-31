@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Business investment and capital",
+    "Electric power generation and transmission",
+    "Financial services and investments",
+    "Mining"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To advance next-generation geothermal electricity generation demonstration projects in new regions, and for other purposes."
+      "title": "Geothermal Power Opportunity With Expanded Regions Act"
     },
     {
       "note": "",
-      "title": "Geothermal Power Opportunity With Expanded Regions Act"
+      "title": "To advance next-generation geothermal electricity generation demonstration projects in new regions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -192,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T15:44:17.758486Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

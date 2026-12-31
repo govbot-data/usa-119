@@ -6,7 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Alaska Natives and Hawaiians",
+    "Building construction",
+    "Community life and organization",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Family services",
+    "Federal-Indian relations",
+    "Government information and archives",
+    "Homelessness and emergency shelter",
+    "Housing and community development funding",
+    "Housing finance and home ownership",
+    "Housing industry and standards",
+    "Housing supply and affordability",
+    "Indian lands and resources rights",
+    "Indian social and development programs",
+    "Landlord and tenant",
+    "Licensing and registrations",
+    "Low- and moderate-income housing",
+    "Public housing",
+    "Veterans' loans, housing, homeless programs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -296,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -307,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:15:58Z",
     "text_extraction_latest_update": "2026-12-17T12:19:40.980875Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:15:58Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:15:58Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

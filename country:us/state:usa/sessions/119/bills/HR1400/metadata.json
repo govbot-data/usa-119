@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Nevada",
+    "Radiation",
+    "Radioactive wastes and releases",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill establishes eligibility for certain disability compensation and benefits for individuals who served at the Nevada Test and Training Range (NTTR).</p><p>The bill establishes that onsite participation on or after January 1, 1972, and before January 1, 2005, at certain&nbsp;NTTR locations where there was a potential of toxic exposure is a radiation-risk activity, therefore providing a presumption of service-connection for specified conditions. The bill specifies the covered NTTR locations include a location at Indian Springs Auxiliary Airfield but do not include a location at Nellis Air Force Base or Creech Air Force Base.</p><p>The bill also establishes a presumption of toxic exposure for veterans who performed active service at such NTTR locations, including airspace above such locations. Additionally,&nbsp;lipomas and tumor related conditions must be considered as service-connected conditions for veterans who served at the NTTR locations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -194,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:42:21.033202Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

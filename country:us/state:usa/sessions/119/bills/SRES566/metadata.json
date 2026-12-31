@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Department of Veterans Affairs",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes that the Department of Veterans Affairs (VA) is essential in providing health care to veterans, training the medical workforce, conducting research, working to end veteran suicide, improving public health, and improving the preparedness of the country for emergencies. Further, the resolution urges the VA to support its employees and reaffirms a commitment to ensuring veterans have timely access to care, whether provided by the VA or community care providers.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:52:08.510428Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

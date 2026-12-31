@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Government studies and investigations",
+    "Law enforcement administration and funding",
+    "Urban and suburban affairs and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Homeland Security Capabilities Preservation Reporting Act of 2026</strong></p><p>This bill requires the Federal Emergency Management Agency (FEMA) to submit a report to Congress every three years (current law requires only one report) regarding urban areas\u2019 security capabilities previously supported with funding from the Urban Area Security Initiative (UASI) and at risk of being reduced or eliminated without additional federal assistance. FEMA\u2019s UASI grants assist designated high-risk urban areas with developing and sustaining capabilities to prevent, prepare for, protect against, and respond to acts of terrorism.</p><p>Each report must contain a proposal for&nbsp;FEMA to provide financial assistance for at least three consecutive years to urban areas previously receiving UASI funds to allow them to transition to other funding sources to preserve their security capabilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -299,7 +309,8 @@
     ],
     "sponsor_bioguides": [
       "C001125"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -310,6 +321,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:07:07.831490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

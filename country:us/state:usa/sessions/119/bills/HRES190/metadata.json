@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House of Representatives",
+    "Joint Committee on Printing",
+    "Joint Committee on the Library",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution elects designated Members of the House of Representatives to the Joint Committee of Congress on the Library and the Joint Committee on Printing.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -169,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:48:47.970362Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

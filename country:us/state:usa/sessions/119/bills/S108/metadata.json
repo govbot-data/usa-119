@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Higher Education from the Chinese Communist Party Act of 2025</strong></p><p>This bill prohibits certain members of the Chinese Communist Party (CCP) and their families from receiving an F (academic student) or J (exchange visitor) visa.</p><p>Specifically, this prohibition shall apply to any CCP member who has served in any position in the CCP since this bill's enactment. The prohibition shall also apply to a spouse, child, parent, sibling, grandchild, niece, or nephew of such an individual.</p><p>These prohibitions do not apply if an individual must be admitted for compliance with the United Nations headquarters agreement or other international obligations.&nbsp;</p><p>The President may waive these prohibitions by certifying to Congress that the waiver is in the U.S. national interest.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:48:49.610521Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

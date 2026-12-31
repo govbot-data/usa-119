@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "Digital media",
+    "Fraud offenses and financial crimes",
+    "Internet, web applications, social media",
+    "Marketing and advertising",
+    "Military personnel and dependents",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Veterans Protection from Fraud Act of 2026</strong></p><p>This bill provides an enhanced criminal penalty of up to 10 years in prison for a federal fraud offense involving telemarketing or email marketing fraud that targets veterans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -197,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:29Z",
     "text_extraction_latest_update": "2026-12-12T15:46:05.487767Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:29Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

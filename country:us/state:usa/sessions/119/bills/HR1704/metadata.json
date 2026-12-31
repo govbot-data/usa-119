@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Alabama",
+    "California",
+    "Florida",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Illinois",
+    "Kansas",
+    "Louisiana",
+    "Mississippi",
+    "Missouri",
+    "New York State",
+    "North Carolina",
+    "Oklahoma",
+    "Parks, recreation areas, trails",
+    "Racial and ethnic relations",
+    "Texas",
+    "U.S. history",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -211,7 +231,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +243,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:57:04.438566Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

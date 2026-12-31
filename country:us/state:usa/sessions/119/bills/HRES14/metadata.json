@@ -6,8 +6,34 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Agriculture",
+    "House Committee on Appropriations",
+    "House Committee on Armed Services",
+    "House Committee on Education and Workforce",
+    "House Committee on Energy and Commerce",
+    "House Committee on Financial Services",
+    "House Committee on Foreign Affairs",
+    "House Committee on Homeland Security",
+    "House Committee on Natural Resources",
+    "House Committee on Oversight and Government Reform",
+    "House Committee on Science, Space, and Technology",
+    "House Committee on Small Business",
+    "House Committee on Transportation and Infrastructure",
+    "House Committee on Veterans' Affairs",
+    "House Committee on Ways and Means",
+    "House Committee on the Budget",
+    "House Committee on the Judiciary",
+    "House of Representatives",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution elects members to standing committees of the House of Representatives.&nbsp;</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +138,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000371"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:34:29.240207Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

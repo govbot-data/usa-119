@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Coast guard",
+    "Congressional oversight",
+    "Drug therapy",
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill&nbsp;requires the Coast Guard to provide access to naloxone (a medication to reverse opioid overdoses) at its facilities, track distribution of the medication,&nbsp;and monitor the illegal use of of controlled substances.&nbsp;</p><p>The bill directs the Coast Guard to update its policy regarding the use of medication to treat drug overdoses to require naloxone or a similar medication to be made available to members on all Coast Guard installations and in each operational environment.&nbsp;</p><p>Further, the Coast Guard must participate in the Department of Defense (DOD) tracking system for naloxone distribution and the illegal use of fentanyl and other controlled substances. (The National Defense Authorization Act for Fiscal Year 2024 directed DOD to&nbsp;establish the tracking system.) The bill requires the&nbsp;Coast Guard to finalize a memorandum of understanding with DOD to facilitate Coast Guard access to the tracking system.</p><p>The bill also specifies that laws that prohibit manufacturing or distributing controlled substances on vessels apply when controlled substances are intentionally or knowingly placed or caused to be placed on board a vessel (e.g., without the crew's knowledge or on board an unmanned vessel).&nbsp;</p><p>Further, the bill requires the Coast Guard to brief Congress within two years after the bill's enactment about the use of opioids and overdose medication at Coast Guard facilities by members and personnel. The briefing must describe the Coast Guard's progress in implementing its updated policy, the prevalence and incidence of the illegal use of controlled&nbsp; substances, and its processes to mitigate substance abuse.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -311,7 +322,8 @@
     ],
     "sponsor_bioguides": [
       "M001240"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -322,6 +334,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:40:39.301110Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Teaching, teachers, curricula",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Teacher Act</strong></p><p>This bill establishes grants to increase the minimum salary of public elementary and secondary school teachers. It also authorizes a national campaign regarding the value of the teaching profession.</p><p>First, the bill directs the Department of Education (ED) to award four-year grants to state educational agencies (SEAs)&nbsp;and, through them, subgrants to local educational agencies to establish a minimum annual salary of $60,000 (to be adjusted annually for inflation) for these teachers.</p><p>Second, the bill directs ED to award grants to eligible SEAs&nbsp;to provide cost-of-living adjustments to the annual base salary of teachers.</p><p>Finally, the bill authorizes ED to carry out a national campaign to (1) increase awareness about the importance of teachers and the value of the teaching profession, (2) encourage secondary school and college students to consider teaching as a professional career, and (3) diversify the pool of individuals who enter the teaching profession.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1014,7 +1024,8 @@
     ],
     "sponsor_bioguides": [
       "W000808"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1025,6 +1036,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:55:00.893976Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Addressing Teacher Shortages Act of 2026</strong></p><p>This bill directs the Department of Education (ED) to establish an Addressing Teacher Shortages Program. Through this program, ED shall award grants for local educational agencies&nbsp;to address teacher shortage challenges.</p><p>Specifically, grant funds&nbsp;may be used to establish or expand teaching residency programs, teacher mentor programs, specified recruitment and training programs, and other evidence-based strategies to increase teacher retention and support teachers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:46:37.870514Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

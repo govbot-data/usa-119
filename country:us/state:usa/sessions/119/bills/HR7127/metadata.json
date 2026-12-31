@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Corporate finance and management",
+    "Financial services and investments",
+    "Securities",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Restoring the Secondary Trading Market Act</strong></p><p>This bill prohibits states from banning, limiting, or imposing conditions upon off-exchange secondary trading of securities.&nbsp; This prohibition applies if the issuer of those securities provides public information on the issuer's financial status in accordance with federal regulations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +178,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:17:54.289296Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

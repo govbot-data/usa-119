@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Income tax exclusion",
+    "Medical education",
+    "Student aid and college costs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "T000487"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:30:13.537196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

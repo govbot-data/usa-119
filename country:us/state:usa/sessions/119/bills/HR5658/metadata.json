@@ -6,7 +6,54 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Adoption and foster care",
+    "Adult education and literacy",
+    "Advisory bodies",
+    "Building construction",
+    "Cardiovascular and respiratory health",
+    "Child care and development",
+    "Comprehensive health care",
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Domestic violence and child abuse",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "Employee benefits and pensions",
+    "Employment and training programs",
+    "Employment discrimination and employee rights",
+    "Food assistance and relief",
+    "Foreign language and bilingual programs",
+    "Government buildings, facilities, and property",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care coverage and access",
+    "Higher education",
+    "Homelessness and emergency shelter",
+    "Indian social and development programs",
+    "Intergovernmental relations",
+    "Labor-management relations",
+    "Licensing and registrations",
+    "Medical education",
+    "Mental health",
+    "Nutrition and diet",
+    "Performance measurement",
+    "Poverty and welfare assistance",
+    "Preschool education",
+    "Public-private cooperation",
+    "Research administration and funding",
+    "Right of privacy",
+    "School administration",
+    "Science and engineering education",
+    "Special education",
+    "State and local government operations",
+    "Teaching, teachers, curricula",
+    "User charges and fees",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -781,7 +828,8 @@
     ],
     "sponsor_bioguides": [
       "S001207"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -792,6 +840,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:52:12.644733Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

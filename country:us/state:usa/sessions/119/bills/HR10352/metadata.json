@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Infrastructure development",
+    "Public-private cooperation",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>504 Program Level Flexibility Act</strong></p><p>This bill authorizes the Small Business Administration (SBA), upon a determination that the amount of its commitments to guarantee loans under the 504 Loan Program could exceed the authorized annual limit, to guarantee up to 115% of that limit.</p><p>The 504 Loan Program provides a small business with&nbsp;SBA financing\u2014through a certified development company intermediary\u2014for expansion or modernization.</p><p>The bill requires the SBA to notify&nbsp;Congress if it intends to use this authority. The SBA may exercise the authority only once each fiscal year.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "S001231"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:44Z",
     "text_extraction_latest_update": "2026-12-12T16:56:54.125834Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:44Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:44Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

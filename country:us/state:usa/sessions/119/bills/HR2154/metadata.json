@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Cybersecurity Literacy Act</strong></p><p>This bill requires the National Telecommunications and Information Administration to carry out a campaign to educate the public on cybersecurity best practices. The campaign must provide information on identifying cybersecurity risks and encourage the public to take certain actions, such as changing default passwords and declining unnecessary privilege requests from mobile applications.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:26:50.952691Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

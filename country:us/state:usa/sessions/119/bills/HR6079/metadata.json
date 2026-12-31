@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Social Security Guarantee Act of 2025</strong></p><p>This bill requires the Department of the Treasury to issue certificates to Social Security beneficiaries that guarantee them the full monthly benefit amount to which they are entitled and at least an annual cost-of-living increase to their benefits. It also provides additional mandatory funding for those benefits.</p><p>Currently, Social Security beneficiaries are entitled to their benefits, but benefits are primarily funded through a payroll tax (including assets derived from the tax held in reserve). Actuarial projections reported by the Social Security Board of Trustees indicate that in 2035 there will be insufficient tax revenue and reserved assets to cover the full amount of benefit payments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:54:28.073841Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Indian lands and resources rights",
+    "Intergovernmental relations",
+    "Land transfers",
+    "North Dakota"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>North Dakota Trust Lands Completion Act of 2026</strong></p><p>This bill allows North Dakota to exchange certain state land grant parcels (e.g., lands&nbsp;granted to North Dakota by Congress when it became a state) located wholly or partially within an Indian reservation for certain federal land of substantially equivalent value. North Dakota manages oil, gas, and agriculture leases on state land grant parcels to generate revenue for education and other public benefits. However, tribal reservations were created on state land grant parcels and reduced the amount of land available for revenue generation. </p><p>Specifically, the bill allows the North Dakota Board of University and School Lands to exchange with the Department of the&nbsp;Interior state land grant parcels located wholly or partially within tribal reservations for certain public land in North Dakota administered by the Bureau of Land Management.&nbsp;Upon the request of a tribe, Interior must hold exchanged land within the tribe's reservation in trust on behalf of the tribe.</p><p>Further, the bill provides for the continuation of active&nbsp;grazing operations on land exchanged under this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -353,7 +363,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000482"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -364,6 +375,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:14Z",
     "text_extraction_latest_update": "2026-12-29T14:46:08.277307Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:14Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:14Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

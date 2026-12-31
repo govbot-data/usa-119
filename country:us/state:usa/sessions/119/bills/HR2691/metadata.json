@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill abolishes the Department of Education and terminates any applicable program for which it has administrative responsibility, except for the Federal Pell Grant Program and the Federal Direct Loan Program. The bill transfers administrative responsibility for these programs to the Department of the Treasury.</p> <p>The bill also directs Treasury to make allocations to states to support elementary and secondary education.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "M001212"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T20:03:18.903991Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

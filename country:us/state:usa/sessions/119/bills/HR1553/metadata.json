@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Department of Justice",
+    "Environmental health",
+    "Environmental regulatory procedures",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Empowering and Enforcing Environmental Justice Act of 2025</strong></p><p>This bill establishes the&nbsp;Office of Environmental Justice within the Department of Justice (DOJ). It also establishes grants to improve the capacity of state, local, and tribal governments to enforce environmental laws involving environmental justice matters. (On February 5, 2025, DOJ issued a directive to close its&nbsp;Office of Environmental Justice by March 15, 2025.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -258,7 +272,8 @@
     ],
     "sponsor_bioguides": [
       "B001300"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -269,6 +284,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:43:13.979524Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

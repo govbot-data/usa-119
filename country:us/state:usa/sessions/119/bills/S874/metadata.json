@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Department of Defense",
+    "Employment discrimination and employee rights",
+    "National Aeronautics and Space Administration",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Expanding Whistleblower Protections for Contractors Act of 2025</strong></p><p>This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to members of the intelligence community and other governmental employees.</p><p>Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another&nbsp;appropriate official&nbsp;of certain misconduct involving federal contracts, grants, or funds. The bill expands&nbsp;these protections to include&nbsp;an employee's refusal to obey an order that would require the employee to violate a law, rule, or regulation related to any contract, subcontract, grant, or subgrant.&nbsp;The bill also specifies that these protections apply to employees of federal contractors or grant recipients who are current or former members of the intelligence community or employees of state, local, or tribal governments.&nbsp;</p><p>Further, the bill specifies that these protections may not be waived in a predispute arbitration agreement and renders any such agreement unenforceable.</p><p>The&nbsp;bill specifies that an executive branch official may not request a federal contractor or grant recipient to engage in a reprisal against a protected employee, and it authorizes federal agencies to propose disciplinary&nbsp;action against officials that do so.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -249,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -260,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:15:19.667488Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

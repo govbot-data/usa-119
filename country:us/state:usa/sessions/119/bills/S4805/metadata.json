@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Save Our Shrimpers Act</strong></p><p>This bill requires the Department of the Treasury to instruct U.S. leadership of international financial institutions (e.g., the International Monetary Fund and the World Bank) to oppose providing financial&nbsp;assistance for any project to support shrimp farming, shrimp processing, or the export of shrimp in a borrowing country.</p><p>Treasury&nbsp;may waive this requirement with respect to a project upon notifying Congress that the waiver is in the national interest of the United States.</p><p>The requirement expires&nbsp;seven years after the enactment of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +149,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +161,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:11:56.038129Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

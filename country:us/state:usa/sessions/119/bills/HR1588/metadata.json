@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Facilitating the Deployment of Infrastructure with Greater Internet Transactions And Legacy Applications Act or the Facilitating DIGITAL Applications Act</strong></p><p>This bill requires the National Telecommunications and Information Administration (NTIA) to periodically report on the development of online portals for the acceptance,&nbsp;processing, and disposal of applications for communications use authorizations. Communications use authorizations are requests for easements, rights-of-way, leases, licenses, or other authorizations to locate or modify a transmitting device, support structure, or other communications facility on public lands or National Forest System land.</p><p>Specifically, the NTIA must report to Congress about (1) whether the Department of the Interior and the Forest Service have each established a portal, and (2) any barriers to establishing the portals. The NTIA must submit the first report within 90 days of the enactment of the bill and additional reports&nbsp;every 60 days thereafter until the portals are established.</p><p>Additionally, Interior and the Forest Service must notify the NTIA within three business days of establishing their respective portals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -212,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:43:55.943346Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Economic development",
+    "Higher education"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes the significance of Community College Month in April as a celebration of over 1,000 community colleges throughout the United States that serve local and regional needs and strengthen the U.S. economy.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -227,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:34:32.354952Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

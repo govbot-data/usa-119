@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural education",
+    "Commemorative events and holidays",
+    "Migrant, seasonal, agricultural labor",
+    "Women's employment"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates March 21, 2026, as National Women in Agriculture Day. It also recognizes the important role of women in agriculture as producers, educators, leaders, mentors, and more.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -353,7 +363,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -364,6 +375,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:14:26.915401Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

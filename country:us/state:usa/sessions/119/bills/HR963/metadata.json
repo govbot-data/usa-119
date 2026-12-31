@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government trust funds",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Senate",
+    "Social security and elderly assistance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000579"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:41:45.369609Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

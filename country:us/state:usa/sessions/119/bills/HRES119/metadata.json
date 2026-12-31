@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health care quality",
+    "Minority health",
+    "Racial and ethnic relations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution declares racism a public health crisis and supports efforts to address health disparities and inequities across all sectors.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -215,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "H001081"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:31Z",
     "text_extraction_latest_update": "2026-12-12T17:08:32.389378Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:31Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:31Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

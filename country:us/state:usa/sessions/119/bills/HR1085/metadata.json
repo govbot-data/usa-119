@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "National Institutes of Health (NIH)",
+    "Research administration and funding",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cease Animal Research Grants Overseas Act of 2025 or the CARGO Act of 2025</strong></p><p>This bill prohibits the National Institutes of Health from awarding support for any research that uses live animals unless the research occurs in the United States (including U.S. territories and possessions).</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -361,7 +371,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -372,6 +383,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:45:17.644039Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

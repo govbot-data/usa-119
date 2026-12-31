@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medical Supply Chain Resiliency Act</strong></p><p>This bill authorizes actions to facilitate trade in medical goods (i.e., medical devices, pharmaceutical goods, or inputs for such devices or goods).</p><p>Specifically, the bill authorizes the President to (1) negotiate, enter into, and enforce a trusted trade partner agreement with a country or countries with respect to medical goods; and (2) proclaim a modification of any existing duty, a continuance of existing duty-free or excise treatment, or additional duties to carry out the trade agreement. These actions may only be taken if the President determines, based on specified considerations, that the reciprocal elimination of existing duties or other import restrictions with respect to medical goods would contribute to&nbsp;U.S. national security and public health.&nbsp;</p><p>A trusted trade partner agreement may include certain provisions, such as those to (1) reduce or eliminate duties, quotas, or other trade barriers; (2) diversify and expand supplier networks to secure a reliable supply of medical goods; and (3) harmonize regulatory procedures.</p><p>Not later than 60 days before initiating negotiations with a trusted trade partner, the President must submit written notice to Congress. The bill requires congressional consultation and review of these trade agreements. A trade agreement shall not take effect if, during the required review period, Congress enacts a joint resolution of disapproval.</p><p>The Office of the U.S. Trade Representative must monitor compliance by a trusted trade partner with the trade agreement's commitments and obligations. Further, the President may take certain actions in response to a failure to comply.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -285,7 +290,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -296,6 +302,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:30:12.631316Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

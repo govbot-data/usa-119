@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>FEMA Loan Interest Payment Relief Act</strong></p><p>This bill requires the Federal Emergency Management Agency (FEMA) to reimburse a local government or electric cooperative for interest paid on a loan used for emergency or disaster-related activities later paid for by FEMA assistance. The bill provides for similar reimbursement of interest to states for projects&nbsp;that are pending obligation.</p><p>The bill retroactively applies to interest incurred by a local government or electric cooperative in the nine years preceding enactment of the bill.</p><p>FEMA must reimburse states for loan interest for emergency or disaster-related projects that are pending obligation on the date of the bill\u2019s enactment.&nbsp;FEMA must publish procedures for such reimbursement within 30 days after the bill\u2019s enactment and states must apply within 60 days after publication of the procedures.</p><p>The interest that qualifies for reimbursement may not exceed the amount of interest that would have been paid if the loan's interest rate were equal to the most recent prime rate.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -262,7 +267,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -273,6 +279,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:31:13.936635Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

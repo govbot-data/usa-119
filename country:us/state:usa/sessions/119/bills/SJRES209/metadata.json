@@ -6,7 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "California",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental regulatory procedures",
+    "Marine and inland water transportation",
+    "Navigation, waterways, harbors"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -248,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:28Z",
     "text_extraction_latest_update": "2026-12-12T17:28:50.344257Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:28Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:28Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Granting Remaining Applications Not Treated Efficiently or Delayed Act of 2025 or the GRANTED Act of 2025</strong></p><p>This bill provides for the automatic approval of a complete application to place or maintain communications facilities (e.g., telecommunications antennas and equipment) on federal property after the application has been pending with a federal agency for 270 days.&nbsp;</p><p>(Under current law, individuals and entities may apply for an easement, right-of-way, or lease to install, construct, modify, or maintain a communications facility in, on, or over federal property. The federal agency with control over the relevant property is required to act on such an application within 270 days.)</p><p>The bill requires agencies to act on applications within 270 days of their receipt of a complete application, rather than within 270 days of an application\u2019s filing. Under the bill, an application is considered complete when the applicant (1) has taken the first procedural step within their control to submit the application in accordance with procedures established by the agency, and (2) has not been notified of any deficiency in the application within 30 days of its submission. The bill also establishes criteria for determining when an application is considered received by an agency.&nbsp;</p><p>Finally, the bill provides for the automatic grant of applications that remain pending with agencies after the 270-day deadline.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:22:06.802010Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

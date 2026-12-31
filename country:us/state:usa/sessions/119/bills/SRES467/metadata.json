@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Hazardous wastes and toxic substances",
+    "Military procurement, research, weapons development",
+    "Mining",
+    "Nuclear weapons",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates October 30, 2025, as a national day of remembrance for the workers of the nuclear weapons program, including uranium miners, millers, and haulers, plutonium processors, and on-site participants at atmospheric nuclear weapons tests.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -212,7 +224,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +236,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:52:45.631867Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

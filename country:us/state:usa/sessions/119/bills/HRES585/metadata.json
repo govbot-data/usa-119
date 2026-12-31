@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense that adaptations to and protections from extreme weather conditions must be developed and deployed rapidly and equitably, with consideration for the physical and mental health needs of current and future generations of young people.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -382,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "M001227"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -393,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:36:25.276370Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

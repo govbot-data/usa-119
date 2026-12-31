@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Contracts and agency",
+    "Crime victims",
+    "Crimes against children",
+    "Human trafficking",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Terminating Restrictive Enforcement of Youth Settlements Law or TREY'S Law</strong></p><p>This bill limits the enforceability of nondisclosure clauses that prohibit the disclosure of sexual abuse against a minor.</p><p>Specifically, the bill makes a nondisclosure clause in a contract void and unenforceable to the extent that it prohibits (1) a victim or alleged victim of sexual abuse against a minor from disclosing the sexual abuse or facts related to it, or (2) any other person from disclosing facts related to the sexual abuse of a minor.</p><p>These changes apply to any nondisclosure clause in a contract entered into before, on, or after this bill's date of enactment.</p><p>Further, the changes made by this bill supersede any state law to the extent the state law permits enforcement of a nondisclosure clause that prohibits the disclosure of sexual abuse against a minor.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to prohibit the enforcement of certain contractual clauses that restrict disclosure of sexual abuse of minors, and for other purposes."
+      "title": "Terminating Restrictive Enforcement of Youth Settlements Law"
     },
     {
       "note": "",
-      "title": "Terminating Restrictive Enforcement of Youth Settlements Law"
+      "title": "A bill to prohibit the enforcement of certain contractual clauses that restrict disclosure of sexual abuse of minors, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -404,7 +416,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -415,6 +428,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:43:35.642110Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

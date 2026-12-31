@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Veterans' Infrastructure and Transformation Act of 2025 or the VITAL Act of 2025</strong></p><p>This bill addresses various policies and procedures related to Department of Veterans Affairs (VA) infrastructure and facilities, including those related to construction projects.</p><p>The bill modifies the VA\u2019s authority to share health care resources, including by providing for a simplified agreement process to share physical space (e.g., a building or parking facility) or common services (e.g., electricity).</p><p>The bill also modifies the VA\u2019s authority to lease its real property (enhanced-use leases). Specifically, the bill allows for the exchange of real property that is assessed to be of similar value and removes the cap on the length of an enhanced-use lease. The bill&nbsp;requires the VA to implement a seven-year pilot program to assess the feasibility and advisability of entering into enhanced-use leases for noncash consideration.</p><p>Among other elements, the bill also</p><ul><li>authorizes the VA to use commercial codes and standards instead of or in addition to federal codes and standards in constructing or altering VA facilities,</li><li>authorizes the VA to contract with private entities for comprehensive construction project management services,</li><li>expands and extends the pilot program under which the VA may accept donations of real property and facilities,</li><li>modifies the authority and responsibilities of the VA\u2019s Director of Construction and Facilities Management, and</li><li>requires the VA to consolidate certain employees and functions relating to facilities and infrastructure as well as acquisition and procurement.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:37:08.762687Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

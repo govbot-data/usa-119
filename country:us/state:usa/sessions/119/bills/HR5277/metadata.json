@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Heroes Earned Affordable Lifts Act or the HEAL Act</strong></p><p>This bill modifies the administration of the Department of Veteran Affairs (VA) beneficiary travel benefit available to individuals traveling for vocational rehabilitation, required counseling, or for examination, treatment, or care.</p><p>The bill increases the mileage reimbursement rate for beneficiary travel to or from VA facilities in connection with vocational rehabilitation, required counseling, or for the purpose of examination, treatment or care. Specifically, the bill raises the rate from 41.5 cents per mile to the rate for a privately owned automobile when no government vehicle is available (currently 70 cents per mile).</p><p>The bill prohibits the VA from requiring a deductible for beneficiary travel for examination, treatment, or care.</p><p>The bill also provides that veterans service organizations and veterans service agencies that provide transportation for examinations, treatment, or care to veterans may be allowed expenses of travel upon the same basis as such veteran beneficiaries.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to increase the payments or allowances that individuals, including veterans service organizations, receive for transportation of veterans to or from facilities of the Department of Veterans Affairs, and for other purposes."
+      "title": "Heroes Earned Affordable Lifts Act"
     },
     {
       "note": "",
-      "title": "Heroes Earned Affordable Lifts Act"
+      "title": "To amend title 38, United States Code, to increase the payments or allowances that individuals, including veterans service organizations, receive for transportation of veterans to or from facilities of the Department of Veterans Affairs, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -131,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:23:27.374734Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

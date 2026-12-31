@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Contracts and agency",
+    "Emergency medical services and trauma care",
+    "Internet, web applications, social media",
+    "Medical tests and diagnostic methods",
+    "Neurological disorders",
+    "Sports and recreation facilities",
+    "State and local government operations",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Muhammad Ali American Boxing Revival Act of 2026</strong></p><p>This bill authorizes the establishment of private-sector Unified Boxing Organizations (UBOs) and otherwise expands the regulatory framework for professional boxing. (See <a href=\"https://www.congress.gov/crs-product/IF12982\">CRS Report IF12982</a>&nbsp;for an overview of the federal regulation of professional boxing in the United States.)</p><p>Under the bill, UBOs&nbsp;may organize matches involving boxers contracted with the UBO and must comply with other regulations with respect to such matches (e.g., conduct matches under the authority of a state boxing commission). UBOs also operate alongside existing professional boxing organizations (e.g., World Boxing Council (WBC)).</p><p>UBOs must meet certain additional requirements, for example</p><ul><li>the UBO must implement an anti-doping program that includes drug testing in advance of matches,</li><li>boxers age 40 or older must receive supplemental physical examinations,</li><li>each match must have at least two ambulances on site, and</li><li>boxers must have access to equipment and facilities that are operated by the UBO for training and rehabilitation.</li></ul><p>The bill also expands the required health insurance coverage and minimum pay for all professional boxers.</p><p>Further, the bill requires state boxing commissions to establish procedures to ensure that drug tests are administered for title matches and at random for all other matches.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -621,7 +636,8 @@
     ],
     "sponsor_bioguides": [
       "J000311"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -632,6 +648,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-12T15:29:16Z",
     "text_extraction_latest_update": "2026-12-12T16:06:44.656730Z",
-    "text_extraction_from_logs_update": "2026-12-12T15:29:16Z"
+    "text_extraction_from_logs_update": "2026-12-12T15:29:16Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

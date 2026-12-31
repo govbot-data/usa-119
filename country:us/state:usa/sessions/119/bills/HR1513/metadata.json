@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Unplug the Electric Vehicle Charging Stations Program Act</strong></p><p>This bill repeals grant programs that provide funding for electric vehicle charging infrastructure and alternative fueling infrastructure.</p><p>Specifically, the bill repeals the&nbsp;Charging and Fueling Infrastructure Grant Program under which the Department of Transportation provides grants for acquiring and installing publicly accessible electric vehicle charging infrastructure, hydrogen fueling infrastructure, propane fueling infrastructure, or natural gas fueling infrastructure that is directly related to the charging or fueling of a vehicle.</p><p>It also repeals the National Electric Vehicle Infrastructure Formula Program under which the Federal Highway Administration (FHWA) provides grants for deploying electric vehicle charging infrastructure and establishing a network to facilitate data collection, access, and reliability. In addition, the bill rescinds unobligated funds&nbsp;that were provided to the FHWA for the program and prohibits funds from being used to carry out the program.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,7 +206,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -212,6 +218,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:25:42.211518Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

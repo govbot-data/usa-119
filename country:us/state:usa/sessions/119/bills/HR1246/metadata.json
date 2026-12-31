@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Investing in Rural America Act of 2025</strong></p><p>This bill allows Farm Credit System (FCS) institutions to make and participate in loans and commitments (and extend other technical and financial assistance) for essential community facility&nbsp;projects as part of the Department of Agriculture's&nbsp;Community Facilities Direct Loan &amp; Grant Program. This program provides funding to develop essential community facilities in rural areas.</p><p>The&nbsp;FCS financing and technical assistance&nbsp;may be provided in order to make capital available to develop, build, maintain, improve, or provide related equipment or&nbsp;other support for essential community facilities in rural communities (e.g., certain facilities that provide healthcare, community support, public safety, educational, or utility services).</p><p>Under the bill, the&nbsp;financing provided by an FCS institution may not&nbsp;exceed 15% of the total of all outstanding loans of the institution.&nbsp;Further, an FCS institution must (1) offer at least one non-FCS lending institution an interest in the financing under reasonable terms and conditions acceptable to the borrower, and (2) report the offer to the&nbsp;Farm Credit Administration (FCA).</p><p>The FCA must submit an annual report to Congress on the activities undertaken by FCS institutions under this bill, including through the partnerships between FCS institutions and other lending institutions. The FCA must post the report on the administration's website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -350,7 +355,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -361,6 +367,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:54:08.639900Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

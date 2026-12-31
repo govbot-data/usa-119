@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill eliminates certain statutory restrictions on U.S. security assistance to Cyprus, Greece, and Turkey.&nbsp;</p><p>For example, the bill eliminates requirements that the President</p><ul><li>as a condition of transferring defense articles to Cyprus, annually certify to Congress that Cyprus is taking certain actions with regards to money laundering, financial regulatory oversight, and denying refueling and servicing to Russian military vessels; and</li><li>when requesting certain security assistance funds from Congress for Greece and Turkey, certify that providing such assistance is compatible with specified principles that support U.S. policy in the region (e.g., that such security assistance is intended solely for defensive purposes and preserves the balance of military strength among countries of the region).</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -145,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:27:35.538466Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

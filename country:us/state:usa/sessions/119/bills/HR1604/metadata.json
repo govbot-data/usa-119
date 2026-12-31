@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Farm and Food Cybersecurity Act of 2025</strong></p><p>This bill directs the Department of Agriculture (USDA) to (1) assess&nbsp;cybersecurity threats in the agriculture and food&nbsp;critical infrastructure&nbsp;sector, and (2) conduct annual crisis simulation exercises for food-related emergencies or disruptions. The agriculture and food&nbsp;critical infrastructure&nbsp;sector&nbsp;includes (1) any activity relating to the production, processing,&nbsp;distribution, storage, transportation, consumption, or disposal of agricultural or food products; and (2) any entity involved in any of these activities.</p><p>Specifically, USDA must conduct a risk assessment every two years on the&nbsp;cybersecurity threats to, and security vulnerabilities in, this sector. The risk assessment must include any recommendations for federal legislative or administrative actions to address related threats and vulnerabilities.</p><p>USDA must also conduct an annual simulation exercise relating to a food-related emergency or disruption in coordination with&nbsp;the Department of Homeland Security (DHS), the Department of Health and Human Services (HHS), and the Office of the Director of National Intelligence (ODNI).</p><p>Among other things, the exercise must (1) involve a realistic and plausible scenario that simulates a food-related emergency or disruption that affects multiple sectors and jurisdictions, and (2) incorporate input from experts and stakeholders from various disciplines and sectors (e.g., agriculture, public health, emergency management, transportation, and energy).&nbsp;</p><p>USDA, in consultation with DHS, HHS, and ODNI, must submit a report to Congress on each simulation exercise, including recommendations to enhance the&nbsp;cybersecurity and resilience of the agriculture and food critical infrastructure sector.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "F000475"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T20:03:08.923516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

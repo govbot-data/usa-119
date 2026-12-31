@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Air quality",
+    "Atmospheric science and weather",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Commerce",
+    "Environmental health",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Intergovernmental relations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -117,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:35:57.048899Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

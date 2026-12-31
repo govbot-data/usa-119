@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act allows for the posthumous honorary promotion of Captain Cody Khork to the rank of major in the Army without the required 60-day notice to Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -285,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -296,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:39:55.382347Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

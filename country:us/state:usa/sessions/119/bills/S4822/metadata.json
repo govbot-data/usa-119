@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arctic Ocean",
+    "Atlantic Ocean",
+    "Earth sciences",
+    "Environmental assessment, monitoring, research",
+    "National Science Foundation",
+    "Pacific Ocean",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Saving the OOI Act of 2026</strong></p><p>This bill prohibits the National Science Foundation (NSF) from using federal funds to decommission or descope Ocean Observatories Initiative (OOI) instruments until a thorough review of OOI is completed.</p><p>OOI measures and observes ocean conditions using a series of in-water instruments that gather physical, chemical, geological, and biological data. On May 21, 2026, NSF announced that it would remove all in-water infrastructure from four of the five active OOI arrays.</p><p>Under the bill, NSF must conduct a thorough review of OOI with engagement from the scientific and coastal communities before decommissioning or descoping specified OOI instruments. This includes OOI instruments anchored off of Oregon, Washington, Alaska, and North Carolina, as well as instruments anchored in the Irminger Sea. NSF is required to maintain full and consistent OOI operations, including monitoring in states where instruments have already been decommissioned, until the review is complete.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -252,7 +265,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -263,6 +277,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:03:36.411906Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

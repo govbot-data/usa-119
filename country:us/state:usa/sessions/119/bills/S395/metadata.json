@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Endangered and threatened species",
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:40:29.150080Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

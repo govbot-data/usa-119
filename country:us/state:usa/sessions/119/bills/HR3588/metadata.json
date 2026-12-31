@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Real Estate Reciprocity Act</strong></p><p>This bill establishes a federal excise tax and information reporting requirements related to the acquisition of real property in the United States by certain persons from countries that prohibit U.S. citizens from owning property (disqualified country).</p><p>The excise tax is 50% of the amount paid for the real property by a disqualified person. A <em>disqualified person</em> is</p><ul><li>a citizen of a disqualified country (other than a U.S. citizen or lawful permanent resident);</li><li>an entity domiciled in a disqualified country;&nbsp;</li><li>a disqualified country; and</li><li>a political subdivision, agency, or instrumentality of a disqualified country.</li></ul><p>Under the bill, a <em>disqualified person</em> includes an entity if disqualified persons own (in the aggregate) more than 10% of the entity\u2019s stock. For such an entity, if no more than 50% of the entity\u2019s stock is owned (in the aggregate) by disqualified persons, the excise tax is prorated.&nbsp;</p><p>The bill provides exceptions from the excise tax for (1) persons in the United States due to diplomatic obligations or a grant of asylum, and (2) certain corporations with stock traded on an established U.S. securities market.&nbsp;</p><p>The bill requires information related to the acquisition of U.S. real property by a presumptively disqualified person to be reported to the Internal Revenue Service by persons responsible for closing the transaction or the transferor of the property. Additional reporting requirements apply.</p><p>A <em>presumptively disqualified person</em> is any person unless an affidavit is submitted (under penalty of perjury) that such person is not a disqualified person.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001101"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:22:05.444623Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

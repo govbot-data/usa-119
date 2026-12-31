@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tribal Warrant Fairness Act</strong></p><p>This bill authorizes the U.S. Marshals Service (USMS) to assist with certain tribal law enforcement activities and allows tribal law enforcement agencies to participate in regional fugitive task forces.</p><p>Specifically, the bill authorizes the USMS, upon the request of an Indian tribe, to investigate tribal fugitive matters. The USMS may investigate tribal fugitive matters both within and outside the United States, as directed by the Department of Justice (DOJ).</p><p>Additionally, the&nbsp;USMS, upon the request of tribal law enforcement agencies, may assist these agencies in locating and recovering missing children.</p><p>The bill also allows tribal law enforcement agencies to participate in regional&nbsp;fugitive task forces. DOJ must consult with tribes when establishing new task forces. (The&nbsp;USMS oversees regional fugitive task forces. Currently, these task forces combine the efforts of federal, state, and local law enforcement agencies to locate and apprehend fugitives.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "C001053"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:36:17.168025Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

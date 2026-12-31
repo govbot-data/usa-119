@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Fraud offenses and financial crimes",
+    "Health care costs and insurance",
+    "Health personnel",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -156,7 +161,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -167,6 +173,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:34:27.959289Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Safe Students Act</b></p> <p>This bill repeals provisions of federal criminal law that prohibit the possession or discharge of a firearm in a school zone.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:15:05.935351Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

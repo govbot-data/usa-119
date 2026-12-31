@@ -6,16 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Fraud offenses and financial crimes"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Safeguarding Taxpayer Dollars in Child Care Act"
+      "title": "To amend the Child Care and Development Block Grant Act of 1990 to debar child care providers that committed fraud from receiving financial assistance under the Act, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Child Care and Development Block Grant Act of 1990 to debar child care providers that committed fraud from receiving financial assistance under the Act, and for other purposes."
+      "title": "Safeguarding Taxpayer Dollars in Child Care Act"
     }
   ],
   "other_identifiers": [
@@ -181,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:17:52.707107Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

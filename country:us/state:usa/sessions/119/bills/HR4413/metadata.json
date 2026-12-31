@@ -6,7 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Congressional oversight",
+    "Cyprus",
+    "Europe",
+    "Foreign aid and international relief",
+    "Foreign and international banking",
+    "Fraud offenses and financial crimes",
+    "Human rights",
+    "International exchange and broadcasting",
+    "International organizations and cooperation",
+    "Marine and inland water transportation",
+    "Military assistance, sales, and agreements",
+    "Military operations and strategy",
+    "Navigation, waterways, harbors",
+    "New Jersey",
+    "Presidents and presidential powers, Vice Presidents",
+    "Russia",
+    "Sovereignty, recognition, national governance and status",
+    "Trade restrictions",
+    "United Nations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -236,7 +257,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +269,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:14:45.933369Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

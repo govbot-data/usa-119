@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Respectful Treatment of Unborn Remains Act of </strong><strong>2025</strong></p><p>This bill prohibits abortion providers from placing fetal remains into a publicly owned water system. Violations are subject to a fine, a prison term of up to five years, or both.</p><p>The bill specifies that individuals on whom an abortion is performed are not liable for violations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "G000603"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:30:20.312494Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

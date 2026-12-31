@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the rule titled <em>National Primary Drinking Water Regulations for Lead and Copper: Improvements (LCRI)</em>, which was submitted by the Environmental Protection Agency on October 30, 2024. The rule modifies the regulations under the Safe Drinking Water Act to further reduce lead in drinking water, including by directing water systems to replace all lead and certain galvanized service lines under their control within 10 years.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -90,7 +95,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001116"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +107,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T20:19:12.668853Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

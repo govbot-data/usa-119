@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Renewable Natural Gas Incentive Act of 2025</strong></p><p>This bill establishes a federal tax credit, through 2035, equal to $1 for each gallon of renewable natural gas (compressed or liquified gas derived from biomass)&nbsp;or gasoline gallon equivalent of a nonliquid renewable natural gas&nbsp;used or sold for use as a fuel in a motor vehicle, a motorboat, or in aviation. Under the bill, a <em>gasoline gallon equivalent&nbsp;</em>of a nonliquid renewable natural gas&nbsp;is the amount of the fuel that has a Btu content of 124,800 (higher heating value). Specific registration and other conditions apply.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:28:06.050610Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

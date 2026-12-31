@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Public Lands Integrity Act</strong></p><p>This bill generally prohibits provisions that result in the sale, disposal, or transfer of federal lands from being included in reconciliation legislation by requiring the provisions to be considered extraneous under the Senate's Byrd Rule.&nbsp;</p><p>The Senate's Byrd Rule (named after it's principal author, Senator Robert&nbsp;Byrd of West Virginia) prohibits the inclusion of matter in reconciliation legislation that is extraneous to a congressional committee's reconciliation directives in the associated congressional budget resolution. Reconciliation is an expedited method by which Congress may adopt changes in spending and revenue laws to achieve the budgetary goals reflected in a congressional budget resolution. Reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.</p><p>For additional information, see CRS Report <a href=\"https://www.congress.gov/crs-product/R48640\">R48640, The Senate\u2019s Byrd Rule: Frequently Asked Questions.</a></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "V000136"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:25:02.173817Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

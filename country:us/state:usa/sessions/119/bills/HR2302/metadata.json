@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Indian lands and resources rights",
+    "Land transfers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Shingle Springs Band of Miwok Indians Land Transfer Act of 2025</strong></p><p>This bill takes approximately 204.14 acres&nbsp;of specified lands in El Dorado County, California, into trust for the benefit of the Shingle Springs Band of Miwok Indians.</p><p>The bill revokes a specified public land order and administratively transfers the land from the Forest Service to the Department of the Interior. (In the public land order, the land was designated for use by the Forest Service as an experiment station.)</p><p>The bill directs Interior to take the following lands into trust for the benefit of the tribe: (1) approximately 85.3 acres of federal land managed by Interior's Bureau of Land Management (which includes the land transferred&nbsp;from the Forest Service), and (2) approximately 118.84 acres of fee land held by the tribe. These combined lands, approximately 204.14 acres, shall be part of the tribe's reservation. Further, the bill prohibits gaming on the land taken into trust.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Shingle Springs Band of Miwok Indians Land Transfer Act of 2025</strong></p><p>This act takes approximately 265 acres&nbsp;of specified lands in El Dorado County, California, into trust for the benefit of the Shingle Springs Band of Miwok Indians.</p><p>The act revokes a specified public land order and administratively transfers the land from the Forest Service to the Department of the Interior. (In the public land order, the land was designated for use by the Forest Service as an experiment station.)</p><p>The act directs Interior to take the following lands into trust for the benefit of the tribe: (1) approximately 80 acres of federal land managed by Interior's Bureau of Land Management (which includes the land transferred&nbsp;from the Forest Service), and (2) approximately 185 acres of fee land held by the tribe. These combined lands, approximately 265&nbsp;acres, shall be part of the tribe's reservation. Further, the act prohibits gaming on the land taken into trust.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -478,7 +491,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001177"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -489,6 +503,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:53Z",
     "text_extraction_latest_update": "2026-12-12T15:47:17.962506Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:53Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:53Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

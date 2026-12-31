@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Currency",
+    "Government ethics and transparency, public corruption",
+    "International monetary system and foreign exchange",
+    "International organizations and cooperation",
+    "United Nations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -171,7 +180,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S000250"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:42:59.325690Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

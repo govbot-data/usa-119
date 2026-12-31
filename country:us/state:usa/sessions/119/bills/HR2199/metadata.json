@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Restore Protections for Dialysis Patients Act</strong></p><p>This bill specifies certain requirements for private health insurers regarding coverage of individuals with end stage renal disease (ESRD) who are also covered under Medicare.&nbsp;</p><p>In particular, the bill specifies that insurers may not limit benefits, including limiting network composition, in a manner that will affect ESRD Medicare beneficiaries differently compared to others without ESRD. The bill additionally specifies that insurers are not required to include a particular renal dialysis provider or a particular number of such providers as part of their networks.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -960,7 +965,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -971,6 +977,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:32:32.316730Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

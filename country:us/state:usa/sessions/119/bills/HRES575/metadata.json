@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of Journeyman Lineworkers Recognition Day. (A journeyman lineworker is a person who builds and maintains electrical power systems.) </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1459,7 +1464,8 @@
     ],
     "sponsor_bioguides": [
       "S001156"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1470,6 +1476,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:35:46.265759Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

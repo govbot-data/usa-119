@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Consumer affairs",
+    "Firearms and explosives",
+    "Retail and wholesale trades",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Privacy in Purchases Act</strong></p><p>This bill prohibits payment card networks from using merchant codes that distinguish firearms retailers from&nbsp;general-merchandise retailers or sporting-goods retailers.</p><p>The Department of Justice must enforce this bill and report annually on the resulting investigations and cases.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1581,7 +1592,8 @@
     ],
     "sponsor_bioguides": [
       "M001235"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1592,6 +1604,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:41:32.633142Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Helping Tobacco Users Quit Act</strong></p><p>This bill provides for Medicaid and Children's Health Insurance Program (CHIP) coverage of certain tobacco cessation services.</p><p>Specifically, the bill provides for coverage, without cost-sharing, of diagnostic, therapy, and counseling services and pharmacotherapy, including prescription and nonprescription tobacco cessation agents, that are provided under medical supervision and in accordance with specified guidelines. It also applies a 90% Federal Medical Assistance Percentage (i.e., federal matching rate) for such items and services for five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "B001303"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:51:19.481345Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

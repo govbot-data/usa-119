@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Community Health Worker Access Act</strong></p><p>This bill provides for coverage of community health services under Medicare.</p><p><em>Community health services</em> are services provided by a community health agency in accordance with an individual needs assessment, including preventive services (e.g., screenings) and services to address social determinants of health (e.g., educational home visits). <em>Community health agencies</em> include nonprofits, federally qualified health centers, and other organizations that employ health workers (in accordance with certain labor standards) who have lived experience in the communities served.</p><p>The bill also allows state Medicaid programs to cover these services and provides for an increased Medicaid federal matching rate, also known as the Federal Medical Assistance Percentage (FMAP), for these services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001303"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T19:14:57.284894Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

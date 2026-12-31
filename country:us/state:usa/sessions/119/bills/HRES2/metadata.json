@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional leadership",
+    "Congressional officers and employees",
+    "House of Representatives",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution informs the Senate that a quorum of the House of Representatives has assembled, that Rep. Mike Johnson of Louisiana has been elected Speaker, and that Kevin McCumber has been elected Clerk of the House of Representatives of the 119th Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +122,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001176"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:38:41.546385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

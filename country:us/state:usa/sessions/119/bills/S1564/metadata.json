@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aquatic ecology",
+    "Environmental assessment, monitoring, research",
+    "Floods and storm protection",
+    "Land use and conservation",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Floodplain Enhancement and Recovery Act</strong></p><p>This bill eases restrictions for ecosystem restoration projects in designated floodways that meet certain risk criteria.</p><p>Under current National Flood Insurance Program requirements, such projects are generally prohibited in a designated floodway if the project would increase the area\u2019s base flood elevation.</p><p>The bill establishes conditions under which a community may permit an ecosystem restoration project within a designated floodway that would result in an increase in base flood elevations. Specifically, the project may be permitted if (1) a professional engineer determines that the cumulative effect of the increase will be not more than 1 foot; (2) no insurable structure or critical infrastructure is located in an impacted area; and (3) the community submits an analysis to the Federal Emergency Management Agency on the project\u2019s effects after the project is complete.</p><p>An <em>ecosystem restoration project</em> is defined by the bill as a project that manipulates the physical, chemical, or biological characteristics of a site with a goal of recovering, reclaiming, or improving the functions of an aquatic resource or floodplain.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -200,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:18Z",
     "text_extraction_latest_update": "2026-12-12T19:55:45.786259Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:18Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

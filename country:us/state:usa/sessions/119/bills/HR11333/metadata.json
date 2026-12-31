@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Registration Review of Glyphosate Act of 2026</strong></p><p>This bill requires the Environmental Protection Agency (EPA) to complete the pesticide registration review of&nbsp;glyphosate not later than December 31, 2027.</p><p>Under the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA), the EPA is required to initially and periodically review the registration of pesticides to ensure the pesticides can carry out the intended functions without creating unreasonable adverse effects to human health and the environment.&nbsp;Glyphosate is a broad-spectrum herbicide that targets a growth enzyme in plants and is generally used to control weeds in a range of agricultural crops.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -178,7 +183,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -189,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:16:03Z",
     "text_extraction_latest_update": "2026-12-17T12:19:25.867022Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:16:03Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:16:03Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

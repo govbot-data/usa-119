@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Information and Communication Technology Strategy Act</b></p> <p>This bill requires the National Telecommunications and Information Administration to report on the information and communication technology supply chain and to develop a strategy to ensure the economic competitiveness of trusted information and communication technology vendors.</p> <p>The report must include (1) an identification of technology that is critical to U.S. economic competitiveness and the industrial capacity of U.S. vendors and other trusted vendors that produce such technology, (2) an assessment of whether and to what extent there is a dependence by providers of advanced telecommunications capability in the United States on technology that is not trusted, and (3) an identification of federal government actions and resources needed to support the economic competitiveness of trusted vendors and reduce dependence on companies that are not trusted.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "J000302"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:37:56.949112Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,12 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Monuments and memorials",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>World War II Women's Memorial Location Act</strong></p><p>This bill allows the commemorative work for women who worked on the home front during World War II to be located in either (1) the Reserve, an area that generally extends from the United States Capitol to the Lincoln Memorial, and from the White House to the Jefferson Memorial; or (2) the area just outside the Reserve, known as Area I. (This <a href=\"https://www.ncpc.gov/maps/the-reserve/\">map</a> shows the Reserve in red and Area I in yellow.)</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>World War II Women's Memorial Location Act</strong></p><p>This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial. (The Reserve is shown in red on <a href=\"https://www.ncpc.gov/maps/the-reserve/\">this map</a>.)</p><p>The Department of the Interior and the General Services Administration may not issue a construction permit for the commemorative work, and site preparation or construction may not begin, until Congress approves the final site and design.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes."
+      "title": "Health Care Extenders and Improvement Act"
     },
     {
       "note": "",
@@ -19,7 +32,7 @@
     },
     {
       "note": "",
-      "title": "Health Care Extenders and Improvement Act"
+      "title": "To provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1012,7 +1025,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1023,6 +1037,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:12Z",
     "text_extraction_latest_update": "2026-12-24T13:09:12.604113Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:12Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:12Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

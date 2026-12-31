@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Harvest to Hue Act</strong></p><p>This bill directs the Department of Agriculture (USDA) to enhance the capacity of U.S. farmers to produce color additives&nbsp;which are derived from agricultural components. (The bill refers to these as natural color additives.)</p><p>Specifically, USDA must (1) facilitate these efforts within the department; (2) promote collaboration among USDA, other federal agencies, agriculture producers, and food industry partners; and (3) focus research initiatives, within existing research capabilities, to support these efforts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001222"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:38:52.940315Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

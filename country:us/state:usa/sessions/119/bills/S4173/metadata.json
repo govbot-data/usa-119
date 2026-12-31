@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Dollar-for-Dollar Deficit Reduction Act</strong></p><p>The bill establishes a framework to require legislation that increases or suspends the public debt limit to include spending reductions that are equal to or greater than the projected increase in debt that will occur under the legislation. The bill allows the spending reductions to be phased in over the period that includes the current and next 10 fiscal years.</p><p>Specifically, the bill requires the Department of the Treasury to notify the House Ways and Means Committee and the Senate Finance Committee when it determines that the federal government will reach the debt limit within 60 days without the implementation of extraordinary measures. The notification must also indicate when extraordinary measures may be necessary to prolong the funding of the federal government in the absence of a debt limit increase.</p><p>In addition, the bill requires any formal presidential request to increase the debt limit to include (1) the amount of the proposed increase, and (2) proposed legislation to reduce spending by an amount that is equal to or greater than the amount of the requested increase.</p><p>Finally, the bill establishes budget points of order that may be raised in the House of Representatives and the Senate against legislation that increases or suspends the debt limit and does not contain net spending reductions that are equal to or greater than the increase in the debt that will occur under the legislation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:08:02.054635Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

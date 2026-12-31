@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stamp Out Lyme Disease Act</strong></p><p>This bill directs the U.S. Postal Service to issue a Lyme Disease Research Semipostal Stamp, with all proceeds being transferred to the National Institute of Allergy and Infectious Diseases.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:43:10.951582Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

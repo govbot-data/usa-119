@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer affairs",
+    "Disaster relief and insurance",
+    "Government lending and loan guarantees"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Disaster Loan Outreach Consistency Act</strong></p><p>This bill requires the Small Business Administration (SBA) to ensure that&nbsp;outreach materials for its disaster loan program (e.g., press releases, fact sheets) are accurate, current, and consistent across all&nbsp;disaster field operations centers. (The SBA Disaster Loan Program provides low-interest loans to homeowners, renters, businesses, and nonprofits to assist with recovering from declared disasters.)</p><p>Specifically, the&nbsp;SBA must (1) include in outreach materials updated information on the eligibility processes for and terms of the disaster loan program; (2) verify, prior to public release, that outreach materials are&nbsp;current; and (3) annually review outreach materials to ensure consistency across disaster field operations centers.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "M001246"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:11Z",
     "text_extraction_latest_update": "2026-12-12T17:33:37.309699Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:11Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

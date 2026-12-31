@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Employee hiring",
+    "Federal-Indian relations",
+    "Geography and mapping",
+    "Georgia",
+    "Government employee pay, benefits, personnel management",
+    "Hunting and fishing",
+    "Indian social and development programs",
+    "Land transfers",
+    "Minority employment",
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:01:02.394942Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

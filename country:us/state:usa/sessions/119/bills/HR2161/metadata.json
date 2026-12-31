@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Human-Animal Chimera Prohibition Act of 2025</strong></p><p>This bill establishes new federal crimes related to conduct involving certain types of human-animal chimeras. The term <em>human-animal chimera</em> means an organism that, from an early stage of development, contains human and nonhuman parts.</p><p>This bill makes it unlawful to</p><ul><li>create or attempt to create a prohibited human-animal chimera,</li><li>transfer or attempt to transfer a human embryo into a nonhuman womb,</li><li>transfer or attempt to transfer a nonhuman embryo into a human womb, or</li><li>transport or receive for any purpose a prohibited human-animal chimera.</li></ul><p>A violator is subject to civil and criminal penalties.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:10:58.870349Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

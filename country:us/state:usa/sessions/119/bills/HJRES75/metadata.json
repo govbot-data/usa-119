@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Energy",
+    "Energy efficiency and conservation",
+    "Food industry and services",
+    "Lighting, heating, cooling"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the final rule issued by the Department of Energy's Office of Energy Efficiency and Renewable Energy titled&nbsp;<em>Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers&nbsp;</em>and published on January 21, 2025. Under the rule, the office adopted new and amended energy conservation standards for commercial refrigeration equipment in order to achieve the maximum improvement in energy efficiency that is technologically feasible and economically justified.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This joint resolution eliminates new, more stringent energy conservation standards for commercial refrigerators, freezers, and refrigerator-freezers. Under the joint resolution, such equipment is no longer required to comply with the new standards.</p><p>Specifically, the joint resolution nullifies&nbsp;the <a href=\"https://www.federalregister.gov/documents/2025/01/21/2024-31214/energy-conservation-program-energy-conservation-standards-for-commercial-refrigerators-freezers-and\">rule</a> titled <em>Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers&nbsp;</em>and published by the Department of Energy's Office of Energy Efficiency and Renewable Energy on January 21, 2025. Under the rule, the office adopted new energy conservation standards for commercial refrigeration equipment to achieve the maximum improvement in energy efficiency that is technologically feasible and economically justified. The rule required the equipment to comply with the those standards by January 22, 2029.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -490,7 +505,8 @@
     ],
     "sponsor_bioguides": [
       "G000601"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -501,6 +517,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:04:25.080265Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Accelerating the Growth of Rural Innovation and Tourism Opportunities to Uphold Rural Industries and Sustainable Marketplaces Act or the AGRITOURISM Act</strong></p><p>This bill directs the Department of Agriculture to designate an&nbsp;Agritourism Advisor within the&nbsp;Office of the Under Secretary for Rural Development. The advisor must encourage and promote&nbsp;agritourism activities and businesses in each state and on land under the jurisdiction of Indian tribes.</p><p>Under the bill, agritourism&nbsp;activities and agritourism businesses include educational experiences,&nbsp;outdoor recreation,&nbsp;entertainment and special events,&nbsp;direct sales, and accommodations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:17:03.629602Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

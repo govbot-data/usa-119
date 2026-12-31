@@ -6,13 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Health programs administration and funding",
+    "Health technology, devices, supplies",
+    "Medical tests and diagnostic methods",
+    "Neurological disorders"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "To amend the Public Health Service Act to reauthorize the Project ECHO Grant Program, to establish grants under such program to disseminate knowledge and build capacity to address Alzheimer\u2019s disease and other dementias, and for other purposes."
-    },
+      "note": "Reported to House",
+      "abstract": "<p><strong>Accelerating Access to Dementia and Alzheimer\u2019s Provider Training Act or the AADAPT Act</strong></p><p>This bill reauthorizes through FY2031 and revises the Technology-enabled Collaborative Learning Program, which is administered by the Health Resources and Services Administration. This program provides grants to support the use of technology that connects different health care professionals to improve access to health care, including specialty care, for certain rural and medically underserved populations.&nbsp;</p><p>The bill explicitly adds dementia care to the types of specialty care that the program may address.</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "AADAPT Act"
@@ -20,6 +28,10 @@
     {
       "note": "",
       "title": "To amend the Public Health Service Act to reauthorize the Project ECHO Grant Program, to establish grants under such program to disseminate knowledge and build capacity to address Alzheimer's disease and other dementias, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "To amend the Public Health Service Act to reauthorize the Project ECHO Grant Program, to establish grants under such program to disseminate knowledge and build capacity to address Alzheimer\u2019s disease and other dementias, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1189,7 +1201,8 @@
     ],
     "sponsor_bioguides": [
       "B001306"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1200,6 +1213,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:10Z",
     "text_extraction_latest_update": "2026-12-12T16:05:50.338301Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

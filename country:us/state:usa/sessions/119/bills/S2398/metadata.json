@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health programs administration and funding",
+    "Infectious and parasitic diseases",
+    "Insects"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Kay Hagan Tick Reauthorization Act</strong></p><p>This bill reauthorizes through FY2030 activities of the Centers for Disease Control and Prevention to address vector-borne diseases (e.g., diseases spread by bites from ticks or mosquitoes). These activities include (1) a national strategy, (2) grants for regional centers of excellence, and (3) cooperative agreements with state, local, and tribal health departments to increase capacity for preventing and responding to vector-borne diseases.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Kay Hagan Tick Reauthorization Act</strong></p><p>This act reauthorizes through FY2030 activities of the Centers for Disease Control and Prevention to address vector-borne diseases (e.g., diseases spread by bites from ticks or mosquitoes). These activities include (1) a national strategy, (2) grants for regional centers of excellence, and (3) cooperative agreements with state, local, and tribal health departments to increase capacity for preventing and responding to vector-borne diseases.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -579,7 +592,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -590,6 +604,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:13Z",
     "text_extraction_latest_update": "2026-12-12T15:49:17.410937Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>21st Century WIC Act of 2026</strong></p><p>This bill permanently allows individuals to remotely certify their eligibility for, and receive benefits through, the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC).</p><p>Specifically, the bill requires that a state agency allow&nbsp;an individual seeking a WIC certification, recertification, or a nutritional risk evaluation to do so by phone or through video teleconference, in addition to the in-person option.</p><p>A state agency has 90 days to collect data for a nutritional risk evaluation&nbsp;for a remotely certified individual. Further, a&nbsp;state agency may consider an applicant who meets the income eligibility standards to be&nbsp;temporarily eligible on an interim basis&nbsp;to participate in the program and may certify the individual for immediate participation without waiting for a nutritional risk evaluation.</p><p>The bill also allows states to provide benefits on WIC electronic benefit transfer cards through mail or remote issuance instead of requiring participants to pick up or reload benefits in person at a WIC office.</p><p>Further, the Department of Agriculture must report to Congress about the use of remote technologies and other digital tools in the WIC program.</p><p>Currently, individuals are generally required to be physically present to certify their WIC eligibility and receive benefits, with exceptions. The Food and Nutrition Service has temporarily waived these requirements and allowed remote certification and benefits using authorities that were originally provided by laws that were enacted to address&nbsp;COVID-19.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:59:42.475473Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Health programs administration and funding",
+    "Medicare",
+    "Mental health",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Connecting Our Medical Providers with Links to Expand Tailored and Effective Care or the COMPLETE Care Act</strong></p><p>This bill increases payments and establishes certain requirements&nbsp;to support integrated behavioral health services under Medicare.</p><p>Specifically, the bill increases payments for integrated behavioral health services that are provided by physicians under Medicare for 2027-2029, with payments increased by 175% in 2027, 150% in 2028, and 125% in 2029.</p><p>The bill provides funds for FY2025-FY2029 for the Centers for Medicare &amp; Medicaid Services to contract with entities to provide technical assistance to primary care practices that want to adopt models for behavioral health integration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend title XVIII of the Social Security Act to provide incentives for behavioral health integration."
+      "title": "Connecting Our Medical Providers with Links to Expand Tailored and Effective Care"
     },
     {
       "note": "",
-      "title": "Connecting Our Medical Providers with Links to Expand Tailored and Effective Care"
+      "title": "A bill to amend title XVIII of the Social Security Act to provide incentives for behavioral health integration."
     }
   ],
   "other_identifiers": [
@@ -107,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:48:28.473888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

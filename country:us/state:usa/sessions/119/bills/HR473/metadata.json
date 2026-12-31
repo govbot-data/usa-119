@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Commuting",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Emergency medical services and trauma care",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Infectious and parasitic diseases",
+    "Performance measurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To restore in-person work at Federal agencies to not less than pre-pandemic levels, and for other purposes."
+      "title": "Stopping Home Office Work\u2019s Unproductive Problems Act of 2025"
     },
     {
       "note": "",
-      "title": "Stopping Home Office Work\u2019s Unproductive Problems Act of 2025"
+      "title": "To restore in-person work at Federal agencies to not less than pre-pandemic levels, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -301,7 +313,8 @@
     ],
     "sponsor_bioguides": [
       "C001108"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +325,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:00:36.796694Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

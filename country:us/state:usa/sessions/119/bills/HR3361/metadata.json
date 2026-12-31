@@ -81,12 +81,17 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 11270",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 1662",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 11270",
+      "identifier": "HR 11576",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

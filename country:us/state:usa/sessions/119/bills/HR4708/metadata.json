@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Spotted Lanternfly Research and Development Act</strong></p><p>This bill includes combatting the spotted lanternfly (Lycorma delicatula) as a Department of Agriculture (USDA) high-priority research and extension area and reauthorizes other USDA research and extension initiatives.</p><p>The bill specifically allows grants for developing and disseminating research-based tools and treatments to combat the spotted lanternfly, which is an invasive species native to Asia that feeds on a wide range of crops and plants (e.g., grapes, apples, hops, walnuts, and hardwood trees).</p><p>Further, the bill reauthorizes USDA grants to support competitive specialized research and extension activities, including high-priority areas, through FY2030.&nbsp;The bill also specifically reauthorizes through&nbsp;FY2030</p><ul><li>the Pulse Crop Health Initiative;</li><li>the Comprehensive Food Safety Training Network;</li><li>pollinator protection research and extension grants;</li><li>increased USDA capacity and infrastructure to address and conduct research on colony collapse disorder and other pollinator issues; and</li><li>a USDA-conducted nationwide honey bee pest, pathogen, health, and population status surveillance program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -456,7 +461,8 @@
     ],
     "sponsor_bioguides": [
       "M001206"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -467,6 +473,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:41:24.596740Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

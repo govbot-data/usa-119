@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability and paralysis",
+    "Disability assistance",
+    "Employee hiring",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>ThinkDIFFERENTLY About Disability Employment Act</strong></p><p>This bill requires the Small Business Administration (SBA) to (1) provide assistance to individuals with disabilities who desire to become entrepreneurs or to be self-employed, (2) help individuals with disabilities find employment at small businesses; and (3) assist small businesses with hiring such individuals and with accessibility issues applicable to such individuals.</p><p>The SBA must conduct outreach and education about such activities.</p><p>The bill establishes reporting requirements with respect to these activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -314,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -325,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:59:14.301258Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

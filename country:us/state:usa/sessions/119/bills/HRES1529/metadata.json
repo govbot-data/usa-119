@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution congratulates the&nbsp;Paseo Verde Little League baseball team from Henderson, Nevada, on winning the 2026 Little League World Series United States Championship.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "T000468"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-11T09:37:22Z",
     "text_extraction_latest_update": "2026-12-12T15:55:00.706385Z",
-    "text_extraction_from_logs_update": "2026-09-11T09:37:22Z"
+    "text_extraction_from_logs_update": "2026-09-11T09:37:22Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

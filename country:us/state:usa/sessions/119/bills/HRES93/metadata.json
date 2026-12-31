@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This resolution provides for consideration of H.R. 27, the<em> Halt All Lethal Trafficking of&nbsp;Fentanyl Act </em>or the <em>HALT Fentanyl Act.</em> Specifically, it waives all points of order against consideration of the bill.</p><p>Under the resolution, the bill is to be considered as amended according to changes by the Rules Committee in its report accompanying the&nbsp;resolution.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -205,7 +213,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000568"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:46:18.536365Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,16 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Computers and information technology",
+    "Europe",
+    "Iran",
+    "Manufacturing",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025 or the Chip EQUIP Act</strong></p><p>This bill prohibits companies that receive certain federal funds from purchasing specified&nbsp;semiconductor manufacturing equipment&nbsp;made by foreign entities of concern (e.g., companies owned or controlled by China, Iran, North Korea, or Russia) or their subsidiaries for the federally funded project.</p><p>The CHIPS Act of 2022, which became law in August 2022, appropriated funding for the Department of Commerce to carry out the CHIPS for America provisions enacted in the National Defense Authorization Act for Fiscal Year 2021. These provisions included appropriations for financial incentives to expand domestic manufacturing capacities across the semiconductor supply chain, as well as for research and development programs.</p><p>Under the bill, Commerce must include in the terms of each agreement with a covered entity (e.g., companies&nbsp;receiving CHIPS funds) prohibitions with respect to a project relating to the procurement, installation, or use of the specified semiconductor manufacturing equipment. The prohibitions must be effective for 10 years beginning on the date on which the agreement is signed.</p><p>The bill authorizes Commerce to waive these prohibitions under certain circumstances, such as if the specified semiconductor manufacturing equipment is not produced in the United States or an allied or partner country in sufficient and reasonably available quantities or of a satisfactory quality to support established or expected production capabilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026"
+      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
     },
     {
       "note": "",
-      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025"
+      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026"
     },
     {
       "note": "",
@@ -436,7 +453,8 @@
     ],
     "sponsor_bioguides": [
       "L000397"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -447,6 +465,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:05Z",
     "text_extraction_latest_update": "2026-12-25T12:52:48.109371Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:05Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:05Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

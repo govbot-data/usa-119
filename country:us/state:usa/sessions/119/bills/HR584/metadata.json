@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Immigrant health and welfare",
+    "Medicaid"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Medicaid for Illegal Immigrants Act of 2025</strong></p><p>This bill prohibits state Medicaid programs from covering individuals who are unlawfully present in the United States, except for certain emergency services for which federal payment is authorized under current law.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "K000401"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:08:52.494739Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

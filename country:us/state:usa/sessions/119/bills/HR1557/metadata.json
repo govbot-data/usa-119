@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Crimes against children",
+    "Domestic violence and child abuse",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Government information and archives",
+    "Government studies and investigations",
+    "School administration",
+    "Sex offenses",
+    "Sex, gender, sexual orientation discrimination",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Sexual Harassment in K-12 Act</strong></p><p>This bill outlines the role and duties of Title IX coordinators in elementary and secondary schools, including by requiring local educational agencies to increase the number of full-time employees designated to serve as a Title IX coordinator per specified student population. The bill also creates a grant program to train teachers and staff on how to respond to signs of sex-based&nbsp;harassment and assault of students and requires the Department of Education to develop a sex-based harassment&nbsp;survey.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:01:00.949945Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

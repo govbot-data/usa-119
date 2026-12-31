@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Government studies and investigations",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Making National Parks Safer Act</strong></p><p>This bill directs the National Park Service (NPS) to develop a plan to install Next Generation 911 (NG911) systems, which are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.&nbsp;</p><p>Specifically, the NPS must assess the implementation status and estimated costs of such NG911 systems at existing emergency communications centers in NPS units. The NPS must also develop a plan, based on the assessment, to install NG911 systems at centers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -188,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T19:29:59.374781Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

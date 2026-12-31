@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Building construction",
+    "Community life and organization",
+    "Congressional oversight",
+    "Economic development",
+    "Elementary and secondary education",
+    "Family services",
+    "Government information and archives",
+    "Housing and community development funding",
+    "Housing industry and standards",
+    "Housing supply and affordability",
+    "Intergovernmental relations",
+    "Low- and moderate-income housing",
+    "Performance measurement",
+    "Poverty and welfare assistance",
+    "Public housing",
+    "Residential rehabilitation and home repair"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -123,7 +140,8 @@
     ],
     "sponsor_bioguides": [
       "C001061"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:34:57.718828Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

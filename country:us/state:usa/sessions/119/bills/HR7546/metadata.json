@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill includes medically necessary cranial prostheses (e.g., wigs) as covered durable medical equipment under the Medicare program. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -163,7 +168,8 @@
     ],
     "sponsor_bioguides": [
       "M000312"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:37:38.260696Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

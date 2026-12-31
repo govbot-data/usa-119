@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Government information and archives",
+    "Land transfers",
+    "Utah",
+    "Water storage",
+    "Watersheds"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Upper Price River Watershed Project Act of 2026</strong></p><p>This bill directs the Bureau of Land Management to convey approximately 124.23 acres of land to the City of Price, Utah. The city must use the land for public purposes, such as the construction of a reservoir and related infrastructure.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -174,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T15:46:55.551331Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

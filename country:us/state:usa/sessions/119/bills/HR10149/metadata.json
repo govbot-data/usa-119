@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill provides for the relief of Maria Cordova."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -95,6 +100,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-26T07:28:03Z",
     "text_extraction_latest_update": "2026-12-12T15:36:31.594556Z",
-    "text_extraction_from_logs_update": "2026-08-26T07:28:03Z"
+    "text_extraction_from_logs_update": "2026-08-26T07:28:03Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

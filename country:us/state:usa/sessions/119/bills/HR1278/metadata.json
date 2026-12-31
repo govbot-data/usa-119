@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Coin Metal Modification Authorization and Cost Savings Act of 2025</strong></p><p>This bill authorizes the United States Mint to modify the metallic composition of circulating coins (including by prescribing reasonable manufacturing tolerances with respect to those coins) if a study and analysis conducted by the Mint indicates that the modification will</p><ul><li>reduce costs incurred by the taxpayers;</li><li>be seamless, which means that the coins must have the same weight and diameter as current coins and that the coins work interchangeably in most coin acceptors using electromagnetic signature technology; and</li><li>have as minimal an adverse impact as possible on the public and stakeholders.</li></ul><p>The Mint must notify Congress before making the modification and provide a justification for the modification. Congress may disapprove of any proposed modification through a joint resolution.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "A000369"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:38:02.687069Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

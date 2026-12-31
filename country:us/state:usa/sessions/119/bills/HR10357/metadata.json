@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Capital gains tax",
+    "Charitable contributions",
+    "Commodities markets",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Currency",
+    "Department of the Treasury",
+    "Digital media",
+    "Financial services and investments",
+    "Income tax deductions",
+    "Securities",
+    "Tax administration and collection, taxpayers",
+    "Taxation of foreign income",
+    "U.S. territories and protectorates"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -218,7 +235,8 @@
     ],
     "sponsor_bioguides": [
       "S001195"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +247,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:28Z",
     "text_extraction_latest_update": "2026-12-12T15:45:26.405018Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:28Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:28Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

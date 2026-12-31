@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal justice information and records",
+    "Criminal procedure and sentencing",
+    "District of Columbia",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Juvenile crime and gang violence"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>DC Criminal Reforms to Immediately Make Everyone Safe Act or the DC CRIMES Act</strong></p><p>This bill limits the authority of the District of Columbia (DC) government over its criminal sentencing laws.&nbsp;</p><p>The bill eliminates the DC government\u2019s authority to enact any act, resolution, or rule to change any criminal liability sentence in effect on the date of the bill's enactment.</p><p>The bill also (1) reduces the maximum age of a youth offender from 24 years to 18 years, and (2) repeals a provision that allows a DC criminal court to issue a sentence to a youth offender that is less than the mandatory minimum term otherwise required by law. A DC criminal court currently has the discretion to reduce or modify certain criminal sentences for a youth offender under specified circumstances. For example, a DC court may sentence a youth offender to probation in lieu of confinement. (However, this discretion does not apply to several specified violent crimes.)&nbsp;</p><p>Additionally, the bill directs the Office of the Attorney General for DC to publish, and update monthly, certain youth offender crime data on a publicly accessible website.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To limit youth offender status in the District of Columbia to individuals 18 years of age or younger, to direct the Attorney General of the District of Columbia to establish and operate a publicly accessible website containing updated statistics on juvenile crime in the District of Columbia, to amend the District of Columbia Home Rule Act to prohibit the Council of the District of Columbia from enacting changes to existing criminal liability sentences, and for other purposes."
+      "title": "DC Criminal Reforms to Immediately Make Everyone Safe Act"
     },
     {
       "note": "",
-      "title": "DC Criminal Reforms to Immediately Make Everyone Safe Act"
+      "title": "To limit youth offender status in the District of Columbia to individuals 18 years of age or younger, to direct the Attorney General of the District of Columbia to establish and operate a publicly accessible website containing updated statistics on juvenile crime in the District of Columbia, to amend the District of Columbia Home Rule Act to prohibit the Council of the District of Columbia from enacting changes to existing criminal liability sentences, and for other purposes."
     },
     {
       "note": "",
@@ -351,7 +363,8 @@
     ],
     "sponsor_bioguides": [
       "D000032"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -362,6 +375,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:02:37.315250Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

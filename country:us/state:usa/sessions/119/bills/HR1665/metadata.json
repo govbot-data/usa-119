@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government buildings, facilities, and property",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Land use and conservation",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Deploying Infrastructure with Greater Internet Transactions And Legacy Applications Act or the DIGITAL Applications Act</strong></p><p>This bill requires the Department of the Interior and the Forest Service to each establish an online portal for accepting, processing, and disposal of applications for&nbsp;communications use authorizations. These are requests for easements, rights-of-way, leases, licenses, or other authorizations to locate or modify a transmitting device, support structure, or other communications facility on public lands or National Forest System land.</p><p>Interior and the Forest Service must also notify the National Telecommunications and Information Administration (NTIA) within three business days of establishing their respective portals, and once the portals are established, the NTIA must link to them from its website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, and for other purposes."
+      "title": "Deploying Infrastructure with Greater Internet Transactions And Legacy Applications Act"
     },
     {
       "note": "",
-      "title": "Deploying Infrastructure with Greater Internet Transactions And Legacy Applications Act"
+      "title": "To require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -393,7 +404,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -404,6 +416,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:11Z",
     "text_extraction_latest_update": "2026-12-12T20:27:16.614834Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

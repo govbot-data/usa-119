@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Aviation Workforce Development Act </strong></p><p>This bill expands the&nbsp;qualified higher education expenses that may be paid for with tax-free distributions from a qualified tuition program (also known as a 529 plan) to include expenses (e.g., tuition, fees, books, supplies, and equipment) for&nbsp;aviation maintenance or commercial pilot courses taught at schools&nbsp;certified by the Federal Aviation Administration.</p><p>Under current law, 529 plan distributions are excluded from gross income, for federal tax purposes, if they are used to pay for qualified higher education expenses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -339,7 +344,8 @@
     ],
     "sponsor_bioguides": [
       "C001129"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -350,6 +356,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:15:52.723240Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

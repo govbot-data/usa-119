@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Water resources funding",
+    "Water storage"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Every Drop Counts Act</strong></p><p>This bill expands the Bureau of Reclamation's Small Storage Program, which is a grant program for small surface water or groundwater storage projects in certain western states.</p><p>First, the bill expands the types of projects that are eligible for grants under the program. Specifically, the bill makes a project eligible for a grant if the project (1) has water storage capacity of recharges no less than 200 acre-feet and no more than 150,000 acre-feet on an average annual basis over the life of the project for storage or use; and (2) increases groundwater aquifer storage, conveys water to or recovers water from groundwater storage, and stabilizes groundwater levels.</p><p>Next, it extends Reclamation's authority to carry out the grant program for another five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -173,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "C001059"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:57:10.743770Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

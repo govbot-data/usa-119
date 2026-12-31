@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>High School Voter Empowerment Act of </strong><strong>2026</strong></p><p>This bill directs states to designate public high schools as voter&nbsp;registration agencies and requires public high schools to conduct annual voter&nbsp;registration drives to register eligible students. The Department of Education must reimburse eligible public high schools for carrying out voter&nbsp;registration drives.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "W000808"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-02T10:11:48Z",
     "text_extraction_latest_update": "2026-12-12T15:54:23.328436Z",
-    "text_extraction_from_logs_update": "2026-09-02T10:11:48Z"
+    "text_extraction_from_logs_update": "2026-09-02T10:11:48Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

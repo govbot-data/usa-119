@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Kill Switches in Cars Act</strong></p><p>This bill repeals a requirement that the National Highway Traffic Safety Administration&nbsp;prescribe a federal motor vehicle safety standard that requires certain passenger vehicles to be equipped with advanced drunk and impaired driving prevention technology.&nbsp;Currently, there is no federal motor vehicle safety standard that requires the technology.</p><p>In general, <em>advanced drunk and impaired driving prevention technology</em> is a passive system that (1) monitors a driver's performance to identify driver impairment, or (2) accurately detects whether a driver's blood alcohol concentration is equal to or greater than 0.08%. The system must also prevent or limit vehicle operation if the system determines the driver may be intoxicated or impaired.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -405,7 +410,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -416,6 +422,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:08:34.469557Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

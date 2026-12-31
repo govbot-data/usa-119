@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates Newark Penn Station in Newark, New Jersey, as the Donald M. Payne, Jr. Transit Center at Newark Penn Station.</p><p>Donald Payne Jr. served in the House of Representatives from 2012 until his death in&nbsp;2024.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -195,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "M001229"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -206,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:39:06.338325Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

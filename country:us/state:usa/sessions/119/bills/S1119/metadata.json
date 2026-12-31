@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fortifying Refrigeration Infrastructure and Developing Global Exports Act of 2025 or the FRIDGE Act of 2025 </strong></p><p>This bill expands the Foreign Market Development Cooperator Program to include funding for technical assistance for infrastructure-related projects to ensure U.S. agricultural commodities are not damaged or lost due to infrastructure deficiencies in new and developing markets. This Foreign Agricultural Service (FAS) program funds projects that address long-term opportunities to reduce foreign import constraints or expand export growth opportunities.</p><p>Specifically, the bill directs FAS to enter into contracts or other agreements with trade organizations to enhance the infrastructure capabilities (including cold chain capacity and port improvements) in new and developing foreign markets through needs assessments, training, and other technical assistance.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:36:37.070628Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

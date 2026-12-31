@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution requests that the Department of State provide Congress with an unclassified statement regarding&nbsp;Israel's human rights practices.</p><p>The resolution specifies that the statement should include certain elements, including (1) all credible information concerning the alleged killing of nine specified U.S. citizens and any other U.S. citizens by the Israeli Defense Forces, Israeli security forces, or Israeli settlers in 2022 or later; (2) all credible information concerning the identities of potential suspects in the killings; and (3) details on any steps taken by Israeli authorities to investigate the killings and hold accountable those responsible.</p><p>The statement should also include other elements, such as assessments of U.S. citizens currently held in Israeli prisons and the human rights situation of Palestinian children in Israeli military detention in the West Bank.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -326,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -337,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:13Z",
     "text_extraction_latest_update": "2026-12-12T15:42:50.819844Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

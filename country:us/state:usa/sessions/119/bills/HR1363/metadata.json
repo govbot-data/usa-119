@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Military personnel and dependents",
+    "Monuments and memorials",
+    "National symbols"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Honor and Remember Flag Recognition Act</b></p> <p>This bill designates the Honor and Remember Flag, created by Honor and Remember, Inc., as a national symbol to honor service members who died in the line of duty and specifies federal locations and dates for its display.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -261,7 +271,8 @@
     ],
     "sponsor_bioguides": [
       "D000230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -272,6 +283,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T20:06:23.820410Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

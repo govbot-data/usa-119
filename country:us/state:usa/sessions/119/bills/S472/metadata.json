@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency planning and evacuation",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government trust funds",
+    "Licensing and registrations",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Sports and recreation facilities",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ski Hill Resources for Economic Development Act</strong></p><p>This bill&nbsp;allows&nbsp;National Forest System (NFS) units&nbsp;to keep the majority of ski area permit rental fees that were generated within their boundaries and outlines how revenues from those fees may be used.&nbsp;Such fees are collected by the Department of Agriculture (USDA) from ski area operators on NFS land.</p><p>Within the NFS unit where the fees were generated,&nbsp;USDA must expend (1) 60%-48% of the collected fees for activities such as administration of the ski area permit program, visitor information, or reducing the likelihood of wildfire in or adjacent to a recreation site; and (2) 20% of the collected fees for activities such as repair of a Forest Service-owned facility, habitat restoration, or search and rescue activities.</p><p>The remainder of the collected fees must be expended by USDA at any NFS unit for any of the activities specified in this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -294,7 +309,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -305,6 +321,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:30:03.565585Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

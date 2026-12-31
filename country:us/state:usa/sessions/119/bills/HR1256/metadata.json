@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Long-term, rehabilitative, and terminal care",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Long-Term Care Transparency Act</strong></p><p>This bill requires the Administration on Aging to submit to Congress an annual report that (1) aggregates reports submitted to the administration by state long-term care ombudsman offices for the year, and (2) summarizes the findings of such reports. &nbsp;</p><p>(State long-term care ombudsman programs investigate and respond to complaints by and on behalf of residents in long-term care facilities, including nursing homes, assisted living facilities, and other adult care homes. Each state long-term care ombudsman office is required to submit an annual report to the administration including data related to complaints and conditions in long-term care facilities and an evaluation of the problems experienced by long-term care residents.)&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:27:20.490560Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

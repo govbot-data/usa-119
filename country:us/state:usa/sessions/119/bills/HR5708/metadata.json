@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Federal Employees Civil Relief Act</b></p> <p>This bill establishes a framework to temporarily suspend certain judicial and administrative proceedings against a federal employee or contractor during a shutdown. </p> <p>Under the bill, a <i>shutdown </i>is a period in which (1) there is more than a 24-hour lapse in appropriations for any federal agency or department because a regular appropriations bill or a continuing resolution has not been enacted, or (2) the debt of the federal government is greater than the statutory limit. </p> <p>A federal worker (i.e., an employee of a government agency or contractor) who is furloughed or required to work without pay during a shutdown may apply to a court for a temporary stay, postponement, or suspension with respect to any payment of rent, mortgage, tax, fine, penalty, insurance premium, student loan repayment, or other civil obligation or liability that the worker owes or would owe during the duration of the shutdown.</p> <p>The bill includes related provisions that restrict evictions, foreclosures, the enforcement of liens, and the termination of insurance policies during a shutdown. It also provides for the deferral of federal income taxes and student loan payments during a shutdown. </p> <p>The Department of Justice may commence a civil action against any person who engages in (1) a pattern or practice of violating the requirements of this bill, or (2) a violation that raises an issue of significant public importance. A person aggrieved by a violation of this bill's requirements may also bring a private right of action.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -251,7 +256,8 @@
     ],
     "sponsor_bioguides": [
       "B001296"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -262,6 +268,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:44:25.312149Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

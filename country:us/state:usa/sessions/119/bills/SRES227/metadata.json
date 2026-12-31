@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arab-Israeli relations",
+    "Conflicts and wars",
+    "Detention of persons",
+    "Gaza Strip",
+    "International law and treaties",
+    "Israel",
+    "Middle East",
+    "Militias and paramilitary groups",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This resolution condemns Hamas in the harshest terms for its attacks on Israel and demands that Hamas immediately release all remaining hostages. The resolution also (1) expresses sympathy to the hostages, those wounded, and their families; and (2) mourns those killed by Hamas on October 7, 2023, and during captivity.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -269,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:44:48.917140Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

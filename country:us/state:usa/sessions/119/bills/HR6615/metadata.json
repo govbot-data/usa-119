@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Climate Justice Grants Act</b></p> <p>This bill requires the Environmental Protection Agency to establish a grant program to assist tribal governments, local governments, nonprofits, or community-based organizations in addressing issues relating to climate justice and carrying out activities that address climate justice concerns of environmental justice communities. <i>Environmental justice communities</i> refers to any population of color, community of color, indigenous community, or low-income community that experiences a disproportionate burden of the negative human health and environmental impacts of pollution or other environmental hazards.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "B001300"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:08:58.703091Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

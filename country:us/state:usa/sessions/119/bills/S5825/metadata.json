@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><em></em><strong>Officer Leslie Coffelt U.S. Secret Service Police Act</strong></p><p>This bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and revises federal statutory references accordingly.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-01T23:23:50Z",
     "text_extraction_latest_update": "2026-12-12T17:05:07.421840Z",
-    "text_extraction_from_logs_update": "2026-12-01T23:23:50Z"
+    "text_extraction_from_logs_update": "2026-12-01T23:23:50Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Grand River Bands of Ottawa Indians Restoration Act of 2025</strong></p><p>This bill affirms federal recognition of the Grand River Bands of Ottawa Indians of Michigan.</p><p>Specifically, the bill makes the tribe and its members eligible for services and benefits provided to federally recognized tribes, without regard to the existence of a reservation for the tribe or the location of the residence of any member on or near a reservation. The service area of the tribe shall be Newaygo, Oceana, Kent, Muskegon, and Ottawa Counties in Michigan.</p><p>Further, the tribe must submit a membership roll to the Department of the Interior as a condition of receiving recognition, services, and benefits. The tribe must maintain the membership roll.</p><p>The bill directs Interior to (1) acquire, for the benefit of the tribe, trust title to land within Muskegon, Newaygo, or Oceana Counties; and (2) accept into trust any real property located in those counties for the benefit of the tribe if the property is conveyed to Interior and, at the time of such acceptance, there are no adverse legal claims on such property (e.g., outstanding liens, mortgages, or taxes owed).</p><p>Additionally, the bill allows Interior to (1) acquire additional land for the benefit of the tribe, and (2) take into trust land in specified counties for the benefit of the tribe.</p><p>Any land taken into trust for the benefit of the tribe shall, upon request of the tribe, be considered part of the tribe's reservation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:22:41.485434Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Hunger-Free Future Act of 2025</strong></p><p>This bill prohibits any reevaluation or update to the Thrifty Food Plan (TFP) by the Department of Agriculture (USDA)&nbsp;that results in an increase in food insecurity&nbsp;(i.e., an increase in the number of households that lack adequate food as a result of having insufficient money and other resources to acquire food).</p><p>As background, USDA created the TFP (the cost of purchasing a nutritionally adequate low-cost diet), which is used to determine maximum monthly benefits under the Supplemental Nutrition Assistance Program (SNAP). USDA calculates the cost of the TFP (i.e., the market basket of goods) each year to account for food price inflation. Under a provision of the 2018 farm bill, USDA must reevaluate the market basket of goods every five years based on current food prices, food composition data, consumption patterns, and dietary guidance. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -739,7 +744,8 @@
     ],
     "sponsor_bioguides": [
       "B001313"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -750,6 +756,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:07:41.004619Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

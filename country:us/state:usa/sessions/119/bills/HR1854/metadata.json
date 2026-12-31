@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Climate Agricultural Conservation Practices Act</strong></p><p>This bill requires the Natural Resources Conservation Service (NRCS) to consider climate benefits in reviews or revisions of its conservation practice standards. Climate benefits include&nbsp;a reduction in agricultural greenhouse gas emissions, an increase in carbon sequestration, or&nbsp;mitigation against (or adaptation to) increased weather volatility.</p><p>As background, NRCS&nbsp;administers most of the Department of Agriculture conservation programs, which assist producers and landowners who wish to practice conservation on agricultural lands. The NRCS conservation practice standards&nbsp;provide guidance and set out minimum quality criteria for implementing federally funded conservation practices.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +168,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:38:48.319181Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

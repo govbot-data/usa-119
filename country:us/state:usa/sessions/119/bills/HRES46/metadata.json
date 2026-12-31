@@ -6,8 +6,25 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "Congressional officers and employees",
+    "House Committee on Appropriations",
+    "House Committee on Armed Services",
+    "House Committee on Foreign Affairs",
+    "House Committee on Homeland Security",
+    "House Permanent Select Committee on Intelligence",
+    "House of Representatives",
+    "Intelligence activities, surveillance, classified information",
+    "Legislative rules and procedure",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution creates an exception to the House limit on&nbsp;the number of employees who may hold security clearances within certain Member offices. Specifically, any member of the Armed Forces who holds a security clearance issued by the Department of Defense does not count toward the&nbsp;number of employees of a Member who may hold security clearances issued by the Office of House Security. The exception applies to employees of Members on the Committees on Armed Services, Foreign Affairs, or Homeland Security; the Permanent Select Committee on Intelligence; or specified subcommittees of the Committee on Appropriations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "M001216"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:52:37.253637Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

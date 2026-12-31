@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Human rights",
+    "Labor standards",
+    "Manufacturing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Dollars to Uyghur Forced Labor Act</strong></p><p>This bill prohibits the Department of State and the U.S. Agency for International Development from spending funds on a policy, program, or contract that knowingly uses goods from China's Xinjiang Uyghur Autonomous Region (XUAR) or produced by entities associated with forced labor in XUAR.</p><p>This prohibition includes goods from (1) the XUAR; (2) entities that source materials from the XUAR; or (3) entities involved with forced labor from the XUAR, such as entities in the XUAR that manufacture goods with forced labor or entities working with the XUAR government to transport forced laborers.</p><p>The State Department may waive this prohibition, after notifying Congress, if it obtains written assurance that the relevant program partner (1) will not use goods produced in the XUAR for the program, and (2) will develop a system to ensure compliance with the bill's prohibitions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the use of funds supporting any activities within the Xinjiang Uyghur Autonomous Region of the People\u2019s Republic of China."
+      "title": "To prohibit the use of funds supporting any activities within the Xinjiang Uyghur Autonomous Region of the People's Republic of China."
     },
     {
       "note": "",
-      "title": "To prohibit the use of funds supporting any activities within the Xinjiang Uyghur Autonomous Region of the People's Republic of China."
+      "title": "To prohibit the use of funds supporting any activities within the Xinjiang Uyghur Autonomous Region of the People\u2019s Republic of China."
     }
   ],
   "other_identifiers": [
@@ -203,7 +215,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -214,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:56:35.685466Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

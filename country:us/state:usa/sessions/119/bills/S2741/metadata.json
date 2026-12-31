@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Hazardous wastes and toxic substances",
+    "Indian lands and resources rights",
+    "Intergovernmental relations",
+    "Metals",
+    "Mining",
+    "Solid waste and recycling"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -217,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "K000377"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:57:10.939303Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Public health Response and Emergency Detection through Integrated wastewater Community Testing Act or the PREDICT Act</strong></p><p>This bill provides statutory authority for the Centers for Disease Control and Prevention's National Wastewater Surveillance System, which is used to detect and monitor emerging infectious diseases. It also establishes a grant program to support the ability of state, tribal, and local health departments to conduct wastewater sampling and related analysis.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Public Health Service to require the Secretary to award grants, contracts, or cooperative agreements to eligible entities to establish, maintain, or improve activities related to the detection and monitoring of infectious diseases through wastewater for public health emergency preparedness and response purposes, and for other purposes."
+      "title": "Public health Response and Emergency Detection through Integrated wastewater Community Testing Act"
     },
     {
       "note": "",
-      "title": "Public health Response and Emergency Detection through Integrated wastewater Community Testing Act"
+      "title": "A bill to amend the Public Health Service to require the Secretary to award grants, contracts, or cooperative agreements to eligible entities to establish, maintain, or improve activities related to the detection and monitoring of infectious diseases through wastewater for public health emergency preparedness and response purposes, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:56:52.017557Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Health facilities and institutions",
+    "Health technology, devices, supplies",
+    "Hospital care",
+    "Inflation and prices",
+    "Medicaid",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Photography and imaging"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -149,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T18:21:49.070293Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

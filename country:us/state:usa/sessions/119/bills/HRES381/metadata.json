@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Commemorative events and holidays",
+    "Crime victims",
+    "Crimes against women",
+    "Missing persons",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses support for the designation of a National Day of Awareness for Missing and Murdered Indigenous Women and Girls.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -240,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "N000189"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:32:27.079003Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

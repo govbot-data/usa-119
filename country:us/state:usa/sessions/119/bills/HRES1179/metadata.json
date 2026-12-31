@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Africa",
+    "Conflicts and wars",
+    "Human rights",
+    "International law and treaties",
+    "Sudan"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns all attacks on civilians in Sudan and recognizes their right to safety and security. (Since 2023, there has been an ongoing conflict in Sudan&nbsp;between the Sudanese Armed Forces and the paramilitary Rapid Support Forces. The warring parties have been implicated in war crimes and human rights abuses.)</p><p>The resolution applauds international, national, and local humanitarian efforts to deliver lifesaving assistance and calls on the warring parties to ensure aid workers\u2019 safety and grant unfettered access to populations in need of assistance. Lastly, the resolution calls on external actors to end material support to the Rapid Support Forces and Sudanese Armed Forces and calls on the international community to prioritize civilian efforts to end the war, assist with post-conflict reconstruction and recovery, and support the establishment of a transitional justice mechanism.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -418,7 +429,8 @@
     ],
     "sponsor_bioguides": [
       "J000298"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -429,6 +441,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:37:44.343057Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

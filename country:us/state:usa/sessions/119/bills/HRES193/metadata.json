@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution censures Representative Al Green.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "C001132"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:37Z",
     "text_extraction_latest_update": "2026-12-12T16:14:28.987180Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

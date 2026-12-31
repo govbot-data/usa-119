@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Michigan",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -396,7 +406,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -407,6 +418,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:08Z",
     "text_extraction_latest_update": "2026-12-29T14:45:30.653492Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:08Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:08Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

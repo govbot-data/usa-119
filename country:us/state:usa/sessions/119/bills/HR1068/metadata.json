@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Federal district courts",
+    "Firearms and explosives",
+    "Jurisdiction and venue",
+    "Manufacturing",
+    "Retail and wholesale trades"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Protection of Lawful Commerce in Arms Act Federal Jurisdiction Act"
+      "title": "To amend the Protection of Lawful Commerce in Arms Act to provide for the removal and dismissal of qualified civil liability actions."
     },
     {
       "note": "",
-      "title": "To amend the Protection of Lawful Commerce in Arms Act to provide for the removal and dismissal of qualified civil liability actions."
+      "title": "Protection of Lawful Commerce in Arms Act Federal Jurisdiction Act"
     }
   ],
   "other_identifiers": [
@@ -136,7 +143,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +155,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:26:59.277285Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

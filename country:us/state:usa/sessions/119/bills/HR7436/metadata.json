@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Intelligence activities, surveillance, classified information"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Department of Homeland Security Intelligence and Analysis Training Act</strong></p><p>This bill requires the Office of Intelligence and Analysis (I&amp;A) of the Department of Homeland Security (DHS) to implement training programs for new I&amp;A employees, including training on federal privacy rights and civil liberties.</p><p>Specifically, I&amp;A must implement standard, entry-level training for all new hires, including training on federal privacy rights, civil rights, civil liberties, and information practices.</p><p>New hires in analytic positions must also receive training on (1) intelligence community (IC) analytic standards; and (2) I&amp;A\u2019s mission to integrate intelligence operations DHS-wide and to share intelligence with state, local, tribal, territorial, and private sector partners.</p><p>New hires in open-source intelligence collection positions must also receive training on (1) principles of open-source intelligence collection and data management, including how to navigate sources and use data in accordance with federal law and policy; and (2) IC open-source intelligence collection standards and related DHS authorities.</p><p>Further, I&amp;A must develop specialized training curricula, including raw intelligence release authority training, to improve I&amp;A operations and promote professional development. I&amp;A must periodically provide employees with a list of specialized training offered by other IC elements and the Department of Defense (DOD). I&amp;A must also implement a system to track employee completion of&nbsp;training.</p><p>Finally, the Government Accountability Office must submit a report to Congress on the implementation of these provisions, including a comparison of training developed under these provisions and training provided by other IC elements and DOD.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -324,7 +336,8 @@
     ],
     "sponsor_bioguides": [
       "M001223"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -335,6 +348,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:38Z",
     "text_extraction_latest_update": "2026-12-12T19:04:12.361830Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:38Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:38Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

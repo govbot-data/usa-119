@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Department of Labor",
+    "Employee leave",
+    "Employment discrimination and employee rights",
+    "Government studies and investigations",
+    "Labor standards",
+    "Labor-management relations",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -188,7 +199,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001211"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -199,6 +211,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:54:43.158149Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

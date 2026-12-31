@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cooperative and condominium housing",
+    "Housing and community development funding",
+    "Housing supply and affordability",
+    "Low- and moderate-income housing",
+    "Regional and metropolitan planning",
+    "Residential rehabilitation and home repair"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to establish a manufactured housing community improvement grant program, and for other purposes."
+      "title": "Preservation and Reinvestment Initiative for Community Enhancement Act"
     },
     {
       "note": "",
-      "title": "Preservation and Reinvestment Initiative for Community Enhancement Act"
+      "title": "A bill to establish a manufactured housing community improvement grant program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -175,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:17:51.053353Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

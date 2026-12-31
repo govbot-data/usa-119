@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Innovative Maternal Payment and Coverage To Save Moms Act or the IMPACT to Save Moms Act</strong></p><p>This bill requires the Centers for Medicare &amp; Medicaid Services to establish the Perinatal Care Alternative Payment Model Demonstration Project through FY2031 to allow states to test payment models for maternity care, including postpartum care, under Medicaid and the Children's Health Insurance Program (CHIP).&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Innovative Maternal Payment and Coverage To Save Moms Act"
+      "title": "To direct the Administrator of the Centers for Medicare & Medicaid Services to implement the Perinatal Care Alternative Payment Model Demonstration Project to test various payment models with respect to maternity care provided to pregnant and postpartum individuals, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Administrator of the Centers for Medicare & Medicaid Services to implement the Perinatal Care Alternative Payment Model Demonstration Project to test various payment models with respect to maternity care provided to pregnant and postpartum individuals, and for other purposes."
+      "title": "Innovative Maternal Payment and Coverage To Save Moms Act"
     }
   ],
   "other_identifiers": [
@@ -753,7 +758,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -764,6 +770,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:06:05.000113Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

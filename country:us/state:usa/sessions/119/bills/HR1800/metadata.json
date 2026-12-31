@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arms control and nonproliferation",
+    "Congressional oversight",
+    "Iran",
+    "Middle East",
+    "Nuclear weapons",
+    "Sanctions",
+    "Terrorism",
+    "Trade restrictions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Solidify Iran Sanctions Act of 2025</strong></p><p>This bill eliminates a sunset clause in the Iran Sanctions Act of 1996, thereby making the act permanent.</p><p>The Iran Sanctions Act requires the President, with some exceptions, to impose sanctions on certain individuals or entities engaged in specified transactions related to Iran's energy sector or Iran's efforts to acquire or develop certain weapons (such as chemical, biological, or nuclear weapons).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -218,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:25:41.083516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

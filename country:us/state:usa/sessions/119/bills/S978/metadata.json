@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Homes for Every Local Protector, Educator, and Responder Act of 2025 or the HELPER Act of 2025</strong></p><p>This bill establishes a program administered by the Department of Housing and Urban Development to provide mortgage assistance to law enforcement officers, elementary and secondary school teachers, firefighters, or other first responders. Specifically, these individuals may be eligible for a first-time mortgage on a primary family residence with no down payment. Instead, the mortgage is subject to a one-time, up-front mortgage insurance premium.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -346,7 +351,8 @@
     ],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -357,6 +363,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:01:07.845452Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Ensuring Seniors' Access to Quality Care Act</b></p> <p>This bill repeals certain restrictions under Medicare and Medicaid that prohibit the approval of nurse-aide training and competency evaluation programs in skilled nursing facilities that have been subject to specified regulatory actions (e.g., civil penalties) for substandard quality of care. The Centers for Medicare &amp; Medicaid Services (CMS) must still disapprove such programs for up to two years; however, the CMS must rescind the disapproval upon completion of corrective action and may require additional oversight of the program for purposes of rescission.</p> <p>The bill also allows Medicaid and Medicare providers (e.g., skilled nursing facilities) to access, through the National Practitioner Data Bank, disciplinary information for affiliated physicians and other health care practitioners, as reported by state licensing authorities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -151,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "W000805"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:46:25.815943Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

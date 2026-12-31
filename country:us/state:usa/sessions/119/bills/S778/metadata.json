@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Department of Veterans Affairs",
+    "Health care coverage and access",
+    "Health facilities and institutions",
+    "Veterans' medical care",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Lactation Spaces for Veteran Moms Act</strong></p> <p>This bill requires the Department of Veterans Affairs to ensure that each of its medical centers contains a hygienic lactation space that is not a bathroom and meets other specifications (e.g., must be easy to locate). </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -258,7 +270,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -269,6 +282,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:19:47.553463Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

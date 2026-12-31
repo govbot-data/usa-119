@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Government information and archives",
+    "House of Representatives",
+    "Intelligence activities, surveillance, classified information",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -275,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "L000562"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:21:43.395412Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

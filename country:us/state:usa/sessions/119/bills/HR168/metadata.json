@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Electric power generation and transmission",
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees",
+    "Intergovernmental relations",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Livestock",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Targeted Operations to Remove Catastrophic Hazards Act or the TORCH Act</strong></p><p>This bill establishes requirements concerning forest management on federal land, including provisions to expedite the approval of forest management activities.</p><p>Specifically, it expands exclusions from environmental review requirements under the National Environmental Policy Act of 1969 for certain forest management activities, including by directing the Forest Service to develop a categorical exclusion for forest management activities that mitigate the risks associated with high-priority hazard trees. A categorical exclusion is a class of actions that a federal agency has determined do not significantly affect the quality of the human environment and, thus, do not require an environmental assessment nor an environmental impact statement.</p><p>The bill also exempts the Forest Service and the Bureau of Land Management from the requirement to reinitiate consultation with the Fish and Wildlife Service under the Endangered Species Act of 1973 on an approved, amended, or revised land management plan when (1) a new species is listed or critical habitat is designated, or (2) new information reveals that the land management plan may affect a listed species or critical habitat in a manner or to an extent not previously considered.</p><p>It also creates and modifies requirements related to vegetation management practices and forest management activities, such as activities to reduce wildfire risks. For example, the bill modifies the treatment of certain revenue under good neighbor agreements, which allow federal agencies to partner with state and local governments to carry out certain restoration services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +134,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000578"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +146,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:06:12.627102Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the goal of education in U.S. schools as that of ensuring that&nbsp;virtually every student achieves grade-level reading proficiency. It also encourages state and local governments, including educational agencies, to collaborate with private organizations that offer proven literacy programs to (1) identify and implement effective solutions to address illiteracy, and (2) create adult literacy initiatives for adults with reading skills below an 8th grade level.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:01Z",
     "text_extraction_latest_update": "2026-12-12T15:40:59.363359Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:01Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:01Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

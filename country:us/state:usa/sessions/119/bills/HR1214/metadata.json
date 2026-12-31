@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military facilities and property",
+    "North Carolina"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill provides statutory authority for the designation of the military installation under the jurisdiction of the Department of the Army in Fayetteville, North Carolina, as Fort Bragg.</p><p>The installation was originally designated as Fort Bragg for Confederate general Braxton Bragg, and was changed to Fort Liberty in 2023. On February 10, 2025, the Department of Defense issued a memorandum to rename it to Fort Bragg, in honor of Army PFC Roland Bragg, who served during World War II.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:16:24.404786Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

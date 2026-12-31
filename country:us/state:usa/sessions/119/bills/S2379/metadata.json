@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government buildings, facilities, and property",
+    "Government information and archives",
+    "Judges",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Countering Threats and Attacks on Our Judges Act</strong></p><p>This bill allows funds awarded by the State Justice Institute to be used to establish, implement, and operate a judicial threat and intelligence resource center. The State Justice Institute is a private, nonprofit corporation established by federal law to support and improve the administration of justice in state courts.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -272,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -283,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:19:36.865026Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

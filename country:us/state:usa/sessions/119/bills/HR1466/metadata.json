@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Civil actions and liability",
+    "Emergency medical services and trauma care",
+    "Health care quality",
+    "Health technology, devices, supplies"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cardiac Arrest Survival Act of </strong><strong>2025</strong></p><p>This bill expands immunity from civil liability related to emergency use of automated external defibrillator devices (AEDs).</p><p>In particular, the bill specifies that immunity applies regardless of whether the person who used the AED complied with signage, received training, or was assisted or supervised by another person, such as a licensed physician. It also specifies that immunity applies to an entity that owns, leases, or manages a premises on which an&nbsp;AED is used but does&nbsp;not own or use the AED.&nbsp;Additionally, the bill limits the liability of the person who owns or acquires an AED for harm resulting from its use unless that person fails to appropriately maintain the AED.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "F000472"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:52:33.033172Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

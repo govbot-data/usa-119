@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Earth sciences",
+    "Government employee pay, benefits, personnel management",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Geothermal Ombudsman for National Deployment and Optimal Reviews Act</strong></p><p>This bill establishes a geothermal ombudsman and&nbsp;task force to oversee geothermal project permitting and authorizations on federal land.</p><p>The Department of the Interior must appoint a geothermal ombudsman from within the Bureau of Land Management (BLM). The ombudsman must act as a liaison among different parts of BLM, provide dispute resolution services between BLM and geothermal project applicants, and facilitate permit processing in different BLM field offices regarding geothermal projects on federal land.</p><p>The ombudsman must also lead the Geothermal Permitting Task Force established by this bill. The task force must support the ombudsman\u2019s duties. Through the task force, the ombudsman may reassign employees from other Interior bureaus or offices to assist in the completion of geothermal authorizations. The ombudsman may pay a retention allowance to reassigned employees.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -420,7 +432,8 @@
     ],
     "sponsor_bioguides": [
       "H001100"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -431,6 +444,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:49:00Z",
     "text_extraction_latest_update": "2026-12-12T16:08:06.616241Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:49:00Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:49:00Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

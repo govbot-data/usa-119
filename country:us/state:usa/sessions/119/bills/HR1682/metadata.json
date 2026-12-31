@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military personnel and dependents",
+    "Parks, recreation areas, trails",
+    "User charges and fees",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Benefits that Endure for Lifetimes Of Service Act or BELO\u2019S Act</strong></p><p>This bill extends&nbsp;eligibility for a free lifetime National Parks and Federal Recreational Lands Pass to any individual who is a survivor to a member of the Armed Forces whose death entitles the survivor to (1) a death gratuity (e.g., the servicemember died while on active duty or during inactive duty training), or (2) dependency and indemnity compensation.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Lands Recreation Enhancement Act to provide for lifetime National Parks and Federal Recreational Lands Passes for family members of members of the Armed Forces who lost their lives while serving their country."
+      "title": "Benefits that Endure for Lifetimes Of Service Act"
     },
     {
       "note": "",
-      "title": "Benefits that Endure for Lifetimes Of Service Act"
+      "title": "To amend the Federal Lands Recreation Enhancement Act to provide for lifetime National Parks and Federal Recreational Lands Passes for family members of members of the Armed Forces who lost their lives while serving their country."
     }
   ],
   "other_identifiers": [
@@ -298,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -309,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:58Z",
     "text_extraction_latest_update": "2026-12-12T16:49:19.635253Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:58Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:58Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

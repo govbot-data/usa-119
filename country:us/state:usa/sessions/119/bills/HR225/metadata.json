@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Department of Housing and Urban Development",
+    "Federal officials",
+    "Fraud offenses and financial crimes",
+    "Government ethics and transparency, public corruption",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>HUD Transparency Act of 2025</strong></p><p>This bill requires the Office of Inspector General of the Department of Housing and Urban Development (HUD) to annually testify before Congress.</p><p>Specifically, the office must testify regarding</p><ul><li>efforts to detect and prevent fraud, waste, and abuse;</li><li>ability to conduct and supervise audits, investigations, and reviews;</li><li>actions to identify opportunities for HUD programs to progress and succeed;</li><li>recommendations to improve overall efficiency and public accountability;</li><li>the extent to which HUD has resources sufficient to carry out its statutory mission; and&nbsp;</li><li>ongoing activities regarding any such additional work.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -386,7 +400,8 @@
     ],
     "sponsor_bioguides": [
       "D000594"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -397,6 +412,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:41:13.648139Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

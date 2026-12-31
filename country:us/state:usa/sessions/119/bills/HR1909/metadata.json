@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preventing Maternal Deaths Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2029 and otherwise modifies programs to support state and tribal maternal mortality review committees; enhance surveillance of pregnancy-associated and -related deaths; and otherwise improve, and reduce disparities in, maternal health outcomes.</p><p>The bill also requires the Centers for Disease Control and Prevention to annually disseminate best practices for preventing maternal mortality and morbidity to hospitals, professional societies, and perinatal quality collaboratives (i.e., networks of perinatal care providers and public health professionals that work to improve pregnancy outcomes through continuous quality improvement).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -322,7 +327,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -333,6 +339,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:38:34.842795Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

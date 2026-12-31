@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Executive agency funding and structure",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No DeepSeek on Government Devices Act</strong></p><p>This bill directs the Office of Management and Budget to develop standards and guidance requiring removal of the DeepSeek application from federal agency information technology. Such standards and guidance also apply to any successor application developed or provided by High Flyer or entities owned by High Flyer.&nbsp;</p><p>DeepSeek is an artificial intelligence start-up founded in 2023 and based in Hangzhou, China. DeepSeek's chief executive officer also created High Flyer, a hedge fund that is reportedly the sole funder of DeepSeek.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -384,7 +394,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -395,6 +406,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:20:35.094563Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

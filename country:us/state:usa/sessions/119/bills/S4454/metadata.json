@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Firearm Safety Act of 2026</strong></p><p>This bill allows the Consumer Product Safety Commission (CPSC)&nbsp;to issue safety standards for firearms and firearm components.</p><p>Under current law, firearms, shells, cartridges, and components&nbsp;thereof are excluded from the CPSC's rulemaking authority.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -166,7 +171,8 @@
     ],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -177,6 +183,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T19:29:20.876711Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

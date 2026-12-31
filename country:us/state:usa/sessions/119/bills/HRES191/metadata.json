@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "House of Representatives",
+    "Members of Congress",
+    "Texas"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -112,7 +117,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000468"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:40Z",
     "text_extraction_latest_update": "2026-12-12T17:45:18.106224Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal justice information and records",
+    "Law enforcement officers",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Criminal History Access Act of 2026</strong></p><p>This bill authorizes a new type of entity\u2014peace officer standards and training agencies\u2014to access criminal history record information maintained by the Federal Bureau of Investigation. The term <em>peace officer standards and training agency</em> means an agency of a state, the District of Columbia, or a U.S. territory that is authorized to set standards for the hiring, training, ethical conduct, and retention of its law enforcement officers through certification, licensing, or other similar qualification processes.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Criminal History Access Act of 2026</strong></p><p>This act authorizes a new type of entity\u2014peace officer standards and training agencies\u2014to access criminal history record information maintained by the Federal Bureau of Investigation. The term <em>peace officer standards and training agency</em> means an agency of a state, the District of Columbia, or a U.S. territory that is authorized to set standards for the hiring, training, ethical conduct, and retention of its law enforcement officers through certification, licensing, or other similar qualification processes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -390,7 +403,8 @@
     ],
     "sponsor_bioguides": [
       "S001228"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -401,6 +415,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:14Z",
     "text_extraction_latest_update": "2026-12-12T16:17:59.464672Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:14Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:14Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

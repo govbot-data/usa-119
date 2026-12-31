@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Government information and archives",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Higher education",
+    "Internet, web applications, social media",
+    "Long-term, rehabilitative, and terminal care",
+    "Medical education",
+    "Nursing",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Palliative Care and Hospice Education and Training Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to take a series of actions relating to palliative-care training.</p><p>Specifically, HHS&nbsp;must provide support for Palliative Care and Hospice Education Programs. The programs&nbsp;must support&nbsp;the training of health professionals in palliative and hospice&nbsp;care, including through traineeships or fellowships.</p><p>In addition,&nbsp;HHS&nbsp;may provide support to medical schools, teaching hospitals, and graduate medical-education programs for training physicians who plan to teach or practice&nbsp;palliative medicine.</p><p>HHS&nbsp;must also (1) provide Palliative Care&nbsp;and Hospice Academic Career Awards to health professional schools to promote the&nbsp;career development of academic hospice and palliative care specialists, (2)&nbsp;support individuals in specified fields who are pursuing an advanced degree in palliative care or related fields, and (3) award grants to nursing programs to train individuals in providing palliative care.</p><p>The Agency for Healthcare Research and Quality may disseminate information to inform patients, families, and health professionals about the benefits of palliative care.</p><p>The National Institutes of Health must expand national research programs in palliative care.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -311,7 +329,8 @@
     ],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -322,6 +341,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:45:16.444501Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

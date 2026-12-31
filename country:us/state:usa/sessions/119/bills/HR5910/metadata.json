@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Indian lands and resources rights",
+    "Land transfers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill authorizes any federally recognized Indian tribe to lease their land held in trust for a term of up to 99 years.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -309,7 +317,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -320,6 +329,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:09:00.774603Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

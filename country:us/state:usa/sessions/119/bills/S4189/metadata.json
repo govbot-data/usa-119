@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Competition and antitrust",
+    "Congressional oversight",
+    "Digestive and metabolic diseases",
+    "Drug safety, medical device, and laboratory regulation",
+    "Drug therapy",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Improving Needed Safeguards for Users of Lifesaving Insulin Now Act of 2026"
+      "title": "A bill to reduce the price of insulin and provide for patient protections with respect to the cost of insulin."
     },
     {
       "note": "",
-      "title": "A bill to reduce the price of insulin and provide for patient protections with respect to the cost of insulin."
+      "title": "Improving Needed Safeguards for Users of Lifesaving Insulin Now Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -404,7 +418,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -415,6 +430,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T16:07:50.766853Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elections, voting, political campaign regulation",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Inaugural Fund Integrity Act</strong></p><p>This bill limits donations to inaugural committees and requires these committees to disclose donations and disbursements.</p><p>Specifically, inaugural committees may not solicit, accept, or receive donations from corporations or foreign nationals. An individual may not make a donation in the name of another individual or authorize his or her name to be used to make such a donation. In addition, foreign nationals may not make donations or make promises to make donations to inaugural committees.</p><p>Further, the bill caps the amount an individual may donate to an inaugural committee.</p><p>Donations to inaugural committees may not be converted to personal use.</p><p>Finally, inaugural committees must report certain information on donations and disbursements to the Federal Election Commission.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -223,7 +233,8 @@
     ],
     "sponsor_bioguides": [
       "S001205"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +245,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:52:07.282972Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Floods and storm protection",
+    "Latin America",
+    "Mexico",
+    "Water quality",
+    "Water resources funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill authorizes the U.S. Section of the International Boundary and Water Commission, United States and Mexico&nbsp;(USIBWC) to accept funds to study, design, construct, operate, or maintain wastewater treatment works, water conservation projects, or flood control works, and related structures. The USIBWC is a federal government agency and the U.S. component of the International Boundary and Water Commission, which applies the boundary and water treaties of the United States and Mexico and settles differences that may arise in their application.</p><p>The USIBWC may not provide credit towards the nonfederal share of project costs, or reimbursement, to nonfederal entities in an amount that exceeds $5 million in any fiscal year.</p><p>Further, the&nbsp;USIBWC may not accept funds from any nonfederal entity that (1) is domiciled in, headquartered in, or organized under the laws of a foreign country of concern (e.g., China, North Korea, Russia, or Iran); or (2) has in place any agreement with a foreign country of concern.</p><p>Any funds accepted by the USIBWC must be deposited into the account titled <em>International Boundary and Water Commission, United States and Mexico</em>.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -383,7 +394,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -394,6 +406,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:44:00.053807Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

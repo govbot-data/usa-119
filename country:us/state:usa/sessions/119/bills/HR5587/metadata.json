@@ -6,13 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Alternative and renewable resources",
+    "Energy revenues and royalties",
+    "Indian lands and resources rights",
+    "Licensing and registrations",
+    "Mining"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "Harnessing Energy At Thermal Sources Act"
-    },
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Harnessing Energy At Thermal Sources Act or the HEATS Act</strong></p><p>This bill exempts certain geothermal activities on state and private lands (except Indian lands) from drilling permit requirements as well as environmental and historic preservation review requirements.</p><p>First, the bill prohibits the Department of the Interior from requiring an operator to obtain a drilling permit under the Geothermal Steam Act of 1970 for any geothermal exploration and production activity conducted on a nonfederal surface estate (i.e., the part of the estate that is above ground) if (1) the United States holds an ownership interest of less than 50% of the subsurface geothermal estate to be accessed by the proposed action, and (2) the operator submits to Interior a state permit to conduct the geothermal exploration and production activity on the nonfederal surface estate.&nbsp;</p><p>Next, the bill states that such geothermal exploration and production activity is not considered a major federal action under National Environmental Policy Act of 1969 (NEPA). Thus, such activity does not trigger NEPA's environmental review requirements.</p><p>In addition, the bill exempts such activity from the consultation requirements under the Endangered Species Act of 1973. It also exempts the activity from review under the National Historic Preservation Act unless the state in which the activity occurs does not have a state law that addresses the preservation of historic properties.</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "To amend the Geothermal Steam Act of 1970 to waive the requirement for a Federal drilling permit for certain activities, to exempt certain activities from the requirements of the National Environmental Policy Act of 1969, and for other purposes."
@@ -20,6 +27,10 @@
     {
       "note": "",
       "title": "Harnessing Energy At Thermal Sources Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "Harnessing Energy At Thermal Sources Act"
     }
   ],
   "other_identifiers": [
@@ -404,7 +415,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -415,6 +427,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:22:26.531301Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federal officials",
+    "Government employee pay, benefits, personnel management",
+    "Postal service",
+    "U.S. Postal Service",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -151,7 +157,8 @@
     ],
     "sponsor_bioguides": [
       "H001089"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:46Z",
     "text_extraction_latest_update": "2026-12-12T15:38:42.145595Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:46Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

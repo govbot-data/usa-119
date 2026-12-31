@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ending Scam Credit Repair Act or the ESCRA Act</strong></p><p>This bill revises the Credit Repair Organizations Act and creates additional requirements for credit repair organizations (CROs).</p><p>Under current law, it is illegal for a person (including a&nbsp;CRO) to make false or misleading statements regarding a consumer\u2019s creditworthiness or standing to a consumer reporting agency or to a consumer credit provider. The bill additionally prohibits making such statements to the Consumer Financial Protection Bureau, the Federal Trade Commission, or law enforcement. To be subject to this prohibition, the bill also requires such statements to be made knowingly.</p><p>The bill also revises CRO obligations to consumers. A CRO is prohibited from charging a consumer for a service (e.g., getting inaccurate information removed from a credit report) until the CRO provides proof of success not less than six months after providing the service. The bill also requires&nbsp;additional disclosures to consumers, requires the retention of any recorded telephone calls, and increases the time records must be retained from two to five years. In addition, consumers must be given copies of all communications sent on their behalf.</p><p>Under the bill, all persons must be licensed by a state to act as a&nbsp;CRO. The bill also restricts a CRO\u2019s ability to submit multiple credit disputes regarding the same information.</p><p>The bill also sets a minimum liability amount for damages of $500 for each violation of the Credit Repair Organizations Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "M001238"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:13:59.893901Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

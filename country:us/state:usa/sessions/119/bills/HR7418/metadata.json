@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Elections, voting, political campaign regulation",
+    "Government information and archives",
+    "Government trust funds",
+    "Internet, web applications, social media",
+    "Presidents and presidential powers, Vice Presidents",
+    "State and local government operations",
+    "Tax administration and collection, taxpayers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To convert the program of public financing of presidential election campaigns to a program of providing grants to States for enhancing the security of election systems, and for other purposes."
+      "title": "Securing Tech and Election Administration Defenses For All States and Territories Act"
     },
     {
       "note": "",
-      "title": "Securing Tech and Election Administration Defenses For All States and Territories Act"
+      "title": "To convert the program of public financing of presidential election campaigns to a program of providing grants to States for enhancing the security of election systems, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -150,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "B000740"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:48:00.949110Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

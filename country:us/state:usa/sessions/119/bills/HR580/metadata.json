@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Competition and antitrust",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Economic performance and conditions",
+    "Federal Reserve System",
+    "Federal-Indian relations",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intergovernmental relations",
+    "Judicial review and appeals",
+    "Labor market",
+    "Monetary policy",
+    "Office of Management and Budget (OMB)",
+    "Performance measurement",
+    "Small business",
+    "State and local finance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -255,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -266,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:24:07.578851Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

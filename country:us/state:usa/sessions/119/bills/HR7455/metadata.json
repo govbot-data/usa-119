@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill allows a state to receive cash funds under The Emergency Food Assistance Program (TEFAP) to directly purchase agricultural commodities through the private commercial marketplace.</p><p>TEFAP is a federal program that helps supplement the diets of people with low income by providing them with emergency food assistance at no cost. Through TEFAP, the Department of Agriculture (USDA) purchases a variety of commodities and makes those food products (e.g., canned, frozen, dried, and fresh fruits and vegetables, eggs, meat, dairy, and whole-grain and enriched grain products) available to state distributing agencies.</p><p>Specifically, the bill allows an eligible&nbsp;state agency to elect to receive as cash the dollar amount used by USDA to purchase the commodities to distribute to the state.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -140,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "T000487"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -151,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:37:57.440405Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

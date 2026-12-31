@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Elementary and secondary education",
+    "Military history",
+    "Teaching, teachers, curricula",
+    "U.S. history",
+    "Veterans' organizations and recognition",
+    "Vietnam"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution recognizes the sacrifice of veterans of the Vietnam War and commends them for their sacrifice to the United States. The joint resolution also urges the President to formally acknowledge the widespread mistreatment of such veterans as part of the ongoing Vietnam War Commemoration and issue a formal apology to the veterans and their families. Additionally, the joint resolution expresses urgent support for increased education to better reflect the sacrifice and treatment of Vietnam veterans.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -199,7 +214,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:30:12.282044Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

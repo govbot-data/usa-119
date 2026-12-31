@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Foreign and international banking",
+    "Government trust funds",
+    "Multilateral development programs",
+    "Nuclear power"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -192,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:49:05.534565Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

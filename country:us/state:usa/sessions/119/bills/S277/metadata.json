@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Land transfers",
+    "Tennessee"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill provides for the transfer of the Forest Service's interest in the approximately 0.62-acre parcel of land within the Chickasaw State Forest to the state of Tennessee in order to resolve the encroachment of Bethel Baptist Church on that parcel. Both the parcel and the church are located in Chester County, Tennessee.</p><p>On August 12, 1955, the Forest Service conveyed the parcel to the state but retained a reversionary interest in the land that takes effect if the state forest land ceases to be used for public purposes. The bill directs the Forest Service to release the reversionary interest to the state.</p><p>Additionally, the Forest Service must convey to the state its mineral interest in the parcel. The conveyance must be done by quitclaim deed and without warranty or consideration (such as payment).</p><p>As a condition of the release and the conveyance, the state must pay for any administrative costs incurred by the Forest Service in carrying out the release and conveyance. The Forest Service must release the reversionary interest and convey the parcel without undertaking any appraisal, environmental review, or other report.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -323,7 +332,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -334,6 +344,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:03Z",
     "text_extraction_latest_update": "2026-12-25T12:52:48.907979Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:03Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:03Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

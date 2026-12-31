@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Investment Opportunities for Professional Experts Act</strong></p><p>This bill expands the eligibility criteria for an <em>accredited investor</em> for purposes of participating in private offerings of securities to include an individual determined by the Securities and Exchange Commission (SEC) to have qualifying professional knowledge through educational or professional experience. (Certain unregistered securities may only be offered to accredited investors.)</p><p>The bill also provides statutory authority for certain existing criteria for an accredited investor, including licensure or registration in good standing as a broker or investment adviser, specified annual salary, and specified net worth.</p><p>Further, the SEC is directed to revise the definition of <em>accredited investor</em> in Regulation D (which exempts certain offerings from SEC registration requirements) to conform to changes in this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -308,7 +316,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -319,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:27:52.707888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

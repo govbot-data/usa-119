@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the essential services provided by the cleaning industry in maintaining sanitary conditions and supports the designation of National Cleaning Week to promote safe and clean environments at work, in schools, and at home.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -120,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:00:41.169392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

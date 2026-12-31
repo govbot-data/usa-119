@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Computer security and identity theft",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Social Security Child Protection Act of 2025</strong></p><p>This bill directs the Social Security Administration to issue a new Social Security number to a child under the age of 14 if the child's Social Security card was lost or stolen while being mailed to the child.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +299,8 @@
     ],
     "sponsor_bioguides": [
       "S001199"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +311,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:25:35.962125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

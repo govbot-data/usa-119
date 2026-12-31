@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Conflicts and wars",
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Employment discrimination and employee rights",
+    "Government studies and investigations",
+    "Military personnel and dependents",
+    "Minority employment",
+    "Racial and ethnic relations",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' loans, housing, homeless programs",
+    "Women's employment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sgt. Isaac Woodard, Jr. and Sgt. Joseph H. Maddox GI Bill Restoration Act of 2025</strong></p><p>This bill expands eligibility for Post-9/11 GI bill benefits and the Department of Veterans Affairs (VA) home loan program by updating terminology related to certain Black veterans. Specifically, the bill explicitly includes the following individuals as eligible veterans under the programs:</p><ul><li>Black veterans who served on active duty during World War II and can certify they were denied a specific benefit on the basis of race; and</li><li>the living surviving spouses, children, grandchildren, or other direct descendants of such veterans described above who can certify the veteran was denied a specific benefit on the basis of race.</li></ul><p>Eligible veterans must apply for educational or home loan benefits within the five-year period after the bill is enacted.</p><p>The Government Accountability Office must report on the number of individuals who received VA educational or housing loan benefits due to the amendments made by the bill and the total value of such benefits.</p><p>Finally, the VA must appoint a panel of independent experts to develop recommendations regarding additional benefits and assistance for female and minority members of the Armed Forces.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -442,7 +461,8 @@
     ],
     "sponsor_bioguides": [
       "M001196"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -453,6 +473,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:44:16.195720Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

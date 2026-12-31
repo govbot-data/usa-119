@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Blood and blood diseases",
+    "Medical tests and diagnostic methods",
+    "Military personnel and dependents",
+    "Physical fitness and lifestyle"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Specialist Joey Lenz Act of 2025</strong></p><p>This bill requires the Department of Defense (DOD) to ensure that periodic health assessments of members of the Armed Forces include specified elements. DOD must ensure that annual assessments include a sports physical, an&nbsp;electrocardiogram, and specified blood work. Other periodic assessments must include certain testing related to burn pit exposure,&nbsp;perfluoroalkyl and polyfluoroalkyl substances (PFAS) exposure, and other tests or evaluations determined to be appropriate by DOD.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +154,8 @@
     ],
     "sponsor_bioguides": [
       "L000603"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +166,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:10:14.331950Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

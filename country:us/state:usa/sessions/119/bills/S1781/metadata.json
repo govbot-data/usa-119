@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Livestock Indemnity Program Enhancement Act of 2025 or the LIP Enhancement Act of 2025</strong></p><p>This bill expands coverage under the Livestock Indemnity Program (LIP) to include unborn livestock as LIP-eligible livestock losses.</p><p>The bill applies to unborn livestock death losses (i.e., losses of any livestock&nbsp;that was gestating on the date of the death of the livestock) incurred on or after January 1, 2024.</p><p>LIP is a Farm Service Agency program that provides indemnity payments to eligible livestock owners and contract growers for livestock deaths in excess of normal mortality or reduced sales prices due to specified events (e.g., adverse weather, disease, or animal attack).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Agricultural Act of 2014 to establish additional payments for unborn livestock under the livestock indemnity payment program."
+      "title": "Livestock Indemnity Program Enhancement Act of 2025"
     },
     {
       "note": "",
-      "title": "Livestock Indemnity Program Enhancement Act of 2025"
+      "title": "A bill to amend the Agricultural Act of 2014 to establish additional payments for unborn livestock under the livestock indemnity payment program."
     }
   ],
   "other_identifiers": [
@@ -122,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:20:55.570750Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

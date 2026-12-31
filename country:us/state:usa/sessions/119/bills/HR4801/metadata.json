@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Banking and financial institutions regulation",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Financial services and investments",
+    "Licensing and registrations",
+    "Performance measurement",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Unleashing AI Innovation in Financial Services Act </strong></p><p>This bill allows regulated financial entities to test artificial intelligence (AI) projects under waived or modified regulations upon the approval of an application by the appropriate federal financial regulatory agency. These agencies must establish AI innovation labs to enable such projects.</p><p>Under the bill, regulated entities may engage in AI test projects associated with financial products, services, or activities. Regulated entities must apply to the appropriate agency with a description and proposed duration of the AI test project, propose an alternative compliance strategy, and explain how the AI test project serves the public interest and does not present certain risks.&nbsp;</p><p>The alternative compliance strategy must include several elements, such as (1) identifying a regulation issued by an agency that the regulated entity requests to be waived or modified and (2) proposing an alternative method of compliance with the regulation's underlying statute. Upon approval, the agency may only enforce such a regulation according to the agreement.&nbsp;</p><p>The bill also provides for agency review of such applications, establishes procedures for entities that are subject to regulation by multiple agencies, and allows agencies to file for injunctive relief if an AI test project presents certain risks or dangers.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +205,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:23:00.704224Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

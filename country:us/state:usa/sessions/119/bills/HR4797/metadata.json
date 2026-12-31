@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Enhance Access To SNAP Act of&nbsp;2025 or the EATS Act of 2025</strong></p><p>This bill expands eligibility for the Supplemental Nutrition Assistance Program (SNAP) for certain students.</p><p>Specifically, the bill removes the restriction on SNAP eligibility for students to allow otherwise eligible students who are attending institutions of higher education (IHEs) at least half time to participate in SNAP. Under current law, students 18-49 years old are restricted from participating in SNAP, with exceptions (e.g., caring for a child under the age of 6 or employed for at least 20 hours a week). The Consolidated Appropriations Act, 2021 temporarily exempted some students from certain SNAP eligibility requirements; these temporary student exemptions expired after the end of the COVID-19 public health emergency on May 11, 2023.</p><p>Further, the bill provides that students enrolled at least half time in a recognized school, training program, or IHE constitute individual <em>households</em> (not <em>residents of</em> <em>institutions</em>) and may be eligible for SNAP benefits. (Participation in SNAP is limited to households.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Food and Nutrition Act of 2008 to remove certain eligibility disqualifications that restrict otherwise eligible students enrolled in institutions of higher education from participating in the supplemental nutrition assistance program, and for other purposes."
+      "title": "Enhance Access To SNAP Act of 2025"
     },
     {
       "note": "",
-      "title": "Enhance Access To SNAP Act of 2025"
+      "title": "To amend the Food and Nutrition Act of 2008 to remove certain eligibility disqualifications that restrict otherwise eligible students enrolled in institutions of higher education from participating in the supplemental nutrition assistance program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1363,7 +1368,8 @@
     ],
     "sponsor_bioguides": [
       "G000585"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1374,6 +1380,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:40:55.822551Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

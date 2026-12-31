@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Environmental Protection Agency (EPA)",
+    "Environmental regulatory procedures",
+    "Industrial facilities",
+    "Licensing and registrations",
+    "Presidents and presidential powers, Vice Presidents",
+    "Strategic materials and reserves"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -256,7 +266,8 @@
     ],
     "sponsor_bioguides": [
       "P000609"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -267,6 +278,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:02:36.583987Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

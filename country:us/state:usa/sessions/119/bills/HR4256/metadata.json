@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Environmental assessment, monitoring, research",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Marine and coastal resources, fisheries",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Digital Coast Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.</p><p>The bill requires NOAA to ensure that data and resulting integrated products developed under the program are fully and freely available on the program website and via other sources. Further, NOAA must support existing efforts to acquire and integrate data related to underground infrastructure and subsurface utilities.</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +327,8 @@
     ],
     "sponsor_bioguides": [
       "M001241"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +339,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:37:12.800772Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

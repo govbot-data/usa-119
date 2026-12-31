@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Licensing Individual Commercial Exam-takers Now Safely and Efficiently Act of 2025 or the LICENSE Act of 2025 </strong></p><p>This bill requires the Federal Motor Carrier Safety Administration (FMCA) to revise regulations to relax certain requirements related to commercial driver's license (CDL) testing.</p><p>Specifically, the FMCA must allow a state or third-party examiner who has maintained a valid CDL test examiner certification and has previously completed a CDL skills test examiner training course to administer the CDL knowledge test, so long as they have completed one unit of instruction regarding&nbsp;the CDL knowledge test.</p><p>The FMCA must also allow a state to administer a driving skills test to any CDL applicant regardless of the applicant's state of domicile or where the applicant received driver training.</p><p>As background, the FMCA implemented temporary waivers for similar CDL testing-related requirements&nbsp;in response to the COVID-19 pandemic. These waivers have since expired.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:02:26.223966Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

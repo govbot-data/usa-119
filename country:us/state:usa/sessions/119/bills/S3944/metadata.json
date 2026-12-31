@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Women\u2019s Heart Health Expansion Act of 2026</strong></p><p>This bill reauthorizes through FY2031 and expands a grant program&nbsp;that supports preventive health services (e.g., screenings, referrals) regarding women\u2019s cardiovascular health. This program is known as the Well-Integrated Screening and Evaluation of Women Across the Nation (WISEWOMAN) program, which is administered by the Centers for Disease Control and Prevention (CDC). </p><p>Under current law, only three states may receive a WISEWOMAN grant, and health care providers and recipients of services must participate in the CDC\u2019s National Breast and Cervical Cancer Early Detection Program in order to qualify&nbsp;under the WISEWOMAN program. The bill revises the WISEWOMAN program&nbsp;by (1) removing the three-state limitation, (2) allowing providers to participate even if not providing services under the other CDC program (as determined by the CDC), and (3) allowing participation of high-risk women who are not eligible under the other CDC program (based on CDC criteria).&nbsp;</p><p>Additionally, the bill requires the Government Accountability Office to report to Congress on the work of the WISEWOMAN program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "A000382"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:32:40.348203Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

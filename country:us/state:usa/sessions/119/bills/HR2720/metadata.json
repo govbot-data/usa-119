@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Family relationships",
+    "Higher education",
+    "Military personnel and dependents",
+    "Veterans' education, employment, rehabilitation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "K000402"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:44:17.917452Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Congressional tributes",
+    "Mammals",
+    "Ohio",
+    "Veterinary medicine and animal diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution honors Fiona, the hippopotamus of the Cincinnati Zoo and Botanical Garden, and expresses gratitude to the zoo's staff for their care of Fiona.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +103,8 @@
     ],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:17Z",
     "text_extraction_latest_update": "2026-12-12T15:39:26.256199Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

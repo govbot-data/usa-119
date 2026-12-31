@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Smaller Class Sizes for Students and Educators Act of 2026</strong></p><p>This bill directs the Department of Education to award grants for local educational agencies to reduce class sizes in the early elementary grades (grades K-3) in targeted public elementary schools by recruiting, hiring, and supporting qualified teachers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -152,7 +157,8 @@
     ],
     "sponsor_bioguides": [
       "M001208"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-29T13:41:18Z",
     "text_extraction_latest_update": "2026-12-12T17:58:27.490144Z",
-    "text_extraction_from_logs_update": "2026-09-29T13:41:18Z"
+    "text_extraction_from_logs_update": "2026-09-29T13:41:18Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

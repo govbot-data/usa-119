@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employee benefits and pensions",
+    "Employee leave",
+    "Government employee pay, benefits, personnel management"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -665,7 +669,8 @@
     ],
     "sponsor_bioguides": [
       "U000040"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -676,6 +681,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:01:01.129472Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

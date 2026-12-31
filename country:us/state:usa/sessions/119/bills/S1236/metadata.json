@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Freedom in School Cafeterias and Lunches Act or the FISCAL Act</strong></p><p>This bill revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA) to require that schools offer plant-based milk.</p><p>Under current law, schools must provide a substitute for fluid milk for students whose disability restricts their diet (on receipt of a written statement from a licensed physician). Schools may also substitute a nondairy beverage for fluid milk for students who have an identified medical or other special dietary need (on receipt of a written statement from a medical authority or a&nbsp;student's parent or legal guardian).</p><p>The bill eliminates the exceptions and documentation requirements. Instead, schools participating in the school lunch program must offer all students a plant-based milk option that is&nbsp;consistent with (1) the most recent U.S. Dietary Guidelines, or (2) USDA-established nutritional standards&nbsp;if the milk is&nbsp;not included under those guidelines. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -116,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "F000479"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:09:11.156625Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

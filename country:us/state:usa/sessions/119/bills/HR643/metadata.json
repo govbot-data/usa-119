@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Federal Insurance Office Elimination Act</b></p> <p>This bill eliminates the Federal Insurance Office (FIO) within the Department of the Treasury. The bill also removes the FIO director as a nonvoting member of the Financial Stability Oversight Council.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -330,7 +335,8 @@
     ],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -341,6 +347,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:51:39.459188Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

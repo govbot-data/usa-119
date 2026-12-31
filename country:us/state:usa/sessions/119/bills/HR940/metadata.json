@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Advisory bodies",
+    "Banking and financial institutions regulation",
+    "Consumer Financial Protection Bureau",
+    "Government information and archives",
+    "Judicial review and appeals"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Audits and Inspections for Regulators\u2019 Exams Act or the FAIR Exams Act</strong></p><p>This bill establishes new procedures related to the federal examination of financial intuitions. Specifically, the bill establishes the Office of Independent Examination Review within the Federal Financial Institutions Examination Council to adjudicate appeals and investigate complaints from financial institutions concerning examination reports. Under the bill, financial institutions have the right to obtain an independent review of a material supervisory determination contained in a final report of examination. The bill sets forth provisions regarding hearings and final decisions.&nbsp;</p><p>The bill also sets deadlines for federal financial regulatory agencies to provide final examination reports and to perform exit interviews of a financial institution. In addition, the agency must list all materials relied upon in support of a material supervisory determination upon the request of the financial institution.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Financial Institutions Examination Council Act of 1978 to improve the examination of depository institutions, and for other purposes."
+      "title": "Fair Audits and Inspections for Regulators\u2019 Exams Act"
     },
     {
       "note": "",
-      "title": "Fair Audits and Inspections for Regulators\u2019 Exams Act"
+      "title": "To amend the Federal Financial Institutions Examination Council Act of 1978 to improve the examination of depository institutions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -268,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -279,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:03:12.656525Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

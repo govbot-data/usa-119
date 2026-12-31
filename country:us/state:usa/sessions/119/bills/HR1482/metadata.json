@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Arizona",
+    "Government trust funds",
+    "Indian lands and resources rights",
+    "Infrastructure development",
+    "Lakes and rivers",
+    "Land transfers",
+    "Land use and conservation",
+    "New Mexico",
+    "Rural conditions and development",
+    "Water resources funding",
+    "Water storage",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -105,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "L000273"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:53:29.710757Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

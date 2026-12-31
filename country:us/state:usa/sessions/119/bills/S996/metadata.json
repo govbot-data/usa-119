@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Preserving Choice in Vehicle Purchases Act</strong> <strong>of 2025</strong></p><p>This bill modifies the waiver process under the Clean Air Act related to state emission control standards for new motor vehicles (or new motor vehicle engines).</p><p>Under current law, states are preempted from adopting or enforcing emission control standards for new motor vehicles (or new motor vehicle engines) unless the Environmental Protection Agency (EPA) provides a waiver authorizing a state to adopt such standards if certain requirements are met.</p><p>The bill provides that state standards that directly or indirectly limit the sale or use of new motor vehicles with internal combustion engines are not eligible for waivers. The bill also prohibits the EPA from determining that any state standards amended after the bill's enactment are within the scope of an existing waiver.</p><p>Additionally, the bill requires the EPA to revoke waivers granted between January 1, 2022, and the date of enactment of this bill if the standards directly or indirectly limit the sale or use of new motor vehicles with internal combustion engines.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -274,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "M001190"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -285,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:19:05.297525Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

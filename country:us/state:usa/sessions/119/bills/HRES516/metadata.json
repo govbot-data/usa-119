@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Intergovernmental relations",
+    "Law enforcement officers",
+    "Protest and dissent",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution  expresses gratitude to law enforcement agencies (including U.S. Immigration and Customs Enforcement) with respect to recent demonstrations&nbsp;in Los Angeles, California. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -287,7 +298,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +310,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:40:26.678381Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

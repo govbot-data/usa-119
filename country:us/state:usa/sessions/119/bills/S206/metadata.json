@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Agricultural trade",
+    "Asia",
+    "Budget deficits and national debt",
+    "China",
+    "Congressional oversight",
+    "Customs enforcement",
+    "Department of Defense",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Government trust funds",
+    "Inflation and prices",
+    "Normal trade relations, most-favored-nation treatment",
+    "Presidents and presidential powers, Vice Presidents",
+    "Tariffs",
+    "Trade restrictions",
+    "U.S. International Trade Commission"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -121,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:33:35.603997Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

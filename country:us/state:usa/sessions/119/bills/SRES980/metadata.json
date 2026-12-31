@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Higher education",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Missouri",
+    "Radiation",
+    "Supply chain"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +100,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-04T05:51:59Z",
     "text_extraction_latest_update": "2026-12-12T15:36:40.668174Z",
-    "text_extraction_from_logs_update": "2026-12-04T05:51:59Z"
+    "text_extraction_from_logs_update": "2026-12-04T05:51:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

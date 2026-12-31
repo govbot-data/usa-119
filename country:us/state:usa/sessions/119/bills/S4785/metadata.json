@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>FDPIR Tribal Food Sovereignty Act of 2026</strong></p><p>This bill expands and makes permanent a pilot program through which the Department of Agriculture must enter into self-determination contracts with tribal organizations, upon the request of an Indian tribe, to carry out the Food Distribution Program on Indian Reservations (FDPIR). (FDPIR provides,&nbsp;in lieu of benefits under the Supplemental Nutrition Assistance Program, food commodities to low-income households on Indian reservations and to Native American families residing in Oklahoma or in designated areas near Oklahoma.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:27:25.280230Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,8 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Crime victims",
+    "Disability assistance",
+    "Employment and training programs",
+    "Evidence and witnesses",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care coverage and access",
+    "Mental health",
+    "Sex offenses",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Servicemembers and Veterans Empowerment and Support Act of 2025</strong></p><p>This bill modifies and implements policies and procedures related to Department of Veterans Affairs (VA) health care and benefits for veterans who have experienced military sexual trauma (MST), which is generally defined as physical assault of a sexual nature, battery of a sexual nature, or sexual harassment that occurred while the veteran was serving in the military.</p><p>In the case of any veteran who claims that a covered mental health condition (e.g., post-traumatic stress disorder) based on MST was incurred or aggravated by active service, the VA must consider (1) a diagnosis of the condition by a mental health professional, (2) a medically proven link between current symptoms and MST, and (3) credible corroborating evidence that MST occurred.</p><p>The VA may not deny a veteran's claim of compensation for a covered mental health condition based on MST without first (1) advising the veteran that nonmilitary evidence and behavioral evidence may constitute credible corroborating evidence, and (2) allowing the veteran an opportunity to furnish the corroborating evidence or advise the VA of potential sources of such evidence.</p><p>The Veterans Benefits Administration must conduct an annual special focus review on the accuracy of the processing of claims for disability compensation for disabilities relating to MST.</p><p>Additionally, the bill (1) expands eligibility for MST counseling and treatment to former members of the reserve components regardless of duty status, and (2) requires various outreach by the VA to inform potentially eligible individuals about MST care.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -260,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -271,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:10:27.673201Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

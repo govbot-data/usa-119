@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "District of Columbia",
+    "Military history",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the use of Federal funds for a military parade in the District of Columbia intended for the personal celebration of President Donald J. Trump, and for other purposes."
+      "title": "Halting All Parades for Presidents\u2019 Yearly Birthdays, It Risks Taxpayer Harm, Damages, And Your Budget Act"
     },
     {
       "note": "",
-      "title": "Halting All Parades for Presidents\u2019 Yearly Birthdays, It Risks Taxpayer Harm, Damages, And Your Budget Act"
+      "title": "To prohibit the use of Federal funds for a military parade in the District of Columbia intended for the personal celebration of President Donald J. Trump, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -220,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:12:11.130474Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Maximizing Opioid Recovery Emergency Savings Act or the MORE Savings Act</strong></p><p>This bill modifies coverage of opioid treatments and recovery support services under Medicare, Medicaid, and private health insurance.</p><p>Specifically, the bill requires the Center for Medicare and Medicaid Innovation to test a model in which specified opioid treatments and recovery support services are provided under Medicare without cost-sharing (e.g., coinsurance, copayments, and deductibles).</p><p>The bill also allows state Medicaid programs to cover recovery support services as part of medication-assisted treatment (MAT) and increases the applicable Federal Medical Assistance Percentage for MAT.</p><p>Additionally, beginning in 2027, private health insurers must cover specified opioid treatments and MAT-associated recovery support services without cost-sharing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Maximizing Opioid Recovery Emergency Savings Act"
+      "title": "A bill to promote affordable access to evidence-based opioid treatments under the Medicare program and require coverage of medication assisted treatment for opioid use disorders, opioid overdose reversal medications, and recovery support services by health plans without cost-sharing requirements."
     },
     {
       "note": "",
-      "title": "A bill to promote affordable access to evidence-based opioid treatments under the Medicare program and require coverage of medication assisted treatment for opioid use disorders, opioid overdose reversal medications, and recovery support services by health plans without cost-sharing requirements."
+      "title": "Maximizing Opioid Recovery Emergency Savings Act"
     }
   ],
   "other_identifiers": [
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:17:29.807671Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

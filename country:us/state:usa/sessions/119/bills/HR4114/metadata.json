@@ -6,16 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Ensuring Veterans\u2019 Smooth Transition Act"
+      "title": "To amend title 38, United States Code, to automatically enroll eligible veterans in the patient enrollment system of Department of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to automatically enroll eligible veterans in the patient enrollment system of Department of Veterans Affairs, and for other purposes."
+      "title": "Ensuring Veterans\u2019 Smooth Transition Act"
     }
   ],
   "other_identifiers": [
@@ -169,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "T000472"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:49:51.941540Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

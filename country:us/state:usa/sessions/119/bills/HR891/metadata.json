@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Community life and organization",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Housing and community development funding",
+    "Housing supply and affordability",
+    "Land transfers",
+    "Land use and conservation",
+    "Low- and moderate-income housing",
+    "Residential rehabilitation and home repair",
+    "Rural conditions and development",
+    "Urban and suburban affairs and development"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "R000579"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:35:21.453999Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

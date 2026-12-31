@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Employee hiring",
+    "Government employee pay, benefits, personnel management",
+    "Health personnel",
+    "Higher education",
+    "Student aid and college costs",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Professionals Scholarship Program Improvement Act of 2025 or the HPSP Improvement Act of 2025</strong></p><p>This bill requires, through FY2027, the Department of Veterans Affairs (VA) to ensure a participant in the Health Professionals Scholarship program receives a contract for employment within 90 days of the completion of their courses. The program provides financial assistance to students in a direct or indirect health care services discipline in exchange for service in the Veterans Health Administration.</p><p>The contract must offer employment in the full-time clinical practice of the participant\u2019s profession at a VA facility with the highest need.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "HPSP Improvement Act of 2025"
+      "title": "To amend title 38, United States Code, to provide for a time frame for the employment in the Department of Veterans Affairs of participants in the Health Professionals Scholarship Program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to provide for a time frame for the employment in the Department of Veterans Affairs of participants in the Health Professionals Scholarship Program, and for other purposes."
+      "title": "HPSP Improvement Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -313,7 +327,8 @@
     ],
     "sponsor_bioguides": [
       "H001098"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -324,6 +339,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:44:48.793212Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

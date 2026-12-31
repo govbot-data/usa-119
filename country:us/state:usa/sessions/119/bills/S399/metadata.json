@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "First Amendment rights",
+    "Judges",
+    "Protest and dissent",
+    "Supreme Court"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Our Supreme Court Justices Act of 2025 </strong></p><p>This bill increases the statutory maximum prison term\u2014from one year to five years\u2014for picketing or parading in or near a building or residence used by a judge, juror, witness, or court officer with the intent of interfering with, obstructing, or impeding the administration of justice, or with the intent of influencing a judge, juror, witness, or court officer, in the discharge of his or her duty.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:21:33.779109Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

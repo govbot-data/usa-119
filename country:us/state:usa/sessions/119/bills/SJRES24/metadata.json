@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Manufacturing",
+    "Motor vehicles"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the Environmental Protection Agency rule titled <em>National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing </em>(89 Fed. Reg. 94886) and published on November 29, 2024. The rule addresses the decision in <em>Louisiana Environmental Action Network v. EPA</em> (D.C. Cir. 2020) by implementing emissions standards for the rubber processing subcategory of the rubber tire manufacturing industry to ensure all emissions of hazardous air pollutants from sources in the source category are regulated.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -170,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:47:38.062669Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

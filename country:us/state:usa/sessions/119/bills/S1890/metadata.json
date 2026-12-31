@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Department of Justice",
+    "Drug safety, medical device, and laboratory regulation",
+    "Federal preemption",
+    "Genetics",
+    "Government information and archives",
+    "Law enforcement administration and funding",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Carla Walker Act</strong></p><p>This bill authorizes the Department of Justice&nbsp;to award grants for pilot programs to support forensic genetic genealogical (FGG) DNA analysis at the state and local levels to generate leads in stalled criminal investigations. <em>FGG DNA analysis</em> means a DNA analysis of genetic samples to develop a forensic genetic genealogical profile that can be used for genealogical searching.</p><p>Specifically, this bill authorizes competitive grants to support whole genome sequencing of genetic samples that fail to get a DNA match in the Combined DNA Index System using traditional DNA analysis methods.</p><p>Additionally, the bill authorizes competitive grants to purchase equipment to conduct FGG DNA analysis and genealogical searching or to fund searches to generate investigative leads for criminal investigations or unidentified human remains.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -245,7 +261,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -256,6 +273,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:50:10.794123Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

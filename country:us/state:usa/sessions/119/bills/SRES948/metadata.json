@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Higher education",
+    "Texas"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -98,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:11Z",
     "text_extraction_latest_update": "2026-12-12T15:54:27.087351Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

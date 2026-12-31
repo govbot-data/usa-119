@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disaster relief and insurance",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Disaster Loan Accountability and Reform Act or the&nbsp;DLARA</strong></p><p>This bill modifies the Small Business Administration (SBA) disaster loan program&nbsp;to require additional oversight and reports regarding the program.</p><p>First, the bill requires the SBA to report monthly on the operation of the disaster loan program. (Currently, the SBA must report only during the applicable period for a major disaster.) The report must estimate the date on which available funding for such loans will reach 10% of the most recent appropriation and the date on which the funds will be depleted. If a report is not submitted by the required date, no funds may be obligated for official travel by the SBA Administrator until the report is submitted.&nbsp;</p><p>Second, the President's annual budget&nbsp;must include separate statements regarding the appropriations request for SBA disaster&nbsp;loans and COVID-19 Economic Injury Disaster Loans (EIDL), including explanations for any difference between the amount requested and the 10-year average cost for such loans.</p><p>Third, the SBA must notify Congress when the unobligated balance of amounts available for disaster&nbsp;loans is less than 10% of the 10-year average annual cost provided in the most recent presidential budget.</p><p>Finally, the bill requires additional oversight of the disaster loan program, including</p><ul><li> Government Accountability Office reports on the disbursement of disaster loans and the cost of&nbsp;specified SBA rules that modified the loan program; and</li><li>an SBA report on its actions to improve&nbsp;forecasting, data quality, and budget assumptions for the cost of disaster loans.</li></ul>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><strong>Disaster Loan Accountability and Reform Act or the&nbsp;DLARA</strong></p><p>This bill modifies the Small Business Administration (SBA) disaster loan program&nbsp;to require additional oversight and reports regarding the program.</p><p>First, the bill requires the SBA to report monthly on the operation of the disaster loan program. (Currently, the SBA must report only during the applicable period for a major disaster.) The report must estimate the date on which available funding for such loans will reach 10% of the most recent appropriation and the date on which the funds will be depleted. If a report is not submitted by the required date, no funds may be appropriated for official travel by the SBA Administrator until the report is submitted.&nbsp;</p><p>Second, the President's annual budget&nbsp;must include separate statements regarding the appropriations request for SBA disaster&nbsp;loans and COVID-19 Economic Injury Disaster Loans (EIDL), including explanations for any difference between the amount requested and the 10-year average cost for such loans.</p><p>Third, the SBA must notify Congress when the balance of amounts available for disaster&nbsp;loans is less than 10% of the 10-year average annual cost provided in the most recent presidential budget.</p><p>Finally, the bill requires additional oversight of the disaster loan program, including</p><ul><li>Government Accountability Office reports on the disbursement of disaster loans and the cost of&nbsp;specified SBA rules that modified the loan program; and</li><li>an SBA report on its actions to improve&nbsp;forecasting, data quality, and budget assumptions for the cost of disaster loans.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Disaster Loan Accountability and Reform Act"
+      "title": "To improve accountability in the disaster loan program of the Small Business Administration, and for other purposes."
     },
     {
       "note": "",
-      "title": "To improve accountability in the disaster loan program of the Small Business Administration, and for other purposes."
+      "title": "Disaster Loan Accountability and Reform Act"
     }
   ],
   "other_identifiers": [
@@ -463,7 +479,8 @@
     ],
     "sponsor_bioguides": [
       "M001236"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -474,6 +491,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:13:39.858249Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

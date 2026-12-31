@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Mississippi"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses gratitude to Mississippi State Representative Becky Currie for introducing the state legislation prohibiting abortion after 15 weeks that resulted in the U.S. Supreme Court\u2019s <em>Dobbs v. Jackson Women\u2019s Health Organization</em> decision overturning <em>Roe v. Wade</em> and <em>Planned Parenthood of Southeastern Pennsylvania v. Casey</em>.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -137,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:37:29.890120Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Currency",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>$2.50 for America\u2019s 250th Act</strong></p><p>This bill requires the minting of $2.50 coins to commemorate the 250th anniversary, or the semiquincentennial, of the signing of the Declaration of Independence.</p><p>Specifically, the Department of the Treasury must mint and issue a $2.50 circulating coin upon determining that such minting is technically feasible, economically feasible, and not cost prohibitive. The design of such a coin during the first five years of its issuance must be as described by the bill, however, subsequent designs may be selected by Treasury to celebrate the founding of the United States.</p><p>Treasury may also mint and issue $2.50 numismatic coins (i.e., collectible coins) in silver, clad, and other alloys, including gold.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -157,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:35:52.858800Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

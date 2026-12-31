@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Executive agency funding and structure",
+    "Genetics",
+    "Immigration status and procedures",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Finish the Wall Act</strong></p> <p>This bill requires the Department of Homeland Security (DHS) to resume activities related to the construction of a barrier system along the U.S.-Mexico border and addresses other border-related issues.</p> <p>DHS must resume all such construction activities that were planned or underway prior to January 20, 2021. DHS must also expend all funds appropriated or explicitly obligated since October 1, 2016, for construction of this barrier system. DHS may not cancel contracts for activities related to such construction entered into on or before January 20, 2021. </p> <p>Furthermore, within 14 days of this bill's enactment, DHS must certify to Congress that U.S. Customs and Border Protection facilities that process adults taken into custody at the border are fully compliant with certain laws related to the collection of DNA. (Among other things, these laws allow for the collection of DNA samples from non-U.S. persons detained under U.S. authority.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -361,7 +374,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -372,6 +386,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:59:18.616164Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

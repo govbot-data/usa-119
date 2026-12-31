@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Sanctions",
+    "Subversive activities",
+    "War crimes, genocide, crimes against humanity"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution condemns China's President, Xi Jinping, for deceit, undermining prospects for peace and security, and orchestrating crimes against humanity.</p><p>The resolution also expresses solidarity with the people of China, and people worldwide, who have endured the consequences of rule by the Chinese Communist Party (CCP) and encourages the application of all applicable sanctions authorities against CCP officials.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -129,7 +140,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:28:08.941092Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

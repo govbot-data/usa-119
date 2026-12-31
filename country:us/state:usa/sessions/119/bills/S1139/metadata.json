@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment and training programs",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Mental health",
+    "Performance measurement",
+    "Transportation costs",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Helping Optimize Prevention and Engagement for Heroes Act of 2025"
+      "title": "A bill to amend the Commander John Scott Hannon Veterans Mental Health Care Improvement Act of 2019 to modify and reauthorize the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program of the Department of Veterans Affairs, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Commander John Scott Hannon Veterans Mental Health Care Improvement Act of 2019 to modify and reauthorize the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program of the Department of Veterans Affairs, and for other purposes."
+      "title": "Helping Optimize Prevention and Engagement for Heroes Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -113,7 +121,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:50:09.027769Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

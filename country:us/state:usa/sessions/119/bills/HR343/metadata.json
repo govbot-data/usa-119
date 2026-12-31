@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Congressional oversight",
+    "Family planning and birth control",
+    "Health facilities and institutions",
+    "Health programs administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Title X Abortion Provider Prohibition Act</strong></p><p>This bill prohibits the Department of Health and Human Services (HHS) from awarding family planning grants to entities that perform abortions or provide funding to other entities that perform abortions. To receive a grant, an entity must certify it will refrain from those activities during the grant period.</p><p>The bill provides exceptions for abortions (1) in cases of rape or incest; or (2) when the life of the woman is in danger due to a physical disorder, injury, or illness. It also exempts hospitals unless they provide funds to non-hospital entities that provide abortions.</p><p>HHS must submit a report to Congress annually on this prohibition.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -384,7 +395,8 @@
     ],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -395,6 +407,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:41:35.303511Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Illinois",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\"."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,6 +220,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:29Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:47Z"
       }
     }
   ],
@@ -499,7 +521,8 @@
     ],
     "sponsor_bioguides": [
       "S001225"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -508,8 +531,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:29Z",
+    "logs_latest_update": "2026-12-31T13:57:47Z",
     "text_extraction_latest_update": "2026-12-22T13:20:02.903203Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:29Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

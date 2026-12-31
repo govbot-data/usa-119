@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution honors and recognizes the patriotism and contributions made by generations of veterans service organizations, veteran advocacy groups, and volunteers and commends the members of such organizations for their dedicated service to members of the Armed Forces, veterans, their families, and their communities.</p><p>The resolution also encourages the people of the United States to promote awareness of the contributions and dedication of members of veterans service organizations, veteran advocacy groups, and volunteers to members of the Armed Forces, veterans, and their families. Additionally, the resolution calls on citizens to follow the example of such groups and volunteer support and services to those who have served the country.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +99,8 @@
     ],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:30:19.148768Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

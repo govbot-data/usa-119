@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Metals",
+    "Mining",
+    "Strategic materials and reserves"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Critical Mineral Consistency Act of 2025</strong></p><p>This bill modifies the Energy Act of 2020 to expand the definition of&nbsp;<em>critical minerals</em> used by the&nbsp;U.S. Geological Survey (USGS) to include&nbsp;<em>critical materials</em> designated by the Department of Energy (DOE). It also directs USGS to update its list within 45 days of DOE adding a &nbsp;mineral, element, substance, or material to its critical materials list. Thus, the bill requires the lists to be treated consistently and makes critical materials eligible for the same benefits (e.g., financing support or clean energy tax credits) provided to critical minerals.</p><p>By way of background, DOE's critical materials list contains certain materials that are essential for energy, including those on the critical minerals list of the USGS. The USGS's list, which contains certain minerals that are essential to the nation's economic or national security, is currently not required to include the materials on DOE's list.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,7 +220,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +232,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:38:51.028525Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

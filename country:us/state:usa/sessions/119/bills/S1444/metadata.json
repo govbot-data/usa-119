@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Tax Delinquencies and Overdue Debts are Government Employees Responsibility Act or the Tax DODGER Act</strong></p><p>This bill disqualifies individuals with delinquent tax debt from federal employment and requires the Internal Revenue Service (IRS) to regularly publish a report on the tax liabilities of federal employees.</p><p>Specifically, the bill disqualifies both applicants and current employees with seriously delinquent tax debt from federal employment. The bill defines <em>seriously delinquent tax debt</em> as a federal tax liability that has been assessed by the IRS and that may be collected via levy or court proceeding, with specified exceptions. Agencies must provide for appropriate review of public records to determine if there are any liens against applicants or current employees, and may take certain personnel actions against employees who willfully fail to file taxes or understate their liability.</p><p>The bill also directs the IRS to publish an annual report on current and retired federal civilian and military employees who have delinquent tax debt or an unfiled tax return for the most recent fiscal year. (The IRS currently investigates and reports on similar information through its Federal Employee/Retiree Delinquency Initiative, or FERDI.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -91,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -102,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:02:05.525794Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

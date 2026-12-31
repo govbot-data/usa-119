@@ -6,8 +6,28 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Age discrimination",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Department of Education",
+    "Disability and health-based discrimination",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Executive agency funding and structure",
+    "Government employee pay, benefits, personnel management",
+    "Higher education",
+    "Presidents and presidential powers, Vice Presidents",
+    "Racial and ethnic relations",
+    "Sex, gender, sexual orientation discrimination",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution requests that the President provide, and directs the Department of Education (ED) to provide, to the House of Representatives all documents and materials related to</p><ul><li>the closure of ED;&nbsp;</li><li>any reduction in force or other downsizing measures at ED;</li><li>any actions taken pursuant to a specified March 3, 2025, communication&nbsp;to ED staff;&nbsp;</li><li>any actions taken pursuant to any executive order directing the closure of ED; and&nbsp;</li><li>any determinations made by the President, the Secretary of ED, or other ED staff that the staff remaining at ED after any reduction in force, other downsizing measure, or closure are sufficient to faithfully execute specified federal laws, including the Individuals with Disabilities Education Act, the Elementary and Secondary Education Act of 1965, and the Higher Education Act of 1965.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -287,7 +307,8 @@
     ],
     "sponsor_bioguides": [
       "S000185"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:04:10.955030Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

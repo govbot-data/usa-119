@@ -6,7 +6,78 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Air quality",
+    "Alternative and renewable resources",
+    "Alternative dispute resolution, mediation, arbitration",
+    "Animal protection and human-animal relationships",
+    "Arms control and nonproliferation",
+    "Assault and harassment offenses",
+    "Child health",
+    "Child safety and welfare",
+    "Civics education",
+    "Climate change and greenhouse gases",
+    "Commemorative events and holidays",
+    "Community life and organization",
+    "Computers and information technology",
+    "Conflicts and wars",
+    "Correctional facilities and imprisonment",
+    "Crime prevention",
+    "Crime victims",
+    "Crimes against children",
+    "Crimes against women",
+    "Cultural exchanges and relations",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Domestic violence and child abuse",
+    "Drug, alcohol, tobacco use",
+    "Economic development",
+    "Economic performance and conditions",
+    "Elementary and secondary education",
+    "Emergency medical services and trauma care",
+    "Employment discrimination and employee rights",
+    "Environmental education",
+    "Executive agency funding and structure",
+    "Firearms and explosives",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Hate crimes",
+    "Hazardous wastes and toxic substances",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Higher education",
+    "Human rights",
+    "Human trafficking",
+    "Immigration status and procedures",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases",
+    "International organizations and cooperation",
+    "Juvenile crime and gang violence",
+    "Land use and conservation",
+    "Law enforcement administration and funding",
+    "Mental health",
+    "Natural disasters",
+    "News media and reporting",
+    "Nuclear weapons",
+    "Preschool education",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "Radioactive wastes and releases",
+    "Reconstruction and stabilization",
+    "Refugees, asylum, displaced persons",
+    "Rule of law and government transparency",
+    "Sex offenses",
+    "Sex, gender, sexual orientation discrimination",
+    "Teaching, teachers, curricula",
+    "Technology assessment",
+    "United Nations",
+    "Violent crime",
+    "War crimes, genocide, crimes against humanity",
+    "Women's rights"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -558,7 +629,8 @@
     ],
     "sponsor_bioguides": [
       "O000173"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -569,6 +641,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:26:33.611394Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

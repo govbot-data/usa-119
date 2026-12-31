@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Resilience Investment, Support, and Expansion from Trauma Act or the RISE from Trauma Act</strong><strong></strong></p><p>This bill reauthorizes, establishes, and expands programs to support youth and families who have experienced, or may experience, trauma.</p><p>The bill reauthorizes</p><ul><li>the National Child Traumatic Stress Network through FY2030,</li><li>school-based grants to increase access to trauma-support and mental health services through FY2030,</li><li>public health data collection about adverse childhood experiences through FY2030, and</li><li>a task force on trauma-informed care through FY2031.</li></ul><p>It also establishes grants for</p><ul><li>multi-sector demonstration projects to mitigate trauma and toxic stress;</li><li>improving outcomes for hospital patients who experience drug overdoses, suicide attempts, or violent injury; and</li><li>clinical training in infant and early childhood mental health.</li></ul><p>Additionally, the bill authorizes (1) federal agencies to use specified discretionary funds for pilot projects to address traumatic exposures among children, and (2) Department of Justice (DOJ) grants to prevent trauma in children by reducing their exposure to violence and trauma.</p><p>Further, the Department of Health and Human Services must provide resources for training frontline service providers and certain community members about trauma, toxic stress, and resilience. In addition, DOJ must establish a national center to disseminate resources to law enforcement agencies to improve interactions with youth and families who are exposed to violence and trauma.</p><p>The bill also incorporates trauma-informed practices in programs for health care professional education, health care access, and educators.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To improve the identification and support of children and families who experience trauma."
+      "title": "Resilience Investment, Support, and Expansion from Trauma Act"
     },
     {
       "note": "",
-      "title": "Resilience Investment, Support, and Expansion from Trauma Act"
+      "title": "To improve the identification and support of children and families who experience trauma."
     }
   ],
   "other_identifiers": [
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "D000096"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:57:52.758873Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

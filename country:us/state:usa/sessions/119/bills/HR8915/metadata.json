@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026 or the NO FAKES Act of 2026</strong></p><p>This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.</p><p>Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2)&nbsp;for a product or service requiring authorization to avoid liability&nbsp;under the bill. This property right is not assignable during the individual\u2019s lifetime but is licensable and does not expire upon the death of the individual.</p><p>Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties.&nbsp;The bill exempts specified uses from liability, such as categories of conduct likely to involve protected speech under the First Amendment (e.g., news reporting, sports broadcasts, and satire).</p><p>The bill establishes (1) a notice-and-takedown process for unauthorized digital replicas; and (2) a counter-notification process, which allows an individual to contest the removal of a digital replica. The bill establishes penalties related to&nbsp;false or deceptive notice or counter-notice.</p><p>The bill expressly preempts state laws related to digital replicas&nbsp;except for causes of action under state statutes or common law in existence as of January 2, 2025.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026"
+      "title": "To protect intellectual property rights in the voice and visual likeness of individuals, and for other purposes."
     },
     {
       "note": "",
-      "title": "To protect intellectual property rights in the voice and visual likeness of individuals, and for other purposes."
+      "title": "Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -425,7 +430,8 @@
     ],
     "sponsor_bioguides": [
       "S000168"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -436,6 +442,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:47:06.686373Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

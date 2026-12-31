@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Health technology, devices, supplies"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill reauthorizes through FY2030&nbsp;grant programs to support telehealth networks and telehealth resource centers, which are administered by the Office for the Advancement of Telehealth within the Health Resources and Services Administration. These programs provide grants to health care providers and related entities to establish telehealth networks that expand access to and improve the quality of health care services and information in rural and medically underserved areas and for medically underserved populations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -306,7 +316,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -317,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:47:05.261906Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

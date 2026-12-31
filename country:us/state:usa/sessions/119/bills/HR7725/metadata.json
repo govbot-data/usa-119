@@ -6,16 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Stop Child Care Fraud Act"
+      "title": "To amend the Child Care and Development Block Grant Act of 1990 to require States disclose agency regulatory participation under such Act."
     },
     {
       "note": "",
-      "title": "To amend the Child Care and Development Block Grant Act of 1990 to require States disclose agency regulatory participation under such Act."
+      "title": "Stop Child Care Fraud Act"
     }
   ],
   "other_identifiers": [
@@ -171,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000619"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:06:35.597198Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

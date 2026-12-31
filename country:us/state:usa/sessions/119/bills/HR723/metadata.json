@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Charitable contributions",
+    "Elections, voting, political campaign regulation",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -180,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "C001053"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:14:49.726348Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

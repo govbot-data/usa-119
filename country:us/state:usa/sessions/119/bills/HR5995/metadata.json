@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Have You Served Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to provide grants to certain states (including U.S. territories and possessions and the District of Columbia), American Indian tribes, or Alaska Native tribes to carry out campaigns to encourage human services professionals, state and local governments, and community providers to ask consumers whether they or a loved one have served in the Armed Forces. To be eligible, a state, American Indian tribe, or Alaska Native tribe must develop and submit a veteran suicide prevention plan to the VA.</p><p>Such grants must be used for training about (1) how to appropriately ask consumers whether they or a loved one have served in the Armed Forces, and (2) resources available through the VA or other providers for members of the Armed Forces and veterans to encourage the trained individuals to&nbsp;refer consumers to such resources.</p><p>The VA must also develop a plan to work with each federal department and agency to implement similar campaigns.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +168,8 @@
     ],
     "sponsor_bioguides": [
       "B001285"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:58:14.964812Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

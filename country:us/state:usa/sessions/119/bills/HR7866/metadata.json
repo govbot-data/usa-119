@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Financial services and investments",
+    "Interest, dividends, interest rates",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -226,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -237,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:20Z",
     "text_extraction_latest_update": "2026-12-12T15:43:37.766145Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:20Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:20Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

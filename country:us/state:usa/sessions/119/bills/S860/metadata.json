@@ -6,16 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Department of Justice",
+    "Drug trafficking and controlled substances",
+    "Executive agency funding and structure",
+    "Foreign and international banking",
+    "Foreign property",
+    "Fraud offenses and financial crimes",
+    "International organizations and cooperation",
+    "Latin America",
+    "Mexico",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sanctions",
+    "Smuggling and trafficking"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Break Up Suspicious Transactions of Fentanyl Act or the BUST&nbsp;FENTANYL Act</strong></p><p>This bill revives a requirement for the President to identify foreign opioid traffickers and extends opioid trafficking sanctions to new categories of foreign persons (individuals and entities) whose actions support such trafficking.&nbsp;</p><p>Specifically, the bill revives through 2030 a requirement that the President annually submit a report to Congress identifying foreign opioid traffickers. (For those listed in the report, the President must select certain sanctions to impose on them, such as bans on loans, foreign exchange transactions, and property transactions.) The bill also specifies that such reports must prioritize the identification of Chinese nationals and entities involved in the shipment of&nbsp;fentanyl, fentanyl-related chemicals, and fentanyl manufacturing equipment to Mexico or any other country involved in the production of&nbsp;fentanyl trafficked to the United States.</p><p>The bill extends such foreign opioid trafficker sanctions to additional categories of foreign persons, including those that have knowingly (1) engaged in significant activities or financial transactions that materially contributed to opioid trafficking; or (2) provided financial, material, or technological support for such activities or transactions.</p><p>The bill also authorizes the President to impose these sanctions on foreign government entities, including government owned or controlled financial institutions, that are involved in activities that contribute to opioid trafficking. Additionally, the President may impose property-blocking sanctions on senior officials of these foreign government entities who knowingly facilitate such&nbsp;activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Break Up Suspicious Transactions of Fentanyl Act"
+      "title": "A bill to modify the information about countries exporting methamphetamine that is included in the annual International Narcotics Control Strategy Report, to require a report to Congress on the seizure and production of certain illicit drugs, to impose sanctions with respect to the production and trafficking into the United States, of synthetic opioids, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to modify the information about countries exporting methamphetamine that is included in the annual International Narcotics Control Strategy Report, to require a report to Congress on the seizure and production of certain illicit drugs, to impose sanctions with respect to the production and trafficking into the United States, of synthetic opioids, and for other purposes."
+      "title": "Break Up Suspicious Transactions of Fentanyl Act"
     }
   ],
   "other_identifiers": [
@@ -182,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:42:55.207273Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

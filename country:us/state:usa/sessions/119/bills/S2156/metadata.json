@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Making America Safe and Secure Act of 2025 or the MASS Act</strong></p><p>This bill authorizes grants for states to implement or maintain firearms and firearms dealer licensing requirements.</p><p>A state's requirements must incorporate certain elements, including the following:</p><ul><li>an individual must have a firearms license at the time of acquiring, and during the entire period of possessing, a firearm or ammunition; and</li><li>an individual who sells, rents, or leases a minimum number of firearms, or sells ammunition, must obtain a firearms dealer license.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:48:11.138450Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Employment Readiness Yield Act of 2025 or the VERY Act of 2025&nbsp;</strong></p><p>This bill revises terminology used under the Veteran Readiness and Employment program, specifically by replacing the use of <em>employment handicap</em> with <em>employment barrier</em>.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Veterans Employment Readiness Yield Act of 2025"
+      "title": "To amend title 38, United States Code, to update certain terminology regarding veteran employment."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to update certain terminology regarding veteran employment."
+      "title": "Veterans Employment Readiness Yield Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -380,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "D000230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -391,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:06Z",
     "text_extraction_latest_update": "2026-12-25T12:52:59.612988Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

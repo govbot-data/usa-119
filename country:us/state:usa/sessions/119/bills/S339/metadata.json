@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Medical tests and diagnostic methods",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act</strong></p><p>This bill allows, beginning in 2028, for Medicare coverage and payment for multi-cancer early detection screening tests that are approved by the Food and Drug Administration and that are used to screen for cancer across many cancer types, if the Centers for Medicare &amp; Medicaid Services determines such coverage is appropriate. Coverage is limited to those under a certain age (age 68 in 2028, increased by one year every year thereafter) and to one test every 11 months.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -721,7 +733,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -732,6 +745,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T18:27:30.446671Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

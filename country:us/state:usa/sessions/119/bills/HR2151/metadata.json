@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Emergency medical services and trauma care",
+    "Health information and medical records",
+    "Medical education",
+    "Neurological disorders",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Seizure Awareness and Preparedness Act</strong></p><p>This bill directs the Department of Education to award competitive grants to states and, through them, subgrants to local educational agencies (LEAs) for carrying out a program that supports elementary and secondary students who have epilepsy or a seizure disorder. Specifically,&nbsp;LEAs must use these subgrants to train school personnel on seizure awareness and preparedness that covers individualized health care plans and individualized emergency health care plans for students who have epilepsy or a seizure disorder.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "N000188"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:12:39.036621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional-executive branch relations",
+    "Department of Homeland Security",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Presidential administrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution directs the Department of Homeland Security (DHS) to transmit to the House of Representatives documentation relating to the security of DHS information and the recruitment and retention of the DHS workforce, particularly relating to Department of Government Efficiency and Office of Personnel Management access to DHS data.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -129,7 +141,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000193"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:51Z",
     "text_extraction_latest_update": "2026-12-12T17:06:51.443154Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:51Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:51Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

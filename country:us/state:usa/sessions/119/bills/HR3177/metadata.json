@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Federal Emergency Management Agency (FEMA)",
+    "Intergovernmental relations",
+    "Licensing and registrations",
+    "Public contracts and procurement"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -122,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "E000235"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:30:31.597135Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

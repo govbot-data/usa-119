@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal and plant health",
+    "Congressional oversight",
+    "Food supply, safety, and labeling",
+    "Infectious and parasitic diseases",
+    "Livestock",
+    "Mammals",
+    "Pest management"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -298,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "J000304"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -309,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:29Z",
     "text_extraction_latest_update": "2026-12-29T14:46:56.726972Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:29Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:29Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

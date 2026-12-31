@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural education",
+    "Commemorative events and holidays",
+    "Employment and training programs"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -373,7 +377,8 @@
     ],
     "sponsor_bioguides": [
       "B001236"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -384,6 +389,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:15Z",
     "text_extraction_latest_update": "2026-12-12T15:50:05.897169Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

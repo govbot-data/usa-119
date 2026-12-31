@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Child health",
+    "Government information and archives",
+    "Health information and medical records",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases",
+    "Internet, web applications, social media"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:33:54.216682Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

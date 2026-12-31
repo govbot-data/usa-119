@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Employee benefits and pensions",
+    "Government employee pay, benefits, personnel management",
+    "Health personnel",
+    "Nursing",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Improving Access to Workers' Compensation for Injured Federal Workers Act&nbsp;of 2025</strong></p><p>This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program.</p><p>Specifically, under the program, nurse practitioners and physician assistants acting within the scope of their practice may (1) prescribe or recommend treatment for injured federal workers; (2) certify the nature of an injury and probable extent of disability; (3) provide prescribed treatment for injured federal workers; and (4) participate, with a physician designated by the Department of Labor, in a mandatory workers' compensation examination of an injured worker. In general, only physicians may fulfill these roles under current law.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend chapter 81 of title 5, United States Code, to cover, for purposes of workers' compensation under such chapter, services by physician assistants and nurse practitioners provided to injured Federal workers, and for other purposes."
+      "title": "Improving Access to Workers\u2019 Compensation for Injured Federal Workers Act"
     },
     {
       "note": "",
-      "title": "Improving Access to Workers\u2019 Compensation for Injured Federal Workers Act"
+      "title": "To amend chapter 81 of title 5, United States Code, to cover, for purposes of workers' compensation under such chapter, services by physician assistants and nurse practitioners provided to injured Federal workers, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -331,7 +343,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -342,6 +355,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:38:12.894009Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

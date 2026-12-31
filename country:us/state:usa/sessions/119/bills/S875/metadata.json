@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Financial services and investments",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Financial Integrity and Regulation Management Act or the FIRM Act</strong></p><p>This bill prohibits the consideration of&nbsp;reputational risk by federal banking agencies when regulating, examining, or supervising a depository institution or credit union. The bill defines <em>reputational risk</em> as the potential for negative publicity or public attention to decrease confidence in the institution, lead to litigation, reduce revenues, or result in other adverse impacts to the institution.&nbsp;</p><p>Agencies must report on the implementation of this bill.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +301,8 @@
     ],
     "sponsor_bioguides": [
       "S001184"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +313,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:55:47.980124Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

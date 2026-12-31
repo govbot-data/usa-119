@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Commemorative events and holidays",
+    "Constitution and constitutional amendments",
+    "Detention of persons",
+    "Japan",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates January 30, 2025, as Fred Korematsu Day of Civil Liberties and the Constitution.</p><p>It also encourages all people to reflect on the importance of political leadership and vigilance and on the values of justice and civil rights during times of uncertainty and emergency.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -197,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "H001042"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -208,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:49:41.231993Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

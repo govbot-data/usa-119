@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Students on Campus Act of 2025</strong></p><p>This bill requires the Department of Education (ED) and institutions of higher education (IHEs) participating in federal student aid programs to distribute information on how to report alleged violations of civil rights under Title VI of the Civil Rights Act of 1964. (Title VI of the Civil Rights Act of 1964 prohibits discrimination based on race, color, or national origin in federally funded programs or activities.)</p><p>Specifically, the bill requires ED's Office for Civil Rights (OCR) to conduct a public awareness campaign regarding the rights&nbsp;of individuals under Title VI. This campaign must be updated annually and distributed to IHEs.</p><p>The bill requires an IHE to post a link on its website on how to file a Title VI complaint with OCR. Additionally, the&nbsp;IHE must annually post the materials from OCR's public awareness campaign. The information must be posted in high-traffic public places on campus (e.g., student centers) and high-traffic websites (e.g., the website for student services).&nbsp;</p><p>OCR must give monthly congressional briefings on (1) the number of complaints filed with OCR, (2) how OCR plans to address those complaints and the investigations opened in response to those complaints, and (3) how long those complaints remain open.</p><p>The bill also requires annual reporting by IHEs on discrimination complaints. Further, the bill directs ED's Office of Inspector General to audit and study discrimination complaints.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -303,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "F000462"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -314,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:51:48.741214Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

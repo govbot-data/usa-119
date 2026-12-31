@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>USMCA Travel and Tourism Resiliency Act</strong></p><p>This bill directs the Office of the U.S. Trade Representative to advocate for the establishment of a Travel and Tourism Trade Working Group during the next joint review of the U.S.-Mexico-Canada Agreement (USMCA).</p><p>Among other duties, the working group must (1) engage in discussions and pursue activities to enhance the international competitiveness of the travel and tourism industry in North America and increase related exports; and (2) provide a forum to exchange information, collaborate on policies, and consider initiatives related&nbsp;to travel and tourism in North America.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:30:59.768890Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

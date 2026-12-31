@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Enhanced Background Checks Act of 2025</strong></p><p>This bill establishes more stringent background check requirements for proposed firearm transfers from a federal firearms licensee (e.g., a licensed gun dealer) to an unlicensed person.</p><p>Specifically, it increases the amount of time, from 3 business days to a minimum of 10 business days, that a federal firearms licensee must wait to receive a completed background check prior to transferring a firearm to an unlicensed person. (This type of transaction is often referred to as a default proceed transaction.)</p><p>If a submitted background check remains incomplete after 10 business days, then the prospective purchaser may submit a petition for a final firearms eligibility determination. If an additional 10 days elapse without a final determination, then the federal firearms licensee may transfer the firearm to the prospective purchaser.</p><p>The Government Accountability Office must report on the extent to which the changes have prevented firearms transfers to prohibited persons.</p><p>The Federal Bureau of Investigation must report on the number of petitions it receives for final federal firearms determinations.</p><p>The Department of Justice, in consultation with the National Resource Center on Domestic Violence and Firearms, must report on further amendments to the background check process that would likely reduce the risk of death or great bodily harm to victims of domestic violence, domestic abuse, dating partner violence, sexual assault, and stalking.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1325,7 +1330,8 @@
     ],
     "sponsor_bioguides": [
       "C000537"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1336,6 +1342,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:39:08.831100Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

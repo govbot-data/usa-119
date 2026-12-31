@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Conflicts and wars",
+    "Economic development",
+    "Europe",
+    "Financial crises and stabilization",
+    "Foreign and international banking",
+    "Russia",
+    "Ukraine"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -343,7 +351,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -354,6 +363,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:29:57.685885Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

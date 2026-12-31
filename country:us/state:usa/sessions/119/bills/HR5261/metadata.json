@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Emergency Care Reimbursement Act of 2025</strong></p><p>This bill modifies the limitation on reimbursement for emergency treatment of amounts a veteran owes to a third party or owes under a health plan contract. Specifically, the bill allows the Department of Veterans Affairs to reimburse copayments of $100 or more and excludes deductibles and coinsurance from the limitation.</p><p>This modification must apply with respect to any reimbursement claim for emergency treatment furnished on or after February 1, 2010, including claims submitted by a member of the certified class seeking relief in <em>Wolfe v. McDonough</em>.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:22:34.540623Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

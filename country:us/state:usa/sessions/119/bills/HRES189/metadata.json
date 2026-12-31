@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government ethics and transparency, public corruption",
+    "House of Representatives",
+    "Members of Congress",
+    "Texas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution censures Representative Al Green.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -542,7 +552,8 @@
     ],
     "sponsor_bioguides": [
       "N000189"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -553,6 +564,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:55:46.355376Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

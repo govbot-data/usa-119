@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6015",
-  "title": "A bill to require entities holding individuals in Federal custody under a contract with the Federal Government to make the same information available to the public that Federal prisons, correctional facilities, and detention centers are required to make available.",
+  "title": "Private Prison Information Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to require entities holding individuals in Federal custody under a contract with the Federal Government to make the same information available to the public that Federal prisons, correctional facilities, and detention centers are required to make available."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6015"
@@ -81,7 +86,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6015is/xml/BILLS-119s6015is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6015is/pdf/BILLS-119s6015is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -114,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:59Z",
     "text_extraction_latest_update": "2026-12-18T11:58:32.857637Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

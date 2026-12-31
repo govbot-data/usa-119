@@ -6,16 +6,35 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Aviation and airports",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Transportation",
+    "Employment and training programs",
+    "Federal officials",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Labor-management relations",
+    "Public-private cooperation",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act</strong></p><p>This bill addresses aviation safety by increasing&nbsp;requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight.</p><p>As background, ADS-B for broadcasting (Out) and receiving (In) transmits information (e.g., location and weather information) between aircraft and air traffic control.</p><p>Under the bill, aircraft must generally operate with ADS-B In equipment to provide the aircraft with location information of other aircraft and traffic advisories. Current law does not require this equipment.</p><p>Current&nbsp;Federal Aviation Administration (FAA) regulations&nbsp;allow aircraft performing a sensitive government mission to&nbsp;be excepted from requirements for using ADS-B Out equipment. This bill limits which flights may be considered sensitive government missions (e.g., not training flights)&nbsp;and requires&nbsp;additional&nbsp;reporting for the exception.</p><p>The Government Accountability Office must review the use of the ADS-B Out exception and the Office of Inspector General (OIG) of the Department of Transportation (DOT) must annually audit FAA oversight of operations that use the exception.&nbsp;</p><p>Further, the bill repeals a 2018 law that prohibits DOT from requiring certain military aircraft to install or use ADS-B equipment.</p><p>The bill also requires</p><ul><li>the OIG of the Army to audit the Army\u2019s coordination with the FAA,</li><li>the FAA to establish an office to coordinate airspace usage of military aircraft and review the safety of flight operations and routes around airports, and</li><li>the FAA to enter into memoranda of understanding with military agencies for safety information sharing.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Rotorcraft Operations Transparency and Oversight Reform Act"
+      "title": "To require all aircraft to be equipped with Automatic Dependent Surveillance-Broadcast In, to improve aviation safety, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require all aircraft to be equipped with Automatic Dependent Surveillance-Broadcast In, to improve aviation safety, and for other purposes."
+      "title": "Rotorcraft Operations Transparency and Oversight Reform Act"
     }
   ],
   "other_identifiers": [
@@ -408,7 +427,8 @@
     ],
     "sponsor_bioguides": [
       "O000177"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -419,6 +439,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:53:39.260652Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

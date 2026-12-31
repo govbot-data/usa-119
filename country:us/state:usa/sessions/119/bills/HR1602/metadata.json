@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Financial Privacy Act of 2025</strong></p><p>This bill requires the Department of the Treasury to annually report to Congress details of reports made to the Financial Crimes Enforcement Network (FinCEN). FinCEN collects reports on suspicious financial transactions and the beneficial ownership of companies in order to detect financial crimes, including money laundering.</p><p>Under the bill, FinCEN must report on the number and types of reports and whether they are retained by FinCEN, any guidance regarding outside agency access to these reports, agency requests for these reports, and any denials of access to these reports. &nbsp;</p><p>Treasury must annually review access guidance and revise as appropriate to protect the legal rights of U.S persons, among other objectives.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:00:58.908332Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

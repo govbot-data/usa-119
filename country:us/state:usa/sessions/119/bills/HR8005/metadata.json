@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Criminal procedure and sentencing",
+    "Drug trafficking and controlled substances",
+    "U.S. Sentencing Commission"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Stop Pills That Kill Act</b></p> <p>This bill increases criminal penalties for offenses relating to the manufacture of fentanyl or counterfeit substances. It also establishes requirements for federal agencies to address the use of counterfeit substances. </p> <p>Specifically, the bill applies an increased criminal penalty for possessing, manufacturing, or distributing certain equipment or materials that are used to illegally manufacture fentanyl, an analogue of fentanyl, or a counterfeit substance (the increased penalty is currently limited to offenses involving methamphetamine).</p> <p>The Drug Enforcement Administration must establish and implement a plan to address counterfeit fentanyl or methamphetamine substances through law enforcement action and education and prevention efforts. In addition, the Department of Justice must annually report on the collection of counterfeit fentanyl or methamphetamine substances by law enforcement and on related prosecutions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Controlled Substances Act to prohibit certain acts related to fentanyl, analogues of fentanyl, and counterfeit substances, and for other purposes."
+      "title": "To amend the Controlled Substances Act to prevent the misuse of a tableting machine, encapsulating machine, or critical part of a tableting and encapsulating machine for the illicit manufacture of a controlled substance or listed chemical, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Controlled Substances Act to prevent the misuse of a tableting machine, encapsulating machine, or critical part of a tableting and encapsulating machine for the illicit manufacture of a controlled substance or listed chemical, and for other purposes."
+      "title": "To amend the Controlled Substances Act to prohibit certain acts related to fentanyl, analogues of fentanyl, and counterfeit substances, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -263,7 +274,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +286,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:35Z",
     "text_extraction_latest_update": "2026-12-12T17:13:30.144441Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:35Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:35Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

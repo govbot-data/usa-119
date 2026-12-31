@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6017",
-  "title": "A bill to strengthen and enhance the congressional power of the purse, and for other purposes.",
+  "title": "Stop Illegal Impoundments Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to strengthen and enhance the congressional power of the purse, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6017"
@@ -121,7 +126,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6017is/xml/BILLS-119s6017is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6017is/pdf/BILLS-119s6017is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -159,6 +180,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-18T11:58:02.219400Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

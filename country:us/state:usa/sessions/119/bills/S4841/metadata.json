@@ -63,12 +63,12 @@
   ],
   "related_bills": [
     {
-      "identifier": "S 5526",
+      "identifier": "HR 11270",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 11270",
+      "identifier": "S 5526",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -108,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S001150"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",

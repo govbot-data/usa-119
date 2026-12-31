@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Vehicle Safety Research Act of 2025</strong></p><p>This bill provides statutory authority for the Partnership for&nbsp;Analytics Research in Traffic Safety (PARTS) program in the National Highway Traffic Safety Administration (NHTSA). PARTS is an accord among&nbsp;automakers&nbsp;and NHTSA, which enables participants to voluntarily share safety-related data, via an independent third party, for collaborative safety analysis.</p><p>The bill specifies that</p><ul><li>NHTSA&nbsp;must develop a governing charter for the program;&nbsp;</li><li>NHTSA must contract with an external organization (i.e., a qualified nonprofit organization or institution of higher education) to conduct research to gather, analyze, and share certain traffic safety data and information;&nbsp;and</li><li>any report, data, communications, work product, or other information voluntarily submitted to NHTSA or an external organization&nbsp;under the program&nbsp;shall not be disclosed to the public.</li></ul><p>Further, the bill specifies that NHTSA is not required to promulgate any regulations to carry out the PARTS program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:28:25.985740Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

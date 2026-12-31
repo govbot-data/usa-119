@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>LGBTQ+ Panic Defense Prohibition Act of 2025</strong></p><p>This bill generally prohibits a federal criminal defendant from asserting, as a defense, that the nonviolent sexual advance of an individual or a perception or belief of the gender, gender identity or expression, or sexual orientation of an individual excuses or justifies conduct or mitigates the severity of an offense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -683,7 +688,8 @@
     ],
     "sponsor_bioguides": [
       "P000614"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -694,6 +700,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:53:25.465125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

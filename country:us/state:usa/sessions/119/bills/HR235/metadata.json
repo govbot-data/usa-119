@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Museums, exhibitions, cultural centers",
+    "New York State"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Museum of Play Recognition Act</strong></p><p>This bill designates the Margaret Woodbury Strong Museum in Rochester, New York, as the National Museum of Play.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "M001206"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:47:19.521106Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

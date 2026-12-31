@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stealthing Act of 2025</strong></p><p>This bill establishes a civil action for the nonconsensual removal of a sexual protection barrier (e.g., a condom). A person may recover compensatory and punitive damages, injunctive and declaratory relief, and such other relief as a court may deem appropriate.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -182,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:35:17.101490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

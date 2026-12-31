@@ -6,8 +6,25 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Currency",
+    "Digital media",
+    "Financial services and investments",
+    "Internal Revenue Service (IRS)",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the rule titled <em>Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales</em> and issued by the Internal Revenue Service (IRS) on December 30, 2024. The rule generally requires persons effectuating decentralized financial (DeFi) transactions to report certain information regarding digital asset sales to the IRS. <em></em><em></em><em></em><em></em></p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This joint resolution nullifies requirements for persons effectuating decentralized financial (DeFi) transactions to report certain information regarding digital asset sales to the Internal Revenue Service (IRS). Specifically, the joint resolution nullifies the requirements included in the rule titled <em>Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales</em> and issued by the IRS on December 30, 2024. </p><p>Decentralized finance refers to the suite of financial activities and services that are facilitated by cryptocurrency and intended to be conducted without any sort of reliance on traditional financial tools or intermediaries.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -537,7 +554,8 @@
     ],
     "sponsor_bioguides": [
       "C001126"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -548,6 +566,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:23:14.710989Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

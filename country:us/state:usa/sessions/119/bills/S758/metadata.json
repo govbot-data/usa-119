@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adult education and literacy",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Government information and archives",
+    "Higher education",
+    "Student aid and college costs",
+    "Student records",
+    "Temporary and part-time employment",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>A<b>pprenticeships to College Act</b></p> <p>This bill requires the Department of Labor to enter into an interagency agreement with the Department of Education to promote and support integration and alignment of programs under the national apprenticeship system with secondary, two- and four-year postsecondary, and adult education.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -118,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:53:55.543371Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

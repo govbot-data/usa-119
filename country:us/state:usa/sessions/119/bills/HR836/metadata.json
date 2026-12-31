@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Congressional oversight",
+    "Emergency planning and evacuation",
+    "Fires",
+    "Forests, forestry, trees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Emergency Wildfire Fighting Technology Act of 2025</strong></p><p>This bill requires the Forest Service and the Department of the Interior to (1) jointly evaluate the container aerial firefighting system to assess its use to mitigate and suppress wildfires,&nbsp;and (2) report on the results of the evaluation to Congress.</p><p>The system allows for the use of airdrop-capable disposable containers of water or fire retardant in order to increase the number of airlift assets available for wildfire emergencies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -239,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:27:47.425893Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

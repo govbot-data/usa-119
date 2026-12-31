@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>7(a) Loan Agent Oversight Act</strong></p><p>This bill requires the Small Business Administration (SBA) to submit an annual report containing specified information related to 7(a) loan agents. These agents provide fee-based referral and loan application services related to the SBA's 7(a) Program. Under the 7(a) Program, the SBA provides loans and loan guarantees to small business borrowers who cannot obtain credit elsewhere on reasonable terms and conditions.</p><p>The required report must include (1) the number and type of agents assisting applicants for 7(a) loans, (2) the number of fraudulent loans made for which an applicant used the services of a 7(a) agent, (3) the purchase rate of loans for which an applicant used the services of a 7(a) agent,&nbsp;and (4) the number and aggregate dollar value of referral fees paid to 7(a) agents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -312,7 +323,8 @@
     ],
     "sponsor_bioguides": [
       "M001204"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -323,6 +335,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:18:48.241426Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

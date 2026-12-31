@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Plant Biostimulant Act of 2025</strong></p><p>This bill excludes&nbsp;certain plant biostimulants (i.e., substances, microorganisms, or mixtures thereof that support a plant's natural processes independently of the nutrient content) from regulation as pesticides under the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA).</p><p>Specifically, the bill excludes biological plant&nbsp;biostimulants (or those that are synthetic but structurally similar to substances of biological origin)&nbsp;from being classified as plant regulators, which are substances regulated as pesticides under FIFRA. Additionally, the bill excludes nutritional chemicals and plant biostimulants from being classified as nitrogen stabilizers, which are generally regulated as pesticides under FIFRA. The bill also establishes statutory definitions for plant biostimulants, nutritional chemicals, and vitamin hormone products.&nbsp;</p><p>The bill requires the Department of Agriculture to study and report on the types of plant&nbsp;biostimulants and practices of plant biostimulant use that best achieve certain results, such as increasing organic matter content.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:31:20.132071Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

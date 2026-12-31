@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Pathways to Policing Act</b></p> <p>This bill authorizes the Office of Community Oriented Policing Services within the Department of Justice to award grants to states, local governments, and law enforcement agencies to support recruitment of law enforcement officers. In particular, these grants may be used for (1) marketing and recruitment campaigns to encourage candidates to seek careers in law enforcement; and (2) developing, operating, or expanding Pathways to Policing programs (e.g., programs that facilitate entry into full-time law enforcement positions for certain candidates).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -173,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "M001234"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:40:45.829526Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

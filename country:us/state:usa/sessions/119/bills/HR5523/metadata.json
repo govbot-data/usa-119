@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Let Experienced Pilots Fly Act</strong> <strong>of 2025</strong></p><p>This bill raises the mandatory retirement age for pilots engaged in commercial aviation operations from 65 to 67 years of age. This age standard does not apply to commercial&nbsp;operations that&nbsp;take&nbsp;place in (1) the territorial airspace of a foreign country that prohibits&nbsp;such operations, or (2) international airspace where such operations are not in compliance with the Annexes to the Convention on International Civil Aviation.</p><p>The bill specifies that a pilot who is over 65 years of age on the date of the bill's enactment may return to service in commercial aviation&nbsp;operations until 67 years of age.</p><p>The Federal Aviation Administration must also submit a report to Congress on further increasing the age limitation for pilots engaged in commercial aviation operations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:37:53.141837Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Amtrak Transparency Act</strong></p><p>This bill increases Amtrak's open meeting and public disclosure requirements.</p><p>Specifically, the Amtrak Board of Directors must comply with federal open meeting requirements under the Government in the Sunshine Act.</p><p>In addition, at least 30 days prior to the board convening, the board must publicly post an announcement of the meeting and the anticipated meeting agenda.</p><p>The board must also annually convene a meeting to which state departments of transportation&nbsp;with long-distance routes or state-supported routes are&nbsp;invited to participate.</p><p>Further, Amtrak must publicly disclose the discretionary bonus compensation paid to an Amtrak officer or non-bargaining unit employee.</p><p>Upon request,&nbsp;Amtrak must also disclose to a state or the State-Amtrak Intercity Passenger Rail Committee vendor agreements of $250,000 or more for certain services on state-supported routes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:49:21.260267Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

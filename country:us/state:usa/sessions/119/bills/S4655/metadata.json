@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Farm Credit Adjustment Act</strong></p><p>This bill allows the Farm Credit Administration (FCA) to examine low-risk Farm Credit System institutions every 24 months. Specifically, FCA has the sole discretion to extend the currently mandated 18-month examination period for all institutions to 24 months for low-risk institutions.</p><p>FCA regulates the Farm Credit System, which is a network of borrower-owned lending institutions that operates as a government-sponsored enterprise and makes loans to&nbsp;creditworthy farmers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:30:36.268078Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

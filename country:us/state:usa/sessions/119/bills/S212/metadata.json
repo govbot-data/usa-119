@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Congressional oversight",
+    "Government information and archives",
+    "Immigration status and procedures",
+    "Internet, web applications, social media",
+    "Law enforcement officers",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protect Our Law enforcement with Immigration Control and Enforcement Act of 2025 or the POLICE Act of 2025</strong></p><p>This bill makes assaulting a law enforcement officer, firefighter, or other first responder a deportable offense.</p><p>Specifically, the bill makes deportable any non-U.S. national (<em>alien</em> under federal law) who has been convicted of (or admits to have committed) any act that constitutes the essential elements of any offense involving assault of a law enforcement officer, firefighter, or other first responder.</p><p>The Department of Homeland Security must publish annually on its website a report on the number of individuals deported in the previous fiscal year pursuant to this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -224,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "B001305"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:16:37.424116Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

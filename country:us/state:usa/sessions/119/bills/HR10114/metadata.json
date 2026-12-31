@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 15642 Sand Canyon Avenue in Irvine, California, as the \"Mary Kageyama Nomura Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -274,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "M001241"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -285,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-19T06:47:11Z",
     "text_extraction_latest_update": "2026-12-12T18:43:57.828114Z",
-    "text_extraction_from_logs_update": "2026-08-19T06:47:11Z"
+    "text_extraction_from_logs_update": "2026-08-19T06:47:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

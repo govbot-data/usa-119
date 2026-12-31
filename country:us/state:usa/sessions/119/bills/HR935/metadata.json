@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Employment and training programs",
+    "Government information and archives",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Medical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Care Workforce Innovation Act of 2025</strong></p><p>This bill establishes the Health Care Workforce Innovation Program within the Health Resources and Services Administration to provide grants to federally qualified health centers, rural health clinics, and post-secondary vocational programs for developing education and training for allied health professionals (e.g., professionals providing clinical or&nbsp;non-clinical support services, community health workers, and health education specialists).</p><p>Specifically, grant recipients must use the funds to carry out innovative, community-based programs to train allied health professionals, with a focus on supporting rural and underserved areas. Grant recipients may use the funds to launch or expand health care professional partnerships&nbsp;(e.g., between a grant recipient and a school), establish apprenticeship or other career programs, or invest in training equipment, among other activities. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -303,7 +315,8 @@
     ],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -314,6 +327,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:06:08.777693Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

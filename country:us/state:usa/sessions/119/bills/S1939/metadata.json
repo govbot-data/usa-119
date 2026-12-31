@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Civil actions and liability",
+    "Product safety and quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025</strong></p><p>This bill provides civil and criminal liability protections for the donation of pet food and pet supplies&nbsp;to nonprofit organizations (e.g., animal shelters), states, or local governments.</p><p>Specifically, the bill&nbsp;limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are&nbsp;donated in good faith&nbsp;for the ultimate&nbsp;distribution to pets, service animals, or emotional support animals.</p><p>Further, the bill limits liability for nonprofit organizations, states, or local governments arising from&nbsp;donated items received&nbsp;in good faith for the ultimate&nbsp;distribution to pets, service animals, or emotional support animals.</p><p>These liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.</p><p>In addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -185,6 +194,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:37Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:53Z"
+      }
     }
   ],
   "sponsorships": [
@@ -312,7 +333,8 @@
     ],
     "sponsor_bioguides": [
       "W000790"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,8 +343,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:37Z",
+    "logs_latest_update": "2026-12-31T13:57:53Z",
     "text_extraction_latest_update": "2026-12-22T13:22:10.781470Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:37Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,16 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aquatic ecology",
+    "Atmospheric science and weather",
+    "Aviation and airports",
+    "Computers and information technology",
+    "Disaster relief and insurance",
+    "Emergency communications systems",
+    "Hydrology and hydrography",
+    "Natural disasters",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Spacecraft and satellites",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Weather Research and Forecasting Innovation Reauthorization Act of 2025 or the Weather Act Reauthorization Act of 2025</strong></p><p>This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research.&nbsp;</p><p>For example, the bill reauthorizes through FY2030 programs that are administered by the Office of Oceanic and Atmospheric Research in the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA).</p><p>The bill also requires NOAA to establish programs that support weather forecasting technology, including improvements to radar accuracy, weather forecasting in underserved areas, and coastal flooding forecasting. NOAA must also acquire weather-related data from the private sector and establish a pilot program to test the compatibility of this data with NOAA infrastructure.&nbsp;</p><p>In addition, NOAA must improve weather-related communication systems, including those related to hazardous weather events, through system upgrades that use more modern technology (e.g., cloud-based services) and that allow for expanded coverage (e.g., in rural areas).</p><p>Finally, NOAA must administer programs that support weather forecasting for agricultural and water management, including pilot programs to improve precipitation forecasts in the western and central states and a soil moisture monitoring network.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To improve the National Oceanic and Atmospheric Administration's weather research, support improvements in weather forecasting and prediction, expand commercial opportunities for the provision of weather data, and for other purposes."
+      "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2025"
     },
     {
       "note": "",
-      "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2025"
+      "title": "To improve the National Oceanic and Atmospheric Administration's weather research, support improvements in weather forecasting and prediction, expand commercial opportunities for the provision of weather data, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -369,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "L000491"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -380,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:55:32.080037Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

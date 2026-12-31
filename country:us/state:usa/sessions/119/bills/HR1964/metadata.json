@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Las Cruces Bataan Memorial Clinic Act</strong></p><p>This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -271,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "V000136"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -282,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:23Z",
     "text_extraction_latest_update": "2026-12-29T14:46:22.273632Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:23Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:23Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

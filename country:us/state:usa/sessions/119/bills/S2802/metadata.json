@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Student aid and college costs",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Student Debt Alternative and CTE Awareness Act</strong></p><p>This bill requires the Department of Education (ED) to disclose certain information related to career and technical education.</p><p>Specifically, the bill requires the Office of Federal Student Aid within ED to publish on its public website information on (1) career and technical education programs, including average completion time, program cost, and postgraduation employment rate; (2) opportunities in each state to pursue these programs and obtain Perkins funding; and (3) Workforce Pell Grants.</p><p>In addition, ED must include this information and a related acknowledgment signature box on the Free Application for Federal Student Aid (FAFSA).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:10:33.756513Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Land use and conservation",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Creating Obstructions Necessary to Address Illegal and Nefarious Entry Rapidly Act or CONTAINER Act</strong></p><p>This bill requires the Department of the Interior and the Forest Service to allow border states to place temporary, movable structures on federal lands adjacent to the U.S.-Canada and U.S.-Mexico borders without a special use authorization.</p><p>Border states may place these structures on such lands for the purpose of securing the northern or southern border for a period of not more than one year. Interior and the Forest Service must approve extension requests in 90-day increments if U.S. Customs and Border Protection determines that operational control of the border area has not been achieved.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Creating Obstructions Necessary To Address Illegal and Nefarious Entry Rapidly Act"
+      "title": "A bill to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, and for other purposes."
+      "title": "Creating Obstructions Necessary To Address Illegal and Nefarious Entry Rapidly Act"
     }
   ],
   "other_identifiers": [
@@ -198,7 +207,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +219,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:18Z",
     "text_extraction_latest_update": "2026-12-12T17:22:38.232019Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:18Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:18Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

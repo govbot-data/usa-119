@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution</p><ul><li>expresses support for a National Voting Rights Month,</li><li>encourages people to uphold the right to vote,</li><li>encourages Congress to pass certain voting rights legislation,</li><li>recommends the development of a curriculum in public schools and universities regarding voting,</li><li>expresses appreciation for the U.S. Postal Service for issuing a special Representative John R. Lewis stamp, and</li><li>invites Congress to allocate funds for public service announcements regarding elections.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -283,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "V000131"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -294,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:53:56.785144Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

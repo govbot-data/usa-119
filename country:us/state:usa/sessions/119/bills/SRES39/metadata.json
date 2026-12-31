@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Crime prevention",
+    "Crime victims",
+    "Human rights",
+    "Human trafficking",
+    "Intergovernmental relations",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses support for observing National Trafficking and Modern Slavery Prevention Month during the period of January 1-February 1, 2025.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -183,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -194,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:41:14.893178Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

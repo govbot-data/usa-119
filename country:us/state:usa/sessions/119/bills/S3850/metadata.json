@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Effective Assistance of Counsel in the Digital Era Act</strong></p><p>This bill requires the Department of Justice to issue a report regarding, establish guidelines for, and create or modify a program or system through which an incarcerated person may send or receive an electronic communication that excludes from monitoring the contents of any privileged electronic communication between the incarcerated person and his or her legal representative. Attorney-client privilege&nbsp;shall apply to electronic communications sent or received through this program or system.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -126,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -137,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:33:57.635192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

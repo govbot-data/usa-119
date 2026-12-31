@@ -6,16 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "Broadcasting, cable, digital technologies",
+    "China",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Crimes against property",
+    "Data collection, sharing, protection",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Foreign property",
+    "Infrastructure development",
+    "International organizations and cooperation",
+    "Marine and inland water transportation",
+    "Pipelines",
+    "Public-private cooperation",
+    "Russia",
+    "Sanctions",
+    "Telephone and wireless communication",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to enhance United States Government strategic coordination of the security, installation, maintenance, and repair of international subsea fiber-optic cables."
+      "title": "Strategic Subsea Cables Act of 2025"
     },
     {
       "note": "",
-      "title": "Strategic Subsea Cables Act of 2025"
+      "title": "A bill to enhance United States Government strategic coordination of the security, installation, maintenance, and repair of international subsea fiber-optic cables."
     }
   ],
   "other_identifiers": [
@@ -227,7 +247,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +259,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:24:41.643993Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

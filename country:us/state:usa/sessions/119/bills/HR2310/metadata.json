@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>China\u2019s Odious and Brutally Atrocious Labor Trafficking Supply Chain Act or the COBALT Supply Chain Act</strong></p><p>This bill prohibits the importation of covered goods that contain cobalt refined in China under the presumption that the goods are made wholly or in part with forced labor or child labor. It also establishes certain reporting requirements, and requires presidential certification that federal vehicle purchases are free of parts made or mined with child labor or forced labor in&nbsp;the&nbsp;Democratic Republic of the Congo (DRC) or the Xinjiang Uyghur Autonomous Region (XUAR).</p><p>Specifically, covered goods shall not be entitled to entry into the United States unless U.S. Customs and Border Protection (1) determines that the importer of record has demonstrated by clear and convincing evidence that the goods do not contain cobalt refined in China, and (2) submits to Congress a report containing such a determination (and makes this report publicly available).</p><p>The Forced Labor Enforcement Task Force must (1) report to Congress a strategy for preventing the importation of covered goods, and (2) provide quarterly briefings to Congress.</p><p>The President must annually certify to Congress whether all vehicles purchased in the prior year by the U.S. government are completely free of parts made or mined wholly or in part with child labor or forced labor in the&nbsp;DRC or the XUAR.&nbsp;This certification must be published in the Federal Register and&nbsp;shall not apply with respect to vehicles purchased in the prior year by the Department of Defense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:32:40.607321Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

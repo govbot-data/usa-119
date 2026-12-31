@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Consumer affairs",
+    "Food industry and services",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Lower Grocery Prices Act</strong></p><p>This bill requires the Government Accountability Office to submit a report to Congress on changes in the Consumer Price Index for food at home over the past 20 years. The report must also include recommendations to help lower food at home costs for U.S. consumers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "R000579"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:09:44.533431Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

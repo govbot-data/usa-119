@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Hospital care",
+    "Medicare",
+    "Rural conditions and development",
+    "Surgery and anesthesia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Access to Rural Anesthesiology Act</strong></p><p>This bill modifies the Medicare payment methodology for anesthesiologists in rural hospitals.</p><p>Specifically, the bill provides that payment must be made on a reasonable cost basis for anesthesiologists in rural hospitals and critical access hospitals that have no more than 800 surgical procedures requiring anesthesia services per year (or a higher number set by the Centers for Medicare &amp; Medicaid Services).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -212,7 +226,8 @@
     ],
     "sponsor_bioguides": [
       "M001194"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +238,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:16:26.423050Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>All Children are Equal Act or the ACE Act</strong></p><p>This bill revises the funding formulas for distributing Targeted Grants and Education Finance Incentive Grants (EFIG) to local educational agencies (LEAs).</p><p>Under current law, both the Targeted Grant and EFIG formulas use a <em>weighted formula child count</em> to increase aid to LEAs with the highest numbers or percentages of poor and other disadvantaged children (commonly referred to as <em>formula children</em>). Generally, children counted in these formulas are assigned weights based on (1) each LEA's percentage of formula children (commonly referred to as&nbsp;<em>percentage weighting</em>), and (2) each LEA's number of formula children (commonly referred to as <em>number weighting</em>). The higher of the two weighted formula child counts&nbsp;is then used in the formula for determining grants&nbsp;for an LEA.</p><p>Under this bill, beginning in FY2026 and for each succeeding fiscal year after, the weighted formula child count used to determine an LEA's Targeted Grant must be based only on the percentage weighting.&nbsp;Additionally, the weighted formula child count used to determine an LEA's&nbsp;EFIG must be based only on the number weighting.</p><p>For additional information see</p><ul><li>CRS Report R48893, <a href=\"https://www.congress.gov/crs-product/R48893?s=2&amp;r=1\">FY2024 State Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA)</a>;</li><li>CRS Report R48890, <a href=\"https://www.congress.gov/crs-product/R48890?s=4&amp;r=1\">Determining Grants Under Title I-A of the Elementary and Secondary Education Act (ESEA)</a>; and</li><li>CRS Report R48165, <a href=\"https://www.congress.gov/crs-product/R48165?s=6&amp;r=1\">The Elementary and Secondary Education Act (ESEA), as Amended by the Every Student Succeeds Act (ESSA): An Analytical Review of the Allocation Formulas</a>.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the weights used to determine amounts for targeted grants and education finance incentive grants for local educational agencies under title I of the Elementary and Secondary Education Act of 1965."
+      "title": "All Children are Equal Act"
     },
     {
       "note": "",
-      "title": "All Children are Equal Act"
+      "title": "To amend the weights used to determine amounts for targeted grants and education finance incentive grants for local educational agencies under title I of the Elementary and Secondary Education Act of 1965."
     }
   ],
   "other_identifiers": [
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:40:48.072986Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

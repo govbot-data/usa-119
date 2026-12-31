@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Advisory bodies",
+    "Education programs funding",
+    "Educational technology and distance education",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Labor-management relations",
+    "Performance measurement",
+    "Teaching, teachers, curricula"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -144,7 +154,8 @@
     ],
     "sponsor_bioguides": [
       "S001207"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +166,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:36:19.652715Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

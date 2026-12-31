@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Financial services and investments",
+    "Intergovernmental relations",
+    "Licensing and registrations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Access to Banking Act</strong></p><p>This bill requires federal financial regulators to review and streamline the application process for the formation of de novo, or new, depository institutions or credit unions.</p><p>Regulators must (1) review the application process; (2) to the extent practicable, collect necessary information from other agencies in order to minimize requests for applicant information; and (3) review how de novo financial intuitions raise capital while maintaining investor protections, including the impact of restrictions on raising capital.</p><p>At the request of an applicant, regulators must (1) designate an employee as a caseworker to assist in the application process, and (2) provide a list of similar institutions interested in serving as a mentor.</p><p>Each regulator must also develop a state and stakeholder engagement plan to assist interested parties with understanding the relevant regulatory processes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -297,7 +308,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -308,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:41:24.095683Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Congressional oversight",
+    "Education programs funding",
+    "Educational facilities and institutions",
+    "Educational technology and distance education",
+    "Elementary and secondary education",
+    "Foreign language and bilingual programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Indian social and development programs",
+    "Licensing and registrations",
+    "Minority education",
+    "Student aid and college costs",
+    "Teaching, teachers, curricula",
+    "User charges and fees",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:47:15.649589Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution requests that the President submit, and directs the Department of Health and Human Services (HHS) to submit, to the House of Representatives records, documents, and correspondence related to a freeze on&nbsp;payments to certain states under programs administered by the Administration for Children and Families.</p><p>(In January 2026, HHS froze funds under the&nbsp;Temporary Assistance for Needy Families [TANF], Social Services Block Grant, and Child Care and Development Fund programs for California, Colorado, Illinois, Minnesota, and New York. The freeze was rescinded in July 2026.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -301,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "D000096"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:26:16.314404Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

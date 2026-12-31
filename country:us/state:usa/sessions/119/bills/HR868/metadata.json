@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Department of Justice",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prison Staff Safety Enhancement Act</strong></p><p>This bill requires the Department of Justice to adopt national standards for the prevention, reduction, and punishment of sexual harassment and sexual assault by incarcerated individuals against correctional officers or other employees of the Bureau of Prisons.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -227,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "L000597"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:32:04.314781Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

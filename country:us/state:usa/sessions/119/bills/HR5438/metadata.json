@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget deficits and national debt",
+    "Budget process",
+    "Executive agency funding and structure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Incentivize Savings Act</strong></p><p>This bill establishes requirements for allocating unexpended appropriations for federal agencies.</p><p>If appropriations are provided to a federal agency for a definite period and the agency does not spend the funds during the period of availability, the bill requires</p><ul><li>49% of the funds to remain available for an additional fiscal year,</li><li>49% of the funds to&nbsp;be used for payments of principal and interest on the public debt, and</li><li>2% of the funds to be used for retention bonuses within&nbsp;the agency that do not exceed 10% of an employee's basic pay.</li></ul><p>If an agency's unexpended appropriations are allocated under this bill, the agency's budget request for the fiscal year following the fiscal&nbsp;year in which the funds expired may not exceed the prior year's budget request with an adjustment for inflation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -731,7 +740,8 @@
     ],
     "sponsor_bioguides": [
       "M001218"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -742,6 +752,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:11:55.306457Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

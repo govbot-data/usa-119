@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Funding Our Adversaries Act of 2023</strong></p><p>This bill prohibits federal agencies from conducting or supporting, either directly or indirectly, research that will be conducted by (1) China's government; (2) the Chinese Communist Party (CCP); (3) any agent&nbsp;or instrumentality of China's government or the CCP; or (4) any entity owned or controlled by China or the CCP.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:41:51.377308Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

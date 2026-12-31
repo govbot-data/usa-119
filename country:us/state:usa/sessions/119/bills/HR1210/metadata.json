@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Government employee pay, benefits, personnel management",
+    "Labor-management relations",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -155,7 +161,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +173,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:19:13.884058Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

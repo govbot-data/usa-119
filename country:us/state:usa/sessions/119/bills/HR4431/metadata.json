@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business investment and capital",
+    "Business records",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Capital Allocation for Newcomers Act of 2025</strong></p><p>This bill expands qualification requirements for venture capital funds to include investment firms with more owners and capital contributions. Venture capital funds are exempt from certain regulations applicable to other investment firms, including those related to filings, audits, and restricted communications with investors. Currently, an investment firm qualifies as a venture capital fund if, among other requirements (1) the fund's securities are owned by 250 persons or less, and (2) the fund has $10 million or less in aggregate capital contributions and uncalled committed capital. The bill increases these amounts to 2,000 persons and $150 million, respectively.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -270,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:33:52.819922Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

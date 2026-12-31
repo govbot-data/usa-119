@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alabama",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Land transfers"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill expands the boundaries of the&nbsp;Talladega National Forest to include approximately 50,000 acres within Talladega, Clay, and Coosa Counties in Alabama. The Forest Service may acquire land, waters, and property interests within the expanded boundaries. The Forest Service may only acquire land from a willing seller by donation, exchange, or purchase using donated or appropriated funds.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -219,7 +229,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -230,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:56:03Z",
     "text_extraction_latest_update": "2026-12-18T11:57:36.532933Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:56:03Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:56:03Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

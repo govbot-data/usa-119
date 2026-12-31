@@ -6,8 +6,22 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional tributes",
+    "Historical and cultural resources",
+    "Intergovernmental relations",
+    "Racial and ethnic relations",
+    "Texas",
+    "U.S. history",
+    "War crimes, genocide, crimes against humanity"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes, and expresses support for preserving and investing in, freedmen's settlements.</p><p>Freedmen's settlements generally were established before and after emancipation by free and formerly enslaved African Americans to create self-sustaining communities away from racial violence and economic discrimination.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -218,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:36Z",
     "text_extraction_latest_update": "2026-12-12T15:45:28.995359Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:36Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:36Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

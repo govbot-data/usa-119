@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Federal Reserve System",
+    "Financial services and investments",
+    "Interest, dividends, interest rates"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prohibition on IOER Act of 2025</strong></p><p>This bill prohibits a Federal Reserve bank from paying interest to a depository institution on reserve balances in excess of minimum requirements.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:06:53.258834Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

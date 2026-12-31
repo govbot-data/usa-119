@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Expanding Access to Family Planning Act</strong></p><p>This bill provides, subject to specified conditions, funding through FY2035 for federally funded family planning services and clinics.</p><p>In particular, the funds must be used for (1) grants and contracts that support the provision of family planning services, and (2) clinic infrastructure (e.g., construction and renovation of clinics).</p><p>Clinics that receive funding to provide family planning services must offer each patient with a positive pregnancy test the opportunity for nondirective counseling on (1) prenatal care and delivery; (2) infant care, foster care, and adoption; and (3) pregnancy termination. This counseling must include referrals if requested by a patient.</p><p>Additionally, if a funding recipient makes subawards for the provision of family planning services, the recipient may not prohibit an entity from participating in a subaward program for reasons other than the entity's inability to provide family planning services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -222,7 +227,8 @@
     ],
     "sponsor_bioguides": [
       "D000629"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -233,6 +239,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:54:28.047460Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

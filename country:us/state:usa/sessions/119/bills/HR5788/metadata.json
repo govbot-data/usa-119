@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>504 Program Risk Oversight Act</strong></p><p>This bill requires the Small Business Administration (SBA) to annually conduct a risk analysis of all loans guaranteed under the 504 loan program.</p><p>The 504 loan program provides long-term, fixed-rate financing to qualifying small&nbsp;businesses for major fixed assets, such as land, buildings, equipment, and machinery.</p><p>The SBA must annually report the results of the risk analysis for each preceding fiscal year, including the steps taken by the SBA to mitigate the risks identified in the analysis.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -299,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "T000491"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -310,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:01:46.583604Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

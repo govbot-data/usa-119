@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Elections, voting, political campaign regulation",
+    "State and local government operations",
+    "Women's rights",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution commemorates the legacy of Governor Nellie Tayloe Ross, the first female elected as a state governor in the United States. (Governor Ross was the 14th state governor of Wyoming, inaugurated on January 5, 1925.) The resolution celebrates the contributions of Governor Ross to the advancement of women in leadership positions and calls on U.S. citizens to observe January 2025 as the 100th anniversary of Governor Ross' pioneering spirit.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +103,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:37:01.814204Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

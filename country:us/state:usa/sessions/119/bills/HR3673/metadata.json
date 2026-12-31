@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Financial services and investments",
+    "Inflation and prices",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Small Business Investor Capital Access Act</strong></p><p>This bill requires the Securities and Exchange Commission (SEC) to adjust annually for inflation the dollar threshold of an exemption from registration requirements for investment advisors of private funds. Currently, investment advisors of private funds of less than $150 million in assets under management are exempt. The bill requires the SEC to adjust that amount annually based on the change in the Consumer Price Index.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -183,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -194,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:31:04.319003Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

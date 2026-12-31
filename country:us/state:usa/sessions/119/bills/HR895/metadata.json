@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Abortion",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "District of Columbia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -222,7 +227,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -233,6 +239,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:19:39.712109Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

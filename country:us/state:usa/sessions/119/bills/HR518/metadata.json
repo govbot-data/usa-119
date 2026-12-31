@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Members of Congress",
+    "Military personnel and dependents",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Troops Before Politicians Act</strong></p><p>This bill withholds the pay of Members of Congress if active service members of the Armed Forces are not receiving pay, including as a result of a lapse in appropriations (i.e., a government shutdown). The withheld pay of Members must be deposited into an escrow account and released when the military lapse in pay ends.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +99,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +111,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:35:17.521038Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

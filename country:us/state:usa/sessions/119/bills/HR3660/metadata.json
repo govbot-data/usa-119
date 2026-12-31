@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Make Autorail Great Again Act</strong></p><p>This bill prohibits the Washington Metropolitan Area Transit Authority (WMATA) from receiving any federal funding until the&nbsp;Washington Metropolitan Area Transit Authority Compact is amended to rename (1) WMATA as the Washington Metropolitan Authority for Greater Access or the WMAGA, and (2) the&nbsp;Metrorail&nbsp;as the Trump Train.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -118,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:54:58.827333Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,16 +6,29 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commuting",
+    "Computers and information technology",
+    "Congressional committees",
+    "Congressional operations and organization",
+    "Evidence and witnesses",
+    "Internet, web applications, social media",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bringing Real Ideas, Data, and Genuine Experience to Congress Resolution or the BRIDGE to Congress Resolution</strong></p><p>This resolution modifies the House Rules regarding remote testimony of witnesses in committee proceedings. Specifically, the resolution eliminates the requirement for the committee chair to approve remote testimony of witnesses. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Bringing Real Ideas, Data, and Genuine Experience to Congress Resolution"
+      "title": "Eliminating the restriction that witnesses may appear remotely at proceedings of committees of the House of Representatives only at the discretion of the chair of the committee."
     },
     {
       "note": "",
-      "title": "Eliminating the restriction that witnesses may appear remotely at proceedings of committees of the House of Representatives only at the discretion of the chair of the committee."
+      "title": "Bringing Real Ideas, Data, and Genuine Experience to Congress Resolution"
     }
   ],
   "other_identifiers": [
@@ -101,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "G000600"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:15:35.368405Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Optimizing Postpartum Outcomes Act of </strong><strong>2025</strong></p><p>This bill requires (1) the Centers for Medicare &amp; Medicaid Services to issue guidance to support coverage of prenatal and postpartum pelvic health services under Medicaid and the Children's Health Insurance Program (CHIP), (2) the Government Accountability Office to study gaps in Medicaid coverage of these and other services for postpartum women, and (3) the Centers for Disease Control and Prevention to educate health professionals and postpartum women on pelvic health services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -465,7 +470,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -476,6 +482,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:14:09.337842Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

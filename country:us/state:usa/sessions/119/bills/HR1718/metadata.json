@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Educational facilities and institutions",
+    "Historic sites and heritage areas",
+    "Maryland",
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -281,7 +286,8 @@
     ],
     "sponsor_bioguides": [
       "M000687"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +298,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:15:00.172454Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

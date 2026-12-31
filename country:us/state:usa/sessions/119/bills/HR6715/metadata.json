@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crimes against children",
+    "Criminal investigation, prosecution, interrogation",
+    "Domestic violence and child abuse",
+    "Pornography",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Child Predators Accountability Act of 2025</strong></p><p>This bill broadens the scope of prohibited conduct under two federal criminal statutes related to the production of child pornography.&nbsp;</p><p>Under current law, both statutes prohibit employing, using, persuading, inducing, enticing, or coercing a minor to engage in sexually explicit conduct for the purpose of producing a visual depiction or transmitting a live visual depiction of the conduct.&nbsp;</p><p>This bill expands prohibited conduct to include employing, using, persuading, inducing, enticing, or coercing a minor to be depicted engaging in sexually explicit conduct. The bill also defines the term&nbsp;<em>engage in</em> to include a minor's presence in a such a depiction regardless of whether or not the minor is participating in the sexually explicit conduct.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Child Predators Accountability Act of 2025"
+      "title": "To prohibit sexual exploitation and sexually explicit depictions of minors, and for other purposes."
     },
     {
       "note": "",
-      "title": "To prohibit sexual exploitation and sexually explicit depictions of minors, and for other purposes."
+      "title": "Child Predators Accountability Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -233,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "H001102"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:47:05.239562Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

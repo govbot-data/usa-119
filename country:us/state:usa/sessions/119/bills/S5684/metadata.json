@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Business records",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Public contracts and procurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -87,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-12-12T18:25:27.669014Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

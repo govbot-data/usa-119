@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Atmospheric science and weather",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Fire Improvement and Reforming Exceptional Events Act or the FIRE Act</strong></p><p>This bill modifies the definition of exceptional events under the Clean Air Act and requires the Environmental Protection Agency (EPA) to revise its regulations regarding exceptional events or actions to mitigate wildfire risk.</p><p>Generally, the EPA must exclude data from use in determinations of&nbsp;exceedances and violations of national ambient air quality standards (NAAQS) if a state  demonstrates that an exceptional event caused a specific air pollution concentration.</p><p>The bill provides that events caused by human activity that are intended to mirror the occurrence or reoccurrence of a natural event are exceptional events. Additionally, the bill no longer excludes from consideration as an exceptional event (1) meteorological events involving high temperatures or a lack of precipitation, or (2)&nbsp;stagnation of air masses that does not ordinarily occur.</p><p>The bill requires the EPA to revise regulations regarding the reviewing and handling of air quality monitoring data influenced by actions to mitigate wildfire risk.</p><p>The bill also requires the EPA to conduct regional modeling and analysis when multiple states submit petitions regarding the same exceptional event or action to mitigate wildfire risk.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -418,7 +433,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -429,6 +445,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:30:28.874085Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

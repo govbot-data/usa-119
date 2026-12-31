@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Religion",
+    "Tax-exempt organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Treatment of Religious Organizations Act of 2026</strong></p><p>This bill provides that an organization\u2019s religious beliefs or practices concerning marriage, sexuality, or gender identity may not be treated as inconsistent with public law or policy for purposes of determining whether the organization has a charitable purpose and, thus, is exempt from federal income tax.&nbsp;</p><p>As background, charitable organizations generally must be organized and operated for one or more tax-exempt purposes (e.g., religious, charitable, scientific, or educational) to be exempt from federal income tax and receive tax-deductible contributions. The Internal Revenue Service\u2019s position, which was upheld by the Supreme Court in <em>Bob Jones University&nbsp;v. United States</em>, is that an organization is not organized or operated for a tax-exempt purpose if the organization is against public policy or illegal.</p><p>The bill provides that a religious belief or practice concerning marriage, sexuality or gender identity may not be treated as being inconsistent with public law or policy for purposes of determining if an organization is organized and operated for a tax-exempt purpose. Further, under the bill, a belief need not be compelled by or central to a system of religion to be a religious belief.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -267,7 +275,8 @@
     ],
     "sponsor_bioguides": [
       "M001213"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +287,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:53Z",
     "text_extraction_latest_update": "2026-12-12T15:58:51.071721Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:53Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:53Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Incentivizing Safe and Sound Banking Act </strong></p><p>This bill allows the Federal Deposit Insurance Corporation to, during cease-and-desist proceedings for unsafe or unsound practices in an institution, prohibit the sale of stock in a bank or holding company by an officer or director of the bank or any bank-affiliated party who received stock as compensation. Further, the bill automatically prohibits the sale of such stocks by senior executive officers at large banks if the bank receives a certain risk management rating or if the bank is under an unresolved supervisory notice issued by a banking regulator.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:37:27.995801Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

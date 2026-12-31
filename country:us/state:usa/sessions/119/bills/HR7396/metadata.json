@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Community life and organization",
+    "Congressional oversight",
+    "Indian social and development programs",
+    "Minority and disadvantaged businesses",
+    "Small Business Administration",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Native American Entrepreneurial Opportunity Act</strong></p><p>This bill provides statutory authority for the establishment of the Office of Native American Affairs within the Small Business Administration (SBA). The office must establish a working relationship with Indian tribes and Native Hawaiian organizations by targeting SBA programs relating to entrepreneurial development, contracting, and capital access to (1) establish or expand small businesses owned and controlled by individuals who are members of Indian tribes or Native Hawaiian organizations, and (2) promote economic development in Indian country.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -314,7 +327,8 @@
     ],
     "sponsor_bioguides": [
       "D000629"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -325,6 +339,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T20:33:00.711689Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

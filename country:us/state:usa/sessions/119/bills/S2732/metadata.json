@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Appropriations",
+    "Budget deficits and national debt",
+    "Budget process",
+    "Congressional oversight",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Fraud offenses and financial crimes",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Government studies and investigations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -169,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:26Z",
     "text_extraction_latest_update": "2026-12-22T13:22:41.002238Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NATO Edge Act</strong></p><p>This bill places additional restrictions on the President's ability to exit from the North Atlantic Treaty, the multilateral collective security agreement that established the North Atlantic Treaty Organization (NATO).</p><p>Current law specifies that the President may not exit from this treaty or use federal funds to support such an exit except pursuant to an act of Congress or with the concurrence of two-thirds of the Senate.&nbsp;</p><p>The bill adds an additional exit restriction tied to the members of NATO that have not allocated at least 2% of their gross domestic product to annual defense spending. Under the bill, the President may only exit from the treaty or make federal funds available to support an exit if all such nations have not committed to achieving such spending level within five years from the fiscal year to which the President seeks to exit from the treaty.&nbsp;</p><p>The Senate or the House of Representatives may adopt a resolution authorizing the Senate Legal Counsel or the General Counsel of the House of Representatives to initiate or intervene in federal court proceedings to oppose any exit from the treaty that does not comply with the statutory requirements.&nbsp;</p><p>The bill specifies congressional procedures to follow for any resolution or joint resolution introduced related to exiting from the treaty.&nbsp;</p><p>The changes made by this bill expire on September 30, 2033.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:25:49.050808Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

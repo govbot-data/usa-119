@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Return Excessive Migrants and Asylees to International Neighbors in Mexico Act of 2025 or the REMAIN in Mexico Act of 2025</strong></p><p>This bill requires the Department of Homeland Security (DHS) to implement the Migrant Protection Protocols as outlined in the January 25, 2019, memo titled <em>Policy Guidance for Implementation of the Migrant Protection Protocols</em>.</p><p>(The protocols generally required aliens who are not clearly admissible, including those seeking asylum, arriving by land along the U.S.-Mexico border to be returned to Mexico while their immigration proceedings are pending, rather than remain in the United States. On January 21, 2021, DHS stopped applying the protocols to newly-arrived individuals.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1084,7 +1089,8 @@
     ],
     "sponsor_bioguides": [
       "G000603"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1095,6 +1101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:44:02.002240Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,7 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Aviation and airports",
+    "Collective security",
+    "Congressional oversight",
+    "Manufacturing",
+    "Military assistance, sales, and agreements",
+    "Public-private cooperation",
+    "Research and development",
+    "Supply chain",
+    "Taiwan"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -187,7 +199,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +211,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T18:48:46.554129Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

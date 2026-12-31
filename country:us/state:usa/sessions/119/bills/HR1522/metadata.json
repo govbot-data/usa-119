@@ -6,7 +6,10 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government employee pay, benefits, personnel management",
+    "Temporary and part-time employment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -1549,7 +1552,8 @@
     ],
     "sponsor_bioguides": [
       "C001078"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1560,6 +1564,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T20:07:53.054363Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

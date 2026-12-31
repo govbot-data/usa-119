@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Dental care",
+    "Government lending and loan guarantees",
+    "Health personnel",
+    "Interest, dividends, interest rates",
+    "Medical education",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Resident Education Deferred Interest Act or the REDI Act</strong><strong></strong></p> <p>This bill allows borrowers in medical or dental internships or residency programs to defer student loan payments until the completion of their programs. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1297,7 +1309,8 @@
     ],
     "sponsor_bioguides": [
       "B001291"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1308,6 +1321,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:17:25.242485Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

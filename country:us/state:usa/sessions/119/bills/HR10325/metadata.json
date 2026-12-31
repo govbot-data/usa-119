@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Housing and community development funding",
+    "Housing supply and affordability"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill increases the required contributions of Federal Home Loan Banks to the Affordable Housing Program established by each bank. These programs subsidize interest rates for member banks to finance (1) mortgages for low- and moderate-income individuals; and (2) the purchase, construction, or rehabilitation of affordable rental housing.</p><p>Specifically, the bill increases the percentage of yearly net income that each Federal Home Loan Bank must contribute to these programs from 10% to 15%.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +113,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-18T11:57:43.595433Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

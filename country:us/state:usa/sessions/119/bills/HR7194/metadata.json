@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Afghanistan",
+    "Asia",
+    "Conflicts and wars",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Nicholas Dockery Medal of Honor Act</strong></p><p>This bill authorizes the President to award the Medal of Honor to Nicholas&nbsp;Dockery (formerly known as Kareem N. Dockery), for his acts of valor on October 2, 2012, as a member of the Army while serving in Afghanistan, for which he was previously awarded the Silver Star.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +25,11 @@
     },
     {
       "note": "",
-      "title": "To authorize the President to award the Medal of Honor to Nicholas Dockery for acts of valor as a member of the Army while serving in Afghanistan."
+      "title": "To authorize the President to award the Medal of Honor to Kareem N. Dockery for acts of valor as a member of the Army while serving in Afghanistan."
     },
     {
       "note": "",
-      "title": "To authorize the President to award the Medal of Honor to Kareem N. Dockery for acts of valor as a member of the Army while serving in Afghanistan."
+      "title": "To authorize the President to award the Medal of Honor to Nicholas Dockery for acts of valor as a member of the Army while serving in Afghanistan."
     },
     {
       "note": "",
@@ -350,7 +360,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001307"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -361,6 +372,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:32:01.098720Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

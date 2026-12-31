@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commuting",
+    "Employee benefits and pensions",
+    "Income tax deductions",
+    "Transportation costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting Transit Commutes Act&nbsp;</strong></p><p>This bill provides employers a tax deduction for certain transportation fringe benefits given to employees.</p><p>Under the bill, employers may deduct costs for providing employees transportation in a commuter highway vehicle (e.g., van pool) between the employee\u2019s home and place of work or a transit pass. The amount of the deduction cannot exceed the aggregate exclusion amount for such fringe benefits ($325 per month per employee in 2025 and adjusted annually). Further, under the bill, the deduction cannot exceed 50% of such amount for transportation fringe benefits provided under a salary reduction agreement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "A000148"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:38:13.524178Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

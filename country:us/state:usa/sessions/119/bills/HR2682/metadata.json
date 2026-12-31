@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>STOP Bullying Act</b></p> <p>This bill requires the Department of Education to make grants for each state to establish a task force to study, address, and reduce bullying in elementary and secondary schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "K000391"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:06:16.410393Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

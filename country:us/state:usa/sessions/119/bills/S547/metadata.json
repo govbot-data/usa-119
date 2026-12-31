@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Nursing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Train More Nurses Act</strong></p><p>This bill requires the Department of Health and Human Services and the Department of Labor to jointly report on existing grant programs that support the nurse workforce.</p><p>The report must include recommendations on how to change the grant programs to (1) increase nurse faculty in underserved areas, (2) provide more pathways for experienced nurses to become faculty at schools of nursing, and (3) support pathways for licensed practical nurses to become registered nurses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -131,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:35:32.826484Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

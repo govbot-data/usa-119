@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Buy American requirements",
+    "Manufacturing",
+    "Public contracts and procurement",
+    "Strategic materials and reserves"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001126"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:14Z",
     "text_extraction_latest_update": "2026-12-12T15:41:31.093215Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:14Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:14Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,50 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Air quality",
+    "Alternative and renewable resources",
+    "Aquatic ecology",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Disaster relief and insurance",
+    "Ecology",
+    "Economic development",
+    "Educational facilities and institutions",
+    "Educational guidance",
+    "Electric power generation and transmission",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Energy efficiency and conservation",
+    "Energy storage, supplies, demand",
+    "Environmental assessment, monitoring, research",
+    "Environmental education",
+    "Executive agency funding and structure",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "Health facilities and institutions",
+    "Infrastructure development",
+    "Land use and conservation",
+    "Military facilities and property",
+    "Poverty and welfare assistance",
+    "Public contracts and procurement",
+    "Public utilities and utility rates",
+    "Public-private cooperation",
+    "State and local government operations",
+    "Technology transfer and commercialization",
+    "Vocational and technical education",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Wildfire Emergency Act of 2025</strong></p><p>This bill establishes additional&nbsp;support for forest restoration, the power needs of critical facilities (e.g., hospitals) during extreme weather events, and wildfire mitigation and management.</p><p>The bill directs the Forest Service&nbsp;to conduct a 10-year pilot program to carry out up to 20 conservation finance projects to protect, restore, or improve&nbsp;National Forest System land. Such conservation finance projects&nbsp;must (1) leverage other federal or nonfederal investments in addition to funds provided by the Forest Service; and (2) use loaned capital from an investor to cover up-front project costs, with the loaned capital repaid over time by conservation finance project beneficiaries.</p><p>The Department of Energy (DOE) must establish a program to improve the energy resilience and energy efficiency of critical facilities (e.g., hospitals).</p><p>The bill expands DOE's Weatherization Assistance Program to include support for the use of fire-resistant materials and to increase the amount of financial assistance that may be provided to&nbsp;households for&nbsp;increasing the energy efficiency of their homes.</p><p>The bill directs the Forest Service and the Department of the Interior to take certain actions related to detecting and monitoring wildfires.</p><p>The Forest Service&nbsp;and Interior must also establish one or more centers in western states to train individuals in methods relevant to the mitigation of wildfire risk.</p><p>Additionally, the Forest Service must&nbsp;establish a grant program to support workforce development in forestry and fire management.</p><p>Finally, the Forest Service may issue grants to increase community capacity for certain land stewardship activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:58:49.661899Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

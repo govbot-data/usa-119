@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Transportation and Infrastructure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides amounts for the expenses of the House Committee on Transportation and Infrastructure for the 119th&nbsp;Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +100,8 @@
     ],
     "sponsor_bioguides": [
       "G000546"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:44Z",
     "text_extraction_latest_update": "2026-12-12T15:32:16.384462Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:44Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:44Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

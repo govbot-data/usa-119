@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Interactive Federal Review Act</strong></p><p>This bill revises the environmental review process for federal-aid highway projects to encourage the use of certain digital platforms and models.</p><p>Specifically,&nbsp;the Department of Transportation (DOT) must encourage recipients of federal highway funding who are carrying out environmental reviews under the National Environmental Policy Act of 1969 (NEPA) to utilize&nbsp;(1)&nbsp;interactive, digital, cloud-based platforms;&nbsp;and (2)&nbsp;high fidelity, three-dimensional digital models of infrastructure project elements, such as digital twins.&nbsp;</p><p>DOT must also&nbsp;select at least 10 federal-aid highway projects to demonstrate the use of&nbsp;these platforms and&nbsp;models&nbsp;in carrying out the environmental impact analysis and community engagement processes required under&nbsp;NEPA.</p><p>Further, DOT must publish technology-neutral best practice guidance to encourage sponsors of projects that receive federal funds from DOT to use these platforms and&nbsp;models&nbsp;in carrying out the environmental impact analysis and community engagement processes required under NEPA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:54:02.184646Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill directs the Agricultural Marketing Service to establish a grant program for commercial specialty crop producers to acquire equipment and provide related training.</p><p>Funds must be used for mechanized or automated systems and tools that increase the efficiency of a task or reduce human labor for a specific activity (e.g., low-dust harvesting tools and equipment, sorting machines, and crop monitoring and analytics equipment and tools).</p><p>The bill includes a minimum 50% cost-sharing requirement.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -157,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:46:38.114617Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Office of Management and Budget (OMB)",
+    "Public contracts and procurement",
+    "Public-private cooperation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -144,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "B001314"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:31:15.896170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

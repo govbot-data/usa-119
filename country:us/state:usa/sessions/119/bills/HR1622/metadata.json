@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Uranium for Energy Independence Act of 2025</strong></p><p>This bill includes uranium on the critical minerals list. In 2018, the U.S. Geological Survey (USGS) published a list of critical minerals, including uranium, in response to an executive order that called for a federal strategy to ensure secure and reliable supplies of critical minerals. The USGS updates the list every three years and includes certain minerals that are essential to economic or national security and have a supply chain vulnerable to disruption. In 2022, USGS removed uranium from the list. The bill reinstates uranium as a critical mineral and requires uranium to be treated&nbsp;as if it were included on that list at the time of publication.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "M001239"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:38:13.548971Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

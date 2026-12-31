@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employee hiring",
+    "Executive agency funding and structure",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reducing Expensive Departments &amp; Unnecessary Civil Employees Act or the REDUCE Act</strong></p><p>This bill limits federal hiring and requires each federal agency to establish plans to eliminate or combine components of the agency.&nbsp;The bill does not apply to positions or agency components that are critical to national security, public safety, law enforcement, or immigration enforcement.</p><p>Specifically, a federal agency may not appoint more than one employee for every four employees that retire, transfer, or separate from such agency. This limitation does not apply after the agency has reduced the number of its employees by 20%.</p><p>The bill also requires each agency to determine which agency components should be eliminated or combined and develop a plan to bring this into effect through reorganization or reduction in force.&nbsp;</p><p>Each agency must conduct a review of each position within the agency to identify&nbsp;positions that are redundant or unnecessary and report the results of this review to Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct executive branch agencies to conduct a review of redundant positions, to limit civil service hiring, to require agency plans for reductions in force or reorganization, and for other purposes."
+      "title": "Reducing Expensive Departments & Unnecessary Civil Employees Act"
     },
     {
       "note": "",
-      "title": "Reducing Expensive Departments & Unnecessary Civil Employees Act"
+      "title": "To direct executive branch agencies to conduct a review of redundant positions, to limit civil service hiring, to require agency plans for reductions in force or reorganization, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -103,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:40:37.559785Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

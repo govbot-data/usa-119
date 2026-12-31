@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Health care coverage and access",
+    "Internet, web applications, social media",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Foreign Medical Coverage Equality and Modernization Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to furnish hospital care and medical services abroad (i.e., outside any state) to a veteran with a service-connected disability rated as permanent and total who is otherwise eligible for such care if the VA determines certain requirements are met. Specifically, the VA must furnish such care to an eligible veteran if it determines (1) the hospital care or medical services are consistent with the standard medical practice in the United States, and (2) any prescription medication furnished is approved by the Food and Drug Administration.</p><p>For any care provided abroad, the VA must ensure (1) reimbursements made to veterans and medical providers can be made by direct deposit; and (2) the VA\u2019s mobile applications provide for digital submission, real-time tracking of required forms, and the availability of specified documents associated with care or services, such as a benefits authorization letter.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -298,7 +309,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -309,6 +321,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:56:09.297321Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

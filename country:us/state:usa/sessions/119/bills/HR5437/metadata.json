@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Manufacturing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protection of Lawful Commerce in Stone Slab Products Act</strong></p><p>This bill prohibits civil actions in federal or state court against manufacturers or sellers of certain stone slab products. The term <em>stone slab product</em> includes a product made with quartz, mineral, crystal, glass, porcelain, or other stone, ceramic or similar material, that has been shipped or transported in interstate or foreign commerce.</p><p>Specifically, the bill prohibits a civil action against a manufacturer or seller of a stone slab product for injuries arising from or related to the fabrication of the stone slab product by another party, including injuries caused by exposure to respirable silica or other substances.</p><p>The bill requires any such civil action that is pending on the date of enactment to be dismissed.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -272,7 +281,8 @@
     ],
     "sponsor_bioguides": [
       "M001177"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -283,6 +293,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:17:10.367089Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

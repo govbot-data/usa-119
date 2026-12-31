@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment and training programs",
+    "Geography and mapping",
+    "Materials",
+    "Metals",
+    "Mining",
+    "Public-private cooperation",
+    "Strategic materials and reserves"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To allow the Secretary of the Interior to enter into memoranda of understanding for the purpose of scientific and technical cooperation in the mapping of critical minerals and rare earth elements, and for other purposes."
+      "title": "Finding Opportunities for Resource Exploration Act"
     },
     {
       "note": "",
-      "title": "Finding Opportunities for Resource Exploration Act"
+      "title": "To allow the Secretary of the Interior to enter into memoranda of understanding for the purpose of scientific and technical cooperation in the mapping of critical minerals and rare earth elements, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -228,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -239,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:58:38.257465Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

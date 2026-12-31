@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Europe",
+    "Georgia (Republic)",
+    "Sovereignty, recognition, national governance and status"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -121,7 +125,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:39:36.071318Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

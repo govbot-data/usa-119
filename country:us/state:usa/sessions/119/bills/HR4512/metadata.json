@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Medical ethics",
+    "Sex and reproductive health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Transgender Research on Animals Now Stops and Money for Ideological Cruelty Eliminated Act"
+      "title": "To prohibit the availability of Federal funds for certain animal research, and for other purposes."
     },
     {
       "note": "",
-      "title": "To prohibit the availability of Federal funds for certain animal research, and for other purposes."
+      "title": "Transgender Research on Animals Now Stops and Money for Ideological Cruelty Eliminated Act"
     }
   ],
   "other_identifiers": [
@@ -148,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:03:52.170643Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

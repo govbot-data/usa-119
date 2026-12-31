@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Department of Agriculture",
+    "Europe",
+    "Federal officials",
+    "Iran",
+    "Land transfers",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "U.S. and foreign investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Agricultural Risk Review Act of 2025</strong></p><p>This bill makes changes to the Committee on Foreign Investment in the United States (CFIUS), including by requiring CFIUS to determine whether a national security review is necessary for reportable agricultural land transactions that are referred by the Department of Agriculture (USDA). (CFIUS oversees the national security risks of certain foreign investment in the United States. CFIUS has the authority to review covered transactions, which include&nbsp;mergers, acquisitions, and takeovers that could result in foreign control of a U.S. business; certain investments in businesses involved in critical technologies, critical infrastructure, or sensitive personal data; and certain real estate transactions.)</p><p>Specifically, the bill directs CFIUS to, after receiving notification from USDA, determine (1) whether a reportable agricultural land transaction is a covered transaction, and (2) whether CFIUS should initiate a national security review or take another action with respect to the transaction.&nbsp;</p><p><em>Reportable</em><em> agricultural land transaction</em> means a transaction (1) that USDA has reason to believe&nbsp;is a covered transaction, based on information from or in cooperation with&nbsp;the intelligence community; (2) that involves the acquisition of an interest in agricultural land by a foreign person of China, North Korea, Russia, or Iran; and (3) with respect to which a foreign person is required to submit a report to USDA regarding their agricultural land transactions.</p><p>The bill also expands CFIUS to include the Secretary of Agriculture for covered transactions that involve agricultural land, agricultural biotechnology, or the agriculture industry (e.g., agricultural transportation, storage, and processing).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -493,7 +510,8 @@
     ],
     "sponsor_bioguides": [
       "L000491"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -504,6 +522,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:37:31.383509Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

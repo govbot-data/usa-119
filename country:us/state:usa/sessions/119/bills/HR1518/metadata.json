@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Digestive and metabolic diseases",
+    "Genetics",
+    "Government studies and investigations",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Medical education",
+    "Medical research",
+    "Medical tests and diagnostic methods",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>New Era of Preventing End-Stage Kidney Disease Act</strong></p><p>This bill establishes regional centers of excellence, postgraduate fellowships, and training for health professionals relating to the diagnosis and treatment of rare kidney disease. It also requires the Department of Health and Human Services (HHS) to conduct various studies on rare kidney disease.</p><p>Specifically, it authorizes the National Institute of Diabetes and Digestive and Kidney Diseases to award funding to public and private nonprofit entities for establishing regional centers of excellence that will increase public awareness, conduct research, and develop resources for diagnosing and treating rare kidney diseases. A center may receive such funding for up to five years, unless extended by the institute.&nbsp;</p><p>The bill also requires health professions schools receiving a grant from the Health Resources and Services Administration (HRSA) Centers of Excellence program to award fellowships for training on preventing, diagnosing, and treating rare kidney disease in disproportionately impacted populations.</p><p>Also, the bill expands the priorities of&nbsp;HRSA\u2019s Primary Care Training and Enhancement program to include training for health care workers to care for individuals with kidney disease.</p><p>Additionally,&nbsp;HHS must conduct several studies and report to Congress on topics such as treating rare kidney disease in disproportionately affected populations, eliminating the need for dialysis or kidney transplants, and increasing public awareness of rare kidney disease.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -677,7 +694,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -688,6 +706,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:03:28.350399Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

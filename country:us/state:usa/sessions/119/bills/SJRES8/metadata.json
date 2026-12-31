@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the final rule issued by the Department of Homeland Security titled <em>Increase of the Automatic Extension Period of Employment Authorization and Documentation for Certain Employment Authorization Document Renewal Applicants</em> and published on December 13, 2024. This rule makes permanent the increase&nbsp;of the automatic extension period from 180 days to 540 days for expiring employment authorization documents. The extension applies to eligible noncitizens who renew these authorizations on time.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -107,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:20:15.776078Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reforming and Enhancing Sustainable Updates to Laboratory Testing Services Act of 2025 or the RESULTS Act</strong></p><p>This bill requires the use of particular data from the private sector to inform Medicare payment rates for certain widely available laboratory&nbsp;tests.&nbsp;</p><p>Specifically, the Centers for Medicare &amp; Medicaid Services (CMS) must contract with an entity that maintains a database of claims data for clinical diagnostic laboratory tests that (1) are not advanced diagnostic tests, and (2) were furnished by more than 100 providers and suppliers of such services over a specified six-month period (i.e., widely available tests).</p><p>The database must meet specified requirements, such as having data that is representative of the entire country and from more than 50 private payors and claims administrators. The contracted entity must be a nonprofit entity that is not affiliated with any government agency, any insurance issuer or provider, or any other organization in the health care sector.&nbsp;</p><p>Beginning January 1, 2028, the CMS must use the information obtained from the database to inform Medicare payment rates for these widely available laboratory tests.&nbsp;</p><p>The bill additionally specifies processes for determining payment rates for laboratory tests that are not advanced diagnostic tests, are not widely available, and lack adequate claims data. The CMS must use certain existing processes to set appropriate rates.</p><p>The bill also delays scheduled payment reductions for laboratory tests until 2028 and allows for judicial and administrative&nbsp;review of payment rates.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to provide long-term stability for Medicare beneficiary access to clinical diagnostic laboratory tests by improving the accuracy of, and feasibility of data collection for, the private payor-based fee schedule payment rates applied under the Medicare program for such tests, and for other purposes."
+      "title": "Reforming and Enhancing Sustainable Updates to Laboratory Testing Services Act of 2025"
     },
     {
       "note": "",
-      "title": "Reforming and Enhancing Sustainable Updates to Laboratory Testing Services Act of 2025"
+      "title": "To amend title XVIII of the Social Security Act to provide long-term stability for Medicare beneficiary access to clinical diagnostic laboratory tests by improving the accuracy of, and feasibility of data collection for, the private payor-based fee schedule payment rates applied under the Medicare program for such tests, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1297,7 +1302,8 @@
     ],
     "sponsor_bioguides": [
       "H001067"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1308,6 +1314,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:33:21.850490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

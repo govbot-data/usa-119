@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Due process and equal protection",
+    "Government employee pay, benefits, personnel management",
+    "Public contracts and procurement",
+    "Racial and ethnic relations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fairness, Anti-discrimination and Individual Rights Act of 2025 or FAIR Act of 2025</strong></p><p>This bill prohibits the federal government and federally funded entities from discriminating against, or giving preference to, any person or group on the basis of race, color, or national origin with respect to contracts, employment, or other relevant activities. Federal agencies must review and modify their policies to conform with the bill's requirements. The bill also provides a private right of action for violations.</p><p>The bill defines <em>preference</em> as an advantage of any kind, including quotas, set-asides, numerical goals, timetables, or other numerical objectives.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "T000165"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:42:19.432530Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

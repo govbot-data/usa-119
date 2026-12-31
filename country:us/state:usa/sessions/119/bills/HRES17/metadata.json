@@ -6,8 +6,26 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Collective security",
+    "Cyprus",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "International organizations and cooperation",
+    "Military operations and strategy",
+    "Missing persons",
+    "Refugees, asylum, displaced persons",
+    "Sovereignty, recognition, national governance and status",
+    "Turkey"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns Turkey's continued occupation of Cyprus and calls on Turkey to withdraw all of its troops from the island. It also calls on Turkey to adhere to NATO's democratic principles and mission.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -128,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:19:17.770897Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Congressional oversight",
+    "Government buildings, facilities, and property",
+    "Infrastructure development",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Expediting Federal Broadband Deployment Reviews Act</b></p> <p>This bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations. (A <i>communications use authorization</i> is required to modify or locate communications facilities on public lands.)</p> <p>The strike force must (1) conduct periodic calls with strike force members to ensure that each agency prioritizes the review of requests for communications use authorizations, (2) establish goals for the review of the requests, and (3) monitor and facilitate agency accountability for meeting the established goals.</p><p>The bill specifies that the strike force must include the head of the National Telecommunications and Information Administration, the head of each federal land management agency, and other members designated by the Department of Agriculture and the Department of the Interior. The bill also requires the strike force to report to Congress regarding its effectiveness. <br/> </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,6 +304,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:27Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -457,7 +482,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -466,8 +492,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:27Z",
+    "logs_latest_update": "2026-12-31T13:57:57Z",
     "text_extraction_latest_update": "2026-12-22T13:22:31.000274Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

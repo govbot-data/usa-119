@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fair Access In Residency Act of 2025 or the FAIR Act of 2025</strong></p><p>This bill requires hospitals that receive graduate medical education (GME) payments under Medicare to report certain information about the composition of their medical residency training programs.</p><p>Specifically, hospitals must provide to the Centers for Medicare &amp; Medicaid Services (CMS) (1) the number of applicants for residencies who are from osteopathic medical schools and from allopathic medical schools, (2) the number of applicants who are accepted from each of these types of medical schools, and (3) an affirmation that the hospital considers applicants from each of these types of medical schools and accepts specified related examination results, as appropriate. Hospitals that do not provide this information are subject to a 2% reduction in their GME payments.</p><p>The CMS must post the information it receives on a public website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -170,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:51:56.497669Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

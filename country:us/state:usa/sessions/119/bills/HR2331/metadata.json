@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Transparency in CFPB Cost-Benefit Analysis Act </strong></p> <p>This bill sets forth information required to be included in a rulemaking made by the Consumer Financial Protection Bureau (CFPB). Specifically, the CFPB must publish a justification of the proposed rulemaking; a quantitative and qualitative assessment of all anticipated direct and indirect costs and benefits; alternatives to the proposed rulemaking; impacts on small businesses; and any assumptions, data, or studies used in preparing this information. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:40:28.877442Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

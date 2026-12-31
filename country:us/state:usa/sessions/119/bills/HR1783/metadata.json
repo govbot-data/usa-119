@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Education programs funding",
+    "Employment and training programs",
+    "Government studies and investigations",
+    "Higher education",
+    "Performance measurement",
+    "State and local government operations",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Apprenticeship Act</strong></p> <p>This bill authorizes the Department of Labor to make grants to assist states in carrying out projects that defray the cost of pre-apprenticeship or related instruction for qualified apprenticeship programs.</p> <p>Labor shall (1) establish performance measures and an evaluation system for such grant program; and (2) identify in-demand occupations that lack the use of apprenticeships, analyze the use of the qualified apprenticeship program model in those occupations, and report on such analysis to states and Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -242,7 +256,8 @@
     ],
     "sponsor_bioguides": [
       "D000216"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -253,6 +268,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:30:21.172392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

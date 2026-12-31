@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Coast guard",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Marine and inland water transportation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Marine Transportation System Cybersecurity Budget and Evaluation Report Act of 2026"
+      "title": "To direct the Comptroller General of the United States to conduct a review of the budget, resources, and capabilities of the Coast Guard as the co-Sector Risk Management Agency for the marine transportation system."
     },
     {
       "note": "",
-      "title": "To direct the Comptroller General of the United States to conduct a review of the budget, resources, and capabilities of the Coast Guard as the co-Sector Risk Management Agency for the marine transportation system."
+      "title": "Marine Transportation System Cybersecurity Budget and Evaluation Report Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -162,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "M001240"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:48Z",
     "text_extraction_latest_update": "2026-12-12T20:00:03.979057Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:48Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:48Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

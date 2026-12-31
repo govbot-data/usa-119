@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Modernization, Accountability, and Planning for Broadband Funding Act or the MAP for Broadband Funding Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to coordinate with the National Telecommunications and Information Administration to collect data for the Broadband Funding Map on a reasonable and timely basis. It also requires information collection and reporting on the map\u2019s functionality and management. (The map documents the location of each federally funded broadband project.)</p><p>Specifically, the FCC must seek public comment on the functionality and transparency of the map and the quality and completeness of the data within the map. Further, the Government Accountability Office must report on the management and use of the map, as well as the extent to which federal agencies are complying with obligations to submit information for the map.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to modernize and improve the Broadband Funding Map in order to promote the most efficient use of Federal funds for broadband deployment, and for other purposes."
+      "title": "Modernization, Accountability, and Planning for Broadband Funding Act"
     },
     {
       "note": "",
-      "title": "Modernization, Accountability, and Planning for Broadband Funding Act"
+      "title": "A bill to modernize and improve the Broadband Funding Map in order to promote the most efficient use of Federal funds for broadband deployment, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -238,7 +249,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -249,6 +261,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:44:23.656615Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

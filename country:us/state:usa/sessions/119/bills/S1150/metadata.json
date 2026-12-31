@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Increased TSP Access Act of 2025</strong></p><p>This bill directs the Department of Agriculture (USDA) to modify the&nbsp;certification process for Technical Service Providers (TSPs) at the Natural Resources Conservation Service (NRCS) by establishing an approval process for nonfederal certifying entities and a streamlined certification process for TSPs that hold certain specialty certifications.</p><p>As background, TSPs are third-party service providers, such as private businesses, Indian tribes, and nonprofit organizations, that work on behalf of customers to offer planning, design, and implementation services that meet NRCS criteria.</p><p>The bill specifies that USDA must ensure, to the maximum extent practicable, third-party providers with expertise in the technical aspects of conservation practice design, implementation, and evaluation are eligible to become approved TSPs.</p><p>USDA must provide a streamlined certification process for TSPs who hold appropriate specialty certifications (e.g., certified crop advisors).</p><p>In determining the eligibility of a nonfederal certifying entity, USDA must consider the ability, experience, expertise, and history of the entity. USDA must decide whether to approve an application submitted by a nonfederal certifying entity to certify&nbsp;TSPs&nbsp;within a specified time period.</p><p>USDA must also review a TSP's certification by a nonfederal certifying entity within a specified time period. If the certification is satisfactory, USDA must include the&nbsp;TSP on a USDA-maintained registry of certified TSPs.</p><p>The bill also specifies that TSPs must be paid at rates equivalent to technical assistance provided by USDA.</p><p>Further, USDA must provide accessible public information on TSPs, including information on funding and certification results.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:56:53.639845Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

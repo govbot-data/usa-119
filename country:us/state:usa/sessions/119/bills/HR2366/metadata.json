@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Families United Act</strong></p> <p>This bill authorizes the Department of Homeland Security (DHS) or the Department of Justice (DOJ) to exercise discretion in certain immigration cases. </p> <p>Under this bill, DOJ or DHS may, on a case-by-case basis, exercise discretion by declining to remove a non-U.S. national (<i>alien</i> under federal law) or bar an alien from entering the United States to prevent hardship for the alien's U.S. citizen spouse, parent, or child. This discretion may also be exercised if the alien is the spouse or child of a deceased U.S. citizen.</p> <p>For the purposes of this bill, it shall be presumed that family separation constitutes hardship. </p> <p>However, DOJ or DHS may not exercise this discretion if the alien is removable or inadmissible due to certain grounds, including specified crime- and security-related grounds.</p> <p>This exercise of discretion may be applied to an alien who was ordered removed or denied entry prior to this bill's enactment if the alien files a motion to reopen or reconsider within two years of this bill's enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -501,7 +506,8 @@
     ],
     "sponsor_bioguides": [
       "E000299"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -512,6 +518,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:48:19.438016Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

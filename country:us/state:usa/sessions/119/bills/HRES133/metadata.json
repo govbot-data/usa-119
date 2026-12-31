@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National FFA (Future Farmers of America) Week. </p><p>It also celebrates the 90th anniversary of New Farmers of America (NFA), which served Black vocational agriculture students in segregated public schools until NFA and&nbsp;FFA became one organization in 1965.</p><p>The resolution also commemorates the 75th anniversary of the federal charter for the Future Farmers of America.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -692,7 +697,8 @@
     ],
     "sponsor_bioguides": [
       "M000871"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -703,6 +709,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:06Z",
     "text_extraction_latest_update": "2026-12-12T16:00:44.199891Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:06Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:06Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

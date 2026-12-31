@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Forests, forestry, trees",
+    "Government employee pay, benefits, personnel management",
+    "Housing supply and affordability",
+    "Land transfers",
+    "Lease and rental services",
+    "Migrant, seasonal, agricultural labor",
+    "Parks, recreation areas, trails",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations",
+    "Temporary and part-time employment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -106,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:34:07.123297Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

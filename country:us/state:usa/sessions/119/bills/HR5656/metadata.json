@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes the U.S. Virgin Islands and Puerto Rico eligible to issue commercial driver's&nbsp;licenses (CDLs) under Federal Motor Carrier Safety Administration (FMCSA) standards. Under current law, only states and Washington, DC,&nbsp;may issue CDLs. FMCSA&nbsp;must work with the U.S. Virgin Islands and Puerto Rico on obtaining full compliance with CDL requirements.</p><p>Following a five-year grace period, apportioned funds from the Highway Trust Fund may be withheld from&nbsp;the U.S. Virgin Islands or Puerto Rico for failure to comply with CDL requirements.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "P000610"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:24:53.902074Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

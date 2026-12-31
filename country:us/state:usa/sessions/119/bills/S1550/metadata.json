@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Improving SCRA Benefit Utilization Act of 2025</strong></p><p>This bill expands interest rate protections under the&nbsp;Servicemembers Civil Relief Act (SCRA) and requires expanded training for and outreach to servicemembers regarding financial literacy and SCRA protections.</p><p>The SCRA caps the maximum interest charged on any debt incurred by a servicemember prior to entering active duty at 6% annually if the servicemember's ability to pay is materially affected by active-duty status; servicemembers must provide notice and other documentation to creditors to receive this cap.</p><p>The bill requires creditors to apply this&nbsp;cap to all of a&nbsp;servicemember\u2019s obligations or liabilities with that creditor, regardless of whether a certain obligation or liability was specifically mentioned in the required notice provided by the member to invoke SCRA rights.&nbsp;Further, the bill requires creditors to provide all necessary mechanisms to ensure a&nbsp;servicemember is able to submit any required documentation.</p><p>The bill also requires that the financial literacy training program provided to servicemembers&nbsp;include information about consumer financial protections afforded to such members and their dependents, including protections regarding interest rate limits under the&nbsp;SCRA.&nbsp;</p><p>Additionally, the bill requires the military department concerned to provide written notice of benefits under the&nbsp;SCRA to servicemembers at the time they first enter military service and, for members of the reserve components, at the time they first enter service in the reserves and at any time when they are mobilized or ordered to active duty for more than 30 days.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "O000174"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:51:35.061804Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

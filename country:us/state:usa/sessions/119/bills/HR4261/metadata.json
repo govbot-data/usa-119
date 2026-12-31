@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stopping the Fraudulent Sales of Firearms Act</strong></p><p>This bill makes it unlawful under federal law to import, manufacture, or sell a firearm or ammunition by fraudulent means (e.g., false representations). Further, the bill makes it unlawful to transmit a wire, radio, or television communication in interstate or foreign commerce related to such a fraudulent importation, manufacture, or sale.</p><p>Under the bill, a violator is subject to federal criminal penalties\u2014a fine, a prison term of up to five years, or both.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -170,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "S001205"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:33:11.085722Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

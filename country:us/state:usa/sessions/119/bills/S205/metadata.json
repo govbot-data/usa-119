@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Birth defects",
+    "Civil actions and liability",
+    "Criminal investigation, prosecution, interrogation",
+    "Disability and health-based discrimination",
+    "Health information and medical records",
+    "Health personnel",
+    "Right of privacy"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Protecting Individuals with Down Syndrome Act</b></p> <p> This bill creates new federal crimes related to the performance of an abortion on an unborn child who has Down syndrome.</p> <p>It subjects a violator to criminal penalties\u2014a fine, a prison term of up to five years, or both.</p> <p>It also authorizes civil remedies, including damages and injunctive relief.</p> <p>A woman who undergoes such an abortion may not be prosecuted or held civilly liable.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:37:26.969139Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

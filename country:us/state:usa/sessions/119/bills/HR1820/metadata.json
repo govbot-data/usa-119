@@ -6,16 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of the Interior",
+    "Drug trafficking and controlled substances",
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees",
+    "Hazardous wastes and toxic substances",
+    "Homelessness and emergency shelter",
+    "Intergovernmental relations",
+    "Land use and conservation",
+    "Pest management",
+    "Roads and highways",
+    "Securities",
+    "Solid waste and recycling",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Federal Lands Amplified Security for the Homeland Act"
+      "title": "To address the public safety issues and environmental destruction currently impacting Federal lands along the southern border, enhance border security through the construction of navigable roads on Federal lands along the southern border, provide U.S. Customs and Border Protection access to Federal lands to improve the safety and effectiveness of enforcement activities, allow States to place temporary barriers on Federal land to secure the southern border, reduce the massive trash accumulations and environmental degradation along the southern border, reduce the cultivation of illegal cannabis on Federal lands, mitigate wildland fires caused by illegal immigration, and prohibit migrant housing on Federal lands."
     },
     {
       "note": "",
-      "title": "To address the public safety issues and environmental destruction currently impacting Federal lands along the southern border, enhance border security through the construction of navigable roads on Federal lands along the southern border, provide U.S. Customs and Border Protection access to Federal lands to improve the safety and effectiveness of enforcement activities, allow States to place temporary barriers on Federal land to secure the southern border, reduce the massive trash accumulations and environmental degradation along the southern border, reduce the cultivation of illegal cannabis on Federal lands, mitigate wildland fires caused by illegal immigration, and prohibit migrant housing on Federal lands."
+      "title": "Federal Lands Amplified Security for the Homeland Act"
     }
   ],
   "other_identifiers": [
@@ -342,7 +362,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -353,6 +374,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:50:45.084453Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

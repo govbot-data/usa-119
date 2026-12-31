@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Alleviating Barriers for Caregivers Act or the ABC Act</strong></p><p>This bill requires federal agencies to review and modify the administrative&nbsp;processes related to Medicare, Medicaid, the Children's Health Insurance Program (CHIP), and Social Security programs in order to streamline these processes for family caregivers.</p><p>Specifically, the Centers for Medicare &amp; Medicaid Services (CMS) and the Social Security Administration (SSA) must review processes related to eligibility determinations, applications, forms, and communications for these programs and identify ways to simplify and streamline these processes for family caregivers (e.g., reducing the need for family caregivers to submit the same information for multiple programs). The CMS and SSA must solicit input from family caregivers and state and regional organizations, implement any identified improvements, and report on these efforts to Congress.</p><p>In addition, the CMS must issue a letter to state Medicaid and CHIP programs that encourages states to conduct a similar review and that provides potential improvements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -388,7 +393,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -399,6 +405,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:01:06.729865Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

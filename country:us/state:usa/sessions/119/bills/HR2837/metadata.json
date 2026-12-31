@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Resources for Victims of Gun Violence Act of 2025</strong></p><p>This bill establishes the Advisory Council to Support Victims of Gun Violence.</p><p>Among other things, the advisory council must assess the needs of victims of gun violence and disseminate information about helpful resources.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -611,7 +616,8 @@
     ],
     "sponsor_bioguides": [
       "E000296"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -622,6 +628,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:17:38.395196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

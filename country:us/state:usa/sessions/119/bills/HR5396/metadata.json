@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Economic performance and conditions",
+    "Inflation and prices",
+    "Monetary policy",
+    "Unemployment"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Price Stability Act of 2026 </strong></p><p>This bill removes maximum employment as a goal of the monetary policy set by the Board of Governors of the Federal Reserve System and the Federal Open Market Committee.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:31:33.071048Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

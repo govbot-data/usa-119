@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Justice",
+    "Executive agency funding and structure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Abolish the ATF Act</b></p> <p>This bill abolishes the Bureau of Alcohol, Tobacco, Firearms and Explosives. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -402,7 +410,8 @@
     ],
     "sponsor_bioguides": [
       "B001316"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -413,6 +422,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:32:50.954170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

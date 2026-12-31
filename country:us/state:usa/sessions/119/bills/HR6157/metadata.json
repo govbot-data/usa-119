@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>First Responders' Care Expansion Act of 2025 or the FORCE Act of 2025</strong></p><p>This bill provides for Medicare coverage of first responders between the ages of 57 and 64 who do not otherwise already qualify for Medicare.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "First Responders\u2019 Care Expansion Act of 2025"
+      "title": "To amend title XVIII of the Social Security Act to provide benefits under the Medicare program for first responders at the age of 57."
     },
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act to provide benefits under the Medicare program for first responders at the age of 57."
+      "title": "First Responders\u2019 Care Expansion Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -148,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:32:40.942938Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

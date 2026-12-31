@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses support for the rights, freedoms, and equal treatment of lesbian, gay, bisexual, transgender, and queer (LGBTQ) individuals.</p> <p>The resolution r<tt></tt>ecognizes that LGBTQ&nbsp;rights are human rights and protected by the laws of the United States and international treaties.</p> <p>Additionally, the resolution encourages the celebration of LGBTQ Pride Month in June.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -504,7 +512,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -515,6 +524,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:35:43.828240Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

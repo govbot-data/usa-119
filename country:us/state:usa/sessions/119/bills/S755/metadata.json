@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cancer",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Medicaid",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Poverty and welfare assistance",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:56:49.698014Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

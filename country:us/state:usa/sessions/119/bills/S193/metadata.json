@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Neighbors Not Enemies Act</b></p> <p>This bill repeals provisions authorizing the President to apprehend and remove from the United States the citizens of a particular nation, if the United States has declared war against that nation or that nation has threatened an invasion against the United States. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "H001042"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:45:59.997069Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

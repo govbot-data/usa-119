@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Foreign and international banking",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Financial Institution Regulatory Sovereignty and Transparency Act of 2025 or the American FIRST Act of 2025</strong></p><p>This bill requires the Federal Reserve Board, the Office of the Comptroller of the Currency, and the Federal Deposit Insurance Corporation to annually report on interactions with global financial regulatory or supervisory forums (e.g., the&nbsp;Basel Committee on Banking Supervision). The reports must include information about the forum, the staff members responsible for oversight, the issues under discussion, any positions taken by U.S. representatives at the forum, and any final policies, standards, or recommendations adopted by the forum.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -221,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -232,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T15:45:10.037036Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

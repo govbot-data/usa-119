@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Educational facilities and institutions",
+    "Land transfers",
+    "Utah"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>University of Utah Research Park Act</strong></p><p>This bill confirms the use by the University of Utah of approximately 593 acres of specified nonfederal land in Salt Lake City, Utah, as a university research park and for related university purposes (including development of student housing and a transit hub) as a valid public purpose.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -355,7 +364,8 @@
     ],
     "sponsor_bioguides": [
       "M001213"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -366,6 +376,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:32Z",
     "text_extraction_latest_update": "2026-12-12T15:39:04.919215Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

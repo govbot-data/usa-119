@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disaster relief and insurance",
+    "Government information and archives",
+    "Health programs administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Taxpayer Resources Used in Emergencies Accountability Act or the TRUE Accountability Act</strong></p><p>This bill requires agencies to develop and implement plans for preventing fraud and improper payments relating to federal emergency spending (e.g., providing funding relating to disasters or pandemics).</p><p>The Office of Management and Budget (OMB) must issue, and review every three years, guidance to agencies for developing plans with appropriate internal controls. The guidance must incorporate the current Government Accountability Office frameworks for managing fraud risk in federal programs and managing improper payments in federal emergency assistance.</p><p>Within one year after the bill\u2019s enactment, agencies must submit to&nbsp;OMB plans required by the guidance. Each plan must include procedures to (1) evaluate the risk of financial loss to the federal government caused by improper payments and fraud relating to the agency\u2019s federal emergency spending; (2) develop risk reduction strategies that are, to the extent possible, implemented prior to expenditure; and (3) adopt payment monitoring to identify and reduce improper and fraudulent payments (e.g., anomaly detection). Agencies must revise and resubmit plans, as necessary, at least every three years.</p><p>OMB must annually submit the plans to Congress along with information relating to helping agencies implement the plans and legislative recommendations for emergency appropriations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Taxpayer Resources Used in Emergencies Accountability Act"
+      "title": "To require certain agencies to develop plans for internal control in the event of an emergency or crisis, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require certain agencies to develop plans for internal control in the event of an emergency or crisis, and for other purposes."
+      "title": "Taxpayer Resources Used in Emergencies Accountability Act"
     }
   ],
   "other_identifiers": [
@@ -257,7 +267,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -268,6 +279,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:39:08.545459Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

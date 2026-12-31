@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employee performance",
+    "Employment discrimination and employee rights",
+    "First Amendment rights",
+    "First responders and emergency personnel",
+    "Law enforcement officers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -263,7 +269,8 @@
     ],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +281,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:04:37.414848Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Credit Incentives for Resilient Critical Utility Infrastructure and Transformers Act or the CIRCUIT Act</strong></p><p>This bill expands the advanced manufacturing production tax credit to include up to 10% of the cost to produce transformers that have an input voltage of 34.5 kilovolts or less, have an output voltage of 600 volts or less, and are rated for operation at a frequency of 60 hertz (i.e., distribution transformers).</p><p>As background, the advanced manufacturing production&nbsp;tax credit (part of the general business tax credit) allows a tax credit for certain component parts (e.g., battery cells, solar modules, and inverters) and critical minerals (e.g., aluminum, lithium, and nickel) that are produced in the United States or a U.S. possession and sold generally to an unrelated third party for use in clean energy equipment. (Some exceptions apply.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Credit Incentives for Resilient Critical Utility Infrastructure and Transformers Act"
+      "title": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include distribution transformers."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include distribution transformers."
+      "title": "Credit Incentives for Resilient Critical Utility Infrastructure and Transformers Act"
     }
   ],
   "other_identifiers": [
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "F000478"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:47:06.984250Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

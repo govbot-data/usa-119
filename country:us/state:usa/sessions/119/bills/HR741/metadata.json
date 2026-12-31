@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Department of Health and Human Services",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stronger Engagement for Indian Health Needs Act of </strong><strong>2025</strong></p><p>This bill elevates the current position of the Director of the Indian Health Service within the Department of Health and Human Services (HHS) to Assistant Secretary for Indian Health within HHS.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To redesignate the position of Director of the Indian Health Service within the Department of Health and Human Services as Assistant Secretary for Indian Health, and for other purposes."
+      "title": "To elevate the position of Director of the Indian Health Service within the Department of Health and Human Services to Assistant Secretary for Indian Health, and for other purposes."
     },
     {
       "note": "",
-      "title": "To elevate the position of Director of the Indian Health Service within the Department of Health and Human Services to Assistant Secretary for Indian Health, and for other purposes."
+      "title": "To redesignate the position of Director of the Indian Health Service within the Department of Health and Human Services as Assistant Secretary for Indian Health, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -353,7 +364,8 @@
     ],
     "sponsor_bioguides": [
       "S001211"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -364,6 +376,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:43Z",
     "text_extraction_latest_update": "2026-12-12T15:42:03.822066Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:43Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:43Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

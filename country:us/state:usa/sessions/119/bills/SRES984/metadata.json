@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Colorado",
+    "Congressional tributes",
+    "Crime victims",
+    "Elementary and secondary education",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -113,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:52Z",
     "text_extraction_latest_update": "2026-12-12T16:17:15.187359Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:52Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:52Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the House of Representatives' grave concern with (1) the humanitarian crisis and acute suffering of Palestinian civilians in Gaza, and (2) the suffering of the hostages and hostage families.</p><p>The resolution also calls on the White House, the Department of State, and other relevant federal agencies to use all available diplomatic tools to bring about the release of the hostages, the disbursement of food and humanitarian aid to Palestinian civilians, and a durable end to the Gaza conflict.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1216,7 +1221,8 @@
     ],
     "sponsor_bioguides": [
       "J000298"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1227,6 +1233,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:36:51.606429Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

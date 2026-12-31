@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federally chartered organizations",
+    "Military personnel and dependents",
+    "National Guard and reserves"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Reserve Organization of America Charter Amendments Act of 2025"
+      "title": "A bill to amend the charter of the Reserve Organization of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the charter of the Reserve Organization of the United States, and for other purposes."
+      "title": "Reserve Organization of America Charter Amendments Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -208,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -219,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:12Z",
     "text_extraction_latest_update": "2026-12-12T18:47:04.663030Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:12Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

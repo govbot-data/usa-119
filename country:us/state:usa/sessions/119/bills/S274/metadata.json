@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military personnel and dependents",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Next of Kin Collections Protection Act of 2025</strong></p><p>This bill modifies the effective date of a reduction or discontinuance of a Department of Veterans Affairs pension under an existing rating or decision in cases where the payee has died. Specifically, the bill provides that the effective date of a reduction or discontinuance of a pension that is under an existing rating or decision must be the last day of the month in which the death of the payee occurs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:31:10.119157Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

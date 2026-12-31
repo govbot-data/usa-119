@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employment discrimination and employee rights",
+    "Military personnel and dependents",
+    "Racial and ethnic relations",
+    "Sex, gender, sexual orientation discrimination"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "S001159"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:26:09.409203Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

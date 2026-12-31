@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government information and archives",
+    "Government trust funds",
+    "Health care costs and insurance",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Apples to Apples Comparison Act of 2025</strong></p><p>This bill requires additional reporting and disclosures regarding Medicare enrollment and expenditures.</p><p>Specifically, the bill requires the Centers for Medicare &amp; Medicaid Services to annually report on and publish information on its website regarding expenditures for Medicare hospital services and medical services, the Medicare prescription drug benefit, and Medicare Advantage (MA), including for those who are enrolled in one program but not others or have supplemental insurance. This information must be broken down by county and metropolitan statistical area for each month over the prior 10-year period and for each month over the next 5-year period.&nbsp;</p><p>In addition, the Medicare Payment Advisory Commission must annually analyze and report on expenditures for Medicare beneficiaries who have an MA plan compared to those who do not have an MA plan. The Boards of Trustees for Medicare must annually report on expenditures for (1) Medicare beneficiaries who have either hospital services or medical services but not both, and (2) Medicare beneficiaries who have both hospital and medical services but do not have an MA plan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -341,7 +351,8 @@
     ],
     "sponsor_bioguides": [
       "B001314"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -352,6 +363,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:37Z",
     "text_extraction_latest_update": "2026-12-12T15:45:08.748889Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:37Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:37Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

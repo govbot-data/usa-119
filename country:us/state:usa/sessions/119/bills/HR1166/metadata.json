@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Energy storage, supplies, demand",
+    "Foreign and international corporations",
+    "Public contracts and procurement",
+    "Research administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Decoupling from Foreign Adversarial Battery Dependence Act</strong></p><p>This bill prohibits the Department of Homeland Security (DHS) from using appropriated funds to procure a battery produced by certain entities, particularly six specific companies owned and operated in China. This prohibition begins on October 1, 2027.</p><p>The bill allows DHS to waive the prohibition if DHS assesses in the affirmative that (1)&nbsp;the batteries to be procured do not pose a risk to U.S. national security, data, or infrastructure; and (2)&nbsp;there is no available alternative to procure batteries that are of similar or better cost and quality and that are produced by an entity not specified in this bill.</p><p>DHS may also waive the prohibition upon a determination that the batteries to be procured are for the sole purpose of research, evaluation, training, testing, or analysis.</p><p>The bill requires DHS to notify Congress within 15 days after granting a waiver under this bill.</p><p>The bill also requires DHS to report to Congress on the anticipated impacts associated with carrying out this bill, including with respect to specified agencies of DHS.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -246,7 +259,8 @@
     ],
     "sponsor_bioguides": [
       "G000593"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -257,6 +271,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:27:27.006350Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

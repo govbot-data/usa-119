@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting Disabled National Guardsmen Act</strong></p> <p>This bill provides disability pay and medical care for members of the National Guard who were physically disabled as a result of state active duty.<em> State active duty</em> includes training or other duty in service to the governor of a state for which the member is not entitled to federal pay, but excludes required drills and field exercises.</p> <p>The bill expands eligibility for Department of Defense retired pay to such members who are physically disabled as a result of state active duty after September 23, 1996. Such pay must be reduced if it is determined to duplicate any other federal or state benefit to such members based on disability.</p> <p>The bill also makes such members eligible for hospital care and medical services from the Department of Veterans Affairs (VA) to treat the disability and any illness or condition arising from the disability. The VA may provide reimbursement for hospital care or medical services provided to such members only after a member or the provider of care has exhausted (without success) all claims and remedies reasonably available against a third party.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -154,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "B000740"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T20:21:45.229562Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

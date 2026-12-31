@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Emergency Grant Aid for College Students Act</strong></p><p>This bill establishes a grant program for emergency student financial aid. It also&nbsp;prohibits the Department of Education (ED) from&nbsp;transferring&nbsp;functions related to this program to other federal agencies.</p><p>Specifically, the bill directs ED&nbsp;to establish a grant program for institutions of higher education to provide emergency financial&nbsp;aid grants to students.</p><p>The bill also prohibits ED from entering into or carrying out interagency agreements related to this program.&nbsp;This prohibition applies to the transfer of functions such as administering or operating programs, making grants, carrying out technical assistance, enforcing rights and requirements (e.g., data collection requirements), conducting administrative and oversight functions, and monitoring grantees.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -113,7 +118,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:43Z",
     "text_extraction_latest_update": "2026-12-12T15:39:07.431960Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:43Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:43Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

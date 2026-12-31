@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health promotion and preventive care",
+    "Mental health",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Be Ready to Assist Veterans in Extremis Act or the BRAVE Act</strong></p> <p>This bill requires the Department of Veterans Affairs (VA) to establish a patient outreach system under which it must ensure that veterans who are enrolled in the VA health care system and have experienced a traumatic or highly stressful event may elect to receive information and resources relating to mental health and available mental health care services.</p> <p>The VA must coordinate the system with the Transition Assistance Program of the Department of Defense. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -176,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:22:55.350579Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

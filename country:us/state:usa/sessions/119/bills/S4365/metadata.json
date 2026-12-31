@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>FAFSA Verification Efficiency Act</strong></p><p>This bill requires the Department of Education (ED) to verify the Social Security number (SSN) and citizenship status of any individual who is required to provide information to ED for&nbsp;federal student aid.&nbsp;</p><p>Currently, ED must work with the Social Security Administration (SSA) to verify the SSN of a student who is applying for federal student aid. This bill expands the requirement so that ED must work with the SSA to verify the SSN and citizenship status of any individual who is required to provide information to ED on the Free Application for Federal Student Aid (FAFSA) form, including contributors. A contributor refers to anyone (the student, the student\u2019s spouse, the student's biological or adoptive parent, or a parent\u2019s spouse) who is required to provide information on the FAFSA form.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:35:15.339126Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

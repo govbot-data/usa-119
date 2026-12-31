@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Our Military Families' 2nd Amendment Rights Act</strong></p><p>This bill broadens the scope of allowable firearms transactions involving active-duty service members and their spouses.</p><p>Specifically, the bill allows a licensed gun dealer, importer, or manufacturer to sell or ship a firearm or ammunition to the spouse of a member of the Armed Forces on active duty outside the United States. Current law already allows a licensed dealer, importer, or manufacturer to sell or ship a firearm or ammunition to a member of the Armed Forces on active duty outside the United States.</p><p>The bill also specifies that, for purposes of federal firearms laws, a member of the Armed Forces on active duty, or his or her spouse, is a resident of the state in which (1) the member or spouse maintains legal residence, (2) the permanent duty station of the member is located, and (3) the member maintains a home from which he or she commutes to the permanent duty station.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "M001210"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:30:19.251421Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

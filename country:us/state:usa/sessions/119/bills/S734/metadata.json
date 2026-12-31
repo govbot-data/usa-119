@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Edward J. Dwight, Jr., Congressional Gold Medal Act of 2025</strong></p><p>This bill provides for the award of a Congressional Gold Medal to Edward J. Dwight, Jr., the first African American astronaut candidate in the United States, in recognition of his historic service to the United States, his example of excellence during times of struggle and overt racism, and his contributions in art and Black history.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -148,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:08:50.385740Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

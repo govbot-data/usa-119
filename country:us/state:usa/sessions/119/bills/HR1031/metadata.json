@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Geography and mapping",
+    "Monuments and memorials",
+    "New York State",
+    "Parks, recreation areas, trails",
+    "Public-private cooperation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -267,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -278,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:14Z",
     "text_extraction_latest_update": "2026-12-12T17:50:37.233205Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:14Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

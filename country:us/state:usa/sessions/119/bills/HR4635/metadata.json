@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Ohio",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\"."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,6 +220,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:27Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:01Z"
       }
     }
   ],
@@ -502,7 +524,8 @@
     ],
     "sponsor_bioguides": [
       "B001313"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -511,8 +534,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:27Z",
+    "logs_latest_update": "2026-12-31T13:58:01Z",
     "text_extraction_latest_update": "2026-12-22T13:20:59.391656Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:27Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

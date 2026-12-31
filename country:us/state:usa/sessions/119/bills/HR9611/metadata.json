@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Education",
+    "Department of Labor",
+    "Disability assistance",
+    "Executive agency funding and structure",
+    "Higher education",
+    "Minority education",
+    "Science and engineering education",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Less Bureaucracy, Better Higher Education Act</strong></p><p>This bill transfers specified functions relating to postsecondary education programs from the Department of Education (ED) to the Department of Labor's Employment and Training Administration (ETA).</p><p>Specifically, the bill transfers to the ETA&nbsp;all the functions and authorities exercised by ED before the bill's effective date related to postsecondary education programs. These programs include, among others, TRIO programs&nbsp;and the&nbsp;Fund for the Improvement of Postsecondary Education. (On November 18, 2025, ED announced an interagency agreement&nbsp;with Labor for Labor to manage grant funds, provide technical assistance, and integrate ED's programs with Labor's existing programs, while ED must maintain its statutory responsibilities and program oversight.)</p><p>The bill also repeals the Leveraging Educational Assistance Partnership Program, the&nbsp;Robert C. Byrd Honors Scholarship Program, the&nbsp;College Access Challenge Grant Program, and the Project GRAD program.</p><p>Additionally, the bill transfers to the ETA all personnel and appropriations related to the functions that are transferred under this bill.</p><p>The bill outlines the authority of the Office of Management and Budget (OMB) related to the functions that are transferred under this bill, including that OMB must ensure that this bill does not create a net increase in full-time equivalent employees at the ETA&nbsp;or ED. Further, OMB must certify compliance with the bill to specified congressional&nbsp;committees.</p><p>The transfer of these functions does not affect any suits, proceedings, or applications for benefits, services, licenses, permits, certificates, or financial assistance that are pending on the date of this bill's enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "H001102"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:56Z",
     "text_extraction_latest_update": "2026-12-18T11:59:20.457761Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:56Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

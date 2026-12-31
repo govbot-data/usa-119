@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business investment and capital",
+    "Business records",
+    "Licensing and registrations",
+    "Securities",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Small Business Relief Act</strong></p><p>This bill allows issuers of securities to have institutional investors and buyers in a class of securities without needing to comply with certain Securities and Exchange Commission (SEC) registration requirements.</p><p>Currently, issuers of securities must register with and periodically report to the SEC when, among other requirements, the number of investors in a class of securities exceeds a specific cap. Under the bill, qualified institutional buyers and institutional accredited investors do not count towards this&nbsp;cap.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:06:00.439808Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

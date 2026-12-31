@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional tributes",
+    "Currency",
+    "Olympic games",
+    "Utah"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>America\u2019s Olympic and Paralympic Games Commemorative Coins Act</strong></p><p>This bill requires the Department of the Treasury to mint and issue coins in commemoration of</p><ul><li>the 2028 Olympic and&nbsp;Paralympic Games to be held in Los Angeles, California; and</li><li>the 2034 Olympic and&nbsp;Paralympic Winter Games to be held in Salt Lake City, Utah.</li></ul><p>Treasury must promptly pay the surcharges collected from the sale of the coins&nbsp;to the Olympic organizations designated by the bill for purposes related to the hosting of the games and to aid in the execution of legacy programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,6 +201,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:32Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:47Z"
       }
     }
   ],
@@ -3114,7 +3137,8 @@
     ],
     "sponsor_bioguides": [
       "S000344"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -3123,8 +3147,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:32Z",
+    "logs_latest_update": "2026-12-31T13:57:47Z",
     "text_extraction_latest_update": "2026-12-22T13:22:16.197369Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:32Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:32Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

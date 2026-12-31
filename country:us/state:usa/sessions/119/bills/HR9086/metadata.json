@@ -6,8 +6,43 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "Australia",
+    "Business records",
+    "China",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of State",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Drug trafficking and controlled substances",
+    "Employee hiring",
+    "Employment and training programs",
+    "Europe",
+    "Federal officials",
+    "Foreign aid and international relief",
+    "Foreign language and bilingual programs",
+    "Fraud offenses and financial crimes",
+    "Human trafficking",
+    "Law enforcement officers",
+    "Oceania",
+    "Organized crime",
+    "Racial and ethnic relations",
+    "Rule of law and government transparency",
+    "Smuggling and trafficking",
+    "Strategic materials and reserves",
+    "Supply chain",
+    "United Kingdom",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Foreign Service Modernization Act</strong></p><p>This bill requires or authorizes certain actions related to U.S. Foreign Service (FS) management and operations, including an increased focus on expeditionary diplomacy (a concept that emphasizes diplomats conducting direct diplomacy in high-risk environments outside of the embassy), expanded hiring pathways, and additional training requirements.</p><p>For example, the bill requires the Department of State to establish</p><ul><li>a team to develop a plan to improve the capability and willingness of FS members and leaders to engage in expeditionary diplomacy;</li><li>a program to recruit qualified veterans and separating military personnel into the&nbsp;FS, including by integrating FS recruitment into military transition programs; and</li><li>a Diplomatic Reserve Corps pilot program to assess the feasibility and effectiveness of a trained reserve cadre providing a surge workforce to support foreign affairs contingencies.</li></ul><p>Additionally, the State Department is authorized to establish a structured training framework that is integrated into normal career progression with protected training periods (similar to the Armed Forces' professional military education model).&nbsp;</p><p>The bill specifies that&nbsp;FS members</p><ul><li>must successfully complete specified leadership and management training&nbsp;prior to assuming leadership assignments;</li><li>who participate in approved external training, education, or details shall have certain employment protections (such as eligibility for promotions and pay increases on the same basis as those not on such assignments); and</li><li>who undergo full-time, department-funded language training for more than six months&nbsp;must serve at least three consecutive tours in positions requiring proficiency in that language, with assignments beginning immediately after such language training.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -237,7 +272,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -248,6 +284,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T16:37:49.824021Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

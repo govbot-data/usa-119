@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Intergovernmental relations",
+    "Marine pollution",
+    "Public-private cooperation",
+    "Seashores and lakeshores",
+    "Water quality",
+    "Wetlands"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill aligns the San Francisco Bay Program Office's authorities with the other regional geographical program offices of the Environmental Protection Agency that support water quality and ecosystem restoration. (The office oversees projects, activities, and studies to restore and protect wetlands, watersheds, and habitats in the San Francisco Bay area.)</p><p>Currently, the office may provide funding through cooperative agreements, grants, or other means to states and other specified entities. The bill allows the office to also provide funding through interagency agreements and contracts. Additionally, the bill allows the office to provide funding to federal agencies and certain nonfederal entities.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -255,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "H001068"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -266,6 +280,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-23T10:42:40Z",
     "text_extraction_latest_update": "2026-12-12T15:40:04.406707Z",
-    "text_extraction_from_logs_update": "2026-10-23T10:42:40Z"
+    "text_extraction_from_logs_update": "2026-10-23T10:42:40Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

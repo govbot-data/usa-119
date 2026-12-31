@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits the President from selling, transferring, or exporting certain defense articles or services to Israel, except in specified circumstances.&nbsp;</p><p>Defense articles covered by the prohibition include BLU-109 bunker busting bombs, Joint Direct Attack Munition (JDAM) assemblies, and 155mm artillery ammunition. Defense services directly related to such articles are also covered.&nbsp;</p><p>The President may sell, transfer, or export such defense articles or services to Israel if (1) a law is enacted specifying the purposes for which such articles or services may be used, and (2) Israel provides written assurances that the defense articles or services will be used for those specific statutory purposes and in a manner consistent with certain other laws, including international human rights laws.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -832,7 +837,8 @@
     ],
     "sponsor_bioguides": [
       "R000617"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -843,6 +849,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:02:24.186679Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

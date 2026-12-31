@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Consumer Access to Broadband for Local Economies and Competition Act or the CABLE Competition Act</strong></p><p>This bill prohibits state and local cable franchising authorities from precluding certain transactions involving the sale or transfer of a cable franchise.</p><p>Providers of cable television service (cable operators) must generally obtain authorization (known as a franchise) from a state or local franchising authority in order to offer cable service in a given area. Under current law, a franchising authority may require a cable operator to obtain the authority\u2019s approval before selling or transferring a franchise.</p><p>Under the bill, a franchising authority may not preclude a cable operator from selling or transferring a franchise to a new owner who agrees to accept all terms applicable to the cable operator at the time of the transaction. However, a franchising authority may require a cable operator to notify the authority at least 15 days before such a transaction.</p><p>The bill takes effect six months after it is enacted. Its provisions generally apply to franchises that (1) are granted on or after the effective date, or (2) were granted before the effective date and were in effect or operational on that date.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:07:01.025067Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

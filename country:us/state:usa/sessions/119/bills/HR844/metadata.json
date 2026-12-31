@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Academic performance and assessments",
+    "Civics education",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Higher education",
+    "Museums, exhibitions, cultural centers",
+    "Racial and ethnic relations",
+    "Smithsonian Institution",
+    "Teaching, teachers, curricula",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -630,7 +641,8 @@
     ],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -641,6 +653,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:06:59.103621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

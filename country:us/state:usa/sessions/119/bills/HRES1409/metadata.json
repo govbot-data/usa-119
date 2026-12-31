@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Citizenship and naturalization",
+    "Constitution and constitutional amendments",
+    "Elections, voting, political campaign regulation",
+    "Political movements and philosophies",
+    "Political parties and affiliation",
+    "Voting rights"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -181,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "R000617"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:31:40.352844Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

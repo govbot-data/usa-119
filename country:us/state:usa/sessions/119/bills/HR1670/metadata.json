@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Family planning and birth control",
+    "Government employee pay, benefits, personnel management",
+    "Health care coverage and access",
+    "Sex and reproductive health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "C001078"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:42:35.855339Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

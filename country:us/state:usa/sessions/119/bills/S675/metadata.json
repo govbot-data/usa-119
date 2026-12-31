@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Historical and cultural resources",
+    "Libraries and archives",
+    "Museums, exhibitions, cultural centers",
+    "North Dakota",
+    "Presidential administrations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Theodore Roosevelt Presidential Library Act</strong></p><p>This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.</p><p>Specifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt. The foundation must receive certain matching funds from North Dakota or other nonfederal&nbsp;sources before Interior may provide the grants.</p><p>The bill prohibits the use of these grants for the maintenance or operations of the presidential library.</p><p>The bill also authorizes Interior to loan from its agencies to the foundation federal&nbsp;museum artifacts and objects relating to Theodore Roosevelt.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Theodore Roosevelt Presidential Library Museum Artifacts Act"
+      "title": "A bill to contribute funds and artifacts to the Theodore Roosevelt Presidential Library in Medora, North Dakota."
     },
     {
       "note": "",
-      "title": "A bill to contribute funds and artifacts to the Theodore Roosevelt Presidential Library in Medora, North Dakota."
+      "title": "Theodore Roosevelt Presidential Library Museum Artifacts Act"
     }
   ],
   "other_identifiers": [
@@ -297,6 +309,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:34Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -470,7 +494,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -479,8 +504,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:34Z",
+    "logs_latest_update": "2026-12-31T13:57:51Z",
     "text_extraction_latest_update": "2026-12-22T13:21:04.613704Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

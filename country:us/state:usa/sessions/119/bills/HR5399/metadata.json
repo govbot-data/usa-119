@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Equitable Arts Education Enhancement Act</strong></p><p>This bill directs the Department of Education to award competitive grants for minority-serving institutions (MSIs) to support access to arts education. (MSIs are institutions of higher education that serve high concentrations of minority students who, historically, have been underrepresented in higher education.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "K000400"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:46:20.816637Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

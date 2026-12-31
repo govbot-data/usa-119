@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Education of the disadvantaged",
+    "Elementary and secondary education",
+    "Food assistance and relief",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "Fruit and vegetables",
+    "Nutrition and diet"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Salad Bars in Schools Expansion Act</strong></p><p>This bill requires the Department of Agriculture (USDA) to establish and implement a plan, including through a five-year program of competitive grants, to promote the use of salad bars in schools participating in the school lunch program.</p><p>Priority in the award of grants may be given to entities&nbsp;(i.e., a school or a school food authority)&nbsp;that (1) serve schools in which at least 50% of the students are eligible for free or reduced-price lunches, (2)&nbsp;serve schools in food deserts, or (3) provide nutrition education to students. Under the bill, <em>food desert </em>is defined as a census tract with a substantial share of residents who live in low-income areas that have low levels of access to a grocery store or a healthy, affordable food retail outlet.</p><p>Eligible entities must use the&nbsp;grant funds to award schools a one-time payment for the anticipated cost of installing a salad bar, including the purchase of any required durable equipment.</p><p>USDA must also submit a report to Congress that includes recommendations&nbsp;for promoting and establishing more salad bars in schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "W000808"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:05:49.872631Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

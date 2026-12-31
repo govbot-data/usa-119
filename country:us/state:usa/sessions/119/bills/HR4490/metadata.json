@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "ASEAN countries",
+    "Africa",
+    "Caribbean area",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Government liability",
+    "International law and treaties",
+    "International organizations and cooperation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act or the PARTNER Act</strong></p><p>This bill authorizes the President to extend diplomatic immunities and privileges provided by the International Organizations Immunities Act, including immunity from certain lawsuits and exemption from property taxes, to specified international regional and research organizations.&nbsp;</p><p>Specifically, the bill authorizes the President to extend these immunities and privileges to</p><ul><li>the Association of Southeast Asian Nations (ASEAN), a regional organization with 10 members including Brunei, Indonesia, Singapore, and Vietnam;</li><li>the Pacific Islands Forum, a regional organization with 18 members including Australia, Fiji, New Zealand, and Papua New Guinea;</li><li>the Caribbean Community (CARICOM), a regional organization with 15 members and 6 associate members including Barbados, Grenada, Jamaica, and Saint Lucia; and</li><li>the European Organization for Nuclear Research (CERN), an international research organization focused on particle physics.</li></ul><p>The bill also authorizes the President to extend to the permanent observer mission of the African Union to the United Nations the privileges and immunities provided to permanent missions to the United Nations of member states.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +28,11 @@
     },
     {
       "note": "",
-      "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
+      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes"
     },
     {
       "note": "",
-      "title": "To amend the International Organizations Immunities Act to extend privileges and immunities to certain additional international and regional organizations, and for other purposes"
+      "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
     },
     {
       "note": "",
@@ -413,7 +426,8 @@
     ],
     "sponsor_bioguides": [
       "C001091"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -424,6 +438,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:06Z",
     "text_extraction_latest_update": "2026-12-25T12:52:47.142700Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:06Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

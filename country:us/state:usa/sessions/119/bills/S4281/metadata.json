@@ -6,7 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "Caribbean area",
+    "China",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Cuba",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Homeland security",
+    "Hong Kong",
+    "Industrial facilities",
+    "Iran",
+    "Licensing and registrations",
+    "Macau",
+    "Manufacturing",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "Supply chain",
+    "Trade restrictions"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -223,7 +245,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +257,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T19:43:41.258967Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

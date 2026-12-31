@@ -6,8 +6,85 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Adult education and literacy",
+    "Advanced technology and technological innovations",
+    "Africa",
+    "African Development Foundation",
+    "Agricultural education",
+    "Agricultural research",
+    "Area studies and international education",
+    "Asia",
+    "Broadcasting, cable, digital technologies",
+    "Caribbean area",
+    "Child health",
+    "Climate change and greenhouse gases",
+    "Coal",
+    "Corporation for Public Broadcasting",
+    "Credit and credit markets",
+    "Department of State",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Disaster relief and insurance",
+    "Economic development",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Energy storage, supplies, demand",
+    "Europe",
+    "Executive agency funding and structure",
+    "Family planning and birth control",
+    "Farmland",
+    "Financial literacy",
+    "Food assistance and relief",
+    "Foreign aid and international relief",
+    "Foreign and international banking",
+    "Forests, forestry, trees",
+    "Government employee pay, benefits, personnel management",
+    "Government trust funds",
+    "HIV/AIDS",
+    "Health facilities and institutions",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Human rights",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases",
+    "Infrastructure development",
+    "Inter-American Foundation",
+    "International exchange and broadcasting",
+    "International organizations and cooperation",
+    "Israel",
+    "Livestock",
+    "Medical education",
+    "Motor vehicles",
+    "Multilateral development programs",
+    "Nutrition and diet",
+    "Oil and gas",
+    "Policy sciences",
+    "Reconstruction and stabilization",
+    "Refugees, asylum, displaced persons",
+    "Rural conditions and development",
+    "Sex and reproductive health",
+    "Sexually transmitted diseases",
+    "Small business",
+    "U.S. Agency for International Development (USAID)",
+    "U.S. Institute of Peace",
+    "United Nations",
+    "Veterinary medicine and animal diseases",
+    "Water quality",
+    "Women in business",
+    "Women's health",
+    "World health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rescissions Act of 2025</strong></p><p>This bill rescinds $9.4 billion in&nbsp;unobligated funds that were provided to the Department of State, the U.S. Agency for International Development (USAID), various independent and related agencies, and the Corporation for Public Broadcasting.&nbsp;</p><p>The rescissions were proposed by the President under procedures included in the Congressional Budget and Impoundment Control Act of 1974. Under current law, the President may propose rescissions to Congress using specified procedures, and the rescissions must be enacted into law to take effect.&nbsp;</p><p>Specifically, the bill rescinds funds that were provided to the State Department or the President for</p><ul><li>Contributions to International Organizations;</li><li>Contributions for International Peacekeeping Activities;</li><li>Global Health Programs;</li><li>Migration and Refugee Assistance;</li><li>the Complex Crises Fund;</li><li>the Democracy Fund;</li><li>the Economic Support Fund;</li><li>Contributions to the Clean Technology Fund;</li><li>International Organization and Programs;</li><li>Development Assistance;</li><li>Assistance for Europe, Eurasia, and Central Asia;</li><li>International Disaster Assistance; and</li><li>Transition Initiatives.</li></ul><p>The bill also rescinds funds that were provided for&nbsp;</p><ul><li>USAID Operating Expenses,</li><li>the Inter-American Foundation,</li><li>the&nbsp;U.S. African Development Foundation,</li><li>the U.S. Institute of Peace, and</li><li>the Corporation for Public Broadcasting.</li></ul>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Rescissions Act of 2025</strong></p><p>This act rescinds specified unobligated funds that were provided to the Department of State, the U.S. Agency for International Development (USAID), various independent and related agencies, and the Corporation for Public Broadcasting.&nbsp;</p><p>The rescissions were proposed by the President under procedures included in the Congressional Budget and Impoundment Control Act of 1974. Under current law, the President may propose rescissions to Congress using specified procedures, and the rescissions must be enacted into law to take effect.&nbsp;</p><p>Specifically, the act rescinds funds that were provided to the State Department or the President for</p><ul><li>Contributions to International Organizations;</li><li>Contributions for International Peacekeeping Activities;</li><li>Global Health Programs (excluding funds for programs addressing HIV/AIDS, tuberculosis, malaria, nutrition, or maternal and child health);</li><li>Migration and Refugee Assistance;</li><li>the Complex Crises Fund;</li><li>the Democracy Fund;</li><li>the Economic Support Fund (excluding funds for assistance to Jordan, Egypt, or the Countering&nbsp;PRC Influence Fund);</li><li>Contributions to the Clean Technology Fund;</li><li>International Organization and Programs;</li><li>Development Assistance (excluding funds for Feed the Future Innovation Labs, the Countering PRC Influence Fund, or commodity-based food aid);</li><li>Assistance for Europe, Eurasia, and Central Asia;</li><li>International Disaster Assistance (excluding funds for commodity-based food aid); and</li><li>Transition Initiatives.</li></ul><p>The act also rescinds funds that were provided for&nbsp;</p><ul><li>USAID Operating Expenses,</li><li>the Inter-American Foundation,</li><li>the&nbsp;U.S. African Development Foundation,</li><li>the U.S. Institute of Peace, and</li><li>the Corporation for Public Broadcasting.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1272,7 +1349,8 @@
     ],
     "sponsor_bioguides": [
       "S001176"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1283,6 +1361,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:14:06.886182Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

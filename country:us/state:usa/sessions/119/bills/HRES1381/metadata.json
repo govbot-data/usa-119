@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Foreign Affairs",
+    "House Committee on Science, Space, and Technology",
+    "House Committee on Transportation and Infrastructure",
+    "Members of Congress"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -112,7 +118,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000474"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T18:37:52.717583Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>SNAP Benefits Fairness Act of 2025</strong></p><p>This bill repeals the shelter deduction cap for the Supplemental Nutrition Assistance Program (SNAP) benefit, thereby allowing a household to deduct all allowable housing expenses (e.g., rent or mortgage, electricity, and water costs) that exceed 50% of a household's income after other deductions when calculating net income to determine SNAP benefits.</p><p>Under current law, the shelter deduction is capped (unless at least one household member is an elderly or disabled individual), and the cap is adjusted annually for inflation. In FY2025, the shelter deduction is capped at $712&nbsp;for households in the contiguous 48 states and the District of Columbia.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -443,7 +448,8 @@
     ],
     "sponsor_bioguides": [
       "M001229"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -454,6 +460,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T20:11:20.682245Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

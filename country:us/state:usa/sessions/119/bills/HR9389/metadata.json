@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Nutrition and diet"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +124,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:58:04.756217Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

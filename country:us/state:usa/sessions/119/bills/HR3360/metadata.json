@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Consumer affairs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Hybrid, electric, and advanced technology vehicles",
+    "Internet, web applications, social media",
+    "Motor vehicles",
+    "Product safety and quality",
+    "Roads and highways",
+    "Technology assessment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Driver Technology and Pedestrian Safety Act of 2025</strong></p><p>This bill directs the Department of Transportation (DOT) to seek to enter into an agreement with the&nbsp;National Academies of Sciences, Engineering, and Medicine to study the effect of driver-controlled technology (e.g., touch screen-based systems) on severe traffic injuries and traffic fatalities. Among other things, the study must address (1) the prevalence and characteristics of touch screen-based systems; and (2) the impact on driver distraction, property damage, severe traffic injuries, and traffic fatalities.</p><p>DOT must submit a report to Congress that includes the findings of the study and publish the report on its public website. Further, DOT must submit recommendations to Congress to (1) reduce severe traffic injuries and traffic fatalities, and (2) collect additional data on the use of touch screen-based systems and smartphones while driving a motor vehicle.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -174,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "M001225"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:08:25.945741Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

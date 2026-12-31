@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Emergency medical services and trauma care",
+    "Health personnel",
+    "Hospital care",
+    "Infectious and parasitic diseases",
+    "Licensing and registrations",
+    "Nursing",
+    "Surgery and anesthesia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the service of Certified Registered Nurse Anesthetists (CRNAs) and encourages participation in National CRNA Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -143,7 +159,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:36Z",
     "text_extraction_latest_update": "2026-12-12T15:39:57.298563Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:36Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:36Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

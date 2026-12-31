@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Broadband Grant Tax Treatment Act</strong></p><p>This bill excludes from gross income (for federal tax purposes) certain grants received for broadband deployment.</p><p>As background, contributions of capital to a corporation generally are not taxable income. However, under an exception enacted in 2017 by the Tax Cuts and Jobs Act, grants from a government or civic organization are not contributions to capital and, thus, treated as taxable income. Prior to the Tax Cuts and Jobs Act, the&nbsp;Internal Revenue Service (IRS) considered certain grants from a government or civic organization&nbsp;contributions of capital and, thus, not taxable income.</p><p>The bill specifically excludes from gross income grants received for broadband deployment from the</p><ul><li>National Telecommunications and Information Administration (NTIA) Broadband Equity, Access, and Deployment Program;</li><li>NTIA State Digital Equity Capacity Grant Program;</li><li>NTIA Digital Equity Competitive Grant Program;</li><li>NTIA Enabling Middle Mile Broadband Infrastructure Program;</li><li>Department of Agriculture ReConnect Program;</li><li>Coronavirus State and Local&nbsp;Fiscal Recovery Funds&nbsp;and the Coronavirus Capital Projects Fund; and</li><li>NTIA Tribal Broadband Connectivity Program and the Broadband Infrastructure Program.</li></ul><p>The bill also requires the IRS to issue guidance on the exclusion from gross income of such grants.</p><p>The bill applies to funds received in tax years ending after March 11, 2023.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:17:41.075512Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Aquaculture",
+    "Aquatic ecology",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government studies and investigations",
+    "Marine and coastal resources, fisheries",
+    "Mining",
+    "Outdoor recreation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -190,7 +200,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +212,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T20:11:51.485096Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

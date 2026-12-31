@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Marriage and family status",
+    "Neurological disorders",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Justice for ALS Veterans Act of 2025</strong></p><p>This bill extends increased dependency and indemnity compensation to the surviving spouse of a veteran who dies from amyotrophic lateral sclerosis (ALS or Lou Gehrig's disease) regardless of how long the veteran had such disease prior to death. Under current law, such compensation is paid for a service-connected disability that was rated totally disabling for a continuous period of at least eight years immediately preceding death.</p><p>For purposes of compensation for a surviving spouse of a veteran who dies from ALS, the spouse must have been married to the veteran for a continuous period of eight years or longer prior to the death of the veteran.</p><p>Additionally, the Department of Veterans Affairs (VA) must report on service-connected disabilities the VA determines should be treated in the same manner as ALS for purposes of dependency and indemnity compensation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -428,7 +437,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -439,6 +449,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:47:41.697069Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

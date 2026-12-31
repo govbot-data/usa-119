@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 475 East FM 1382 in Cedar Hill, Texas, as the \"Eugene Gates Jr. Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001130"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-07T12:28:18Z",
     "text_extraction_latest_update": "2026-12-12T19:44:51.184710Z",
-    "text_extraction_from_logs_update": "2026-10-07T12:28:18Z"
+    "text_extraction_from_logs_update": "2026-10-07T12:28:18Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

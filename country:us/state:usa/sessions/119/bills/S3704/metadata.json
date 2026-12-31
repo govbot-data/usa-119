@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Combating Online Predators Act or the COP Act</strong></p><p>This bill establishes new federal criminal offenses for threatening to distribute a visual depiction of a minor (or person believed to be a minor) engaging in sexually explicit conduct with the intent that the minor (or person believed to be a minor) create or transmit a visual depiction of sexually explicit conduct. (This practice is commonly referred to as <em>sextortion</em>.)&nbsp;The bill also prohibits attempts and conspiracies to commit the offenses.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Combating Online Predators Act"
+      "title": "A bill to amend title 18, United States Code, to prohibit threats to a minor, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend title 18, United States Code, to prohibit threats to a minor, and for other purposes."
+      "title": "Combating Online Predators Act"
     }
   ],
   "other_identifiers": [
@@ -97,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001244"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:12:49.705385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

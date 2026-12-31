@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Supporting Apprenticeship Colleges Act of </strong><strong>2025</strong></p><p>This bill directs the Department of Education to award grants to institutions of higher education that sponsor construction and manufacturing-oriented registered apprenticeship programs for (1) expanding or supporting outreach to high schools, local businesses, local workforce development boards, and apprenticeship intermediaries; and (2) providing advising and support services to students who are enrolled in these apprenticeship programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:44:43.892196Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

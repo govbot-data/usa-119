@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Foreign and international banking",
+    "Judicial procedure and administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Protecting Our Courts from Foreign Manipulation Act</strong></p><p>This bill limits third-party financing of civil litigation by foreign entities in federal courts and establishes related disclosure requirements.</p><p>The bill makes it unlawful for a foreign state or sovereign wealth fund to provide any monetary support for a civil action in which it is not a named party. The bill also makes it unlawful for any party or counsel to receive monetary support for civil litigation from a foreign state or sovereign wealth fund that is not a party.</p><p>The bill also prohibits third-party litigation funding agreements involving money from a foreign state or sovereign wealth fund&nbsp;in which someone other than named parties or counsel of record receives a payment that is contingent on the outcome or proceeds from the civil action or from any matter within a portfolio that includes the civil action.</p><p>The bill requires any party or counsel in a civil action to disclose the name of any foreign person, state, or sovereign wealth fund that has agreed to provide monetary support for the civil action, has a right to receive a payment  contingent upon the outcome of the civil action, or has the right to receive payment that is contingent on proceeds from any matter within a portfolio that includes the civil action.</p><p>The bill also requires parties to produce the agreement creating a contingent right to payment.</p><p>These requirements apply to claims that are pending on or commenced after this bill's date of enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend chapter 111 of title 28, United States Code, to increase transparency and oversight of third-party funding by foreign persons, to prohibit third-party funding by foreign states and sovereign wealth funds, and for other purposes."
+      "title": "Protecting Our Courts from Foreign Manipulation Act of 2025"
     },
     {
       "note": "",
-      "title": "Protecting Our Courts from Foreign Manipulation Act of 2025"
+      "title": "To amend chapter 111 of title 28, United States Code, to increase transparency and oversight of third-party funding by foreign persons, to prohibit third-party funding by foreign states and sovereign wealth funds, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -422,7 +432,8 @@
     ],
     "sponsor_bioguides": [
       "C001118"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -433,6 +444,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:56:54.103019Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

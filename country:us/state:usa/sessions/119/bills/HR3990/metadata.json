@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Disaster Relief Medicaid Act</b></p> <p>This bill establishes a series of programs and requirements relating to Medicaid coverage of individuals affected by a federally declared major disaster, national emergency, or public health emergency.</p> <p>In particular, the bill provides for specific coverage under Medicaid for individuals who meet specified income eligibility standards and were either residents of the impacted area or were employed in the impacted area (and subsequently lost employment). Coverage is effective for two years after the date of the disaster or emergency declaration.</p> <p>State Medicaid programs must provide coverage that is at least as comprehensive as the state's Medicaid coverage and the Medicaid coverage of the individual's home state, as applicable. The bill applies a 100% Federal Medical Assistance Percentage (i.e., federal matching rate) to such coverage and related administrative expenses. </p> <p>The Centers for Medicare &amp; Medicaid Services must contract with a nonprofit to evaluate the impact of the bill's implementation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -114,7 +119,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +131,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:57:11.004938Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

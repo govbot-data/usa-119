@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Family planning and birth control",
+    "Health care costs and insurance",
+    "Health promotion and preventive care",
+    "Hospital care",
+    "Immunology and vaccination",
+    "Prescription drugs",
+    "Veterans' medical care",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -165,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "U000040"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:37:32.226436Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

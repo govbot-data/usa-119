@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Smarter Weather Forecasting for Water Management, Farming, and Ranching Act of 2025</strong></p><p>This bill directs the National Oceanic and Atmospheric Administration (NOAA) to establish pilot projects to support improved subseasonal to seasonal precipitation forecasting for water management in the western United States and for agriculture nationwide. (Under current law, <em>subseasonal</em> means the time range between two weeks and three months, and <em>seasonal</em> means the time range between three months and two years.)</p><p>Specifically, NOAA must establish a pilot project to address challenges to improving forecasting and related product development for water management in the western United States. The project must address, among other items, improvements to operational modeling in mountainous regions and to the forecasting of atmospheric rivers.&nbsp;</p><p>NOAA must also establish a second pilot project to address challenges to improving forecasting and related product development for U.S. agriculture. The project must address, among other items, improvements to operational modeling of warm-season precipitation and to the prediction of certain spring and summer weather patterns. &nbsp;</p><p>Each pilot project must include activities that engage with and leverage the resources of academic institutions and entities within NOAA, and that achieve measurable objectives for operational forecast improvement. NOAA\u2019s authority with respect to these pilot projects expires five years after the bill\u2019s enactment.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:11:21.067718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

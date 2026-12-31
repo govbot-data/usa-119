@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military personnel and dependents",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Gold Star and Surviving Spouse Career Services Act</strong></p><p>This bill expands eligibility for the Disabled Veterans\u2019 Outreach Program to the spouses of certain veterans and members of the Armed Forces. Such program is administered by the Department of Labor and generally provides career and employment services to disabled veterans.</p><p>The bill expands eligibility for the program to spouses of</p><ul><li>persons who died while members of the Armed Forces;</li><li>persons who died of a service-connected disability;</li><li>members of the Armed Forces serving on active duty who, for more than 90 days, are listed as missing in action, captured by a hostile force, or forcibly detained or interned in the line of duty by a foreign government power;</li><li>persons who have a total permanent disability resulting from a service-connected disability; and</li><li>persons who died while an evaluated total disability was in existence.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -260,7 +269,8 @@
     ],
     "sponsor_bioguides": [
       "H001076"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -271,6 +281,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:22:24.251454Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

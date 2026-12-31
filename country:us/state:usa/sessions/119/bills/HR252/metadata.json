@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Contracts and agency",
+    "Europe",
+    "Iran",
+    "Middle East",
+    "Navigation, waterways, harbors",
+    "Russia",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Secure Our Ports Act of 2025</strong></p><p>This bill prohibits owners or operators of certain U.S. maritime transportation facilities from contracting for the lease, ownership, or operation of facilities with enterprises partly or wholly owned by China, Iran, North Korea, or Russia. The covered facilities are located at ports in areas that are subject to enhanced transportation security requirements, including the requirement for an Area Maritime Transportation Security Plan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -305,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -316,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:58:27.963426Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

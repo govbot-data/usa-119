@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Jumpstart on College Act</b></p> <p>This bill directs the Department of Education (ED)&nbsp;to award grants to support early-college high schools and dual- or concurrent-enrollment programs. Specifically, ED must award grants to&nbsp;(1) institutions of higher education in partnership with one or more local educational agencies to assist them in establishing or supporting early-college high schools or dual- or concurrent-enrollment programs, and (2) states to assist them in supporting or establishing these schools or programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:26:56.168604Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

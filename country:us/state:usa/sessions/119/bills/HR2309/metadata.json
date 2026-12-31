@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare and Medicaid Fraud Prevention Act</strong></p><p>This bill provides statutory authority for the requirement that state Medicaid programs check, as part of the provider enrollment and reenrollment process, whether providers are deceased through the Social Security Administration's Death Master File. The bill requires states to continue to check this database on at least a quarterly basis after providers are enrolled.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -159,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "P000608"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:50:16.000403Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

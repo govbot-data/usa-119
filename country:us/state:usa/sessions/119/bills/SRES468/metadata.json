@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Afghanistan",
+    "Asia",
+    "Commemorative events and holidays",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military operations and strategy",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution designates October 26, 2025, as the Day of the Deployed in honor of the deployed members of the Armed Forces and their families.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -142,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:42:32.394646Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

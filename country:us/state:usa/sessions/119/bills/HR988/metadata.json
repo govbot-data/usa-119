@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Illinois",
+    "Social work, volunteer service, charitable organizations",
+    "U.S. history",
+    "Women's rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill moves&nbsp;the National Woman's Relief Corps' place of incorporation and domicile from the District of Columbia to Illinois and moves its principal office in Illinois from Springfield to&nbsp;Murphysboro.</p><p>The National Woman's Relief Corps is a federally chartered corporation whose purposes include (1) perpetuating the memory of the Grand Army of the Republic and those who saved the Union during the Civil War; (2) preserving, and making available for research, documents and records pertaining to the Grand Army of the Republic and its members; and (3) honoring those who have patriotically served the United States in any war.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -259,7 +269,8 @@
     ],
     "sponsor_bioguides": [
       "B001295"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -270,6 +281,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:43:30.021584Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

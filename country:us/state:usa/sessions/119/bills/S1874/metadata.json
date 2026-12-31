@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employment and training programs",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Medical education",
+    "Nursing"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Title VIII Nursing Workforce Reauthorization Act of 2026</strong></p><p>This bill reauthorizes through FY2031, revises, and establishes programs that support recruitment, education, retention, and advanced practices of nurses and nursing school faculty.</p><p>Specifically, the bill reauthorizes programs within the Health Resources and Services Administration that provide grants to support increased enrollment in nursing education (including for individuals from disadvantaged backgrounds), advanced nursing education and specialized training, nurse retention, and enhanced patient care. The bill also reauthorizes programs that support student loan repayment and scholarships for nurses who agree to work at facilities with critical nursing shortages and nursing faculty who work at accredited schools of nursing.</p><p>Also, the bill expands certain grants to include (1) training on the use of new technologies such as telehealth and virtual resources, and (2) care for survivors of sexual assault.&nbsp;</p><ul></ul><p>Additionally, the bill temporarily establishes&nbsp;(1) grants to nursing schools for supplementing the salaries of eligible faculty for a period of up to three years to enhance faculty recruitment and retention, and (2) grants to state agencies, nonprofits, and nursing schools for establishing nursing workforce centers and collecting data regarding the nursing workforce. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -109,7 +120,7 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6776-6779; text of amendment in the nature of a substitute: CR S6778-6779)",
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
       "date": "2026-12-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -406,7 +417,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -417,6 +429,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:45:33.833018Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

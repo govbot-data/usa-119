@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Education programs funding",
+    "Higher education",
+    "Racial and ethnic relations",
+    "School administration"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -105,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:32:12.659324Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

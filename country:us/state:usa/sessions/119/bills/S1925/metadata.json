@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Expanding Access to Diabetes Self-Management Training Act of </strong><strong>2025</strong></p><p>This bill expands Medicare coverage of diabetes outpatient self-management training. </p><p>Specifically, the bill specifies that in addition to physicians, other health care practitioners may also provide such services. It also specifies that coverage includes an initial 10 hours of training until used, as well as an additional 2 hours of training per year. The bill also prohibits the Centers for Medicare &amp; Medicaid Services from limiting training that is deemed medically necessary.&nbsp;</p><p>Additionally, the Center for Medicare and Medicaid Innovation must test a model in which such training is provided virtually and evaluate any effects on costs, services, and health outcomes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:21:30.344803Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

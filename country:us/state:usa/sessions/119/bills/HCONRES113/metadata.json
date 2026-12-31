@@ -6,8 +6,33 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Budget deficits and national debt",
+    "Budget process",
+    "Disability assistance",
+    "Disaster relief and insurance",
+    "Fires",
+    "Forests, forestry, trees",
+    "Fraud offenses and financial crimes",
+    "Health care costs and insurance",
+    "House Committee on Agriculture",
+    "House Committee on Armed Services",
+    "House Committee on House Administration",
+    "House Permanent Select Committee on Intelligence",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Postal service",
+    "Social security and elderly assistance",
+    "U.S. Postal Service",
+    "Unemployment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution establishes the congressional budget for the federal government for FY2027, sets forth budgetary levels for FY2028-FY2036, and provides reconciliation instructions for legislation that increases the deficit.&nbsp;</p><p>The resolution recommends levels and amounts for FY2027-FY2036 for</p><ul><li>federal revenues,</li><li>new budget authority,</li><li>budget outlays,</li><li>deficits (on-budget),</li><li>debt subject to limit,</li><li>debt held by the public, and</li><li>the major functional categories of spending.</li></ul><p>The resolution includes reconciliation instructions that direct the House Agriculture Committee, the House Armed Services Committee, the House Permanent Select Committee on Intelligence, and the House Administration Committee to submit recommendations for legislation that will increase the deficit over FY2027-FY2036 by not more than specified amounts. Each committee must submit the recommendations to the House Budget Committee by September 11, 2026.&nbsp;</p><p>(Under current law, reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.)</p><p>In addition, the resolution establishes a reserve fund that allows certain adjustments to committee allocations and other budgetary levels to accommodate reconciliation legislation.</p><p>Finally, the resolution sets forth budget enforcement procedures that address issues such as</p><ul><li>adjustments to committee allocations and other budgetary levels;</li><li>the budgetary treatment of the discretionary administrative expenses for the Social Security Administration and the U.S. Postal Service;</li><li>emergency spending; and</li><li>additional adjustments for disaster relief, wildfire suppression, health care fraud and abuse control, continuing disability reviews and redeterminations, and reemployment services and eligibility assessments.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -300,7 +325,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -311,6 +337,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T16:00:59.056113Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Congressional oversight",
+    "Currency",
+    "Digital media",
+    "Federal Reserve System",
+    "Financial crises and stabilization",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government studies and investigations",
+    "State and local finance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -364,7 +377,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -375,6 +389,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:30Z",
     "text_extraction_latest_update": "2026-12-12T18:29:51.175288Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:30Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:30Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ending Punitive, Unfair, School-based Harm that is Overt and Unresponsive to Trauma Act of 2025&nbsp;or the Ending PUSHOUT Act of 2025</strong></p><p>This bill requires the Department of Education (ED)&nbsp;to award grants to local educational agencies and nonprofit organizations for the purpose of reducing suspension and expulsion of students (i.e., exclusionary disciplinary practices).</p><p>The bill requires ED&nbsp;to collect data on exclusionary discipline in schools.</p><p>It also establishes a joint task force to end overuse of exclusionary discipline practices, failure to address trauma or other mental health needs, discrimination, or other educational barriers (i.e., school pushout).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Ending Punitive, Unfair, School-based Harm that is Overt and Unresponsive to Trauma Act of 2025"
+      "title": "A bill to reduce exclusionary discipline practices in schools, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to reduce exclusionary discipline practices in schools, and for other purposes."
+      "title": "Ending Punitive, Unfair, School-based Harm that is Overt and Unresponsive to Trauma Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -102,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001288"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -113,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:58:00.581208Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Fraud offenses and financial crimes",
+    "Immigrant health and welfare",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Preserving Integrity in Immigration Benefits Act</strong></p><p>This bill requires the U.S. Citizenship and Immigration Services (USCIS) to review certain approved immigration benefit requests for proper approval. The review must include requests approved during the period starting on January 20, 2021, and ending on the date of enactment of this bill.&nbsp;</p><p>Immigration benefit requests covered by this bill include those conferred during this period to individuals from the following countries: Angola, Afghanistan, Antigua and Barbuda, Benin, Burkina Faso, Burma, Burundi, Chad, the Republic of the Congo, Cote d'Ivoire, Cuba, Dominica, Equatorial Guinea, Eritrea, Gabon, the Gambia, Haiti, Iran, Laos, Libya, Malawi, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Somalia, Sudan, South Sudan, Syria, Tanzania, Togo, Tonga, Turkmenistan, Venezuela, Yemen, Zambia, and Zimbabwe. This also includes individuals traveling using documents issued or endorsed by the Palestinian Authority.</p><p>The bill requires USCIS to report on any findings by September 15, 2026.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +176,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000475"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:15:42.776859Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

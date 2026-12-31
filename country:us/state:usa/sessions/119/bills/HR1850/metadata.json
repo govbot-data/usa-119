@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Continuing Robust and Uninhibited Drilling and Exporting Act or the CRUDE Act</strong></p><p>This bill limits the President's authority to restrict the export of crude oil from the United States.</p><p>Currently, the President may restrict the export of oil for up to a year if</p><ul><li>the President declares a national emergency;</li><li>the restrictions are sanctions or trade restrictions that apply to countries, persons, or organizations for national security reasons; or</li><li>the Department of Commerce, in consultation with the Department of Energy (DOE), finds and reports to the President that the export of U.S. crude oil has caused sustained material oil supply shortages or sustained oil prices significantly above world market levels that have caused or are likely to cause sustained material adverse employment effects.</li></ul><p>However, this bill only allows the President to impose such restrictions if</p><ul><li>the President declares a national emergency based on findings&nbsp;that are jointly issued by Department of Defense, DOE, and Commerce and include the conclusions described above&nbsp;about oil supply shortages or increased oil prices; or&nbsp;</li><li>the restrictions are sanctions or trade restrictions&nbsp;that apply to countries, persons, or organization for national security reasons.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T16:28:14.233111Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

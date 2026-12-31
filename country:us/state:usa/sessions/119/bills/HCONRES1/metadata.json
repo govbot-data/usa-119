@@ -6,8 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution authorizes Congress to assemble at a place outside Washington, DC, during the 119th Congress if the Speaker of the House and the Senate Majority Leader agree that it is in the public interest.&nbsp;The concurrent resolution provides that&nbsp;the Speaker of the House and the Senate Majority Leader shall act jointly after consultation with the House and Senate Minority Leaders.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -122,7 +129,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:51:16.199968Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Food assistance and relief",
+    "Intergovernmental relations",
+    "Low- and moderate-income housing",
+    "Poverty and welfare assistance",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +106,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:23:32.537378Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

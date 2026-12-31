@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Redistricting Reform Act of </strong><strong>2025</strong></p><p>This bill sets forth requirements for congressional redistricting&nbsp;and generally prohibits mid-decade redistricting.</p><p>Specifically, the bill requires that congressional redistricting be conducted in accordance&nbsp;with a plan developed by (1) a state-established independent commission; or (2) if such a commission does not enact a plan, a three-judge panel from a U.S. District Court. This requirement does not apply to a state that has a plan developed and approved by an independent redistricting commission that complies with specified requirements.</p><p>The bill outlines the criteria for a redistricting plan, including that congressional districts must be drawn to (1) ensure the practical ability of a protected group to participate in the political process, nominate candidates, and elect representatives of choice; and (2) represent communities of interest and neighborhoods.</p><p>Additionally, the bill prohibits the use of a redistricting plan that was drawn with the intent (or has the effect of) materially favoring or disfavoring any political party.</p><p>Further, the bill establishes the requirements for appointing members to a state-established independent redistricting commission, including diversity requirements. The Government Accountability Office must report on the extent to which these commissions meet the diversity requirements.</p><p>The bill includes a provision to prevent states from redistricting more than once following an apportionment (i.e., mid-decade redistricting).</p><p>The bill also directs the Election Assistance Commission to make payments to states to carry out congressional redistricting.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -636,7 +641,8 @@
     ],
     "sponsor_bioguides": [
       "L000397"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -647,6 +653,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:15:01.144138Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

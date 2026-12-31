@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Coordination and Access to Resources Equitably for Youth Act or the Improving CARE for Youth Act</strong></p><p>This bill prohibits state Medicaid programs from denying coverage for primary care, substance use disorder, and mental health services that are furnished on the same day at the same office, clinic, or other outpatient facility (including via telehealth).&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XIX of the Social Security Act to ensure Medicaid coverage of mental health services or substance use disorder services and primary care services furnished on the same day."
+      "title": "Improving Coordination and Access to Resources Equitably for Youth Act"
     },
     {
       "note": "",
-      "title": "Improving Coordination and Access to Resources Equitably for Youth Act"
+      "title": "To amend title XIX of the Social Security Act to ensure Medicaid coverage of mental health services or substance use disorder services and primary care services furnished on the same day."
     }
   ],
   "other_identifiers": [
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:15Z",
     "text_extraction_latest_update": "2026-12-12T15:33:22.860148Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

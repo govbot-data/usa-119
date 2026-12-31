@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Care Extenders and Improvement Act</strong></p><p>This bill extends a variety of health care programs and requirements, including those relating to Medicaid, Medicare, and public health. It also establishes requirements to increase transparency regarding certain health care services and to address public health issues.&nbsp;</p><p>The bill extends several programs and requirements through December 31, 2027, including</p><ul><li>an increased Medicaid federal matching rate for Puerto Rico,</li><li>increased payments under the Medicare physician fee schedule,</li><li>the Medicare-Dependent Hospital Program,</li><li>the Community Health Center Fund and the National Health Service Corps, and</li><li>the Special Diabetes Program for Type I Diabetes and the Special Diabetes Program for Indians.</li></ul><p>It also&nbsp;extends many programs that address public health threats and other emergencies through December 31, 2028 (e.g., the National Disaster Medical System) and establishes new programs relating to these situations (e.g.,&nbsp;regional biocontainment laboratories).</p><p>The bill also establishes several other new programs and requirements, including</p><ul><li>standards relating to prior authorization processes under Medicare Advantage plans;</li><li>requirements for infant formula manufacturers and the Food and Drug Administration following the discovery of contaminated, adulterated, or misbranded infant formula;</li><li>requirements for hospitals and insurers to publicly disclose certain information about health care costs; and&nbsp;</li><li>adding xylazine (also known as&nbsp;<em>tranq</em>) to schedule III of the Controlled Substances Act.&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide for the extension of certain health care provisions, and for other purposes."
+      "title": "Pandemic and All-Hazards Preparedness and Response Act of 2026"
     },
     {
       "note": "",
-      "title": "Pandemic and All-Hazards Preparedness and Response Act of 2026"
+      "title": "To provide for the extension of certain health care provisions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -145,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "G000558"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:08Z",
     "text_extraction_latest_update": "2026-12-12T18:47:02.492010Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

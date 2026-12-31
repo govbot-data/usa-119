@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mortgage Rate Reduction Act</strong></p><p>This bill authorizes the federal guarantee, or insurance, of certain second mortgages. Specifically, this applies to properties with a first mortgage guaranteed by the Federal Housing Administration (FHA) or the Department of Veterans Affairs (VA). For a second mortgage to qualify, the first mortgage on the property must be guaranteed under the same authority.</p><p>The bill also requires the publication of mortgage guarantee information by&nbsp;the FHA, VA, and Department of Agriculture. For each mortgage guaranteed, these agencies must publish the address of the property and the date of the loan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000579"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:21:32.821598Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

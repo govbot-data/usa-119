@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Right to FDA-Approved Medicines Act</strong></p><p>This bill sets out statutory protections for an individual's right to access and a health care provider's right to provide medicines (i.e., drugs and biological products) approved by the Food and&nbsp;Drug Administration (FDA).<em></em></p><p>Generally, the bill prohibits measures that single out and impede access to FDA-approved medicines and related information. However, a party may defend against a claim that a measure violates the bill's prohibitions by demonstrating, through clear and convincing evidence, that the measure significantly advances access to FDA-approved medicines&nbsp;and such access cannot be advanced through less restrictive means. The bill also specifies that the prohibition preempts inconsistent state and local laws and applies in spite of other federal laws, including the Religious Freedom Restoration Act of 1993.</p><p>The Department of Justice, individuals, or health care providers may bring a lawsuit to enforce this bill, and states are not immune from suits for violations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -360,7 +365,8 @@
     ],
     "sponsor_bioguides": [
       "R000305"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -371,6 +377,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:48:37.201259Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

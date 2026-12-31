@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Small Business Cybersecurity Assistance Evaluation Act of 2026</strong></p><p>This bill requires the Government Accountability Office to study current federal cybersecurity initiatives, programs, resources, tools, and services that assist small businesses to identify and prepare for cybersecurity threats and vulnerabilities.</p><p>The study must include information about the most common cyberattacks affecting small businesses and&nbsp;recommendations for improving the effectiveness, awareness, and coordination of federal cybersecurity initiatives and programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S001150"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T19:20:58.857383Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

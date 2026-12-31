@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Kentucky",
+    "Land transfers",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h3286_rh_xml.pdf\">draft bill&nbsp;text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Mammoth Cave National Park Boundary Adjustment Act of 2026</strong></p><p>This bill authorizes the National Park Service (NPS) to expand the&nbsp;boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for&nbsp;the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>Mammoth Cave National Park Boundary Adjustment Act of 2026</strong></p><p>This bill authorizes the National Park Service (NPS) to expand the&nbsp;boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for&nbsp;the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -401,7 +415,8 @@
     ],
     "sponsor_bioguides": [
       "G000558"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -412,6 +427,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:10Z",
     "text_extraction_latest_update": "2026-12-25T12:52:51.036805Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

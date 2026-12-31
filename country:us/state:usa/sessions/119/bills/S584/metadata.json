@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Tax Fairness for Survivors Act&nbsp;</strong></p><p>This bill excludes certain payments related to sexual assault or sexual harassment claims from gross income for federal tax purposes.</p><p>Specifically, the bill excludes from gross income amounts received by an individual from a judgment, award, or settlement of a claim (including backpay, frontpay, punitive damages, attorney\u2019s fees, or any payments made to release, resolve, or settle a claim) related to sexual harassment or a nonconsensual sexual act or sexual contact. Further, under the bill, such amounts are not wages or compensation and, thus, not subject to certain payroll taxes (Social Security, railroad retirement, and unemployment insurance).</p><p>Under current law, amounts received from a judgment, award or settlement of a claim may be excluded from gross income if attributable to a personal physical injury or physical sickness. However, under current law, compensatory and other amounts received from a judgment, award or settlement unrelated to a personal physical injury or physical sickness generally are included in gross income. (Some exceptions apply.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:38:33.813810Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

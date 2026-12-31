@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Police Officers Protecting Children Act</b></p> <p>This bill specifies that certain active and retired law enforcement officers who are authorized to carry concealed firearms are not subject to the federal prohibition on possessing (or discharging) a firearm in a school zone.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "W000814"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:30:52.436733Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

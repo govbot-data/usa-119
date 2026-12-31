@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Historic sites and heritage areas",
+    "Internet and video services",
+    "Internet, web applications, social media",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Proportional Reviews for Broadband Deployment Act</strong></p><p>This bill excludes certain requests to modify an existing wireless tower or base station&nbsp;from specified environmental and historic preservation review requirements. Specifically, the bill applies to&nbsp;certain requests to modify an existing wireless tower or base station by collocating, removing, or replacing transmission equipment.</p><p>In particular, the bill specifies that such projects are not considered <em>major federal&nbsp;actions</em> under the National Environmental Policy Act of 1969 or <em>undertakings</em> under the National Historic Preservation Act. This excludes the projects from relevant reviews required under those acts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide that an eligible facilities request under section 6409(a) of the Middle Class Tax Relief and Job Creation Act of 2012 is not subject to requirements to prepare certain environmental or historical preservation reviews."
+      "title": "Proportional Reviews for Broadband Deployment Act"
     },
     {
       "note": "",
-      "title": "Proportional Reviews for Broadband Deployment Act"
+      "title": "To provide that an eligible facilities request under section 6409(a) of the Middle Class Tax Relief and Job Creation Act of 2012 is not subject to requirements to prepare certain environmental or historical preservation reviews."
     }
   ],
   "other_identifiers": [
@@ -333,7 +345,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -344,6 +357,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:04:21.417003Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

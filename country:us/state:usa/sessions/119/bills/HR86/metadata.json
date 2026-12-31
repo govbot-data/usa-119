@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Labor",
+    "Executive agency funding and structure",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Nullify Occupational Safety and Health Administration Act or the NOSHA Act</strong></p><p>This bill abolishes the Occupational Safety and Health Administration (OSHA) and its functions. OSHA, which is part of the Department of Labor, sets and enforces workplace safety and health standards and provides related training, outreach, education, and assistance.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Nullify Occupational Safety and Health Administration Act"
+      "title": "To abolish the Occupational Safety and Health Administration, and for other purposes."
     },
     {
       "note": "",
-      "title": "To abolish the Occupational Safety and Health Administration, and for other purposes."
+      "title": "Nullify Occupational Safety and Health Administration Act"
     }
   ],
   "other_identifiers": [
@@ -104,7 +113,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:44:20.064974Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

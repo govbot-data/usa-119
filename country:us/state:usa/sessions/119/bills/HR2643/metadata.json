@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Caribbean area",
+    "Congressional oversight",
+    "Criminal procedure and sentencing",
+    "Foreign aid and international relief",
+    "Foreign property",
+    "Haiti",
+    "Organized crime",
+    "Political parties and affiliation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Rule of law and government transparency",
+    "Sanctions",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Haiti Criminal Collusion Transparency Act of 2025</strong></p><p>This bill requires the President to impose visa- and property-blocking sanctions on foreign individuals and entities that are involved in or have direct ties to prominent criminal gangs in Haiti.</p><p>Specifically, the Department of State must periodically report to Congress on the ties between criminal gangs and political and economic elites in Haiti. The report must list (1) prominent criminal gangs in Haiti and the leaders thereof, and (2) Haitian political and economic elites who have direct links to criminal gangs and any organizations or entities controlled by these individuals. The President must impose sanctions on listed individuals and entities.</p><p>Under the bill, the term <em>economic elites</em> means board members, officers, and executives of groups, corporations, or other entities that exert substantial influence or control over Haiti\u2019s economy, infrastructure, or particular industries. <em>Political elites</em> means current and former government officials and their high-level staff and political party or committee leaders.</p><p>The bill also applies civil and criminal penalties to persons that violate, attempt to violate, conspire to violate, or cause a violation of the regulations promulgated to carry out such sanctions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -307,7 +325,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -318,6 +337,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:38:58.511856Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

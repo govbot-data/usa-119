@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Electric power generation and transmission",
+    "Energy prices",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Affordable Innovation for the Grid Act</strong></p><p>This bill directs the Department of Energy to assess and report on the use of artificial intelligence and high-performance computing technologies to enhance the capacity, reliable operation, and operational efficiency of the bulk-power system.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -356,7 +370,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -367,6 +382,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:27Z",
     "text_extraction_latest_update": "2026-12-12T18:06:50.258881Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:27Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:27Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

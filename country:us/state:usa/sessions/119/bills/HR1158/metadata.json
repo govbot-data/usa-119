@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Freedom First Lend&nbsp;Lease Act </strong></p><p>This bill temporarily waives certain requirements related to the President's authority to lend or lease defense articles if the defense articles are intended for Ukraine's government or the governments of other Eastern European countries affected by Russia's invasion of Ukraine.</p><p>For FY2026 and FY2027, an agreement to lend or lease defense articles under this bill shall not be subject to certain requirements and provisions that typically apply to such lend-lease agreements, including a requirement that generally prohibits a loan or lease period from exceeding five years.</p><p>The President must establish expedited procedures to ensure the timely delivery of defense articles loaned or leased to Ukraine under this bill.&nbsp;Laws concerning the return of, reimbursement, and repayment for defense articles loaned or leased to foreign governments shall apply to any loan or lease to Ukraine.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:37:39.130561Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

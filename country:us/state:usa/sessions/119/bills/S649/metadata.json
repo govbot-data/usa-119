@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "National Guard and reserves",
+    "Student aid and college costs",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Guard and Reserve GI Bill Parity Act of 2025</strong></p><p>This bill expands eligibility for Post-9/11 educational assistance for members of the reserve components of the Armed Forces and members of the National Guard. Specifically, the bill expands the types of activities that count towards Post-9/11 GI Bill eligibility to include active duty, inactive-duty training, annual training duty, and full-time National Guard duty or active duty. (Generally, under current law, only federal active duty counts towards educational assistance eligibility.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +199,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +211,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:39:21.468863Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair and Open Competition Act of 2025 </strong><strong>or the FOCA Act of 2025</strong></p><p>This bill requires that federal contracts for construction projects neither require nor prohibit a bidder, offeror, contractor, or subcontractor from entering into agreements with one or more labor organizations with respect to such projects or related projects.</p><p>Under the bill, the&nbsp;controlling documents for federal construction contracts (such as bid specifications and project agreements) may not require or prohibit a bidder, offeror, contractor, or subcontractor from entering into or adhering to such labor agreements. Additionally, the controlling documents may not discriminate against or give preference to a bidder, offeror, contractor, or subcontractor who signs or refuses to sign such a labor agreement.</p><p>These requirements also apply to any (1) construction manager acting on behalf of the federal government with respect to such contract, (2) recipient of a federal grant or financial assistance for construction projects or construction manager acting on the recipient's behalf, and (3) party to a federal cooperative agreement for construction projects or construction managers acting on the party's behalf.</p><p>An agency may exempt a project from this prohibition to avert an imminent threat to public health or safety or to serve the national security.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1063,7 +1068,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1074,6 +1080,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:41:34.746193Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

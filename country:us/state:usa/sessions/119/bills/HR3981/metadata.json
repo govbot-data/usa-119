@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill grants a federal charter to the Veterans Association of Real Estate Professionals, which is a nonprofit organization that provides housing counseling to veterans and active members of the Armed Forces. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -193,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "L000590"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:49:38.642034Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

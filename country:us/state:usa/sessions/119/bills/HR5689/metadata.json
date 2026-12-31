@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Shutdown Guidance for Financial Institutions Act </strong></p><p>This bill directs financial regulators\u2014including the Federal Reserve Board, the Consumer Financial Protection Bureau, the Office of the Comptroller of the Currency, the Federal Deposit Insurance Corporation, and the National Credit Union Administration\u2014to jointly issue guidance relating to a government shutdown.</p><p>Specifically, financial regulators must issue guidance encouraging financial institutions to</p><ul><li>work with consumers and businesses affected by a shutdown,</li><li>recognize that consumers and businesses affected by a shutdown may lose access to credit and face temporary hardship in making payments on debts,</li><li>consider efforts to modify terms on existing loans or extend new credit to assist consumers and businesses affected by a shutdown, and</li><li>take steps to prevent adverse credit information from being reported in a manner that harms consumers affected by a shutdown.</li></ul><p>In addition, financial regulators must jointly issue a press release to notify financial institutions, consumers, and businesses&nbsp;of this guidance in the event of a government shutdown.</p><p>Financial regulators must also complete a report after a government shutdown regarding the guidance's effectiveness and update the guidance if any shortcoming are identified in the report.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -303,7 +308,8 @@
     ],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -314,6 +320,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:41:29.880896Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

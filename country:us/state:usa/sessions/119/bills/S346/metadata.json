@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Civil actions and liability",
+    "Intergovernmental relations",
+    "Legal fees and court costs",
+    "Motor vehicles",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Knife Owners\u2019 Protection Act of 2025</strong></p><p>This bill permits an individual to transport a knife between two places (e.g., states) where knife possession, carry, or transport is legal. The knife must be transported in&nbsp;compliance with the bill's&nbsp;accessibility and secure storage requirements, unless it is an emergency knife or tool designed to cut seat belts.</p><p>An individual who is transporting a knife in compliance with this bill may not be arrested or detained for a knife violation unless there is probable cause to believe the individual failed to comply with the accessibility or&nbsp;secure storage requirements. An individual may assert compliance with this bill as a claim or defense in any civil or criminal proceeding.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:37:43.427586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Hospital care",
+    "Prescription drugs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Public Health Service Act to provide for hospital and insurer price transparency."
+      "title": "Health Care Prices Revealed and Information to Consumers Explained Transparency Act"
     },
     {
       "note": "",
-      "title": "Health Care Prices Revealed and Information to Consumers Explained Transparency Act"
+      "title": "To amend the Public Health Service Act to provide for hospital and insurer price transparency."
     }
   ],
   "other_identifiers": [
@@ -93,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T20:06:27.531899Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

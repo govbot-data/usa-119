@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Colorado",
+    "Ecology",
+    "Environmental assessment, monitoring, research",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Government information and archives",
+    "Indian lands and resources rights",
+    "Intergovernmental relations",
+    "Land transfers",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Parks, recreation areas, trails",
+    "Roads and highways",
+    "Watersheds",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:59:31.442447Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

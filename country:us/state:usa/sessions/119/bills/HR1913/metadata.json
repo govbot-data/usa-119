@@ -7,11 +7,16 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Blocking Lawless Open Border Cities and States Act of 2025 or the BLOC Act</strong></p><p>This bill prohibits federal funding of certain infrastructure and transportation projects in jurisdictions that do not require federal notification prior to release from custody of a&nbsp;non-U.S. national (<em>alien</em> under federal law) who is not lawfully present.</p><p>Specifically, the Department of Transportation is prohibited from providing funds for infrastructure projects, including for highway construction, to a political subdivision of a state that does not have certain statutory requirements or other practices in place a year after enactment of this bill. Political subdivisions of a state must require entities of the political subdivision to notify the Department of Homeland Security (DHS) 48 hours prior to releasing from custody an individual determined to be not lawfully present in the United States if DHS has notified the entity of the status of the individual and the individual has been in custody for at least 48 hours.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 23, United States Code, to limit certain Federal funding to States that do not have a process to notify the Secretary of Homeland Security of the release from custody or detainment certain aliens under certain circumstances, and for other purposes."
+      "title": "Act of 2025"
     },
     {
       "note": "",
@@ -19,7 +24,7 @@
     },
     {
       "note": "",
-      "title": "Act of 2025"
+      "title": "To amend title 23, United States Code, to limit certain Federal funding to States that do not have a process to notify the Secretary of Homeland Security of the release from custody or detainment certain aliens under certain circumstances, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -113,7 +118,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001137"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:38:28.328099Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

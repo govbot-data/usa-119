@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Fraud offenses and financial crimes",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bonuses for Cost-Cutters Act of&nbsp;</strong><strong>2025</strong></p><p>This bill expands the awards program for cost-saving identifications by federal employees of fraud, waste, or mismanagement to include identifications of certain operational expenses that are wasteful (i.e., that are identified as wasteful by an employee and that an agency determines are not required for the purposes for which the amounts were made available). An agency must propose any identified wasteful expenses for rescission.</p><p>The bill also doubles the maximum cash award that may be made under the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -262,7 +271,8 @@
     ],
     "sponsor_bioguides": [
       "F000459"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -273,6 +283,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:44:30.655233Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

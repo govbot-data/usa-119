@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Government information and archives",
+    "Mammals",
+    "North Dakota",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Theodore Roosevelt National Park Wild Horses Protection Act</strong></p><p>This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota. Interior must develop a management plan to protect the horses while ensuring that the natural resources within the park are not adversely impacted.</p><p>The bill also prohibits Interior from removing horses from the park unless the removal is (1) to maintain a genetically diverse herd of horses, (2) in the case of an emergency, or (3) to protect public health and safety.</p><p>Interior must annually monitor, assess, and publish findings regarding the population, structure, and health of the horses in the park.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -283,6 +294,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:38Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:46Z"
+      }
     }
   ],
   "sponsorships": [
@@ -419,7 +442,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -428,8 +452,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:38Z",
+    "logs_latest_update": "2026-12-31T13:57:46Z",
     "text_extraction_latest_update": "2026-12-22T13:22:13.318249Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crime victims",
+    "Employee benefits and pensions",
+    "Fraud offenses and financial crimes",
+    "Income tax deductions"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tax Relief for Fraud Victims Act</strong></p><p>This bill expands the federal tax deduction for personal casualty and theft losses by eliminating certain limits, including the requirement that such losses arise from certain disasters. The bill also extends the tax refund deadline and modifies certain retirement plan rules related to certain fraud losses.</p><p>The bill repeals the limit on the federal tax deduction for personal casualty losses (not attributable to a trade, business, or transaction entered into for profit) that&nbsp;allows&nbsp;such losses only if arising from a federal&nbsp;or state declared disaster or to the extent that such losses offset personal casualty gains.</p><p>The bill&nbsp;allows taxpayers to elect to claim a tax deduction for losses arising from a theft involving fraud, deceit, or misrepresentation in the tax year such losses occur (rather than in the tax year discovered). Further, the bill extends the deadline for a refund claim related to a tax deduction for such losses to no less than one year after the date on which the losses are discovered and eliminates certain restrictions on the amount of such refund.</p><p>For early distributions from a qualified retirement plan arising from a theft loss involving fraud, deceit, or misrepresentation for which a tax deduction is allowed, the bill</p><ul><li>waives the 10% penalty,</li><li>extends the deadline for filing a refund claim and eliminates certain restrictions on the amount of such refund, and</li><li>allows one year (beginning on the day after the theft loss is discovered) to repay such early distributions.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -270,7 +280,8 @@
     ],
     "sponsor_bioguides": [
       "M001222"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +292,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:34Z",
     "text_extraction_latest_update": "2026-12-12T17:16:13.422554Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:34Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:34Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

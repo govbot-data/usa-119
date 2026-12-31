@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Educational facilities and institutions",
+    "Higher education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution recognizes the significance of Community College Month in April 2025 as an opportunity to celebrate U.S. community colleges.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -239,7 +248,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -250,6 +260,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:38Z",
     "text_extraction_latest_update": "2026-12-22T13:19:24.715065Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

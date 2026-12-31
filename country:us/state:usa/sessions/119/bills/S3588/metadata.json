@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug therapy",
+    "Drug, alcohol, tobacco use",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Health technology, devices, supplies",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>School Access to Naloxone Act of 2026</strong></p><p>This bill authorizes grants for expanding access to drugs or devices to treat opioid overdoses (e.g., naloxone) in elementary and secondary schools.</p><p>The Department of Health and Human Services may award the grants to states, Indian tribes, and localities. To receive a grant, recipients must certify that schools in their jurisdictions will stock the drugs and devices and have trained staff on premises during operating hours to administer them.</p><p>Additionally, the attorney general of the recipient's state must certify that trained staff are covered by state civil liability protections for individuals who administer aid in an emergency (commonly known as Good Samaritan laws).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -163,7 +175,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -174,6 +187,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:48:58.682098Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

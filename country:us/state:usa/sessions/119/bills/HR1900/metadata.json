@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Corporate finance and management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bank Failure Prevention Act of 2025</strong></p><p>This bill revises the Federal Reserve Board\u2019s review process of merger and acquisition applications for bank holding companies.</p><p>Specifically, the board must notify the applicant within a certain time period regarding whether the application is complete or if additional information is required. The board must grant or deny such an application no later than 90 days after submission, regardless of whether the application was deemed complete. (Currently, the board must grant or deny an application no later than 90 days after receipt of a complete application.)</p><p>In addition, the board is prohibited from basing such application determinations on information provided by third parties.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +199,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +211,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:36:55.016592Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

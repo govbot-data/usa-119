@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Constitution and constitutional amendments",
+    "Judges",
+    "Supreme Court"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution proposes a constitutional amendment requiring the Supreme Court to consist of nine Justices. </p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1083,7 +1092,8 @@
     ],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1094,6 +1104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:04:53.131128Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

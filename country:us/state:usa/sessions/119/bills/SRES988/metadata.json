@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Military facilities and property",
+    "Military history",
+    "Missouri"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -88,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:07Z",
     "text_extraction_latest_update": "2026-12-12T15:55:45.966873Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:07Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:07Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

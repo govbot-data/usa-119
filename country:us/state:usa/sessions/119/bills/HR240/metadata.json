@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Labor standards",
+    "State and local government operations",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Local Farms Act</strong></p><p>This bill provides that the Fair Labor Standards Act (FLSA) preempts any state law that establishes a maximum workweek (i.e., the maximum number of hours an employee is permitted to work without receiving overtime pay) of less than 60 hours for agricultural employees. </p><p>Under the FLSA, agricultural employees are generally exempt from&nbsp;federal overtime requirements.&nbsp;However, federal overtime requirements currently do not preempt state&nbsp;laws that provide greater protections to employees.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -128,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:18:58.232744Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

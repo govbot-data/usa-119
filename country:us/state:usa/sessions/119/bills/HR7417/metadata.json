@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Congressional oversight",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -441,7 +447,8 @@
     ],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -452,6 +459,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:36:16.243266Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Presidents and presidential powers, Vice Presidents",
+    "War and emergency powers"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed House",
+      "abstract": "<p>This joint resolution terminates the national emergency declared by President Donald J. Trump on February 1, 2025, in <a href=\"https://www.govinfo.gov/content/pkg/FR-2025-02-07/pdf/2025-02406.pdf\">Executive Order 14193</a>.&nbsp;</p><p>The order (1) expanded the previously declared national emergency regarding border security to include the U.S.-Canada border, and (2) imposed an additional 25% tariff on most imports from Canada (except for Canadian energy or energy resources, which have an additional 10% tariff).</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -317,7 +326,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -328,6 +338,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:12:32.845405Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

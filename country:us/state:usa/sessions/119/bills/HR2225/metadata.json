@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business investment and capital",
+    "Financial services and investments",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Access to Small Business Investor Capital Act </strong></p><p>This bill allows a registered investment company to exclude from the calculation of acquired fund fees and expenses those incurred indirectly from investment in a business development company. <em>Acquired fund fees and expenses</em> is a required line item on a fund's fee schedule that provides the operating expenses of the fund.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -512,7 +521,8 @@
     ],
     "sponsor_bioguides": [
       "S000344"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -523,6 +533,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:51:36.696806Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

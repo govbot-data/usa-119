@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Central Intelligence Agency (CIA)",
+    "Congressional operations and organization",
+    "Elections, voting, political campaign regulation",
+    "Homeland security",
+    "Intelligence activities, surveillance, classified information",
+    "Voting rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes technical amendments to various titles of the<em> U.S. Code</em> to reflect reclassification of provisions of Title 2 (The Congress), Title 50 (War And National Defense), and Title 52 (Voting And Elections). (Reclassification is the transfer of provisions from one place in the code to another.)&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -156,7 +169,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6840-6841)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -228,7 +241,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000606"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -239,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:26Z",
     "text_extraction_latest_update": "2026-12-29T14:46:08.255783Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:26Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:26Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

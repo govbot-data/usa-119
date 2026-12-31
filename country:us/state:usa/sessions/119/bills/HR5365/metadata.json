@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Eliminating Needless Administrative Barriers Lessening Efficiency for Conservation Act of 2025 or the ENABLE Conservation Act of 2025 </strong></p><p>This bill amends the continuous enrollment procedure for the Conservation Reserve Program (CRP) of the Farm Service Agency to permanently allow the continous enrollment of land under the State Acres for Wildlife Enhancement (SAFE) initiative and allow an acreage cap to be waived.  CRP is a land conservation program that provides an annual rental payment to farmers in exchange for removing environmentally sensitive land from agricultural production and planting species that will improve environmental health and quality.</p><p>The bill permanently allows producers to use the continuous enrollment procedure for land that will be enrolled under the SAFE initiative.&nbsp;(The SAFE initiative restores habitats to meet high-priority state wildlife conservation goals.)</p><p>The bill also allows the Department of Agriculture to grant a waiver to exclude acreage enrolled under the continuous enrollment procedure from a cap that limits the amount of cropland in a county that is permitted to be enrolled in CRP. The government of the county involved must concur with the waiver for it to be granted.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Eliminating Needless Administrative Barriers Lessening Efficiency for Conservation Act of 2025"
+      "title": "To amend the Food Security Act of 1985 with respect to the conservation reserve program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Food Security Act of 1985 with respect to the conservation reserve program, and for other purposes."
+      "title": "Eliminating Needless Administrative Barriers Lessening Efficiency for Conservation Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -122,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "S001216"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:36.456080Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

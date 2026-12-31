@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Disaster Assistance </strong><strong>Fairness Act</strong></p><p>This bill makes common interest communities, such as housing cooperatives (co-ops) and condominiums, and manufactured housing communities eligible for the same assistance from the Federal Emergency Management Agency (FEMA) as other homeowners.</p><p>Specifically, the bill</p><ul><li>adds definitions of <em>residential common interest community, condominium, housing cooperative, </em>and<em> manufactured housing community</em> to the Robert T. Stafford Disaster Relief and Emergency Assistance Act;</li><li>requires FEMA to issue rules for the removal of debris or wreckage from real estate owned by a residential common interest community,&nbsp;condominium, co-op, or manufactured housing community resulting from a major disaster and deems such removal to be in the public interest when a state or local government determines in writing that such debris or wreckage constitutes a threat to life, public health or safety, or the economic recovery of such community; and</li><li>provides for the repair of essential common elements of a condominium, co-op, or manufactured housing community damaged&nbsp;by a disaster under FEMA's Individuals and Households Program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -190,7 +195,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +207,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:22:42.691057Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

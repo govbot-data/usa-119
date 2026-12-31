@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Fraud offenses and financial crimes",
+    "Government Accountability Office (GAO)",
+    "Government ethics and transparency, public corruption",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Government Audit and Accountability of Federally Funded State-Administered Programs Act</strong></p><p>This bill requires the Government Accountability Office to report on federally funded state-administered programs (including programs subject to federal single audit requirements)&nbsp;that are at high risk for waste, fraud, and abuse.</p><p>Specifically, the report must</p><ul><li>identify program areas and administrative practices that make such programs systematically vulnerable to waste, fraud, and abuse;</li><li>assess best practices that strengthen the administration of federally funded programs and prevent such vulnerabilities;</li><li>identify federal tools, resources, and assistance to address vulnerability patterns; and</li><li>include recommendations for addressing high-risk program areas and administrative practices.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -241,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "K000389"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -252,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:42:17.979382Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

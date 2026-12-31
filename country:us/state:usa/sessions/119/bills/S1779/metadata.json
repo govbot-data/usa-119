@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Air quality",
+    "Railroads",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Clean Air Act to prohibit State standards relating to the control of emissions from existing locomotives and engines used in locomotives, and for other purposes."
+      "title": "Lifting Overburdensome Commerce Obstructions and Motives Act"
     },
     {
       "note": "",
-      "title": "Lifting Overburdensome Commerce Obstructions and Motives Act"
+      "title": "A bill to amend the Clean Air Act to prohibit State standards relating to the control of emissions from existing locomotives and engines used in locomotives, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -269,7 +273,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -280,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:54:48.717941Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

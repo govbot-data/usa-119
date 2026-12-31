@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Scientific Integrity Act</strong></p><p>This bill requires each federal agency that funds, conducts, or oversees scientific research to adopt and enforce a scientific integrity policy. </p><p>Under the bill, among other parameters,&nbsp;such policies must (1)&nbsp;ensure that scientific conclusions are not based on political considerations, (2)&nbsp;prohibit the suppression or alteration of findings, and (3)&nbsp;permit researchers to disseminate their findings and engage with the scientific community as appropriate. Scientific integrity policies must also include a mechanism through which stakeholders may report violations of the policy.&nbsp;</p><p>Agencies are required to submit their scientific integrity policies to the Office of Science and Technology Policy (OSTP) for approval. Approved policies must be made&nbsp;public, submitted to Congress, and periodically updated. Agencies may use their existing policies provided they satisfy the requirements of the bill. The Government Accountability Office must review implementation of the policies.&nbsp;</p><p>Each agency is also required to (1) appoint a Scientific Integrity Officer, (2) establish a process for dispute resolution consistent with the scientific integrity policy, and (3) establish a specified training program for current and new employees.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1385,7 +1390,8 @@
     ],
     "sponsor_bioguides": [
       "T000469"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1396,6 +1402,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:59:33.872522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

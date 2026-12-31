@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "International monetary system and foreign exchange",
+    "International organizations and cooperation",
+    "Multilateral development programs",
+    "Rule of law and government transparency",
+    "Sovereignty, recognition, national governance and status",
+    "Taiwan",
+    "Travel and tourism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Taiwan Non-Discrimination Act of 2025</strong></p><p>This bill requires actions to support Taiwan's participation in the International Monetary Fund (IMF).</p><p>The U.S. Governor of the IMF must advocate for (1) Taiwan's admission into the IMF as a member, to the extent Taiwan seeks to be a member; (2) Taiwan's participation in the IMF's regular surveillance activities relating to Taiwan's economic and financial policies; (3) employment opportunities at the IMF for Taiwan nationals; and (4) Taiwan's ability to receive IMF technical assistance and training.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -315,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:42:52.102964Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

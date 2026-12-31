@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Caribbean area",
+    "Foreign labor",
+    "Haiti",
+    "Immigration status and procedures"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill directs the Department of Homeland Security to designate Haiti for temporary protected status (TPS) for 18 months beginning August 3, 2025. (Eligible nationals&nbsp;of a TPS-designated country&nbsp;may obtain employment authorization, may not be detained on the basis of their immigration status, and are not subject to removal while they retain TPS.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -314,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "G000602"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -325,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:58:59.608105Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

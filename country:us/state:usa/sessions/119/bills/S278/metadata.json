@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "Internet, web applications, social media",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Kids Off Social Media Act</strong></p><p>This bill limits children\u2019s access to social media platforms and requires both platforms and schools to implement certain restrictions on children\u2019s social media usage.&nbsp;</p><p>Specifically, the bill prohibits social media platforms from knowingly allowing children under the age of 13 to create or maintain accounts. Platforms must delete existing accounts held by children and any personal data collected from child users. Platforms are also generally prohibited from using automated systems to suggest or promote content based on personal data collected from users under the age of 17. The bill directs the Federal Trade Commission to enforce these provisions. States may also bring civil actions against platforms whose violations of these provisions have adversely affected their residents.&nbsp;</p><p>Further, as a condition of receiving discounted telecommunications service under the Schools and Libraries Universal Service Support (E-Rate) program, schools must enforce policies preventing the use of E-Rate-supported services, networks, and devices to access social media, and must use blocking or filtering technology to prevent such access. Schools that do not make a good faith effort to comply and correct known violations are required to reimburse any E-Rate support they received for the applicable period.&nbsp;Schools must also submit copies of their internet safety policies to the Federal Communications Commission for publication.&nbsp;</p><p>Under the bill, <em>social media platforms</em> are defined as public-facing sites that function primarily as forums for user-generated content. Some categories of online platforms are explicitly excluded, including sites that provide primarily videoconferencing, emailing, or educational services.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -297,7 +312,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -308,6 +324,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:32:01.562638Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

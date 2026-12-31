@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget deficits and national debt",
+    "Constitution and constitutional amendments",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution proposes a constitutional amendment that prohibits total outlays for any fiscal year from exceeding total receipts for that fiscal year.</p><p>The amendment also prohibits (1) increases to the federal debt limit, and (2) a bill that increases revenue from becoming law unless the bill has been approved by two-thirds of each chamber of Congress with a roll call vote.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -100,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:40:36.000593Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

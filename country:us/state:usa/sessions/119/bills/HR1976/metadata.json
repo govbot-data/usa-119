@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Woman on the Twenty Act of 2025</strong></p><p>This bill bars the printing of any $20 note after December 31, 2028, which does not prominently feature a portrait of Harriet Tubman on the front face of the note.</p><p>The Department of the Treasury shall release to the public the preliminary design of the $20 note prominently featuring a portrait of Harriet Tubman no later than December 31, 2026.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -441,7 +446,8 @@
     ],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -452,6 +458,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:57:20.496118Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

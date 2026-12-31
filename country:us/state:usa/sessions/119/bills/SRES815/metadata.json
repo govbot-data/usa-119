@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Illinois",
+    "Professional sports"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -159,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:10Z",
     "text_extraction_latest_update": "2026-12-12T17:08:09.154038Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

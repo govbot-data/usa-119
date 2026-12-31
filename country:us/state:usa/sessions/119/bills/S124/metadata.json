@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Employee performance",
+    "Employment discrimination and employee rights",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Judicial review and appeals",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Restore Department of Veterans Affairs Accountability Act of 2025 or the Restore VA Accountability Act of 2025</strong></p><p>This bill modifies personnel action procedures regarding certain employees and executives of the Department of Veterans Affairs (VA).&nbsp;</p><p>The bill authorizes the VA to remove from civil service, demote, or suspend VA employees that are supervisors or managers if the VA determines by substantial evidence that the performance or misconduct of such individual warrants such action. This authority does not apply to certain appointees or individuals in their probationary or trial period.</p><p>Supervisors or managers who are subject to a removal, demotion, or suspension under this bill are entitled to (1) advance notice of the action and supporting evidence, (2) representation by an attorney or representative, and (3) grieve the action in accordance with an internal grievance process.</p><p>The bill also provides protections from removal, demotion, or suspension for supervisor or managers who are&nbsp;whistleblowers or are seeking corrective action for an alleged prohibited personnel practice such as discrimination.</p><p>The bill also modifies the procedures to remove, demote, or suspend VA employees or senior executives based on performance or misconduct, specifically by requiring the VA to determine by substantial evidence that the performance or misconduct of the individual warrants such removal, demotion, or suspension. Such procedures must apply retroactively, beginning on the date of enactment of the Department of Veterans Affairs Accountability and&nbsp;Whistleblower Protection Act of 2017 (June 23, 2017).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Restore Department of Veterans Affairs Accountability Act of 2025"
+      "title": "A bill to amend title 38, United States Code, to provide for disciplinary procedures for supervisors and managers at the Department of Veterans Affairs and to modify the procedures of personnel actions against employees of the Department, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend title 38, United States Code, to provide for disciplinary procedures for supervisors and managers at the Department of Veterans Affairs and to modify the procedures of personnel actions against employees of the Department, and for other purposes."
+      "title": "Restore Department of Veterans Affairs Accountability Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -280,7 +294,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +306,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:33:30.816870Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

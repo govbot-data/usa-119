@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Higher education",
+    "Military education and training",
+    "National Guard and reserves",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Air Guard Standardizing Tuition Assistance To Unify the Services Act of 2025 or the Air Guard STATUS Act of 2025</strong></p><p>This bill requires the Department of the Air Force to establish a permanent program to pay all or a portion of tuition or expenses at an educational institution for members of the Air National Guard who are in compliance with training requirements (i.e., required field exercises and drills).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Air Guard Standardizing Tuition Assistance To Unify the Services Act of 2025"
+      "title": "A bill to require the Secretary of the Air Force to establish a permanent program to provide tuition assistance to members of the Air National Guard."
     },
     {
       "note": "",
-      "title": "A bill to require the Secretary of the Air Force to establish a permanent program to provide tuition assistance to members of the Air National Guard."
+      "title": "Air Guard Standardizing Tuition Assistance To Unify the Services Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -134,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "H001061"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:41:29.359279Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

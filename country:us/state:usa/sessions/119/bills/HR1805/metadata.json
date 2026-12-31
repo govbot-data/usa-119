@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Hospital care",
+    "Medicare",
+    "Rural conditions and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Assistance for Rural Community Hospitals Act or the ARCH Act</strong></p><p>This bill extends through FY2031 (1) the Medicare-Dependent Hospital Program, which provides additional payments to certain small rural hospitals that have a high proportion of Medicare patients; and (2) certain increased payment adjustments for low-volume hospitals under Medicare's inpatient prospective payment system.</p><p>It also requires the Government Accountability Office to report on the number of hospitals that received certain classifications for purposes of payment under Medicare, including low-volume hospitals and Medicare-dependent hospitals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +134,8 @@
     ],
     "sponsor_bioguides": [
       "M001205"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +146,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:40:32.690272Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

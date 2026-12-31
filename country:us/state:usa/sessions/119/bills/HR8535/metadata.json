@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Data collection, sharing, protection",
+    "Drug trafficking and controlled substances",
+    "Performance measurement",
+    "Smuggling and trafficking"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Measuring Illicit Fentanyl Trafficking Act</strong></p><p>This bill requires the components of the Department of Homeland Security (DHS) engaged in the detection, deterrence, and seizure of fentanyl to collaborate and share relevant information and data with each other. The bill also requires DHS to establish performance metrics related to the detection, deterrence, and seizure of fentanyl for DHS and its&nbsp;components.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -328,7 +339,8 @@
     ],
     "sponsor_bioguides": [
       "W000831"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -339,6 +351,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:44:18.945414Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

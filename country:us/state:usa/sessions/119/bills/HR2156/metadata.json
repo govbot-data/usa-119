@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Access to Agriculture Disaster Programs Act</strong></p><p>This bill waives the adjusted gross income limitations for payments or benefits under specific Department of Agriculture (USDA) disaster assistance programs for a person or legal entity that derives a portion of their income from agriculture. Currently, a person or entity is not eligible to receive certain benefits during a crop, fiscal, or program year if their average gross income exceeds $900,000.</p><p>Specifically, in the case of an excepted payment or benefit, the adjusted gross income limitation is waived if 75% or more of the average adjusted gross income for the person or entity is derived from farming, ranching, or silviculture activities. These activities include agritourism, direct-to-consumer marketing of agricultural products, and the sale of agricultural equipment owned by such person or entity.</p><p>The bill applies to the USDA</p><ul><li>Livestock Indemnity Program;</li><li>Livestock Forage Disaster Program;</li><li>Emergency Assistance for Livestock, Honey Bees, and Farm-Raised Fish Program;</li><li>Tree Assistance Program; and</li><li>Noninsured Crop Disaster Assistance Program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -217,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:38:07.958649Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

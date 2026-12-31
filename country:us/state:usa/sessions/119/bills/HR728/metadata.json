@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Child safety and welfare",
+    "Family services",
+    "Food assistance and relief",
+    "Low- and moderate-income housing",
+    "Nutrition and diet",
+    "Poverty and welfare assistance",
+    "Preschool education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Expanding Head Start Eligibility Act of 2025</strong></p><p>This bill expands eligibility for Head Start programs to include the children of families eligible for specified public assistance programs.&nbsp;</p><p>Specifically, the bill expands Head Start eligibility to include the children of families that qualify for the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC), the Food Distribution Program on Indian Reservations (FDPIR), and federal housing assistance (commonly known as Section 8). The bill also provides statutory authority for the eligibility of families that qualify for Temporary Assistance for Needy Families (TANF), Supplemental Security Income (SSI), and the Supplemental Nutrition Assistance Program (SNAP). Families that qualify for state-funded food assistance programs with eligibility standards identical or substantially similar to the standards for SNAP must also be eligible for Head Start.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -342,7 +356,8 @@
     ],
     "sponsor_bioguides": [
       "G000559"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -353,6 +368,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:44:09.503720Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

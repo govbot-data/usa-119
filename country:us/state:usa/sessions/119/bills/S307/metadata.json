@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Data collection, sharing, protection",
+    "Department of Justice",
+    "Government employee pay, benefits, personnel management",
+    "Government studies and investigations",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Prison Staff Safety Enhancement Act</strong></p><p>This bill establishes requirements for the Department of Justice (DOJ) and component agencies to assess and respond to incidents of sexual harassment and sexual assault by incarcerated individuals against Bureau of Prisons (BOP) staff.</p><p>Specifically, the&nbsp;bill requires DOJ&nbsp;to adopt national standards for the prevention, reduction, and punishment of sexual harassment and sexual assault by incarcerated individuals against correctional officers or other employees of the BOP.</p><p>Additionally, the bill requires the BOP to fully implement the recommendations of the DOJ Inspector General&nbsp;contained in the report titled <em>Evaluation of the Federal Bureau of Prisons\u2019 Efforts to Address Sexual Harassment and Sexual Assault Committed by Inmates Toward Staff</em>.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Prison Staff Safety Enhancement Act</strong></p><p>This act establishes requirements for the Department of Justice (DOJ) and component agencies to assess and respond to incidents of sexual harassment and sexual assault by incarcerated individuals against Bureau of Prisons (BOP) staff.</p><p>Specifically, the&nbsp;act requires DOJ&nbsp;to adopt national standards for the prevention, reduction, and punishment of sexual harassment and sexual assault by incarcerated individuals against correctional officers or other employees of the BOP.</p><p>Additionally, the act requires the BOP to fully implement the recommendations of the DOJ Inspector General&nbsp;contained in the report titled <em>Evaluation of the Federal Bureau of Prisons\u2019 Efforts to Address Sexual Harassment and Sexual Assault Committed by Inmates Toward Staff</em>.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -352,7 +371,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -363,6 +383,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T16:29:07.315239Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

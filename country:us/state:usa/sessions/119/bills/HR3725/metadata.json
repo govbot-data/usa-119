@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preventing the Abuse of Immigration Parole Act</strong></p><p>This bill places limits on the authority of the Department of Homeland Security (DHS) to parole individuals into the United States.</p><p>Currently,&nbsp;DHS is allowed to parole non-U.S. nationals (<em>aliens</em> under federal law) temporarily into the United States on public benefit or urgent humanitarian grounds.</p><p>Under the bill, the total number of parolees allowed annually is capped at 3,000. Additionally, parole may not be granted to nationals of China, Russia, Iran, North Korea, Cuba, or Syria without a waiver from the Department of State. The bill also eliminates&nbsp;DHS\u2019s authority to parole refugees into the United States on separate public interest grounds.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -333,7 +338,8 @@
     ],
     "sponsor_bioguides": [
       "M001240"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -344,6 +350,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:55:19.024533Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

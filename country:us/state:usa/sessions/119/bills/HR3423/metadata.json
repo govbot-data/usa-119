@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Facility for Runway Operations and Safe Transportation Act or the FROST Act</strong></p><p>This bill allows airport sponsors to use funds from Airport Improvement Program (AIP) grants for storage facilities for aircraft deicing equipment and fluids.</p><p>Under current law, airports may use&nbsp;AIP funds for structures and equipment that are used to deice&nbsp;aircraft, but not for the associated storage facilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -323,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -334,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:42:33.200100Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

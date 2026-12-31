@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Customs enforcement",
+    "Geography and mapping",
+    "International law and treaties",
+    "Marine and coastal resources, fisheries"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Extending Limits of United States Customs Waters Act of </strong><strong>2025</strong></p><p>This bill extends the customs waters territory of the United States to 24 nautical miles from the baselines of the United States.</p><p>Under current law, <em>customs waters</em> means waters within four leagues (equivalent to 12 nautical miles) of the coast of the United States. This bill provides statutory authority for two presidential proclamations to extend the customs waters to 24 nautical miles from the baselines of the United States.</p><p>Specifically, the bill revises the statutory&nbsp;definition of&nbsp;<em>customs waters</em>&nbsp;to include the waters within&nbsp;(1) the territorial sea of the United States to the limits permitted by international law in accordance with Presidential Proclamation 5928, dated December 27, 1988, that extended such limits to 12 nautical miles from the baselines of the United States; and (2) the contiguous zone of the United States to the limits permitted by international law in accordance with Presidential Proclamation 7219, dated September 2, 1999, that extended such limits to 24 nautical miles from the baselines of the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +140,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +152,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:39:52.585552Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

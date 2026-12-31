@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aviation and airports",
+    "Department of Transportation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Supersonic Aviation Modernization Act</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States&nbsp;under certain conditions.&nbsp;</p><p>Specifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States.</p><p>The FAA must also issue a final rule to establish noise standards that prohibit civil aircraft operating at speeds greater than Mach 1 from exceeding takeoff and landing noise levels required for subsonic aircraft (i.e., aircraft that operate at speeds that do not exceed Mach 1). As part of the rule, the FAA must specify a process to periodically review and update the noise standards to reflect future advances in aircraft noise reduction technology and regulatory changes.</p><p>Current&nbsp;regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -388,7 +397,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -399,6 +409,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:52:41.824862Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,7 +6,35 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Commuting",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional leadership",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Corporate finance and management",
+    "Financial crises and stabilization",
+    "Fires",
+    "First responders and emergency personnel",
+    "Foreign and international corporations",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Historical and cultural resources",
+    "Iran",
+    "Life, casualty, property insurance",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "State and local government operations",
+    "Transportation employees",
+    "U.S. Capitol",
+    "U.S. history",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -357,7 +385,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000312"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -368,6 +397,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:24:09.734056Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

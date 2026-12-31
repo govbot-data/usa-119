@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Tribal Gaming Regulatory Compliance Act</b></p> <p>This bill allows the Ysleta del Sur Pueblo and Alabama-Coushatta tribes to conduct gaming activities on their land in Texas if certain conditions are met.</p> <p>Currently, the Ysleta del Sur Pueblo and Alabama-Coushatta Indian Tribes of Texas Restoration Act prohibits the tribes from conducting gaming activities on their land if those activities are prohibited by Texas law. The bill repeals those provisions and instead applies the Indian Gaming Regulatory Act (IGRA) to gaming activities on Indian lands of the tribes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "H001046"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:30:59.854555Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

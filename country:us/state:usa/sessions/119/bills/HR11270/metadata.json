@@ -6,8 +6,134 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Agricultural conservation and pollution",
+    "Agricultural education",
+    "Agricultural insurance",
+    "Agricultural marketing and promotion",
+    "Agricultural practices and innovations",
+    "Agricultural prices, subsidies, credit",
+    "Agricultural research",
+    "Agricultural trade",
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Alternative and renewable resources",
+    "Animal and plant health",
+    "Aquaculture",
+    "Atmospheric science and weather",
+    "Aviation and airports",
+    "Birds",
+    "Business investment and capital",
+    "Business records",
+    "Buy American requirements",
+    "Child care and development",
+    "Civil actions and liability",
+    "Commodity Credit Corporation",
+    "Community life and organization",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Cultural exchanges and relations",
+    "Data collection, sharing, protection",
+    "Delaware",
+    "Disability assistance",
+    "Disaster relief and insurance",
+    "District of Columbia",
+    "Economic development",
+    "Education of the disadvantaged",
+    "Educational facilities and institutions",
+    "Educational technology and distance education",
+    "Electric power generation and transmission",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Employment discrimination and employee rights",
+    "Energy efficiency and conservation",
+    "Farmland",
+    "Fires",
+    "First responders and emergency personnel",
+    "Food assistance and relief",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "Foreign aid and international relief",
+    "Forests, forestry, trees",
+    "Fruit and vegetables",
+    "Geography and mapping",
+    "Georgia",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Grain",
+    "Health care coverage and access",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Higher education",
+    "Horticulture and plants",
+    "Hospital care",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Indian social and development programs",
+    "Industrial facilities",
+    "Inflation and prices",
+    "Insects",
+    "International organizations and cooperation",
+    "Internet, web applications, social media",
+    "Lakes and rivers",
+    "Land transfers",
+    "Licensing and registrations",
+    "Livestock",
+    "Long-term, rehabilitative, and terminal care",
+    "Low- and moderate-income housing",
+    "Mammals",
+    "Maryland",
+    "Meat",
+    "Mental health",
+    "Minority and disadvantaged businesses",
+    "Minority education",
+    "Motor fuels",
+    "National and community service",
+    "Natural disasters",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Pest management",
+    "Poverty and welfare assistance",
+    "Preschool education",
+    "Public participation and lobbying",
+    "Public-private cooperation",
+    "Research and development",
+    "Residential rehabilitation and home repair",
+    "Retail and wholesale trades",
+    "Roads and highways",
+    "Rural conditions and development",
+    "Seafood",
+    "Small business",
+    "Social security and elderly assistance",
+    "Social work, volunteer service, charitable organizations",
+    "Soil pollution",
+    "Solid waste and recycling",
+    "Supply chain",
+    "Technology transfer and commercialization",
+    "Telephone and wireless communication",
+    "Travel and tourism",
+    "Urban and suburban affairs and development",
+    "Veterans' education, employment, rehabilitation",
+    "Veterinary medicine and animal diseases",
+    "Virginia",
+    "Vocational and technical education",
+    "Water quality",
+    "Water use and supply",
+    "West Virginia",
+    "Wetlands",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Farm, Food, and National Security Act of 2026</strong></p><p>This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address</p><ul><li>commodity support,</li><li>conservation,</li><li>trade and international food aid,</li><li>nutrition assistance,</li><li>farm credit,</li><li>rural development,</li><li>research and extension activities,</li><li>forestry,</li><li>energy,</li><li>horticulture,</li><li>crop insurance,</li><li>livestock and other animals, and</li><li>foreign investments in U.S. agricultural land.</li></ul><p>The bill also</p><ul><li>delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate,</li><li>allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and </li><li>reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -403,12 +529,207 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 8472",
+      "identifier": "S 231",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 10992",
+      "identifier": "S 783",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 2518",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1217",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2395",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3125",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3465",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 6070",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4385",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4842",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 985",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4072",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 184",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1662",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3361",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 2282",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1107",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1230",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 1394",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 1019",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3009",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 3553",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4400",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 4550",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5468",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5614",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5781",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5854",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 6385",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 3580",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 7851",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4730",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4841",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4904",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4893",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4951",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 9968",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5218",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5439",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 11077",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 5740",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -418,7 +739,7 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 10994",
+      "identifier": "HR 10992",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -428,12 +749,32 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 10996",
+      "identifier": "HR 10999",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
       "identifier": "HR 10997",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10996",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 5037",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 8472",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HR 10994",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -444,11 +785,6 @@
     },
     {
       "identifier": "HR 10998",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 10999",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -464,11 +800,6 @@
     },
     {
       "identifier": "S 3427",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4842",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -493,47 +824,7 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 7851",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 11077",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "S 1788",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 5439",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 231",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 4550",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 9968",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4951",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 1230",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -553,11 +844,6 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 3125",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "S 1769",
       "legislative_session": "119",
       "relation_type": "companion"
@@ -568,27 +854,7 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "S 3580",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "S 4152",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4730",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 3361",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 5781",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -598,67 +864,7 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "HR 5468",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 5740",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "HR 7530",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 783",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 3009",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 3465",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 3553",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 1019",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4904",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 1662",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 1107",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 6385",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4893",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -673,27 +879,12 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "S 184",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 1394",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "HR 9423",
       "legislative_session": "119",
       "relation_type": "companion"
     },
     {
       "identifier": "S 3936",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 4400",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -709,26 +900,6 @@
     },
     {
       "identifier": "S 835",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4072",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 2518",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 1217",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 5218",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -754,16 +925,6 @@
     },
     {
       "identifier": "S 4651",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 6070",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4385",
       "legislative_session": "119",
       "relation_type": "companion"
     },
@@ -854,36 +1015,6 @@
     },
     {
       "identifier": "S 581",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 985",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 2282",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 2395",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 5614",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "HR 5854",
-      "legislative_session": "119",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4841",
       "legislative_session": "119",
       "relation_type": "companion"
     }
@@ -1417,7 +1548,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1428,6 +1560,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:16Z",
     "text_extraction_latest_update": "2026-12-29T14:47:14.084562Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:16Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:16Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

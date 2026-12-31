@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Fraud offenses and financial crimes",
+    "Government studies and investigations",
+    "Technology assessment",
+    "Technology transfer and commercialization"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Bank Fraud Technology Advancement Act of 2026</strong></p><p>This bill directs federal banking agencies (the Office of the Comptroller of the Currency, the Federal Deposit Insurance Corporation, the Federal Reserve Board, and the National Credit Union Administration) to jointly study and report on the use of advanced fraud detection technology by insured depository institutions and credit unions.</p><p>The study must evaluate, among other topics, the current use and effectiveness of this technology, access by community financial institutions to such technology, and the use and governance of artificial intelligence and machine learning in detecting fraud.</p><p>Federal banking agencies must report all findings, determinations, and legislative recommendations to the appropriate congressional committees and make the report publicly available.</p><p>The bill also allows federal banking agencies to jointly establish a temporary pilot program to facilitate community financial institution access to advanced fraud detection tools for small insured depository institutions and credit unions.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +193,8 @@
     ],
     "sponsor_bioguides": [
       "F000474"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T17:00:25.901751Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Monuments and memorials"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Common Sense 250 Act of 2026</strong></p><p>This bill requires the authorized monument honoring Thomas Paine to be located in Area 1 of the National Mall, which is reserved for commemorative works of preeminent historical and lasting significance to the United States. Thomas Paine was a philosopher and writer whose pamphlet, <em>Common Sense</em>, advocated&nbsp;for American independence from Great Britain.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -245,7 +253,7 @@
       }
     },
     {
-      "description": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6853)",
+      "description": "Passed Senate with an amendment by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -413,7 +421,8 @@
     ],
     "sponsor_bioguides": [
       "R000606"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -424,6 +433,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:16Z",
     "text_extraction_latest_update": "2026-12-29T14:47:00.747120Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:16Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

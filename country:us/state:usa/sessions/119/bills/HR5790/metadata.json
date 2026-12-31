@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Head Start Shutdown Protection Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services to reimburse a state, local government, or school district that uses its funds to maintain participation in the Head Start program or the Early Head Start program during a government shutdown in which there is a lapse in federal appropriations for the programs.</p><p>The Head Start programs provide comprehensive early childhood education and development services to low-income children. The programs seek to promote school readiness through the provision of educational, health, nutritional, social, and other services.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -585,7 +590,8 @@
     ],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -596,6 +602,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:28:08.405709Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>10 Percent Credit Card Interest Rate Cap Act&nbsp;</strong></p><p>This bill temporarily caps credit card interest rates at 10%.</p><p>Creditors that knowingly violate this bill forfeit the entire interest of the debt. The bill also provides a private right of action for debtors to recover interest, finance charges, or fees. The action must be brought within two years of the violation. In addition, violations of this bill are subject to civil liability under the&nbsp;Truth in Lending Act, which is enforced by the Consumer Financial Protection Bureau and the Federal Trade Commission.&nbsp;</p><p>These changes sunset on January 1, 2031.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "O000172"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:36:46.549546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

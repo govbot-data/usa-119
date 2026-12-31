@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Executive agency funding and structure",
+    "Postal service",
+    "U.S. Postal Service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of the House of Representatives that Congress should ensure that the U.S. Postal Service is not privatized and remains an independent establishment of the federal government.<br/></p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -2231,7 +2240,8 @@
     ],
     "sponsor_bioguides": [
       "L000562"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2242,6 +2252,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T19:52:56.089267Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

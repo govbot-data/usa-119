@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Diplomacy, foreign officials, Americans abroad",
+    "Foreign aid and international relief",
+    "International law and treaties",
+    "International organizations and cooperation",
+    "Presidents and presidential powers, Vice Presidents",
+    "World health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -288,7 +295,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -299,6 +307,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:59:17.844628Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

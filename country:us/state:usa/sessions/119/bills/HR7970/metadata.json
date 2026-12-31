@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Justice",
+    "Drug trafficking and controlled substances"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening Tools to Outlaw Poisonous Nitazenes Act or the STOP Nitazenes Act</strong></p><p>This bill permanently places nitazenes as a class into schedule I of the Controlled Substances Act. <em>Nitazenes</em> are synthetic opioids similar to fentanyl that can be as potent or more potent than fentanyl. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -234,7 +243,8 @@
     ],
     "sponsor_bioguides": [
       "L000566"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +255,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T17:00:32.502570Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

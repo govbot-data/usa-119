@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Missouri",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 203 North Clay Street in Marshfield, Missouri, shall be known and designated as the \"Edwin P. Hubble Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -218,7 +228,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:24Z",
     "text_extraction_latest_update": "2026-12-12T18:29:02.492122Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:24Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:24Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

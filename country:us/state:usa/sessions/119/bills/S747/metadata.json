@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Budget process",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Presidents and presidential powers, Vice Presidents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Improper Payments Transparency Act</strong></p><p>This bill requires the President's annual budget to include specified information regarding improper payment amounts and rates for programs and activities at certain federal agencies. (An <em>improper payment</em>&nbsp;is any payment that should not have been made or that was made in an incorrect amount, including an overpayment or underpayment, under a statutory, contractual, administrative, or other legally applicable requirement.)</p><p>Specifically, the President's budget must include (1) a narrative description, including a detailed explanation of why any improper payment amounts and&nbsp;rates occurred and related trends for programs and activities; and (2) corrective actions and steps the agencies will take to address improper payment amount and rate issues.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:41:09.944241Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

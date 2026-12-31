@@ -6,7 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Agriculture",
+    "House Committee on Foreign Affairs",
+    "House Committee on Homeland Security",
+    "House Committee on Natural Resources",
+    "House Committee on Oversight and Government Reform",
+    "House Committee on Transportation and Infrastructure",
+    "House of Representatives",
+    "Members of Congress"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -117,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:05:15.762641Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

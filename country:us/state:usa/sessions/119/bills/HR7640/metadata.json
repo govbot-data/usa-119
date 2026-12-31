@@ -6,16 +6,35 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Civil actions and liability",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "Detention of persons",
+    "Federal preemption",
+    "Immigrant health and welfare",
+    "Immigration status and procedures",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Sex offenses",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Shut Down Sanctuary Policies Act of 2026</strong></p><p>This bill addresses issues related to state and local government cooperation with federal immigration enforcement efforts, including by prohibiting limitations on cooperation, revising detainer authority, and restricting funding for certain jurisdictions.</p><p>Federal, state, and local government entities, including personnel,&nbsp;must be allowed to (1) comply with or enforce immigration laws or cooperate with immigration enforcement efforts, or (2) inquire about an individual's immigration status. Currently, such government entities must be allowed to share immigration-related information with the Department of Homeland Security (DHS).</p><p>DHS must issue a detainer&nbsp;for individuals arrested for any criminal or motor vehicle offense if&nbsp;DHS has probable cause that they are inadmissible or deportable.</p><p>Jurisdictions not in compliance with this bill, as determined by&nbsp;DHS, are ineligible for certain funding for law enforcement or immigration. This funding must be reallocated to jurisdictions that are in compliance.</p><p>The bill also creates a private right of action for victims of certain crimes to bring against a state or local government that, for example, released the individual who was convicted of the crime despite a detainer.</p><p>The bill provides federal immunity for officials and entities in compliance with the bill and removal to federal court for related prosecutions.</p><p>DHS&nbsp;may&nbsp;decline transfer&nbsp;of an individual in its custody if the requesting jurisdiction is not in compliance with this bill.&nbsp;DHS&nbsp;is prohibited from transferring an individual with a final order of removal.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Immigration and Nationality Act to improve public safety through the enforcement of Federal immigration law in the interior of the United States, and for other purposes."
+      "title": "Shut Down Sanctuary Policies Act"
     },
     {
       "note": "",
-      "title": "Shut Down Sanctuary Policies Act"
+      "title": "To amend the Immigration and Nationality Act to improve public safety through the enforcement of Federal immigration law in the interior of the United States, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -206,7 +225,8 @@
     ],
     "sponsor_bioguides": [
       "M001177"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +237,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:32:00.108785Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

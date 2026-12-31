@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Weather Radar Coverage Improvement Act</strong></p><p>This bill requires the National Oceanic and Atmospheric Administration to develop a plan to replace the Next Generation Weather Radar (NEXRAD) system of the National Weather Service by September 30, 2040. (The NEXRAD system is a network of weather radars used to detect precipitation and wind.)</p><p>Under the bill, the plan must incorporate certain elements, including estimates of improvements to coverage and accuracy made possible by replacement of the system&nbsp;and an evaluation of the potential use of commercial radars to replace or supplement the system.&nbsp;</p><p>The bill also authorizes the National Weather Service to contract with third parties to fill gaps in radar coverage so as to better detect significant weather events over a larger area.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "C001087"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:34:56.185614Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

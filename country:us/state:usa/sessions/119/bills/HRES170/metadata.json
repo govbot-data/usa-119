@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Employment discrimination and employee rights",
+    "Labor standards",
+    "Minority employment",
+    "Racial and ethnic relations",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -254,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "E000296"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -265,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T10:44:37Z",
     "text_extraction_latest_update": "2026-12-12T15:51:42.243560Z",
-    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z"
+    "text_extraction_from_logs_update": "2026-09-23T10:44:37Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

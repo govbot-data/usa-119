@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cardiovascular and respiratory health",
+    "Disability and health-based discrimination",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Immunology and vaccination",
+    "Infectious and parasitic diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>COVID-19 Vaccination Non-Discrimination Act</strong></p><p>This bill prohibits making federal funds available to any facility that refuses to treat an individual based on the individual's COVID-19 vaccination status, including any funding under Medicare, Medicaid, or the Children's Health Insurance Program (CHIP).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:19:21.623186Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

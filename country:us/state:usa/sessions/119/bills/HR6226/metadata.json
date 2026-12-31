@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Latino Youth Mental Health Empowerment Act</strong></p><p>This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to conduct outreach and studies relating to mental health in the Hispanic and Latino community. SAMHSA must develop and implement an education and outreach campaign to promote mental health and reduce stigma associated with mental health within the Hispanic and Latino youth population. SAMHSA must also conduct studies on mental health among Hispanic and Latino youth and&nbsp;strategies for increasing the mental health professional workforce within the Hispanic and Latino community, and publish reports on the findings of the studies.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +194,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +206,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:49:13.008523Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Computers and information technology",
+    "Energy prices",
+    "Federal Energy Regulatory Commission (FERC)",
+    "Infrastructure development",
+    "Public utilities and utility rates"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -377,7 +385,8 @@
     ],
     "sponsor_bioguides": [
       "L000601"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -388,6 +397,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:06Z",
     "text_extraction_latest_update": "2026-12-12T20:17:43.975675Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Clinical Trial Modernization Act</strong></p><p>This bill authorizes a grant program and provides certain exemptions to support the participation of individuals in clinical trials.</p><p>Specifically, the bill authorizes a grant program to support outreach, education, and recruitment&nbsp;efforts for clinical trials that may benefit certain underrepresented populations or communities in need, such as rural or tribal areas.</p><p>The bill also exempts from anti-kickback laws for federal health care programs (1) remuneration that is offered to cover participants' expenses to participate in clinical trials, (2) the provision of free digital health technologies to support participation of underrepresented populations in clinical trials, and (3) payment for participants' cost-sharing obligations in relation to clinical trials.</p><p>Finally, the bill exempts up to $2,000 in remuneration that is received for participating in a clinical trial from income tax.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -591,7 +596,8 @@
     ],
     "sponsor_bioguides": [
       "R000599"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -602,6 +608,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:31:51.567227Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

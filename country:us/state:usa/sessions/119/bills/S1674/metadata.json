@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Geography and mapping",
+    "Kentucky",
+    "Land transfers",
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000355"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:11Z",
     "text_extraction_latest_update": "2026-12-12T18:56:56.860441Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

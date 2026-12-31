@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advisory bodies",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of the Treasury",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Fraud offenses and financial crimes",
+    "Intergovernmental relations",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Fraud Prevention and Accountability Act</strong></p><p>This bill (1) assigns financial integrity, improper payment prevention, and spending transparency functions to the Bureau of the Fiscal Service (BFS) within the Department of the Treasury; (2) establishes an Office of the Inspector General for Fraud, Accountability, and Recovery (OIGFAR) within Treasury; and (3) requires Treasury to enter into data sharing agreements with other federal agencies and allowable private entities to prevent fraud and improper payments.</p><p>Functions assigned to&nbsp;BFS by the bill include</p><ul><li>administering the Do Not Pay system (which provides federal agencies and federally funded state-administered programs the ability to verify recipient identity and eligibility before making an award or issuing a payment);</li><li>maintaining a voluntary governmentwide program to provide data sharing and analysis to federal agencies and to state, local, or tribal governments responsible for administering a federally funded program in order to detect fraud and prevent improper payments that result in financial loss; and</li><li>supporting&nbsp;OIGFAR by providing access to information technology and data.</li></ul><p>The duties of&nbsp;OIGFAR include auditing and investigating the use of certain federal funds, such as</p><ul><li>funds, loans, and tax credits made available by various&nbsp;coronavirus response laws;</li><li>any federal award of $50,000 or more;&nbsp;and</li><li>emergency spending related to disaster relief or economic recovery.</li></ul><p>OIGFAR must ensure the expeditious reporting of suspected violations of federal criminal law to the Department of Justice. OIGFAR is authorized to provide investigative support to prosecutive and enforcement authorities to protect program integrity and prevent, detect, and prosecute fraud.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -332,7 +349,8 @@
     ],
     "sponsor_bioguides": [
       "S000250"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -343,6 +361,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:24:26.117318Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

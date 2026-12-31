@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Save Our Seafood Act</strong></p><p>This bill establishes that the annual numerical cap on temporary nonagricultural worker (H-2B) visas does not apply to&nbsp;fish processors. </p><p>Under current law, up to 66,000 H-2B visas may be issued in a year, with additional visas available to certain classes of workers who are exempt from this cap, including fish roe processors.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -151,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:53:35.336460Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

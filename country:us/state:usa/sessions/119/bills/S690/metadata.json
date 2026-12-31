@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug trafficking and controlled substances",
+    "Drug, alcohol, tobacco use",
+    "Elementary and secondary education",
+    "Health programs administration and funding",
+    "State and local government operations",
+    "Water quality",
+    "Water resources funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Overdose Response Action Data for Actionable Reforms Act or the Overdose RADAR Act</strong></p><p>This bill explicitly exempts the sale of fentanyl test strips from criminal penalties under federal law. It also establishes grants and expands agency efforts to treat opioid overdoses and improve related monitoring and data.</p><p>Specifically, the bill exempts the sale, interstate transportation, import, or export of fentanyl test strips from criminal penalties under the Controlled Substances Act. (Fentanyl test strips are used to detect the presence of fentanyl in drugs.)</p><p>Additionally, the bill allows the Substance Abuse and Mental Health Services Administration (SAMHSA) to provide grants for trained personnel at elementary and secondary schools to administer drugs and devices for emergency treatment of known or suspected opioid overdoses. The bill also expands existing&nbsp;SAMHSA grants to allow state, local, and tribal entities to provide training to health care providers on how to administer such drugs and devices. </p><p>Also, SAMHSA may award grants to state and local entities to improve data and surveillance (e.g., postmortem toxicology testing) on opioid-related overdoses. The Centers for Disease Control and Prevention must temporarily award grants to municipal wastewater treatment facilities to analyze&nbsp;the prevalence of illicit substances (e.g., fentanyl) in wastewater.&nbsp;</p><p>Finally, the Office of National Drug Control Policy&nbsp;must issue guidance&nbsp;for states and localities that overdose deaths should be recorded as homicides if there is evidence that the overdose was not self-induced and intentional.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -102,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -113,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:06:25.420042Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

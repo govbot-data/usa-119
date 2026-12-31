@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Financial services and investments",
+    "Housing finance and home ownership",
+    "Securities",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Financial Institution Regulatory Tailoring Enhancement Act</strong></p><p>This bill limits the regulations applicable to certain financial institutions by increasing several different asset levels.</p><p>The bill raises the asset level above which insured depository institutions and credit unions become subject to supervision by the Consumer Financial Protection Bureau for purposes of compliance with consumer financial laws and for risk assessments of products and services.</p><p>The bill raises the asset level above which banks must comply with the Volcker Rule, which prohibits banks from proprietary trading and having an ownership interest in private funds.</p><p>The bill raises the asset level below which financial institutions must comply with less prescriptive <em>ability-to-repay</em> determinations for residential mortgages.</p><p>Finally, the bill raises the asset level below which certain depository institutions and depository institution holding companies qualify as community banks and are therefore subject to a simplified leverage ratio.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -186,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -197,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T19:51:30.322516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,16 +6,51 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "ASEAN countries",
+    "Asia",
+    "Australia",
+    "Brunei",
+    "Burma",
+    "Cambodia",
+    "Europe",
+    "European Union",
+    "Fiji",
+    "France",
+    "Indonesia",
+    "International law and treaties",
+    "International organizations and cooperation",
+    "Japan",
+    "Kiribati",
+    "Laos",
+    "Malaysia",
+    "Marshall Islands",
+    "Micronesia",
+    "Nauru",
+    "New Zealand",
+    "Oceania",
+    "Palau",
+    "Papua New Guinea",
+    "Philippines",
+    "Russia",
+    "Samoa",
+    "Singapore",
+    "Solomon Islands",
+    "Thailand",
+    "Tonga",
+    "Tuvalu",
+    "Vanuatu",
+    "Vietnam"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to provide for the treatment of the Association of Southeast Asian Nations (ASEAN), the European Organization for Nuclear Research (CERN), and the Pacific Islands Forum (PIF) as international organizations for purposes of the International Organizations Immunities Act, and for other purposes."
+      "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations with ASEAN, CERN, and PIF Act"
     },
     {
       "note": "",
-      "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations with ASEAN, CERN, and PIF Act"
+      "title": "A bill to provide for the treatment of the Association of Southeast Asian Nations (ASEAN), the European Organization for Nuclear Research (CERN), and the Pacific Islands Forum (PIF) as international organizations for purposes of the International Organizations Immunities Act, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -194,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:31:30.578165Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

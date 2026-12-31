@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Athletes",
+    "School athletics",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protection of Women in Olympic and Amateur Sports Act</strong></p><p>This bill requires certified national governing bodies (NGBs) of amateur sports (e.g., USA Gymnastics)&nbsp;to prohibit a person whose sex is male from participating in an amateur athletic competition that is designated for females, women, or girls.</p><p>Under the bill, <em>male</em>&nbsp;means an individual who has, had, will have\u2014or would have, but for a developmental or genetic anomaly or historical accident\u2014the reproductive system that at some point produces, transports, and utilizes sperm for fertilization.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -176,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:08:05.149527Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

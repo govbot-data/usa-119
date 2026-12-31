@@ -6,7 +6,62 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Alliances",
+    "Appropriations",
+    "Border security and unlawful immigration",
+    "Canada",
+    "Citizenship and naturalization",
+    "Congressional-executive branch relations",
+    "Constitution and constitutional amendments",
+    "Criminal investigation, prosecution, interrogation",
+    "Currency",
+    "Denmark",
+    "Department of Education",
+    "Department of Justice",
+    "Department of Transportation",
+    "Department of Veterans Affairs",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Due process and equal protection",
+    "Education programs funding",
+    "El Salvador",
+    "Employment discrimination and employee rights",
+    "Europe",
+    "Executive agency funding and structure",
+    "Federal district courts",
+    "Federal officials",
+    "First Amendment rights",
+    "Gaza Strip",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Greenland",
+    "Health programs administration and funding",
+    "Immigration status and procedures",
+    "International law and treaties",
+    "Judicial review and appeals",
+    "Latin America",
+    "Lawyers and legal services",
+    "Members of Congress",
+    "Merit Systems Protection Board",
+    "Mexico",
+    "National Institutes of Health (NIH)",
+    "News media and reporting",
+    "North America",
+    "Palestinians",
+    "Panama Canal",
+    "Presidents and presidential powers, Vice Presidents",
+    "Protest and dissent",
+    "Right of privacy",
+    "Rule of law and government transparency",
+    "Sovereignty, recognition, national governance and status",
+    "Subversive activities",
+    "Supreme Court",
+    "Tariffs",
+    "Transportation programs funding",
+    "U.S. Agency for International Development (USAID)"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -114,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "T000488"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:42:02.380190Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Broadband Assistance Act</strong></p><p>This bill provides statutory authority for a grant program that supports the provision of technical assistance and training to facilitate&nbsp;rural broadband expansion. This program is administered by the Department of Agriculture (USDA) and is known as the Broadband Technical Assistance program.</p><p>Under the program, USDA makes grants to organizations that will provide or receive broadband-related technical assistance and training. This assistance and training must support expanded broadband access in rural communities. Grantees may provide or receive assistance and training related to (1) identifying broadband funding sources; (2) preparing applications for broadband funding; and (3) improving operations&nbsp;of existing broadband facilities, among other topics.</p><p>The bill requires USDA to prioritize applicants that have experience providing technical assistance and training to rural entities.</p><p>Separately, the bill repeals a requirement related to the use of certain&nbsp;funds for a database of rural broadband projects,&nbsp;reporting requirements,&nbsp;and oversight of related USDA broadband&nbsp;programs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:59:39.716132Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

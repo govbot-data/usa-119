@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Australia",
+    "Europe",
+    "Licensing and registrations",
+    "Military assistance, sales, and agreements",
+    "Military procurement, research, weapons development",
+    "Oceania",
+    "Public contracts and procurement",
+    "United Kingdom"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Allied Defense Sales Act</strong></p><p>This bill directs the Department of State to implement a strategy to encourage foreign entities to participate in a multinational military procurement process. The State Department must also periodically report on the strategy and its implementation.</p><p>Under the bill, this process involves the sale by the United States to a lead foreign nation of defense articles or services which are subsequently transferred to other qualifying countries.</p><p>The strategy must incorporate existing efforts by the State Department to, for example, survey interest, identify countries and partners who could serve as lead purchase coordinators, review pathways for participation for countries that are ineligible for foreign military financing loans, identify challenges and solutions regarding compliance with the Arms Export Control Act, and identify opportunities to develop and promote exportable defense articles and services (including for purposes of supporting the trilateral security partnership between Australia, the United Kingdom, and the United States).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -286,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "Z000018"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -297,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:03:38.248349Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

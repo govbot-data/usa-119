@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution affirms that Iran's pursuit of nuclear weapons is a credible threat to the United States and an existential threat to Israel and other allies and partners in the Middle East.&nbsp;</p><p>The resolution also (1) demands that Iran cease engaging in activities such as enriching uranium and developing a nuclear warhead, and (2) asserts that all options should be considered to address the nuclear threat posed by Iran.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "M001217"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:18Z",
     "text_extraction_latest_update": "2026-12-12T19:47:13.310160Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:18Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:18Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

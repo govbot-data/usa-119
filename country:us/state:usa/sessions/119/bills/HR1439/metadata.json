@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Detention of persons",
+    "Disability and health-based discrimination",
+    "Due process and equal protection",
+    "Racial and ethnic relations",
+    "Religion",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Korematsu-Takai Civil Liberties Protection Act of 2025&nbsp;</strong></p><p>This bill prohibits the detention or imprisonment of an individual based solely on an actual or perceived protected characteristic of the individual. The term <em>protected characteristic</em> includes each of the following: race, ethnicity, national origin, religion, sex, gender identity, sexual orientation, disability, and any additional characteristic that the Department of Justice determines to be a protected characteristic.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -156,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "T000472"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -167,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:14:48.664067Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

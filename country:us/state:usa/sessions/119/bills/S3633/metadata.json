@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Middle Mile for Rural America Act</strong></p><p>This bill reauthorizes through FY2031 a Department of Agriculture program to support middle mile broadband infrastructure in rural areas. Under the program, <em>m</em><em>iddle mile infrastructure</em> is broadband infrastructure that does not connect directly to end users&nbsp;(including anchor institutions) and may include interoffice transport, backhaul, internet connectivity, data centers, or special access transport to rural areas.</p><p>The program provides grants, loans, and loan guarantees for middle mile projects in rural areas. It was established in 2018 but has not been funded.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:47:52.381266Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

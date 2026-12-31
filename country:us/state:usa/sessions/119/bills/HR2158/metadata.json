@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Intelligence activities, surveillance, classified information",
+    "Intergovernmental relations",
+    "Research and development",
+    "Subversive activities",
+    "Terrorism"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -224,7 +235,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +247,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T19:48:54.547171Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

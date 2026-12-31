@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Freeze Aid For Student Assaulters Act of 2025 or the FAFSA Act of 2025</strong></p><p>This bill prohibits an individual who is convicted of a criminal offense of assault against a police officer or rioting (e.g., inciting a riot or participating in a riot) from receiving student federal financial assistance.&nbsp;</p><p>Specifically, an individual who is convicted of such an offense shall not be eligible to receive any grant, loan, or work assistance under Title IV of the Higher Education Act of 1965 (HEA). (Title IV financial assistance is the largest source of federal aid to&nbsp;postsecondary students.)</p><p>Additionally, any grant previously awarded to such an individual must be treated as a Federal Direct Unsubsidized Stafford Loan that is subject to repayment. Further, interest shall accrue on the converted loan from the date of the original grant award. Converted loans may not be eligible for any loan forgiveness, cancellation, discharge, or reduction programs under the&nbsp;HEA, any other provision of law, or any administrative action or program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To make certain individuals ineligible to receive any Federal financial aid under title IV of the Higher Education Act of 1965."
+      "title": "Freeze Aid For Student Assaulters Act of 2025"
     },
     {
       "note": "",
-      "title": "Freeze Aid For Student Assaulters Act of 2025"
+      "title": "To make certain individuals ineligible to receive any Federal financial aid under title IV of the Higher Education Act of 1965."
     }
   ],
   "other_identifiers": [
@@ -148,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -159,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:30:10.829119Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

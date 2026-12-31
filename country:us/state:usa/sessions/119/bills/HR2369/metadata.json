@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Personal Health Investment Today Act of 2025 or the PHIT Act of 2025</strong></p><p>This bill allows a federal tax deduction of up to $1,000 ($2,000 for married individuals who file a joint federal tax return&nbsp;or&nbsp;a&nbsp;head of a household) for qualified sports and fitness expenses. (Conditions apply.)</p><p>Under current law, an individual may deduct unreimbursed expenses paid for medical care for themselves, their spouse, or a qualified dependent to the extent that such expenses exceed 7.5% of adjusted gross income.</p><p>Under the bill, the definition of <em>medical care</em> (for purposes of the tax deduction) is expanded to include qualified sports and fitness expenses. The bill defines&nbsp;<em>qualified sports and fitness expenses</em> as amounts paid exclusively for the sole purpose of&nbsp;participating in a physical activity, including</p><ul><li>fitness facility memberships,</li><li>participation or instruction in physical exercise or activity, or</li><li>equipment for a physical exercise or activity program.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Personal Health Investment Today Act of 2025"
+      "title": "To amend the Internal Revenue Code of 1986 to treat certain amounts paid for physical activity, fitness, and exercise as amounts paid for medical care."
     },
     {
       "note": "",
-      "title": "To amend the Internal Revenue Code of 1986 to treat certain amounts paid for physical activity, fitness, and exercise as amounts paid for medical care."
+      "title": "Personal Health Investment Today Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -370,7 +375,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -381,6 +387,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:44:29.351095Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Lowering Costs for Caregivers Act of 2025</strong></p><p>This bill allows individuals to use funds in a flexible spending arrangement (FSA), health reimbursement arrangement (HRA), health savings account (HSA), or Archer medical savings account (Archer MSA) to pay for the qualified medical expenses of a parent or parent of a spouse.&nbsp;</p><p>Under current law, reimbursements from an FSA or HRA and distributions from an HSA or Archer MSA generally may be used to pay for the qualified medical expenses of the employee (in the case of an FSA or HRA) or account beneficiary (in the case of an HSA or Archer MSA), the spouse of the employee or account beneficiary, dependents of the employee or account beneficiary, and children under the age of 27 (in the case of an FSA or HRA). Reimbursements from an FSA or HRA for nonmedical expenses generally are not allowed, and withdrawals from an HSA or Archer MSA for nonmedical expenses generally are taxed as income and may be subject to an additional penalty.</p><p>Under the bill, the definition of <em>qualified medical expenses</em> is expanded to include expenses paid for the medical care of a parent or parent of a spouse, which&nbsp;makes such expenses eligible for reimbursement from an FSA or HRA and allows distributions from an HSA or Archer MSA to be used to&nbsp;pay such expenses tax-free.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:35:33.483550Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

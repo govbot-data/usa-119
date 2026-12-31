@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Employee hiring",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Law enforcement administration and funding",
+    "Protection of officials",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>EAGLES Act of 2025</strong></p><p>This bill reauthorizes the National Threat Assessment Center (NTAC) within the U.S. Secret Service.</p><p>It reauthorizes the functions of NTAC through FY2030 and expands them to include additional activities related to the prevention of targeted violence, such as the establishment of a national program on targeted school violence prevention.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -331,7 +349,8 @@
     ],
     "sponsor_bioguides": [
       "D000600"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -342,6 +361,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:32:32.289038Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

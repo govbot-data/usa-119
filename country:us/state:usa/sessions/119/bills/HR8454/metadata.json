@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Geography and mapping",
+    "Hazardous wastes and toxic substances",
+    "Land transfers",
+    "Land use and conservation",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California.</p><p>By way of background, cattle are grazing on the land currently managed by the National Park Service. However, grazing on federal lands primarily occurs on lands managed by the Bureau of Land Management or the Forest Service. The transfer would allow the land with cattle grazing to be managed by the Forest Service, which has a&nbsp;multiple-use management plan that is consistent with grazing.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California.</p><p>By way of background, cattle are grazing on the land currently managed by the National Park Service. However, grazing on federal lands primarily occurs on lands managed by the Bureau of Land Management or the Forest Service. The transfer would allow the land with cattle grazing to be managed by the Forest Service, which has a&nbsp;multiple-use management plan that is consistent with grazing.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -406,7 +422,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001177"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -417,6 +434,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:59Z",
     "text_extraction_latest_update": "2026-12-12T15:31:40.684815Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:59Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:59Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

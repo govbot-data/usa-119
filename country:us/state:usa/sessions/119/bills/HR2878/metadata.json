@@ -6,8 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Crime victims",
+    "Emergency medical services and trauma care",
+    "Health information and medical records",
+    "Health promotion and preventive care",
+    "Medical tests and diagnostic methods",
+    "Mental health",
+    "Military medicine",
+    "Military personnel and dependents",
+    "Neurological disorders",
+    "Sex offenses",
+    "Social work, volunteer service, charitable organizations",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Daniel J. Harvey, Jr. and Adam Lambert Improving Servicemember Transition to Reduce Veteran Suicide Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) and Department of Defense (DOD) to provide additional information and assistance related to mental health care to veterans in the Solid Start program and members of the Armed Forces in the Transition Assistance Program.</p><p>Specifically, the bill requires that counseling provided under DOD\u2019s Transition Assistance Program include additional mental health information, including information about the risk of suicide and other potential&nbsp;stressors associated with separation from the Armed Forces.</p><p>The bill also expands the activities that must be carried out by the VA under the Solid Start program, which is an outreach program for veterans in their first year of separation from service. Specifically, under the program, the VA must (1) assist eligible veterans who elect to enroll in the VA health care system, and (2) educate veterans about mental health and counseling services available through the Veterans Health Administration.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -350,7 +370,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -361,6 +382,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:21:27.949078Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

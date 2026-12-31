@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "China",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Libraries and archives",
+    "Military personnel and dependents",
+    "Missing persons",
+    "National Archives and Records Administration",
+    "North Korea",
+    "Personnel records",
+    "Presidents and presidential powers, Vice Presidents",
+    "Russia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -274,7 +290,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -285,6 +302,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:33Z",
     "text_extraction_latest_update": "2026-12-12T15:31:57.839949Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:33Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:33Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

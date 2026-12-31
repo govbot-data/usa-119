@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Postal service",
+    "Utah"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitch Williams Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -224,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:24Z",
     "text_extraction_latest_update": "2026-12-12T17:53:33.400080Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:24Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:24Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

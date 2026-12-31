@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mental Health Services for Students Act of </strong><strong>2025</strong></p><p>This bill provides specific statutory authority for and revises the Project AWARE (Advancing Wellness and Resiliency in Education) grant program that is administered by the Substance Abuse and Mental Health Services Administration. This program supports school-based mental health services&nbsp;for children and adolescents (e.g., those dealing with trauma or violence), including activities such as screening, treatment, and coordinated community&nbsp;support.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -713,7 +718,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -724,6 +730,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:56:04.557392Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

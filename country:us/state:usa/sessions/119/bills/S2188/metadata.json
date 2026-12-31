@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>ATF Data and Anti-Trafficking Accountability Act or the ATF DATA Act</b></p> <p>This bill directs the Bureau of Alcohol, Tobacco, Firearms and Explosives to report to Congress and make publicly available certain data sets regarding firearms tracing data.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -134,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "S001150"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T16:59:33.163063Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

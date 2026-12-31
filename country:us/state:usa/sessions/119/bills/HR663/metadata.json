@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aquatic ecology",
+    "Business investment and capital",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "International law and treaties",
+    "International organizations and cooperation",
+    "Licensing and registrations",
+    "Marine and coastal resources, fisheries",
+    "Mining",
+    "Presidents and presidential powers, Vice Presidents",
+    "United Nations",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -131,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:38:14.061411Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

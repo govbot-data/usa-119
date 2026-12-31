@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative remedies",
+    "Computers and information technology",
+    "Employment and training programs",
+    "Federal appellate courts",
+    "Government information and archives",
+    "Health information and medical records",
+    "Internet, web applications, social media",
+    "Judges",
+    "Lawyers and legal services",
+    "Legal fees and court costs",
+    "Specialized courts",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +102,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:47:54.941523Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

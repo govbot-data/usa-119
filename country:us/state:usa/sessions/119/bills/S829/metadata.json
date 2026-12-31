@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "North Dakota",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill designates the facility of the U.S. Postal Service located at 840 Front Street in Casselton, North Dakota, as the Commander Delbert Austin Olson Post Office.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -234,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:10Z",
     "text_extraction_latest_update": "2026-12-12T17:19:11.283715Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:10Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

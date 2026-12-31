@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution recognizes the strategic importance of the Arctic region to U.S.&nbsp;interests and highlights the importance of cooperation with Arctic allies. The resolution also emphasizes engagement with Indigenous peoples in Arctic governance.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -68,7 +73,7 @@
       }
     },
     {
-      "description": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent. (consideration: CR S6843-6844)",
+      "description": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
       "date": "2026-12-20T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -224,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:27Z",
     "text_extraction_latest_update": "2026-12-29T14:46:29.480065Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:27Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:27Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

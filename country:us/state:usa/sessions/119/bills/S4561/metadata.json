@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Broadcasting, cable, digital technologies",
+    "Internet, web applications, social media",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Telephone and wireless communication",
+    "User charges and fees"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Closing Long Overdue Streamlining Encumbrances To Help Expeditiously Generate Approved Permits Act"
+      "title": "A bill to modernize and streamline the permitting process for broadband infrastructure on Federal land, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to modernize and streamline the permitting process for broadband infrastructure on Federal land, and for other purposes."
+      "title": "Closing Long Overdue Streamlining Encumbrances To Help Expeditiously Generate Approved Permits Act"
     }
   ],
   "other_identifiers": [
@@ -120,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:37:56.699640Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

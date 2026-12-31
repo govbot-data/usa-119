@@ -6,7 +6,42 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Adult education and literacy",
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Data collection, sharing, protection",
+    "Department of Labor",
+    "Economic development",
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational facilities and institutions",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Employee performance",
+    "Employment and training programs",
+    "Executive agency funding and structure",
+    "Foreign language and bilingual programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Indian social and development programs",
+    "Intergovernmental relations",
+    "Labor market",
+    "Migrant, seasonal, agricultural labor",
+    "Performance measurement",
+    "Public-private cooperation",
+    "School administration",
+    "U.S. territories and protectorates",
+    "Unemployment",
+    "Vocational and technical education",
+    "Wages and earnings",
+    "Youth employment and child labor"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -155,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:32:24.799076Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

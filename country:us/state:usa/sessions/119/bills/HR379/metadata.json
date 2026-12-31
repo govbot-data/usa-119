@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Health care costs and insurance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Healthcare Freedom and Choice Act</strong></p><p>This bill nullifies a rule regarding short-term, limited-duration health insurance&nbsp;plans. The rule was promulgated by the Internal Revenue Service,&nbsp;Employee Benefits Security Administration, and Department of Health and Human Services; is titled&nbsp;<em>Short-Term, Limited-Duration Insurance and Independent, Noncoordinated Excepted Benefits Coverage</em>; and was published April 3, 2024.</p><p>Short-term, limited-duration health insurance plans are plans that may only offer coverage for a limited amount of time and are exempt from the market requirements of the Patient Protection and Affordable Care Act (e.g., coverage of individuals with preexisting conditions).</p><p>The rule limits the length of the initial contract period for such a plan to no more than three months and, taking into account any renewals or extensions, the maximum coverage period to no more than four months. The rule also includes within the maximum renewal period limitation a new plan sold by the same issuer, or any issuer that is a member of the same controlled group, to the same policyholder within a 12-month period.</p><p>Regulations in effect prior to the rule this bill nullifies permitted short-term, limited-duration health insurance plans with an initial contract period of fewer than 12 months and a maximum coverage period of up to 36 months, including renewals and extensions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:20:08.447627Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

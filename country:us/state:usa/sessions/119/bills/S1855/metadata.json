@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Care for Military Kids Act</strong></p><p>This bill requires a state Medicaid program to consider active-duty members of the Armed Forces and their dependents who are receiving home- and community-based services to be residents of that state even if they are relocated to another state because of their military service, unless the member chooses not to be considered as such. The requirement applies beginning in 2028.</p><p>The bill provides funds through FY2030 for the Centers for Medicare &amp; Medicaid Services to implement the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:32:57.413475Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

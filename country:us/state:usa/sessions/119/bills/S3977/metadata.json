@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bankruptcy",
+    "Debt collection",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Bankruptcy Threshold Adjustment Act of 2026</strong></p><p>This bill restores changes that expired in 2024 applicable to debt limits for Subchapter V (small business reorganization) and Chapter 13 (the wage earner's plan) bankruptcies.</p><p>Specifically, the bill increases the debt limit under Subchapter&nbsp;V from approximately $3.4 million to $7.5 million and increases the cumulative debt limit under Chapter 13 from approximately $2.1 million to $2.75 million.</p><p>The bill also applies both secured and unsecured debt towards the Chapter 13 limit. (Currently, separate limits apply to secured and unsecured debt under Chapter 13 bankruptcy.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-12T07:38:33Z",
     "text_extraction_latest_update": "2026-12-12T16:56:08.955395Z",
-    "text_extraction_from_logs_update": "2026-08-12T07:38:33Z"
+    "text_extraction_from_logs_update": "2026-08-12T07:38:33Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Hazardous wastes and toxic substances",
+    "Land use and conservation",
+    "Strategic materials and reserves",
+    "Technology assessment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Environmental Monitoring and Remediation Technology Assessment Initiative Authorization Act of 2026 or the&nbsp;EMRTAI Authorization Act of 2026</strong></p><p>This provides statutory authority for an initiative within the Environmental Protection Agency (EPA) that recovers critical materials from contaminated sites.</p><p>A&nbsp;<em>critical material</em> means (1) any non-fuel mineral, element, substance, or material that the Department of Energy determines has a high risk of a supply chain disruption and serves an essential function in energy technologies; and (2) any critical mineral. A&nbsp;<em>critical mineral</em> means any mineral, element, substance, or material designated as critical by the U.S. Geological Survey.</p><p>Under the program, the EPA must investigate, evaluate, and support processes, methods, and systems which may be used to identify sources of critical materials at contaminated sites and recover such critical materials from those sites. In carrying out the program, the EPA may provide assistance (e.g., awards) to persons, nonprofit organizations, and state, local, and tribal government entities.</p><p>The bill prohibits the EPA from providing assistance (1) in an amount that exceeds $10 million in any fiscal year in the aggregate; or (2) to any person, nonprofit organization, or government entity, in an amount that exceeds $3 million.</p><p>The bill terminates the program after 10 years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a program for the recovery of critical materials from contaminated sites, and for other purposes."
+      "title": "Environmental Monitoring and Remediation Technology Assessment Initiative Authorization Act of 2026"
     },
     {
       "note": "",
-      "title": "Environmental Monitoring and Remediation Technology Assessment Initiative Authorization Act of 2026"
+      "title": "To establish a program for the recovery of critical materials from contaminated sites, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -310,7 +322,8 @@
     ],
     "sponsor_bioguides": [
       "P000048"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +334,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:32Z",
     "text_extraction_latest_update": "2026-12-12T15:56:56.665030Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:32Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:32Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Education programs funding",
+    "Educational technology and distance education",
+    "Employment and training programs",
+    "Government information and archives",
+    "Higher education",
+    "Performance measurement",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +123,8 @@
     ],
     "sponsor_bioguides": [
       "B001303"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:05:03.246062Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

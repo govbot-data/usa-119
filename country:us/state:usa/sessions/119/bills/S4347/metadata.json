@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>America Grows Act of 2026</strong></p><p>This bill permanently funds several agencies that perform agriculture research.</p><p>The bill provides specified funding for the following agencies within the Department of Agriculture:</p><ul><li>the Agricultural Research Service,</li><li>the Economic Research Service,</li><li>the National Agricultural Statistics Service, and</li><li>the National Institute of Food and Agriculture.</li></ul><p>The bill exempts the funding from sequestration, which is a process of automatic, usually across-the-board spending reductions under which budgetary resources are permanently cancelled to enforce specific budget policy goals.</p><p>It also exempts the budgetary effects of the funding from the Statutory Pay-As-You-Go Act of 2010 (PAYGO) and the Senate PAYGO rule.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:10:51.183905Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

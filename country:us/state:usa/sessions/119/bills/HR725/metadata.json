@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Montana",
+    "State and local taxation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Crow Revenue Act</strong></p><p>This bill addresses the exchange of mineral interests in Montana involving the federal government, the Crow Tribe of Montana, and a private party.</p><p>Specifically, the bill requires&nbsp;</p><ul><li>the Department of the Interior to accept the relinquishment of a specified federal coal lease associated with the Bull Mountains Mine near Roundup, Montana (the current operator of the mine is Signal Peak Energy);&nbsp;</li><li>the Joe and Barbara Hope Mineral Trust (Hope Family Trust) to convey approximately 4,660 acres of subsurface mineral interests located within the boundaries of the Crow Indian Reservation in Big Horn County, Montana, to the tribe; and&nbsp;</li><li>Interior to convey approximately 4,530 acres of subsurface mineral interests and 940 acres of surface interests located in Musselshell County, Montana, to the Hope Family Trust.&nbsp;</li></ul><p>Prior to these conveyances, the tribe must notify Interior that the tribe and the Hope Family Trust have agreed on a revenue-sharing formula for the development of the mineral and surface interests in&nbsp;Musselshell County, Montana.</p><p>The mineral interests conveyed by the Hope Family Trust to the tribe shall be held in trust by the United States for the benefit of the tribe, upon the tribe's request. These mineral interests shall not be subject to state or local taxation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -172,7 +184,8 @@
     ],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +196,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:25:19.694586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

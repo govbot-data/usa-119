@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Hunting and fishing",
+    "Land use and conservation",
+    "Parks, recreation areas, trails",
+    "Wisconsin"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -208,7 +215,8 @@
     ],
     "sponsor_bioguides": [
       "T000165"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -219,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:24Z",
     "text_extraction_latest_update": "2026-12-29T14:45:27.334617Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:24Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:24Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

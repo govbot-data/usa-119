@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Catching Up Family Caregivers Act of 2026</strong></p><p>This bill allows qualified family caregivers to make catch-up contributions to a retirement account for up to five years. A <em>qualified family caregiver</em> is an unemployed or severely underemployed adult who provides 500 hours or more of in-home care, monitoring, management, supervision, or treatment of an adult with special needs or a child during one tax year and has less than&nbsp;500 hours of paid employment during the same tax year.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T19:49:04.304774Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

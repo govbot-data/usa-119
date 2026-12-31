@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional-executive branch relations",
+    "Political movements and philosophies",
+    "Political parties and affiliation"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -1201,7 +1205,8 @@
     ],
     "sponsor_bioguides": [
       "A000381"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1212,6 +1217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:30:48.200666Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

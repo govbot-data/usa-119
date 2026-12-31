@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Corporate finance and management",
+    "Licensing and registrations",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Small Businesses from Excessive Paperwork Act of 2025</strong></p><p>This bill extends the deadline for certain companies that are required to file beneficial ownership information with the Financial Crimes Enforcement Network (FinCEN). Specifically, the bill requires companies formed or registered before January 1, 2024, to submit this information to FinCEN by January 1, 2026, instead of by January 1, 2025,&nbsp;as required under current regulations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -328,7 +338,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -339,6 +350,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:14:32.118166Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

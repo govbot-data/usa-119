@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>School Social Workers Improving Student Success Act</strong></p> <p>This bill provides certain resources to increase the number of social workers in elementary and secondary schools. </p> <p>Specifically, the bill directs the Department of Education to award grants to high-need local educational agencies to retain or hire school social workers.</p> <p>The bill also establishes a national technical assistance center for school social work to, among other duties, develop strategies for improving the effectiveness of the school social work workforce.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "M001160"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:56:12.748718Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

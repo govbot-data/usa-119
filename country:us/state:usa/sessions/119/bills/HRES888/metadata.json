@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Permanent Select Committee on Intelligence",
+    "Legislative rules and procedure",
+    "Members of Congress",
+    "Virgin Islands"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -424,7 +430,8 @@
     ],
     "sponsor_bioguides": [
       "N000190"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -435,6 +442,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:53:59.417838Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

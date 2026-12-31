@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Africa",
+    "African Development Foundation",
+    "Department of State",
+    "Executive agency funding and structure",
+    "Government employee pay, benefits, personnel management"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -121,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:32:38.795380Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

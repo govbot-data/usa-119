@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Muhammad Ali Congressional Gold Medal Act</b></p> <p>This bill provides for the posthumous award of a Congressional Gold Medal to Muhammad Ali.</p> <p>There is authorized to be charged against the U.S. Mint Public Enterprise Fund such amounts as may be necessary to pay for the costs of the medals struck under this bill.</p> <p>Sums received from the sale of duplicate bronze medals authorized by this bill shall be deposited into that fund.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:34:59.166456Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

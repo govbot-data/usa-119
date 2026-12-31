@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Stopping the Abuse, Victimization, and Exploitation of Girls Act or the SAVE Girls Act</b></p> <p>This bill authorizes the Department of Justice and the Department of Health and Human Services to provide grants to certain governmental and nongovernmental organizations to combat the smuggling and trafficking of children and young women. </p> <p>The focus of this grant program is (1) preventing the smuggling of children and women between the ages of 12 and 24 across the U.S. border; and (2) providing support to such individuals if they have already been smuggled into the United States or if they have been or are at risk of becoming victims of a severe form of trafficking in persons, including child sex trafficking. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Stopping the Abuse, Victimization, and Exploitation of Girls Act"
+      "title": "A bill to establish a Federal grant program to combat the smuggling and trafficking of children and young women."
     },
     {
       "note": "",
-      "title": "A bill to establish a Federal grant program to combat the smuggling and trafficking of children and young women."
+      "title": "Stopping the Abuse, Victimization, and Exploitation of Girls Act"
     }
   ],
   "other_identifiers": [
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:45:39.350882Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

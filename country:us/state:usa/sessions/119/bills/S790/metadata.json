@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Museums, exhibitions, cultural centers",
+    "Parks, recreation areas, trails",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill renames the National Historic Trails Interpretive Center located in Casper, Wyoming, as the Barbara L. Cubin National Historic Trails Interpretive Center.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act renames the National Historic Trails Interpretive Center located in Casper, Wyoming, as the Barbara L. Cubin National Historic Trails Interpretive Center.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -366,7 +380,8 @@
     ],
     "sponsor_bioguides": [
       "L000571"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -377,6 +392,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:11Z",
     "text_extraction_latest_update": "2026-12-12T15:39:09.380825Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

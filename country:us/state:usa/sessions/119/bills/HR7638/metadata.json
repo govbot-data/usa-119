@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fifth Amendment Integrity Restoration Act of 2026 or the FAIR Act of 2026</strong></p><p>This bill establishes more stringent requirements for the federal government with respect to civil asset forfeiture. <em>Civil asset forfeiture</em> generally refers to the seizure and forfeiture of property in connection with federal crimes.</p><p>Specifically, the bill makes various changes to the general rules governing civil forfeiture proceedings. Among the changes, the bill&nbsp;</p><ul><li>generally requires the government to notify interested parties within 7 days (currently, 60 days) of a seizure,</li><li>requires an indigent property owner to be represented by counsel regardless of whether the owner requests counsel,</li><li>requires&nbsp;the government to meet a higher evidentiary standard in order to prove&nbsp;that seized property is connected to a crime, and</li><li>expands the factors&nbsp;courts must consider in determining whether a forfeiture of property is constitutionally excessive.</li></ul><p>Additionally, the bill eliminates statutory authority for equitable sharing (i.e., sharing of federally forfeited assets with state, local, or tribal law enforcement agencies that participate in law enforcement efforts resulting in a&nbsp;forfeiture). It directs forfeiture proceeds to be deposited into the general fund of the Treasury instead of the Department of Justice (DOJ) Assets Forfeiture Fund.</p><p>The bill requires a prompt probable cause hearing following the seizure of money involved in a structuring offense (i.e., structuring currency transactions to evade currency reporting requirements).</p><p>Finally, the bill requires the annual report on deposits to the DOJ Assets Forfeiture Fund to specify&nbsp;total deposits from each type of forfeiture.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Fifth Amendment Integrity Restoration Act of 2026"
+      "title": "To restore the integrity of the Fifth Amendment to the Constitution of the United States, and for other purposes."
     },
     {
       "note": "",
-      "title": "To restore the integrity of the Fifth Amendment to the Constitution of the United States, and for other purposes."
+      "title": "Fifth Amendment Integrity Restoration Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "W000798"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:51:57.141124Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

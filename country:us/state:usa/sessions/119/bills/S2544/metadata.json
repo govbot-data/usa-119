@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Congressional oversight",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Employee hiring",
+    "Employment and training programs",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Guarding Unprotected Aging Retirees from Deception Act or the GUARD Act</strong></p><p>This bill allows state, local, and tribal law enforcement agencies and grantees that receive funds from certain law enforcement grant programs to use the funds to investigate general financial fraud, elder financial fraud, and pig butchering. <em>Pig butchering</em> refers to a confidence and investment fraud in which a victim is gradually lured into transferring increasing amounts of money, generally in the form of cryptocurrency, into a fake virtual investment.&nbsp;</p><p>The bill allows federal law enforcement agencies to assist state, local, and tribal law enforcement agencies and fusion centers in the use of tracing tools for blockchain and related technology tools.</p><p>Finally, the bill requires the Department of the Treasury and the Financial Crimes Enforcement Network (FinCEN) to report on efforts and recommendations related to general financial fraud, elder financial fraud, pig butchering, and scams. The bill also requires Treasury and FinCEN to report on the state of scams in the United States, including information about crimes committed, federal civil and criminal enforcement actions, and federal efforts to address the crimes.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to permit State, local, and Tribal law enforcement agencies and grantees that receive eligible Federal grant funds to use such funds for investigating elder financial fraud, pig butchering, and general financial fraud, and to clarify that Federal law enforcement agencies may assist State, local, and Tribal law enforcement agencies in the use of tracing tools for blockchain and related technology, and for other purposes."
+      "title": "Guarding Unprotected Aging Retirees from Deception Act"
     },
     {
       "note": "",
-      "title": "Guarding Unprotected Aging Retirees from Deception Act"
+      "title": "A bill to permit State, local, and Tribal law enforcement agencies and grantees that receive eligible Federal grant funds to use such funds for investigating elder financial fraud, pig butchering, and general financial fraud, and to clarify that Federal law enforcement agencies may assist State, local, and Tribal law enforcement agencies in the use of tracing tools for blockchain and related technology, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -281,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "B001319"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:22:30.122407Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

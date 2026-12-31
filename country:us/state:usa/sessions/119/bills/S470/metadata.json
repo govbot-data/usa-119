@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Landlord and tenant",
+    "Low- and moderate-income housing",
+    "Public housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Respect State Housing Laws Act</b></p> <p>This bill eliminates a provision that requires a 30-day notice period before a landlord may begin eviction proceedings against a tenant in federally assisted or federally backed housing.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -225,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "H001079"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -236,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:32:23.128924Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

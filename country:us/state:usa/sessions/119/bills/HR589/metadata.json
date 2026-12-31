@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Civil actions and liability",
+    "Crimes against property",
+    "Criminal investigation, prosecution, interrogation",
+    "Criminal procedure and sentencing",
+    "Family planning and birth control",
+    "Health facilities and institutions",
+    "Religion",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>FACE Act Repeal Act of 2025</strong></p><p>This bill repeals provisions of federal criminal law that prohibit conduct intended to injure, intimidate, or interfere with persons who are seeking to (1)&nbsp;obtain or provide reproductive health services, or (2) exercise their right of religious freedom at a place of religious worship.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -524,7 +540,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -535,6 +552,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:59:39.559514Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

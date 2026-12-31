@@ -6,16 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Civil actions and liability",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental assessment, monitoring, research",
+    "Environmental regulatory procedures",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government studies and investigations",
+    "Licensing and registrations",
+    "Natural disasters",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Clean Air and Economic Advancement Reform Act"
+      "title": "To amend the Clean Air Act to facilitate State implementation of national ambient air quality standards, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Clean Air Act to facilitate State implementation of national ambient air quality standards, and for other purposes."
+      "title": "Clean Air and Economic Advancement Reform Act"
     }
   ],
   "other_identifiers": [
@@ -216,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -227,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:58:49.377165Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

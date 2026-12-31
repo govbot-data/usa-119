@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Cost Educational Resources Act</strong> <strong>of 2025</strong></p><p>This bill authorizes the Institute of Museum and Library Services to award grants to institutions of higher education (IHEs) for facilitating the adoption, adaption, and creation of open educational reading materials and establishing more open educational reading material courses.</p><p><em>Open educational reading material</em> refers to a free digital text that is publicly available to be downloaded and redistributed.</p><p><em>Open educational reading material course</em> refers to a science, technology, engineering, or math course offered by an IHE that uses only open educational reading materials as the form of the required readings for the course.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "F000454"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:42:34.373206Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

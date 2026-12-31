@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cosmetics and personal care",
+    "Due process and equal protection",
+    "Elementary and secondary education",
+    "Employment discrimination and employee rights",
+    "Higher education",
+    "Housing discrimination",
+    "Poverty and welfare assistance",
+    "Public housing",
+    "Racial and ethnic relations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Creating a Respectful and Open World for Natural Hair Act of 2025"
+      "title": "To prohibit discrimination based on an individual's texture or style of hair."
     },
     {
       "note": "",
-      "title": "To prohibit discrimination based on an individual's texture or style of hair."
+      "title": "Creating a Respectful and Open World for Natural Hair Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -856,7 +867,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -867,6 +879,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:10:22.216749Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Housing and community development funding",
+    "Housing industry and standards",
+    "Indian social and development programs",
+    "Landlord and tenant",
+    "Public housing",
+    "Veterans' loans, housing, homeless programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Choice in Affordable Housing Act of 2025</strong></p><p>This bill establishes programs and grants to incentivize landlord participation in the Housing Choice Voucher program (i.e., Section 8 tenant-based housing assistance).</p><p>The bill authorizes the Department of Housing and Urban Development (HUD) to provide one-time incentive payments to landlords, security deposit payments, bonuses to public housing agencies that employ landlord liaisons, and amounts for other recruitment purposes.</p><p>The bill also reauthorizes through FY2029 the Tribal Housing and Urban Development-Veterans Affairs Supportive Housing program.</p><p>Additionally, the bill allows dwelling units to meet Housing Choice Voucher program inspection requirements by satisfactory inspection through participation in other housing programs.</p><p>Landlords not yet participating in a low-income housing assistance program may request inspection by a public housing agency to determine whether the dwelling meets requirements prior to selection by a tenant.</p><p>Finally, HUD must expand the use of an alternative method of calculating fair market rent for purposes of the Housing Choice Voucher program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:41:55.767329Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

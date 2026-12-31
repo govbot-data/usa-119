@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Medical tests and diagnostic methods",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>EARLY Act Reauthorization of 2025</strong></p><p>This bill reauthorizes through FY2031 programs relating to young women\u2019s awareness of breast health and breast cancer, which are administered by the Centers for Disease Control and Prevention. These programs include campaigns to educate young women and health care professionals, research on preventing breast cancer in younger women, and grants for resources and services to young women diagnosed with breast cancer and precancerous conditions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -304,7 +316,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -315,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:16:01Z",
     "text_extraction_latest_update": "2026-12-17T12:18:02.423056Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:16:01Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:16:01Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

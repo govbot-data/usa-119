@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Access to Family Building Act</strong></p><p>This bill provides a statutory right to access assisted reproductive technology (e.g., in vitro fertilization).</p><p>Specifically, under the bill, individuals have the right to access assisted reproductive technology, and to retain all rights with respect to the use or disposition of reproductive genetic materials (e.g., eggs or sperm), without prohibitions or unreasonable restrictions. Health care providers and insurers also have the right to provide and cover these services, respectively.</p><p>The bill does not affect state or local health and safety regulations that achieve their purpose in the least restrictive manner possible.</p><p>The Department of Justice may bring civil actions against states, localities, or government officials or entities that enact or enforce limitations or requirements that violate this bill. Individuals and health care providers who are affected by violations may also bring civil actions for relief.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -783,7 +788,8 @@
     ],
     "sponsor_bioguides": [
       "G000602"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -794,6 +800,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:38:42.487279Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

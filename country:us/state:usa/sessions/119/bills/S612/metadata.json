@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Federal-Indian relations",
+    "Indian social and development programs",
+    "Travel and tourism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill authorizes grants to Indian tribes, tribal organizations, and Native Hawaiian organizations for activities related to recreational travel and tourism.</p> <p>Specifically, the bill authorizes (1) the Bureau of Indian Affairs to make these grants to and enter into agreements with Indian tribes and tribal organizations; (2) the Office of Native Hawaiian Relations to make these grants to and enter into agreements with Native Hawaiian organizations; and (3) other federal agencies to make these grants to and enter into agreements with tribes, tribal organizations, and Native Hawaiian organizations.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -240,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T19:36:54.566417Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

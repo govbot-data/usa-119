@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reliability for Ratepayers Act</strong></p><p>This bill modifies provisions concerning the hiring and compensation of employees of the&nbsp;Bonneville Power Administration (BPA), which is a nonprofit federal power marketing&nbsp;administration that sells hydropower in the Northwest.</p><p>Specifically, it directs BPA&nbsp;to develop and implement a&nbsp;plan that specifies and fixes the compensation for its employees, including members of the Senior Executive Service. Within a year, BPA must develop an initial compensation plan, which must be approved by the Department of Energy. BPA must implement the plan no later than one year after the plan is developed. </p><p>The compensation plan must be based on an annual survey of the prevailing compensation for similar positions in the public sectors of the electric industry, provide compensation that is competitive with&nbsp;similar positions among consumer-owned utilities in the Western Interconnection, be consistent with BPA's approved annual general and administrative budget, and meet other criteria as outlined in the bill.&nbsp;</p><p>BPA must (1) annually review the compensation plan and make any updates as appropriate, and (2) publish the plan and any updates made to the plan.</p><p>The bill exempts&nbsp;BPA&nbsp;from certain civil service laws when it is carrying out its hiring authority.</p><p>Finally, the bill subjects BPA's employees&nbsp;to certain merit system principles.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -159,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "G000600"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:54:23.750435Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

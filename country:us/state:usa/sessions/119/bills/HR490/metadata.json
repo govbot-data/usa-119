@@ -6,7 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "California",
+    "Canada",
+    "Connecticut",
+    "District of Columbia",
+    "Europe",
+    "Florida",
+    "Government ethics and transparency, public corruption",
+    "Hawaii",
+    "Illinois",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Middle East",
+    "Nevada",
+    "New Jersey",
+    "New York City",
+    "New York State",
+    "North America",
+    "Philippines",
+    "Presidents and presidential powers, Vice Presidents",
+    "Public contracts and procurement",
+    "South Korea",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "Uruguay",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -99,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:42:04.393597Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

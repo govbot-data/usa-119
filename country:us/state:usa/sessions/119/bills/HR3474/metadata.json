@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Building construction",
+    "Energy efficiency and conservation",
+    "Government buildings, facilities, and property",
+    "Lighting, heating, cooling",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Federal Mechanical Insulation Act</strong></p><p>The bill directs federal agencies to identify energy saving and water saving measures, such as the installation of mechanical insulation property, in certain annual energy and water evaluations of federal buildings. Thus, the bill allows the installation of<em> </em>mechanical insulation property (e.g., thermal insulation) to be considered&nbsp;an energy or water efficiency measure that may be used in federal buildings under the National Energy Conservation Policy Act.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -522,7 +533,8 @@
     ],
     "sponsor_bioguides": [
       "W000814"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -533,6 +545,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:49:24.864805Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

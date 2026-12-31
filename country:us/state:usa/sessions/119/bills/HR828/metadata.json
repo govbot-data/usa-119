@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Credit and credit markets",
+    "Government studies and investigations",
+    "Small business",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Successful Entrepreneurship for Reservists and Veterans Act or the SERV Act</b></p> <p>This bill requires (1) the Small Business Administration to report on the veterans interagency task force; and (2) the Government Accountability Office to report on access to credit for small businesses owned and controlled by veterans, Reservists, or their spouses.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +242,8 @@
     ],
     "sponsor_bioguides": [
       "D000629"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +254,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T19:25:36.113210Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Original National Domestic Violence Awareness Month Resolution of 2025</strong></p><p>This resolution supports the goals and ideals of National Domestic Violence Awareness Month. Further, it expresses the sense that Congress should continue to raise awareness of and support programs to end domestic violence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1428,7 +1433,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1439,6 +1445,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:54:24.178627Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

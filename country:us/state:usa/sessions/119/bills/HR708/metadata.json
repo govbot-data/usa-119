@@ -6,8 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "Border security and unlawful immigration",
+    "China",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Customs enforcement",
+    "Drug trafficking and controlled substances",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Human trafficking",
+    "Intellectual property",
+    "Intelligence activities, surveillance, classified information",
+    "Intergovernmental relations",
+    "Organized crime",
+    "Research and development",
+    "Smuggling and trafficking",
+    "Terrorism",
+    "Transportation safety and security",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strategic Homeland Intelligence and Enforcement Legislation to Defend Against the CCP Act or the SHIELD Against CCP Act</strong></p><p>This bill requires the Department of Homeland Security (DHS) to form a working group tasked with duties related to countering terrorist, cybersecurity, border and port security, and transportation security threats posed to the United States by the Chinese Communist Party (CCP).</p><p>The working group must assess and annually report on current DHS efforts to counter the CCP\u2019s (1) use of the U.S. immigration system, (2) economic and trade practices, and (3) support for illicit financial activity and trafficking controlled substances.&nbsp;The working group must terminate seven years after its establishment.</p><p>DHS must additionally carry out research and development on technologies and techniques for enhancing its security and situational awareness to these threats.</p><p>The Government Accountability Office must report on the implementation of this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -286,7 +312,8 @@
     ],
     "sponsor_bioguides": [
       "S001220"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -297,6 +324,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:39:56.068577Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disability and paralysis",
+    "Maryland",
+    "Museums, exhibitions, cultural centers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -170,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "V000128"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -181,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:09Z",
     "text_extraction_latest_update": "2026-12-12T18:46:46.473323Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

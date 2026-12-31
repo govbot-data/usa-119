@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Grocery, Farm, and Food Worker Protection Act of 2026</strong></p><p>This bill directs the Agricultural Marketing Service (AMS) to establish a grant program to provide&nbsp;farmworkers, meat processing workers, and grocery workers stabilization payments in the case of a natural disaster or other disaster. Specifically, AMS must provide funding to membership organizations or labor unions representing farmworkers, meat processing workers, and grocery workers for the payments.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "L000570"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:18:56.842584Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

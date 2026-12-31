@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Henrietta Lacks Congressional Gold Medal Act </strong></p><p>This bill awards posthumously a Congressional Gold Medal in commemoration of Henrietta Lacks, in recognition of the contributions of her immortal cells  to global health, scientific research, quality of life, and patients' rights. &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -411,7 +416,8 @@
     ],
     "sponsor_bioguides": [
       "M000687"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -422,6 +428,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:08:13.957111Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

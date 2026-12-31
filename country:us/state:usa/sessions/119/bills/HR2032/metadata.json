@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Boosting Innovation, Technology, and Competitiveness through Optimized Investment Nationwide Act of 2025 or the BITCOIN Act of 2025</strong></p><p>This bill provides for the acquisition and storage of the cryptocurrency Bitcoin by the U.S. government.</p><p>The Department of the Treasury must purchase one million Bitcoins over a five-year period and hold the Bitcoins in trust for the United States. The bill also allows for additional acquisitions through specified transfers, forfeitures, and gifts.&nbsp;All Bitcoins acquired by the United States and placed into the Strategic Bitcoin Reserve&nbsp;must be held for at least 20 years.&nbsp;At the end of this period and upon the recommendation of Treasury, a percentage of the holdings may be sold to reduce the national debt. The bill also establishes exceptions to this holding period for specified Bitcoin asset distributions and splits.</p><p>The bill directs Treasury to establish a Strategic Bitcoin Reserve for the secure storage of U.S. Bitcoins. The reserve must be a decentralized network of secure facilities across the United States. Existing U.S.&nbsp;Bitcoin holdings must be transferred to the reserve.&nbsp;States may voluntarily store Bitcoin holdings in the reserve in segregated accounts.</p><p>The bill also reduces the total amount of U.S. dollars Federal Reserve banks may hold in surplus and requires Federal Reserve banks to remit a certain amount of net earnings annually to the purchase of Bitcoins.</p><p>The bill also allows the use of Treasury\u2019s Exchange Stabilization Fund to carry out purchases made under this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Boosting Innovation, Technology, and Competitiveness through Optimized Investment Nationwide Act of 2025"
+      "title": "To establish a Strategic Bitcoin Reserve and other programs to ensure the transparent management of Bitcoin holdings of the Federal Government, to offset costs utilizing certain resources of the Federal Reserve System, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish a Strategic Bitcoin Reserve and other programs to ensure the transparent management of Bitcoin holdings of the Federal Government, to offset costs utilizing certain resources of the Federal Reserve System, and for other purposes."
+      "title": "Boosting Innovation, Technology, and Competitiveness through Optimized Investment Nationwide Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -181,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:45:46.218846Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

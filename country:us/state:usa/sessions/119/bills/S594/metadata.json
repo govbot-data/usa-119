@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disaster relief and insurance",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Helping Eliminate Limitations for Prompt Response and Recovery Act or the HELP Response and Recovery Act</strong></p><p>This bill extends the maximum duration of noncompetitive Department of Homeland Security (DHS) contracts for disaster response and recovery from 150 days to one year by repealing a current limitation on such DHS contracts so that standard procurement regulations apply regarding urgent needs. It also requires&nbsp;DHS to report to Congress annually for five years to review how this repeal has prevented waste and provide information on noncompetitive Federal Emergency Management Agency contracts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Helping Eliminate Limitations for Prompt Response and Recovery Act"
+      "title": "A bill to amend the Post-Katrina Management Reform Act of 2006 to repeal certain obsolete requirements, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend the Post-Katrina Management Reform Act of 2006 to repeal certain obsolete requirements, and for other purposes."
+      "title": "Helping Eliminate Limitations for Prompt Response and Recovery Act"
     }
   ],
   "other_identifiers": [
@@ -227,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:17:19.282729Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

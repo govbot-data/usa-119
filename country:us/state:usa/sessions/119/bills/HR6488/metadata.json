@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Data collection, sharing, protection",
+    "Digital media",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Reducing Exploitative Social Media Exposure for Teens Act"
+      "title": "To prohibit certain platforms from allowing minors to create or maintain an account or profile on such platforms, and for other proposes."
     },
     {
       "note": "",
-      "title": "To prohibit certain platforms from allowing minors to create or maintain an account or profile on such platforms, and for other proposes."
+      "title": "Reducing Exploitative Social Media Exposure for Teens Act"
     }
   ],
   "other_identifiers": [
@@ -142,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-03T10:05:23Z",
     "text_extraction_latest_update": "2026-12-12T15:43:59.418668Z",
-    "text_extraction_from_logs_update": "2026-09-03T10:05:23Z"
+    "text_extraction_from_logs_update": "2026-09-03T10:05:23Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

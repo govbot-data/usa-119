@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Vehicle Axle Redistribution Increases Allow New Capacities for Efficiency Act or the VARIANCE Act</strong></p><p>This bill allows commercial motor vehicles transporting dry bulk goods to operate on the Interstate Highway System with up to 110% of the maximum authorized weight on any axle or axle group.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Vehicle Axle Redistribution Increases Allow New Capacities for Efficiency Act"
+      "title": "A bill to amend title 23, United States Code, to establish an axle weight variance for certain commercial motor vehicles transporting dry bulk goods, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend title 23, United States Code, to establish an axle weight variance for certain commercial motor vehicles transporting dry bulk goods, and for other purposes."
+      "title": "Vehicle Axle Redistribution Increases Allow New Capacities for Efficiency Act"
     }
   ],
   "other_identifiers": [
@@ -101,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "R000618"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:04:51.414772Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

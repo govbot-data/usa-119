@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Immigration Parole Reform Act of 2025</strong></p><p>This bill limits the authority of the Department of Homeland Security (DHS) to grant immigration parole (i.e., give official permission for an individual to enter and temporarily remain in the United States).</p><p>Specifically, the bill (1) limits what qualifies as an urgent humanitarian reason or a significant public benefit that would justify granting parole, and (2) prohibits granting parole based on an individual's membership in a defined class of individuals.</p><p>An urgent humanitarian reason is limited to medical emergencies, the death of a close family member, and to green card applicants returning to the United States after temporary travel abroad. A significant public benefit is limited to assisting the U.S. government in a law enforcement matter.</p><p>Individuals granted parole on the basis of an urgent humanitarian reason or a significant public benefit are not permitted to work while in the United States.</p><p>Additionally, the bill provides statutory authority for DHS to grant parole to certain Cuban nationals and to certain family members of active-duty Armed Forces members.&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -207,7 +212,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -218,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:52:33.424260Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Arms control and nonproliferation",
+    "Department of State",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Drug trafficking and controlled substances",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Human trafficking",
+    "Law enforcement administration and funding",
+    "Military assistance, sales, and agreements",
+    "Nuclear weapons",
+    "Organized crime",
+    "Smuggling and trafficking",
+    "Terrorism",
+    "Trade restrictions"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -104,7 +120,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:51:51.736989Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

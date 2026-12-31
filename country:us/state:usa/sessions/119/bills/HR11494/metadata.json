@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11494",
-  "title": "To strengthen domestic manufacturing, bring next generation iron and steel back to the United States, and revitalize deindustrialized regions.",
+  "title": "Modern Steel Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To strengthen domestic manufacturing, bring next generation iron and steel back to the United States, and revitalize deindustrialized regions."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11494"
@@ -59,7 +64,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11494ih/xml/BILLS-119hr11494ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11494ih/pdf/BILLS-119hr11494ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -89,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:51Z",
     "text_extraction_latest_update": "2026-12-18T11:58:40.933927Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:51Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

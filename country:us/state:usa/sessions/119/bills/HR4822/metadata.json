@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Buy American requirements",
+    "Contracts and agency",
+    "Military procurement, research, weapons development"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:37:25.666620Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

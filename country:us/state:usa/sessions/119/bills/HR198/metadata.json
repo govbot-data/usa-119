@@ -6,16 +6,35 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Correctional facilities and imprisonment",
+    "Criminal procedure and sentencing",
+    "Drug, alcohol, tobacco use",
+    "Employee hiring",
+    "Employment and training programs",
+    "Family services",
+    "Health care coverage and access",
+    "Intergovernmental relations",
+    "Law enforcement administration and funding",
+    "Mental health",
+    "State and local courts",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Enabling Repeat Violence and Endangering Our Communities Act or the SERVE Our Communities Act</strong></p> <p>This bill authorizes the Bureau of Justice Assistance to make grants to states and local governments for mentoring, transitional services, and training to help offenders successfully reintegrate back into the community after incarceration. To be eligible for a grant, a state or local government must take steps to prevent repeat offenses by violent offenders and allow a state court or magistrate to consider the danger an individual poses to the community when determining bail or pretrial release conditions. <br/> </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Stop Enabling Repeat Violence and Endangering Our Communities Act"
+      "title": "To authorize grants for States, and units of local government that take efforts to stop enabling repeat violence, and for other purposes."
     },
     {
       "note": "",
-      "title": "To authorize grants for States, and units of local government that take efforts to stop enabling repeat violence, and for other purposes."
+      "title": "Stop Enabling Repeat Violence and Endangering Our Communities Act"
     }
   ],
   "other_identifiers": [
@@ -159,7 +178,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T20:12:53.479765Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

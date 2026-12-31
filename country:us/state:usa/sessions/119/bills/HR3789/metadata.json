@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Drug-price Transparency for Consumers Act of 2025 or the DTC Act of 2025</strong><br/><br/>This bill requires consumer advertisements for&nbsp;prescription drugs and biological products to include certain price information if the drug or biologic is (1) covered under Medicare or Medicaid, and (2) required to include a risk summary under current law.</p><p>Specifically, such advertisements must clearly and conspicuously disclose the wholesale price for a 30-day supply of the drug or biologic and may explain that a consumer may pay a different amount for the drug or biologic depending on the consumer's health insurance coverage.</p><p>The requirement does not apply to advertisements for drugs or&nbsp;biologics with a wholesale cost of less than $35 for a one-month supply.<br/><br/>Each violation of this requirement is subject to a civil penalty of not more than $100,000.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -172,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "T000490"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:43:34.196710Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

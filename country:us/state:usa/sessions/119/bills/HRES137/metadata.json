@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "U.S. Capitol",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution designates the House of Representatives Press Gallery (rooms H-315, H-316, H-317, H-318, and H-319)&nbsp;as the Frederick Douglass Press Gallery.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -303,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "D000032"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -314,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:40Z",
     "text_extraction_latest_update": "2026-12-12T20:12:58.468474Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

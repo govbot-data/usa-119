@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Separation, divorce, custody, support",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring Children Receive Support Act</strong></p><p>This bill specifies that the Department of State must revoke passports for certain individuals who fail to make child support payments.</p><p>Under current law, if the Office of Child Support Enforcement of the Department of Health and Human Services receives information from a state that an individual owes more than $2,500 in child support, the State Department&nbsp;must refuse to issue the individual a passport and may revoke a previously issued passport. The bill specifies that the State Department&nbsp;must revoke a previously issued passport in these circumstances. </p><p>The bill also provides&nbsp;statutory authority for the State Department to allow such an individual to be issued a limited-duration passport for direct return to the United States.</p><p>For more information about this bill, see CRS Insight&nbsp;<a href=\"https://www.congress.gov/crs-product/IN12660\">IN12660</a>.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +299,8 @@
     ],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +311,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:44:04.824565Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "First responders and emergency personnel",
+    "Motor vehicles",
+    "Roads and highways",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safe Passage on Interstates Act of 2025</strong></p><p>This bill establishes a new federal criminal offense for the obstruction of interstate highways.</p><p>Specifically, the bill makes it unlawful to knowingly engage in a listed activity with the intent to obstruct the free, convenient, and normal use of the interstate highway. The listed activities are (1) deliberately delaying traffic, (2) standing or approaching a motor vehicle, or (3) endangering the safe movement of a motor vehicle.</p><p>A violation is subject to criminal penalties.</p><p>The bill provides an exception for any lawful activity conducted or authorized by the federal government or by a state or local government.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -277,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "C001129"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:31:53.931491Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

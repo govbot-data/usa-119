@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adoption and foster care",
+    "Community life and organization",
+    "Education of the disadvantaged",
+    "Employment and training programs",
+    "Homelessness and emergency shelter",
+    "Indian social and development programs",
+    "Juvenile crime and gang violence",
+    "Minority employment",
+    "Temporary and part-time employment",
+    "Unemployment",
+    "Wages and earnings",
+    "Youth employment and child labor"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Assisting In Developing Youth Employment Act or the AID Youth Employment Act</strong></p><p>This bill directs the Department of Labor to award grants, on a competitive basis, to assist states, local governments,&nbsp;Indian tribes, and community-based organizations in providing subsidized summer and year-round employment opportunities to certain youth who are not younger than 14 or older than 24, including&nbsp;individuals who are subject to the justice system, homeless, pregnant, or parenting.</p><p>Specifically, grants must be used to support employment for eligible individuals and&nbsp;may be used to provide wages, provide associated support services (e.g., case management or child care), and develop data management systems to assist such programs.</p><p>The bill also requires Labor to establish performance measures and annually review the performance of each grant recipient.&nbsp;&nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -127,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:49:36.900091Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

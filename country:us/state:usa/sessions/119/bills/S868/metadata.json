@@ -6,16 +6,45 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Books and print media",
+    "China",
+    "Civil actions and liability",
+    "Collective security",
+    "Congressional oversight",
+    "Detention of persons",
+    "Digital media",
+    "Elections, voting, political campaign regulation",
+    "Europe",
+    "European Union",
+    "Federal officials",
+    "Foreign property",
+    "Georgia (Republic)",
+    "Government ethics and transparency, public corruption",
+    "Human rights",
+    "Immigration status and procedures",
+    "Intelligence activities, surveillance, classified information",
+    "Iran",
+    "Political parties and affiliation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Protest and dissent",
+    "Rule of law and government transparency",
+    "Russia",
+    "Sanctions",
+    "Sovereignty, recognition, national governance and status",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Mobilizing and Enhancing Georgia\u2019s Options for Building Accountability, Resilience, and Independence Act"
+      "title": "A bill to support democracy and the rule of law in Georgia, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to support democracy and the rule of law in Georgia, and for other purposes."
+      "title": "Mobilizing and Enhancing Georgia\u2019s Options for Building Accountability, Resilience, and Independence Act"
     }
   ],
   "other_identifiers": [
@@ -176,7 +205,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:37:34.803793Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

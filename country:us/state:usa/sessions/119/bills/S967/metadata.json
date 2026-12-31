@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Downpayment&nbsp;Toward Equity Act of 2025 </strong></p><p>This bill establishes a grant program through the Department of Housing and Urban Development (HUD) for states and other entities to provide qualifying assistance to low-income, first-generation home buyers in purchasing their first homes. Qualifying assistance includes assistance for mortgage down payments, mortgage closing costs, reduction of mortgage interest rates, subsidies for shared equity homes, or for certain modifications to a home to accommodate persons with disabilities.</p><p>Grant amounts are generally limited to the greater of $20,000 or 10% of the purchase price of the home. HUD may increase the cap for socially and economically disadvantaged homebuyers or for purchases in high-cost areas.</p><p>The bill also establishes grant requirements regarding home buyer income, types of housing, homeowner occupancy, types of mortgages, and home buyer counseling.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +172,8 @@
     ],
     "sponsor_bioguides": [
       "W000790"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +184,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:21:06.300489Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

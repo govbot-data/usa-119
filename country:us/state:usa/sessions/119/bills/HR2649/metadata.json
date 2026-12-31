@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthen and Tackle Opportunities to Prevent Violence Act of 2025 or the STOP Violence Act of 2025</strong></p><p>This bill allows funds under the Edward Byrne Memorial Justice Assistance Grant Program to be used to assist public assembly facilities in preparing for and protecting against mass violence. A <em>public assembly facility</em>&nbsp;means a structure or facility, place, or activity where concentrations of people gather for purposes such as deliberation, education, worship, shopping, employment, entertainment, recreation, sporting events, or similar activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -145,7 +150,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -156,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:31:47.771173Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

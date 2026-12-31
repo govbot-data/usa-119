@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Hazardous wastes and toxic substances",
+    "Health information and medical records",
+    "Nevada",
+    "Radiation",
+    "Radioactive wastes and releases",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fighting for the Overlooked Recognition of Groups Operating in Toxic Test Environments in Nevada (FORGOTTEN) Veterans Act of 2025</strong></p><p>This bill requires increased Department of Defense (DOD) documentation related to toxic exposures by military personnel and establishes eligibility for certain disability compensation and benefits for individuals who served at the Nevada Test and Training Range (NTTR).</p><p>DOD must (1) expand the Individual Longitudinal Exposure Record to include specified medical information and document all toxic exposures of members of the Armed Forces, and (2) document in service records whether a member of the Armed Forces served at a location with potential toxic exposure.</p><p>Members of the Armed Forces and civilian DOD employees who are or have been stationed at specified nuclear facilities must be presumed to have been exposed to toxic substances.</p><p>DOD must classify the&nbsp;NTTR as a location where contamination occurred and the Department of the Air Force must identify those who have been stationed there since January 27, 1951.</p><p>The bill establishes that onsite participation on or after January 27, 1951, at&nbsp;NTTR locations where there was a potential of toxic exposure is a radiation-risk activity, therefore providing a presumption of service-connection for specified conditions.</p><p>The bill also establishes a presumption of toxic exposure for veterans who performed active service at&nbsp;NTTR locations with&nbsp;potential toxic exposure, including airspace above such locations. Additionally, lipomas and tumor related conditions must be considered as service-connected conditions for veterans who served at the NTTR locations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:24Z",
     "text_extraction_latest_update": "2026-12-22T13:19:38.110773Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:24Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

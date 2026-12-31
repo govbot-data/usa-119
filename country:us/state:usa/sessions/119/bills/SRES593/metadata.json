@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accidents",
+    "Aviation and airports",
+    "Congressional tributes",
+    "District of Columbia",
+    "Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution honors the memory of the victims of the Potomac River mid-air collision near Ronald Reagan Washington National Airport on January 29, 2025, and offers condolences to the families, loved ones, and friends of those who lost their lives in the incident.</p><p>It also (1) acknowledges the bravery and professionalism of the first responders and emergency personnel,&nbsp;servicemembers, medical professionals, and investigators who assisted in the rescue and recovery efforts; and (2) expresses a commitment to translating the safety lessons learned from the collision into action.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -299,7 +310,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -310,6 +322,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T17:51:54.897251Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

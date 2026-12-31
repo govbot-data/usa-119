@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Social Determinants for Moms Act</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to establish a task force and a grant program to address social determinants of maternal health, such as housing, transportation, and nutrition.</p><p>The task force, composed of federal and nonfederal stakeholders, must develop strategies and coordinate efforts to eliminate preventable maternal mortality, severe maternal morbidity, and maternal health disparities.</p><p>Additionally, HHS must award grants to community-based organizations, nonprofits, tribal organizations, public health departments, or consortia of these entities to address social determinants of maternal health and eliminate disparities in maternal health outcomes.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "B001277"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:10:46.022741Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

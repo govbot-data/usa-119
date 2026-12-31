@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Patawomeck Indian Tribe of Virginia Federal Recognition Act</strong></p><p>This bill extends federal recognition to the Patawomeck Indian Tribe.</p><p>Specifically, the bill makes the tribe and its members eligible for services and benefits provided to federally recognized tribes, without regard to the existence of a reservation for the tribe. The service area of the tribe is considered to be Stafford,&nbsp;Spotsylvania, and King George Counties, Virginia.</p><p>Next, the bill sets forth requirements for the tribe regarding its membership roll, governing documents, and governing body.</p><p>Interior, upon the request of the tribe, may take certain land into trust for the benefit of the tribe.</p><p>Further, the bill prohibits the tribe from conducting gaming activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "V000138"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:11:11.405438Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

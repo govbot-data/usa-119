@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Aquatic ecology",
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Mammals",
+    "Seashores and lakeshores",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -248,7 +256,8 @@
     ],
     "sponsor_bioguides": [
       "W000806"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +268,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:11Z",
     "text_extraction_latest_update": "2026-12-29T14:45:12.687815Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:11Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:11Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

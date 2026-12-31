@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Foreign property",
+    "Human rights",
+    "Medical ethics",
+    "Organ and tissue donation and transplantation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Religion",
+    "Sanctions",
+    "Visas and passports"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -176,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:49:03.241496Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Parks, recreation areas, trails",
+    "Roads and highways",
+    "Transportation programs funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +114,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001292"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:49:55.646106Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

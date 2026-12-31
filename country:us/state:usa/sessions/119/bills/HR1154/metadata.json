@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Space Infrastructure Act</strong></p><p>This bill directs the Department of Homeland Security (DHS) to designate space systems, services, and technology as a critical infrastructure sector. Under current law, <em>critical infrastructure</em> means systems and assets, whether physical or virtual, so vital to the United States that the incapacity or destruction of such systems and assets would have a debilitating impact on security, national economic security, national public health or safety, or any combination of those matters.</p><p>DHS must issue guidance with respect to the designation, in which it must define the scope of the sector and name a federal agency to serve as the federal interface for the prioritization and coordination of activities specific to the sector, among other duties.&nbsp;</p><p>The bill also adds the space systems, services, and technology sector to a list of critical infrastructure sectors that DHS must consider in allocating certain national security grants.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -146,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -157,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:04:02.443824Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

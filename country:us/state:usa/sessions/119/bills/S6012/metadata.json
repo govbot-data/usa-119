@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6012",
-  "title": "A bill to provide for vehicular access to a privately owned parcel of land in Rabun County, Georgia, by directing the Secretary of Agriculture to grant a permanent easement across National Forest System land, and for other purposes.",
+  "title": "Rabun County Parcel 041-023 Access Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to provide for vehicular access to a privately owned parcel of land in Rabun County, Georgia, by directing the Secretary of Agriculture to grant a permanent easement across National Forest System land, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6012"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6012is/xml/BILLS-119s6012is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6012is/pdf/BILLS-119s6012is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +98,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:59Z",
     "text_extraction_latest_update": "2026-12-18T11:57:31.813783Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:59Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

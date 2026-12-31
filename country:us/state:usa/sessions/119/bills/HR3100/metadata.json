@@ -6,16 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Contracts and agency",
+    "Criminal justice information and records",
+    "Employee hiring",
+    "Social work, volunteer service, charitable organizations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license.</p><p>Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain <em>covered individuals</em>.</p><p>From 1994 to 2018, <em>covered individuals</em> included three categories of individuals: (1) current or prospective employees or volunteers; (2) current or prospective owners or operators; and (3) anyone who had, may have had, or sought to have access to children, the elderly, or individuals with disabilities (e.g., contractors and licensees).</p><p>In 2018, the Child Protection Improvements Act removed the third category, narrowing the scope of <em>covered individuals</em> to just two categories: (1) current or prospective employees or volunteers, and (2) current or prospective owners or operators. Under the law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a <em>covered individual</em>.</p><p>This bill expands <em>covered individuals</em> to include additional categories: (1) current or prospective contractors, (2) current or prospective employees or volunteers for a contracted entity, and (3) individuals licensed or certified by a business or organization. Like the 2018 law, an individual in one of the categories who has, may have, or seeks to have access to children, the elderly, or individuals with disabilities is a <em>covered individual</em>.</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 or the CHILD Act of 2026</strong></p><p>This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license.</p><p>Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain <em>covered individuals</em>.&nbsp;<em></em>A 2018 law narrowed the scope of&nbsp;<em>covered individuals</em> to two categories: (1) current or prospective employees or volunteers, and (2) current or prospective owners or operators. <em></em></p><p>This bill expands&nbsp;<em>covered individuals</em> to include additional categories: (1) current or prospective contractors, (2) current or prospective employees or volunteers for a contractor, and (3) individuals licensed or certified by a business or organization.<em></em></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations."
+      "title": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026"
     },
     {
       "note": "",
-      "title": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026"
+      "title": "To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations."
     }
   ],
   "other_identifiers": [
@@ -414,7 +429,8 @@
     ],
     "sponsor_bioguides": [
       "F000478"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -425,6 +441,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:10Z",
     "text_extraction_latest_update": "2026-12-29T14:45:15.482575Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

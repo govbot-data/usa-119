@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting Young Language Learners' Access to Bilingual Education Act of 2026 or the SYLLABLE Act</strong> <strong>of 2026</strong></p><p>This bill authorizes the Department of Education to award up to five grants to partnerships of local educational agencies, early childhood education programs, and technical assistance entities for the implementation of dual language immersion programs to serve low-income children, including English learners and minority children, in high-need schools from preschool through 5th grade.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Supporting Young Language Learners\u2019 Access to Bilingual Education Act of 2026"
+      "title": "To establish high-quality dual language immersion programs in low-income communities, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish high-quality dual language immersion programs in low-income communities, and for other purposes."
+      "title": "Supporting Young Language Learners\u2019 Access to Bilingual Education Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -159,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "G000606"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -170,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:46Z",
     "text_extraction_latest_update": "2026-12-12T15:59:40.780669Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:46Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:46Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

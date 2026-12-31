@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Business ethics",
+    "Civil actions and liability",
+    "Commodities markets",
+    "Family relationships",
+    "Federal officials",
+    "Financial services and investments",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Presidents and presidential powers, Vice Presidents",
+    "Securities"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Modern Emoluments and Malfeasance Enforcement Act"
+      "title": "To amend chapter 131 of title 5, United States Code, with respect to prohibited financial transactions."
     },
     {
       "note": "",
-      "title": "To amend chapter 131 of title 5, United States Code, with respect to prohibited financial transactions."
+      "title": "Modern Emoluments and Malfeasance Enforcement Act"
     }
   ],
   "other_identifiers": [
@@ -401,7 +412,8 @@
     ],
     "sponsor_bioguides": [
       "L000607"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -412,6 +424,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:12:36.722647Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

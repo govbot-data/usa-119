@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "American Samoa",
+    "Government employee pay, benefits, personnel management",
+    "Guam",
+    "Health personnel",
+    "Northern Mariana Islands",
+    "Puerto Rico",
+    "Travel and tourism",
+    "U.S. territories and protectorates",
+    "Veterans' medical care",
+    "Virgin Islands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>The Territorial Response and Access to Veterans' Essential Lifecare Act or the TRAVEL Act of 2025</strong></p><p>This bill authorizes the Department of Veterans Affairs (VA) to assign a physician who has been appointed in the Veterans Health Administration to serve as a traveling physician for a period of not more than one year. Such physician must provide health care to veterans at VA facilities located in American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, the U.S. Virgin Islands, and any other territory or possession of the United States.</p><p>Traveling physicians must coordinate with non-VA providers when necessary to ensure high quality and coordinated care for veterans receiving hospital care and medical services.</p><p>The VA must provide a relocation or retention bonus to traveling&nbsp;physicians.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +31,11 @@
     },
     {
       "note": "",
-      "title": "Territorial Response and Access to Veterans\u2019 Essential Lifecare Act"
+      "title": "the Territorial Response and Access to Veterans\u2019 Essential Lifecare Act"
     },
     {
       "note": "",
-      "title": "the Territorial Response and Access to Veterans\u2019 Essential Lifecare Act"
+      "title": "Territorial Response and Access to Veterans\u2019 Essential Lifecare Act"
     }
   ],
   "other_identifiers": [
@@ -454,7 +470,8 @@
     ],
     "sponsor_bioguides": [
       "K000404"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -465,6 +482,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:24:22.117252Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

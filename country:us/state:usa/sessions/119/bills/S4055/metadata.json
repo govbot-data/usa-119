@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>National Senior Investor Initiative Act of 2026 or the Senior Security Act of 2026</strong></p><p>This bill establishes the Senior Investor Taskforce within the Securities and Exchange Commission. The taskforce must report on topics relating to investors over the age of 65, including industry trends and serious issues impacting such investors, and make recommendations for legislative or regulatory actions to address problems encountered by senior investors.</p><p>The Government Accountability Office must report on the financial exploitation of senior citizens.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "National Senior Investor Initiative Act of 2026"
+      "title": "A bill to create an interdivisional taskforce at the Securities and Exchange Commission for senior investors."
     },
     {
       "note": "",
-      "title": "A bill to create an interdivisional taskforce at the Securities and Exchange Commission for senior investors."
+      "title": "National Senior Investor Initiative Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -125,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "K000394"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T18:15:12.012199Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

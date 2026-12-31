@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution supports the designation of National FFA (Future Farmers of America) Week.</p><p>It also celebrates the 50th anniversary of the chartering of Alaska as a State FFA Association of the National FFA Organization.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -712,7 +717,8 @@
     ],
     "sponsor_bioguides": [
       "M000871"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -723,6 +729,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:06:36.912678Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

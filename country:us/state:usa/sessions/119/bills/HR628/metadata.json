@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Health care costs and insurance",
+    "Organ and tissue donation and transplantation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Honor Our Living Donors Act</strong></p><p>This bill modifies certain&nbsp;criteria used to determine eligibility under the Living Organ Donation Reimbursement Program, which reimburses organ donors for certain incidental expenses related to organ donation (e.g., travel expenses).&nbsp;</p><p>The bill specifies that the organ recipient's income may not be considered in determining whether an organ donor may be reimbursed under the program. (Currently, an organ recipient's income may not be greater than 350% of the federal poverty guidelines.) Additionally, under the bill, organ donors may be reimbursed regardless of whether the organ recipient pays them (or could be expected to pay them) for their expenses.</p><p>The Department of Health and Human Services must report on whether the program adequately covers the expenses of organ donors, and if not, the amount of necessary funding.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -223,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:22:57.585662Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

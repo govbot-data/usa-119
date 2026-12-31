@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Europe",
+    "Metals",
+    "Russia",
+    "Trade restrictions",
+    "Ukraine"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop Russian Market Manipulation Act</strong></p><p>This bill prohibits the importation of specified minerals from Russia.</p><p>Specifically, the bill prohibits the importation of platinum, palladium, braggite, rhodium, ruthenium, nickel, cooper, or zinc if the mineral is (1) produced in Russia or by a Russian entity; or (2) determined to have been exchanged with, swapped for, or otherwise obtained in lieu of such a mineral in a manner designed to evade or circumvent this prohibition. The President may not waive this prohibition.</p><p>The prohibition shall continue to apply until one year after the&nbsp;President certifies to Congress that the Russian government has ended all hostilities against Ukraine. If the Russian government resumes hostilities against Ukraine within three years of a certification, then&nbsp;the prohibition shall resume effect.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:37:06.229415Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

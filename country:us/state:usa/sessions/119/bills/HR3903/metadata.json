@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska",
+    "Land transfers",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Chugach Alaska Land Exchange Oil Spill Recovery Act of 2025</strong></p><p>This bill authorizes a land exchange&nbsp;between the Chugach Alaska Corporation (also known as Chugach, an Alaska Native regional corporation in&nbsp;southcentral Alaska) and the federal government.</p><p>Specifically, if Chugach offers to convey to the Department of the Interior all right, title, and interest of Chugach in and to approximately 231,000 acres of subsurface estate within one year of the bill's enactment, then Interior must accept the offer and convey all right, title, and interest of the federal government in and to approximately 65,374 acres of fee simple land located in the Chugach region. (The Chugach region includes portions of land on the Kenai Peninsula and the coast of Prince William Sound in Alaska.)</p><p>The bill directs Chugach to exclude from its conveyance to Interior all right, title, and interest in any land, not to exceed a total of 209 acres, for which a village&nbsp;corporation has retained development rights (other than timber development rights) or that has been designated for a shareholder&nbsp;homesite program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:14:43.445342Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

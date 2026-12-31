@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employee hiring",
+    "Employment and training programs",
+    "Government information and archives",
+    "Health promotion and preventive care",
+    "Outdoor recreation",
+    "Social work, volunteer service, charitable organizations",
+    "Sports and recreation facilities",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Virginia Graeme Baker Pool and Spa Safety Reauthorization Act</strong></p><p>This bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities. The grant program assists states and tribes that have enacted certain safety requirements for&nbsp;swimming pools and spas (e.g. barriers to prevent drowning and drain entrapment of small children).</p><p>Specifically, the bill requires the Consumer Product Safety Commission to (1) prioritize awarding grants in areas with a high number of drowning or entrapment incidents, and (2) conduct outreach about the availability of the grants. Grant recipients must report to the commission specified information about the use of grant funds.</p><p>The bill also specifies the&nbsp;information that must be included in the commission's annual report on the grant program, such as how many applicants applied for grants and an evaluation of the effectiveness of the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -338,7 +353,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -349,6 +365,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:16Z",
     "text_extraction_latest_update": "2026-12-25T12:52:49.392014Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:16Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:16Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Department of State",
+    "Licensing and registrations",
+    "Military assistance, sales, and agreements"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>International Traffic in Arms Regulations Licensing Reform Act</strong></p><p>This bill requires the Department of State to establish deadlines for the review of applications to export defense articles or services.&nbsp;</p><p>Specifically, the State Department must develop and maintain a list of countries and end users with respect to which expedited decision-making on applications to export defense articles and services is vital to U.S. national security. The State Department must submit this list to Congress annually.</p><p>Following publication of the list, the State Department, in coordination with the Department of Defense, must initiate a rulemaking process to establish timelines for decision-making with respect to (1) applications to export defense articles and services to countries or end users identified in the list, and (2) all other applications to export defense articles and services.&nbsp;</p><p>To the maximum extent practicable, applications for export to listed countries or end users must be acted on within 45 days of submission, and applications for export to other countries or end users must be acted on within 60 days of submission. These deadlines may be suspended under specified circumstances.&nbsp;</p><p>Finally, the State Department must submit a semiannual report to Congress identifying each application to export defense articles or services during the preceding 180 days that was not acted upon by the applicable deadline.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -268,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "B001322"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -279,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:06:19.493091Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Health technology, devices, supplies",
+    "Hearing, speech, and vision care",
+    "Medical tests and diagnostic methods",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Hearing Aid Coverage Act of </strong><strong>2025</strong></p><p>This bill allows for Medicare coverage of hearing aids and related examinations.</p><p>The Government Accountability Office must study programs that provide assistance for hearing aids and related examinations for individuals with hearing loss.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -405,7 +417,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -416,6 +429,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:11:40.617546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

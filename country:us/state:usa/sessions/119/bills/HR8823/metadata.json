@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Labor",
+    "Fraud offenses and financial crimes",
+    "Government employee pay, benefits, personnel management",
+    "Health care costs and insurance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Putting Patients First by Strengthening Provider Accountability in FECA Act</strong></p><p>This bill explicitly authorizes the Department of Labor to suspend payments under the federal workers\u2019 compensation program to certain providers convicted of fraud. (Current regulations establish various grounds for excluding a provider from payment under the program, including a conviction for fraudulent activity in connection with a federal or state medical benefit program.)</p><p>Under the bill, Labor may suspend payments to a provider convicted of fraud related to the federal workers\u2019 compensation program,&nbsp;a similar state program, or a federal health care benefit program (e.g., Medicare). Specifically, Labor may suspend (1) payments to such a provider for services, appliances, or supplies covered under the program; or (2) payments for certain initial expenses incurred by an employing agency with respect to such a provider.</p><p>Labor must issue regulations to carry out these provisions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Federal Employees\u2019 Compensation Act to allow the Secretary of Labor to suspend payments to medical providers who have been convicted of fraud."
+      "title": "To amend the Federal Employees' Compensation Act to allow the Secretary of Labor to suspend payments to medical providers who have been convicted of fraud."
     },
     {
       "note": "",
-      "title": "To amend the Federal Employees' Compensation Act to allow the Secretary of Labor to suspend payments to medical providers who have been convicted of fraud."
+      "title": "To amend the Federal Employees\u2019 Compensation Act to allow the Secretary of Labor to suspend payments to medical providers who have been convicted of fraud."
     }
   ],
   "other_identifiers": [
@@ -247,7 +258,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -258,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T20:39:07.622310Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

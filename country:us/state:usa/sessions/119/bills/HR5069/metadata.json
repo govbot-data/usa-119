@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Peter J. McGuire Labor Day Landmark Act</strong></p><p>This bill designates the Peter J. McGuire Memorial and Peter J. McGuire Gravesite in Pennsauken, New Jersey, as the Peter J. McGuire Memorial National Commemorative Site.</p><p>The Department of the Interior may enter into cooperative agreements to provide the public with educational and interpretive facilities and programs concerning the commemorative site. Interior may also&nbsp;provide technical and financial assistance to any entity with which it has&nbsp;entered into such cooperative agreement.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -155,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "N000188"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:22:39.042385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Reimagining Inclusive Arts Education Act</strong></p><p>This bill directs the Department of Education to award competitive grants to eligible entities (e.g., local educational agencies) for inclusive arts education in elementary and secondary schools. Specifically, these grants must be used to promote curricula, best practices, innovative approaches, and professional development for arts educators and creative arts therapists to (1) increase access for, and improve inclusion of, children with disabilities in arts education; and (2) adapt classroom materials and lessons to accommodate children with disabilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -258,7 +263,8 @@
     ],
     "sponsor_bioguides": [
       "S001157"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -269,6 +275,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:42:54.735269Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

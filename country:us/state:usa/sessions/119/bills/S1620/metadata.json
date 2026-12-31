@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Modern Emoluments and Malfeasance Enforcement Act or the MEME Act</strong></p><p>This bill prohibits the President, the Vice&nbsp;President, Members of Congress, those holding Senior Executive Service positions, admirals, generals, and other federal public officials from engaging in or benefiting from the issuance, sponsorship, or promotion of certain assets. The spouse and dependent children of such an official are also covered by the prohibition.</p><p>Assets covered by the bill are securities, security futures, commodities, digital assets such as cryptocurrency or a meme coin, as well as derivatives, options, warrants, mutual funds, or exchange traded funds of the preceding assets.</p><p>The prohibition applies to (1) such officials during their term of service and for 180&nbsp;days prior to and after their service, and (2) the spouse and dependent children of such an official during that same period.</p><p>Civil and criminal penalties under the bill include disgorging (giving) to the Treasury any profits from prohibited transactions, fines, and imprisonment for up to five years. The bill provides additional penalties for such prohibited activities if they involve bribery or insider trading.</p><p>The U.S. Office of Special Counsel may also determine that federal employees or officers serving in other positions are covered by the prohibition.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Modern Emoluments and Malfeasance Enforcement Act"
+      "title": "A bill to amend chapter 131 of title 5, United States Code, with respect to prohibited financial transactions, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to amend chapter 131 of title 5, United States Code, with respect to prohibited financial transactions, and for other purposes."
+      "title": "Modern Emoluments and Malfeasance Enforcement Act"
     }
   ],
   "other_identifiers": [
@@ -119,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "M001169"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:39:13.518825Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

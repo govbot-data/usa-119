@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution calls on (1) all other countries to cease and desist from implementing any digital services tax (DST) or similar measure, repeal existing&nbsp;DSTs, and immediately stop unfairly targeting U.S. companies; and (2) U.S. government agencies to use all available methods and resources to protect U.S. companies from the discriminatory effects of DSTs.</p><p>It also supports&nbsp;appropriate tax and trade tools, including Section 301 investigations into the implementation or proposal of DSTs by any nation. (Section 301 of the Trade Act of 1974 authorizes the Office of the U.S. Trade Representative to investigate and take action to enforce U.S. rights under trade agreements and respond to certain foreign trade practices.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -128,7 +133,8 @@
     ],
     "sponsor_bioguides": [
       "E000298"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -139,6 +145,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:42:30.864546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

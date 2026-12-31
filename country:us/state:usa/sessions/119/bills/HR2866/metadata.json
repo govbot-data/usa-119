@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Visas for Anti-Semitic Students Act</strong></p><p>This bill revokes or denies a student visa for a&nbsp;non-U.S. national (<em>alien</em> under federal law) who engages in prohibited anti-Semitic conduct and whom the Department of State has determined poses potentially serious adverse foreign policy consequences for the United States through such conduct. The conduct covered by the bill is (1) physical violence,&nbsp;vandalism, or harassment targeting a Jewish individual, their property, a community institution, or religious facility&nbsp;with intent to&nbsp;intimidate or harm&nbsp;based on the Jewish identity or affiliation of the targeted individual or property; or (2) knowingly providing&nbsp;material support for such activity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:37:17.130763Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

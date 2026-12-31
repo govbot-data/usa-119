@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "House of Representatives",
+    "Members of Congress",
+    "Music",
+    "Parks, recreation areas, trails",
+    "Performing arts",
+    "Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill designates the outdoor amphitheater at the Blue Ridge Music Center, located at 700 Foothills Road in Galax, Virginia, as the Rick Boucher Amphitheater.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -160,7 +173,8 @@
     ],
     "sponsor_bioguides": [
       "W000805"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +185,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:12Z",
     "text_extraction_latest_update": "2026-12-12T20:09:18.509148Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

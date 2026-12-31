@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crimes against children",
+    "Labor-management relations",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ending Predator Access to Union Power Act</strong></p><p>This bill prohibits an individual convicted of a sex offense against a minor from serving in a leadership position for a labor organization, as a consultant or advisor to a labor organization, or as an employer labor consultant or representative in collective bargaining for 13 years after the conviction or imprisonment for the offense.</p><p>Current law&nbsp;prohibits an individual from serving in these types of roles for 13 years after a conviction or imprisonment for specific crimes (including robbery, bribery, burglary, murder, or rape). The bill includes a sex offense against a minor as one of the specified crimes.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +207,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +219,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:41Z",
     "text_extraction_latest_update": "2026-12-12T20:15:16.632419Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:41Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:41Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

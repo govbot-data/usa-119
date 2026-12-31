@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>End FEMA Benefits for Illegal Immigrants Act</strong></p><p>This bill prohibits the Federal Emergency Management Agency (FEMA) from carrying out the Shelter and Services Program (SSP) and rescinds unobligated funds transferred to FEMA for this purpose for FY2023-FY2024.&nbsp;</p><p>The SSP provides grants to public and nonprofit entities for temporarily providing shelter and other services (e.g., food, transportation) to noncitizen migrants released from Department of Homeland Security custody and awaiting immigration court proceedings, as well as for increasing grant recipients\u2019 capacity to temporarily shelter such individuals (e.g., modifying existing facilities).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "R000584"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:14:26.298102Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

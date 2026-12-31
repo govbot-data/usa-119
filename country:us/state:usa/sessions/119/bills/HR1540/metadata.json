@@ -6,16 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Foreign property",
+    "Human rights",
+    "Medical ethics",
+    "Organ and tissue donation and transplantation",
+    "Presidents and presidential powers, Vice Presidents",
+    "Religion",
+    "Sanctions",
+    "Visas and passports"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Falun Gong Protection Act</strong></p><p>This bill requires the President to impose visa- and property-blocking sanctions on foreign persons that have knowingly and directly engaged in or facilitated the involuntary harvesting of organs in China.</p><p>Sanctions may not be imposed on the importation of goods or with respect to specified transactions related to humanitarian assistance.</p><p>The authority to impose sanctions under this bill expires five years after enactment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To provide for the imposition of sanctions with respect to forced organ harvesting within the People's Republic of China, and for other purposes."
+      "title": "To provide for the imposition of sanctions with respect to forced organ harvesting within the People\u2019s Republic of China, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for the imposition of sanctions with respect to forced organ harvesting within the People\u2019s Republic of China, and for other purposes."
+      "title": "To provide for the imposition of sanctions with respect to forced organ harvesting within the People's Republic of China, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -317,7 +335,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -328,6 +347,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:47:24.112849Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

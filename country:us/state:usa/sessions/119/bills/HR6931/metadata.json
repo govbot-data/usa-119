@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Arizona",
+    "Federal-Indian relations",
+    "Government trust funds",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Infrastructure development",
+    "Intergovernmental relations",
+    "Lakes and rivers",
+    "Land transfers",
+    "Pipelines",
+    "Water resources funding",
+    "Water storage",
+    "Water use and supply",
+    "Watersheds"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -123,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "C001132"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T19:42:06.268625Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

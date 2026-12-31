@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Every Kid Outdoors Reauthorization Act</strong></p><p>This bill expands and permanently reauthorizes the Every Kid Outdoors Program, which provides passes for free access to federal lands and waters to certain&nbsp;students&nbsp;and accompanying individuals.&nbsp;The existing program applies to fourth-grade students&nbsp;(of any age) and home school learners who are 10 years old.&nbsp;The bill expands the program to include fifth-grade students (of any age) and home-schooled learners who are 11 years of age.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -287,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "A000381"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:46:44.862496Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Consumer affairs",
+    "Criminal procedure and sentencing",
+    "Drug safety, medical device, and laboratory regulation",
+    "Drug trafficking and controlled substances",
+    "Licensing and registrations",
+    "Manufacturing",
+    "U.S. Sentencing Commission",
+    "Veterinary medicine and animal diseases"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Combating Illicit Xylazine Act</strong></p><p>This bill regulates xylazine under the Controlled Substances Act (CSA).</p><p>Xylazine, also known as <em>tranq</em>, is a nonopioid sedative and pain reliever that is approved for use in animals. Recently, the Drug Enforcement Administration (DEA) has reported an increase in trafficking of fentanyl mixed with xylazine.</p><p>This bill adds xylazine, including its salts, isomers, and salts of isomers, to schedule III of the CSA. Schedule III controlled substances, including anabolic steroids, buprenorphine, and ketamine, have less potential for abuse than a schedule I or II substance, have a currently accepted medical use, and have low or moderate risk of dependence if abused.</p><p>Under the bill, manufacturing, distributing, or dispensing xylazine, or possessing with intent to manufacture, distribute, or dispense xylazine for illicit use is subject to criminal penalties under the&nbsp;CSA. The bill also requires xylazine transactions&nbsp;to be tracked in the&nbsp;drug reporting system maintained by the DEA.</p><p>The bill exempts from&nbsp;registration under&nbsp;the CSA&nbsp;persons and entities that possess xylazine (1) lawfully dispensed by a veterinarian or pharmacy and (2) for an animal or for use in certain animal-control or wildlife programs.</p><p>The bill also exempts xylazine manufacturers from the&nbsp;CSA's physical security requirements.</p><p>Finally, the bill requires the DEA, in coordination with the Department of Health and Human Services (HHS), to&nbsp;provide Congress with a report on how the agencies previously determined&nbsp;whether&nbsp;xylazine should be a controlled substance, including the full text of HHS's&nbsp;recommendations to the DEA for scheduling xylazine.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -489,7 +504,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -500,6 +516,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:19:19.252144Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

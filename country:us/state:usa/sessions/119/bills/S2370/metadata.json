@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill provides eligibility for the Vietnam Service Medal to veterans who participated in Operation End Sweep and submit an application. (Operation End Sweep was a mission to clear mines from Haiphong harbor and surrounding areas after the Vietnam war concluded.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -88,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:05:54.556673Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

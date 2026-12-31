@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Food supply, safety, and labeling"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Codifying Useful Regulatory Definitions Act or the</strong> <strong>CURD Act</strong></p><p>This bill establishes a statutory definition for <em>natural cheese</em>. Under the bill, <em>natural cheese</em> is defined as cheese (ripened or unripened soft, semi-soft, or hard) that is produced from animal milk or certain dairy ingredients and is produced in accordance with established cheese-making standards. The definition excludes pasteurized process cheeses, cheese foods, and cheese spreads.</p><p>A food that does not meet this definition is deemed misbranded and may not be sold if its label includes the term<em> natural cheese</em> as a factual descriptor of a category of cheese.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -380,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -391,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T16:49:07.855636Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

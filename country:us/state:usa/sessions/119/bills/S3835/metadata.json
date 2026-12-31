@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Pennsylvania",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 10 East Main Street in Mahaffey, Pennsylvania, as the \"Robert Allen Bishop, Sr., Post Office Building\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -224,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "M001243"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:20Z",
     "text_extraction_latest_update": "2026-12-12T15:41:38.669939Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:20Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:20Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

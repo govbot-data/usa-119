@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Geography and mapping",
+    "Historic sites and heritage areas",
+    "Illinois",
+    "Indiana"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -176,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "Y000064"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:54Z",
     "text_extraction_latest_update": "2026-12-12T15:30:49.423547Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:54Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:54Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

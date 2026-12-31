@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Family relationships",
+    "Financial services and investments",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Members of Congress",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Bipartisan Restoring Faith in Government Act</b></p> <p>This bill prohibits Members of Congress (and their spouses and dependents) from purchasing or selling certain investments, such as individual stocks and related financial instruments that are not diversified investment funds, U.S. Treasury securities, or other specified holdings.</p> <p>Members must divest prohibited investments within 90 days by selling them or placing them in a qualified blind trust. The bill also restricts communications between trustees and beneficiaries related to investments held in qualified blind trusts.</p> <p>Members must certify their compliance with the supervising ethics office, which must make the certificates publicly available online.</p> <p>Violations are subject to specified civil penalties. Additionally, losses stemming from a transaction involving a prohibited investment that violates the provisions of the bill may not be deducted from income taxes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -216,7 +228,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -227,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:31:21.000835Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

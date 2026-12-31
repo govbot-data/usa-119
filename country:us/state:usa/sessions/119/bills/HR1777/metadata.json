@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Evidence and witnesses",
+    "Federal preemption",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Judicial procedure and administration",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securing and Enabling Commerce Using Remote and Electronic Notarization Act of 2025 or the SECURE Notarization Act of 2025&nbsp;</strong></p><p>This bill allows a notary public commissioned under state law to remotely notarize electronic records and perform notarizations for remotely located individuals. The bill provides technical requirements for the notarizations, including the creation and retention of video and audio recordings and the use of communication technologies (i.e., video chat).</p><p>Additionally, the bill requires U.S. courts and states to recognize notarizations\u2014including remote notarizations of electronic records and notarizations of remotely-located individuals\u2014that occur in or affect interstate commerce and are performed by a notary public commissioned under the laws of other states.</p><p>The bill also allows a notary public to remotely notarize electronic records involving an individual located outside of the United States, subject to certain requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -192,7 +206,8 @@
     ],
     "sponsor_bioguides": [
       "B000668"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +218,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:23:47.196033Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

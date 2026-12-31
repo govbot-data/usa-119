@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Government information and archives",
+    "Licensing and registrations",
+    "Prescription drugs",
+    "Transportation employees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Aviation Medication Transparency Act of 2025</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to pilots and air traffic controllers for the purposes of issuing a medical certification. The list must be publicly available on the FAA website and distributed to those seeking a license and medical&nbsp;certification.</p><p>Currently, the FAA does not have a list of approved medications. However, the FAA does have lists for Aviation Medical Examiners of <em>Do Not Issue</em> medications and <em>Do Not Fly</em> medications.</p>"
+    },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Aviation Medication Transparency Act of 2026</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by&nbsp;pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance. The list must be publicly available on the FAA website and distributed to those seeking a license and medical&nbsp;certification.</p><p>Currently, the FAA does not have a list of approved medications. However, the FAA does have lists for Aviation Medical Examiners of <em>Do Not Issue</em> medications and <em>Do Not Fly</em> medications.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -204,6 +219,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:31Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:12Z"
       }
     }
   ],
@@ -454,7 +481,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -463,8 +491,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:31Z",
+    "logs_latest_update": "2026-12-31T13:58:12Z",
     "text_extraction_latest_update": "2026-12-22T13:21:29.709847Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

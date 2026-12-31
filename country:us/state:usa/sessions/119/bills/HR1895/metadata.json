@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Employee benefits and pensions",
+    "Government trust funds"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong></strong><strong>Delphi Retirees Pension Restoration Act</strong></p><p>This bill restores the full vested monthly benefits for eligible participants of certain pension plans that were sponsored by Delphi Corporation and terminated as a result of General Motors' bankruptcy in 2009.</p><p>The Pension Benefit Guaranty Corporation (PBGC) must recalculate and adjust each plan participant's monthly benefits payment. The PBGC must also apply the recalculation to previously-made monthly payments and make a lump-sum payment for any additional benefits based on the recalculation.</p><p>Monthly benefits under the bill must be paid using specified PBGC funds, and the bill specifies how the lump-sum payments are treated for tax purposes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +300,8 @@
     ],
     "sponsor_bioguides": [
       "S000929"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +312,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:11:37.788896Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

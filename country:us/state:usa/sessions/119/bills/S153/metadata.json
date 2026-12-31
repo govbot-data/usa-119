@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Repeal the TikTok Ban Act</strong></p><p>This bill repeals the prohibition on distributing, maintaining, updating, or providing internet hosting services for a foreign adversary controlled application (e.g., TikTok) and nullifies any existing designation of a website or application as a foreign adversary controlled application.&nbsp;</p><p>Under current law, a <em>foreign adversary controlled application</em> is a website or application directly or indirectly operated by (1) ByteDance, Ltd., TikTok, their subsidiaries, successors, or related entities they control; or (2) a social media company that is controlled by a foreign adversary country and determined by the President to present a significant threat to national security. (Here, the term <em>social media company</em> excludes any website or application primarily used to post product reviews, business reviews, or travel information and reviews. The term <em>foreign adversary country</em> means North Korea, China, Russia, and Iran.)&nbsp;</p><p>Current law generally prohibits the distribution, maintenance, implementation of updates, or provision of hosting services for a foreign adversary controlled&nbsp;application, unless an approved divestiture transaction results in the application no longer being controlled by a foreign adversary country, among other requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:14:05.296436Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

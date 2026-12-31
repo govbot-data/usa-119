@@ -6,7 +6,13 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural education",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Migrant, seasonal, agricultural labor",
+    "Worker safety and health"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -98,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:13Z",
     "text_extraction_latest_update": "2026-12-12T15:31:03.003473Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:13Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

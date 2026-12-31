@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Commemorative events and holidays",
+    "Foreign aid and international relief",
+    "HIV/AIDS",
+    "Health care coverage and access",
+    "Health promotion and preventive care",
+    "Infectious and parasitic diseases",
+    "Sex and reproductive health",
+    "Women's health",
+    "World health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes domestic and global progress towards ending the HIV epidemic and calls for additional efforts, with a particular focus on reducing HIV-related vulnerabilities of women and girls.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -244,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:51:46.666626Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

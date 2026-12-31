@@ -156,6 +156,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:36Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:47Z"
+      }
     }
   ],
   "sponsorships": [
@@ -256,7 +268,8 @@
     ],
     "sponsor_bioguides": [
       "C001047"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -265,7 +278,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:36Z",
+    "logs_latest_update": "2026-12-31T13:57:47Z",
     "text_extraction_latest_update": "2026-12-22T13:22:48.412807Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:36Z"
   }

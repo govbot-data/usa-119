@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Empower Parents to Protect their Kids Act</strong></p><p>This bill prohibits an elementary or secondary school from receiving federal funds unless the school notifies parents about a student's gender identity and obtains parental consent for any associated school accommodations.</p><p>Among other requirements, school employees may not withhold information from parents about a minor student's purported identity that is incongruent with the student's sex, the student's discomfort with their&nbsp;sex, or the student's desire to undergo a gender transition procedure. Schools must also obtain parental consent before proceeding with any accommodations for such students. The Department of Justice or a parent or guardian may bring a civil action against a school for violations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "M001211"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:00:48.041063Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Energy efficiency and conservation",
+    "Industrial facilities",
+    "Nuclear power"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Nuclear Recycling Efficient Fuels Utilizing Expedited Licensing Act of 2025 or the Nuclear REFUEL Act of 2025</strong></p><p>This bill directs the Nuclear Regulatory Commission (NRC) to license future recycling facilities that reprocess certain spent nuclear fuel&nbsp;(i.e., radioactive waste) under&nbsp;<a href=\"https://www.ecfr.gov/current/title-10/chapter-I/part-70\">regulations</a> for special nuclear material rather&nbsp;than <a href=\"https://www.ecfr.gov/current/title-10/chapter-I/part-50\">regulations</a> for production and utilization facilities. The bill applies to domestic facilities that reprocess spent nuclear fuel in a manner that does not separate plutonium from other&nbsp;transuranic elements (i.e., certain radioactive elements). Generally, such recycling facilities reprocess spent nuclear fuel into materials that may be reused as nuclear fuel for electricity.</p><p>While there are no commercial reprocessing facilities currently operating in the United States, the bill specifies which regulatory framework the NRC must use when issuing licenses to future facilities by excluding such facilities from the statutory definition of <em>production facility</em>. The licensing process under regulations for special nuclear material has&nbsp;fewer steps than the licensing process under regulations for production and utilization facilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Nuclear Recycling Efficient Fuels Utilizing Expedited Licensing Act of 2025"
+      "title": "A bill to amend the Atomic Energy Act of 1954 to modify the definition of \"production facility\" to exclude an equipment or device capable of reprocessing spent nuclear fuel in a manner that does not separate plutonium from other transuranic elements."
     },
     {
       "note": "",
-      "title": "A bill to amend the Atomic Energy Act of 1954 to modify the definition of \"production facility\" to exclude an equipment or device capable of reprocessing spent nuclear fuel in a manner that does not separate plutonium from other transuranic elements."
+      "title": "Nuclear Recycling Efficient Fuels Utilizing Expedited Licensing Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -157,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:30:13.701125Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

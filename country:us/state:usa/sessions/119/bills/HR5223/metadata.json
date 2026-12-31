@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Re-Entry Support Through Opportunities for Resources and Essentials Act of 2025 or the RESTORE Act of 2025</strong></p><p>This bill repeals a prohibition barring an individual with certain felony drug convictions from participating in the Supplemental Nutrition Assistance Program (SNAP). Under current law, a state may opt out of enforcing the ban on participation.</p><p>The bill also allows an individual who is incarcerated to apply for SNAP benefits before their release date. Specifically, the bill amends the definition of household to include incarcerated individuals who are scheduled to be released from an institution within 30 days. Currently, a state agency may apply to the Food and Nutrition Service for an administrative waiver in order to allow individuals to apply for SNAP benefits up to 30 days prior to release.&nbsp;&nbsp; &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Re-Entry Support Through Opportunities for Resources and Essentials Act of 2025"
+      "title": "To amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to allow individuals with drug offenses to receive benefits under the supplemental nutrition assistance program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to allow individuals with drug offenses to receive benefits under the supplemental nutrition assistance program, and for other purposes."
+      "title": "Re-Entry Support Through Opportunities for Resources and Essentials Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -223,7 +228,8 @@
     ],
     "sponsor_bioguides": [
       "C001068"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -234,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:10:45.120435Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

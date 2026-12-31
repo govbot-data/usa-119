@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Members of Congress",
+    "South Carolina",
+    "U.S. Capitol"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This concurrent resolution authorizes the Capitol rotunda to be used on July 28, 2026, for a tribute to the late Senator Lindsey O. Graham of the state of&nbsp;South Carolina.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -204,7 +214,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T15:42:39.065139Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

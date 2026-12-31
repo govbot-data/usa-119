@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Higher education",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans Education and Technical Skills Opportunity Act of 2025 or the VETS Opportunity Act of 2025</strong></p><p>This bill modifies which independent study programs are covered under veterans\u2019 educational assistance benefits.</p><p>The bill requires independent study programs that lead to a certificate that reflects graduation from a course of study to include regular and substantive interaction between students and instructors.</p><p>The bill allows such independent study programs to be offered by any institutions of higher education, including for-profit institutions, that are approved to participate in the Department of Education\u2019s financial assistance programs.</p>"
+    },
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Veterans Education and Technical Skills Opportunity Act of 2025 or the VETS Opportunity Act of 2025</strong></p><p>This bill addresses the administration of and eligibility for certain Department of Veterans Affairs (VA) educational assistance benefits and programs.</p><p>The bill modifies the process for repaying service members and veterans who paid to keep benefits under the Montgomery GI Bill, but later chose to utilize Post-9/11 GI Bill benefits. Specifically, the bill requires that the VA issue a repayment within 60 days of an individual exhausting their eligibility for Post-9/11 benefits, regardless of their housing stipend eligibility.</p><p>The bill also modifies which independent study programs are covered under veterans\u2019 educational assistance benefits. The bill requires independent study programs that lead to a certificate that reflects graduation from a course of study to include regular and substantive interaction between students and instructors.&nbsp;Additionally, the bill allows such independent study programs to be offered by any institutions of higher education, including for-profit institutions, that are approved to participate in the Department of Education\u2019s financial assistance programs.</p><p>Upon receiving orders for active service, inactive duty training, or state active duty, the bill authorizes a member of the Armed Forces or reserves to enter into an agreement with their educational institution to complete a course of education to the satisfaction of the institution if they have completed at least half of the course.</p><p>The bill extends through March 31, 2033, a pension cap for veterans who are being furnished VA domiciliary care.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Veterans Education and Technical Skills Opportunity Act of 2025"
+      "title": "To amend title 38, United States Code, to modify the criteria for approval of certain independent study programs for purposes of the educational assistance programs of the Department of Veterans Affairs."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to modify the criteria for approval of certain independent study programs for purposes of the educational assistance programs of the Department of Veterans Affairs."
+      "title": "Veterans Education and Technical Skills Opportunity Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -417,7 +429,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -428,6 +441,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:54:01.424681Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Preparing Regulators Effectively for a Post-prohibition Adult-use Regulated Environment Act of 2025 or the PREPARE Act of 2025</strong></p><p>This bill directs the Department of Justice to establish the Commission on the Federal Regulation of Cannabis to study a plausible and prompt pathway to cannabis regulation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a Commission on the Federal Regulation of Cannabis to study a prompt and plausible pathway to the Federal regulation of cannabis, and for other purposes."
+      "title": "Preparing Regulators Effectively for a Post-prohibition Adult-use Regulated Environment Act of 2025"
     },
     {
       "note": "",
-      "title": "Preparing Regulators Effectively for a Post-prohibition Adult-use Regulated Environment Act of 2025"
+      "title": "To establish a Commission on the Federal Regulation of Cannabis to study a prompt and plausible pathway to the Federal regulation of cannabis, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -138,7 +143,8 @@
     ],
     "sponsor_bioguides": [
       "J000295"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +155,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T20:06:21.326061Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

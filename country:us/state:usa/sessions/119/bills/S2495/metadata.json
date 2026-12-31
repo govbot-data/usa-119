@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Keep Call Centers in America Act of 2025</strong></p><p>This bill generally requires businesses to make U.S.-based, human customer service agents available to consumers and makes certain businesses ineligible for federal loans or grants if they relocate a call center overseas or contract for overseas call center work.</p><p>Generally, at the beginning of a customer service communication, agents must disclose their location and, if the agent is outside of the United States, that the consumer may request immediate transfer to a U.S.-based agent. Businesses that use artificial intelligence (AI) for customer service communications must also disclose that a nonhuman AI or machine is being used and that the consumer may request immediate transfer to a U.S.-based, human agent.</p><p>Separately, the Department of Labor must maintain a list of businesses that operate call centers of a specified size and that either relocate a call center out of the United States or contract call center work overseas. Businesses must generally remain on the list for up to five years, but Labor must remove a business from the list if the business meets certain requirements.</p><p>Businesses on the list are generally ineligible for federal grants or federally guaranteed loans for a specified period. Businesses with existing federal grants or loans that are added to the list must pay a monthly penalty and are ineligible for further disbursement while they remain on the list. If such a business remains on the list after one year, the grant or loan must be cancelled.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "G000574"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:15:31.744209Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

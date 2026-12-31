@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Aging",
+    "Department of Veterans Affairs",
+    "Long-term, rehabilitative, and terminal care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Representing our Seniors at VA Act of 2025</strong></p><p>This bill expands the membership of the Geriatrics and Gerontology Advisory Committee within the Veterans Health Administration by requiring the addition of one representative from the National Association of State Veterans Homes who holds a professional license in nursing home administration. Additionally, the committee must consult with the National Association of Veterans State Homes with respect to matters concerning the association.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Representing our Seniors at VA Act of 2025"
+      "title": "To amend title 38, United States Code, to include a representative of the National Association of State Veterans Homes on the Geriatrics and Gerontology Advisory Committee of the Department of Veterans Affairs."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to include a representative of the National Association of State Veterans Homes on the Geriatrics and Gerontology Advisory Committee of the Department of Veterans Affairs."
+      "title": "Representing our Seniors at VA Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -375,7 +385,8 @@
     ],
     "sponsor_bioguides": [
       "K000399"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -386,6 +397,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:48:04.346484Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

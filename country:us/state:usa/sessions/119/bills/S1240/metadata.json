@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Defending America\u2019s Future Elections Act</strong></p><p>This bill nullifies an executive order that restricts voting in federal elections and&nbsp;prohibits federal funds from being used to implement, administer, enforce, or carry out the executive order. The bill also prohibits federal funds from being appropriated or transferred to, or used by, the Department of Government Efficiency (DOGE) to access federal immigration databases or records related to federal elections. </p><p>Specifically, the bill nullifies&nbsp;<a href=\"https://www.federalregister.gov/documents/2025/03/28/2025-05523/preserving-and-protecting-the-integrity-of-american-elections\">Executive Order 14248,</a> titled <em>Preserving and Protecting the Integrity of American Elections,</em> which was signed by President Donald Trump on March 25, 2025.</p><p>Among other elements, the order&nbsp;that is being nullified by this bill directs the Election Assistance Commission to update the national mail voter registration form to require individuals to provide documentary proof of U.S. citizenship when registering to vote in federal elections.&nbsp;The order specifies what documents are considered acceptable proof of U.S. citizenship, such as a U.S. passport or identification that complies with the REAL ID Act of 2005 and indicates U.S. citizenship.</p><p>The bill also prohibits federal funds from being appropriated or transferred to, or used by, DOGE to access state voter registration lists, records concerning voter list maintenance activities, federal immigration databases, or other public or private state records related to federal elections.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -196,7 +201,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -207,6 +213,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:41:39.553727Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Digestive and metabolic diseases",
+    "Health information and medical records",
+    "Health personnel",
+    "Health technology, devices, supplies",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Promoting Access to Diabetic Shoes Act</strong></p> <p>This bill allows a nurse practitioner or physician assistant to fulfill documentation requirements for coverage, under Medicare,&nbsp;of special shoes for diabetic individuals. Under current law, such requirements may be satisfied only by a physician.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "C001035"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:30:16.660361Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

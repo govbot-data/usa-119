@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Housing and community development funding",
+    "Housing supply and affordability",
+    "Immigration status and procedures",
+    "State and local finance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Keeping Aid for Municipalities And Localities Accountable Act or the KAMALA Act</strong></p><p>This bill prohibits the use of Community Development Block Grant (CDBG) funding to assist non-U.S. nationals (<em>aliens</em> under federal law) who are not lawfully admitted permanent residents. The CDBG program is administered by the Department of Housing and Urban Development (HUD) and provides states, local governments, and Indian tribes with funds for economic and community development.</p><p>The bill also specifically prohibits HUD from making a CDBG grant to any state, local government, or Indian tribe that carries out a housing or community development program that assists such individuals.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Keeping Aid for Municipalities And Localities Accountable Act"
+      "title": "To prohibit grants provided under section 106 of the Housing and Community Development Act of 1974 from being used to assist persons who are neither a national of the United States nor lawfully admitted for permanent residence, and for other purposes."
     },
     {
       "note": "",
-      "title": "To prohibit grants provided under section 106 of the Housing and Community Development Act of 1974 from being used to assist persons who are neither a national of the United States nor lawfully admitted for permanent residence, and for other purposes."
+      "title": "Keeping Aid for Municipalities And Localities Accountable Act"
     }
   ],
   "other_identifiers": [
@@ -121,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T17:03:19.922086Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Alternative dispute resolution, mediation, arbitration",
+    "Civil actions and liability",
+    "Government information and archives",
+    "Government liability",
+    "Judicial procedure and administration",
+    "Judicial review and appeals",
+    "Legal fees and court costs"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -152,7 +162,8 @@
     ],
     "sponsor_bioguides": [
       "C001118"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +174,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:22:15.227602Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Puerto Rico Nutrition Assistance Fairness Act</strong></p><p>This bill establishes a process to enable Puerto Rico to participate as a state in the Supplemental Nutrition Assistance Program (SNAP). Under current law, a state receives SNAP funding based on the number of participating households in the state whereas Puerto Rico receives a block grant to fund its nutrition assistance program.</p><p>The bill requires Puerto Rico to submit to the Department of Agriculture (USDA) a plan of operation to transition from the consolidated block grant program to SNAP. USDA must provide appropriate training and technical assistance to enable Puerto Rico to formulate such plan.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:42:24.470385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

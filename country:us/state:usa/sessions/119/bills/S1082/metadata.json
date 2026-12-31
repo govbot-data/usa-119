@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Safeguarding Medicaid Act</strong></p><p>This bill requires states and territories to implement asset verification programs to determine an individual's Medicaid eligibility.&nbsp;</p><p>Currently, states, the District of Columbia, and Puerto Rico are required to have asset verification&nbsp;programs to determine an individual's eligibility for Medicaid if the individual is age 65 or older, blind, or disabled. The bill applies this requirement to all states and territories and to all individuals seeking Medicaid eligibility.&nbsp;</p><p>The bill also requires state Medicaid programs to implement resource tests to determine an individual's Medicaid eligibility (currently, such tests are prohibited except for those age 65 or older or who are blind or disabled). The resource test must conform with the resource test for determining an individual's eligibility for Supplemental Security Income, unless the state specifies a different threshold.</p><p>The Centers for Medicare &amp; Medicaid Services (CMS) must create a system to track any federal savings due to implementation of the required asset verification programs.&nbsp;</p><p>States that do not comply with federal requirements regarding Medicaid eligibility determinations must submit corrective action plans to the CMS.</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -178,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -189,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:43:34.449801Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

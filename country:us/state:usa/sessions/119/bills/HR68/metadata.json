@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Age discrimination",
+    "Congressional oversight",
+    "Department of Housing and Urban Development",
+    "Disability and health-based discrimination",
+    "Housing and community development funding",
+    "Housing discrimination",
+    "Racial and ethnic relations",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veterans, Women, Families with Children, Race, and Persons with Disabilities Housing Fairness Act of 2025 or the Housing Fairness Act of 2025</strong></p><p>This bill expands efforts to detect and address housing discrimination.</p><p>Specifically, the Department of Housing and Urban Development (HUD) must conduct a nationwide testing program to (1) detect and document differences in the treatment of prospective renters, homebuyers, or mortgage borrowers; (2) measure patterns of adverse treatment because of the race, color, religion, sex, familial status, disability status, or national origin of a renter, homebuyer, or borrower; and (3) measure the prevalence of such discriminatory practices across housing and mortgage lending markets.</p><p>The bill also reauthorizes through FY2028 the Fair Housing Initiatives Program, which supports organizations that provide direct assistance to individuals who have been victims of housing discrimination.</p><p>Additionally, HUD must implement a grant program to assist public and private nonprofit organizations in (1) conducting comprehensive studies on the causes or effects of housing discrimination and segregation, and (2) implementing pilot projects that test solutions to help prevent or alleviate housing discrimination and segregation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:44:13.248870Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

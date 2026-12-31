@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Law Enforcement Training for Mental Health Crisis Response Act of 2025</strong></p><p>This bill authorizes the Office of Justice Programs within the Department of Justice to award grants to law enforcement and corrections agencies for behavioral health crisis response training.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -206,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "K000009"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:33:41.866252Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

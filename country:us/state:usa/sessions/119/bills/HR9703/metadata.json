@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Access to Transfusion Care for Hospice Patients Act of </strong><strong>2026</strong></p><p>This bill requires the Center for Medicare and Medicaid Innovation (CMMI) to test a model under which blood transfusions furnished to an individual receiving hospice care are paid separately from the hospice all-inclusive per diem payment under Medicare. The CMMI must evaluate the model by comparing patients participating in the model with those outside of the model in relation to specified metrics, such as hospital utilization and days of hospice care before the end of life.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "D000624"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:49:15.981338Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

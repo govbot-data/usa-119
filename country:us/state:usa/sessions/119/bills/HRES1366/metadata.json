@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution commemorates Taiwan\u2019s first direct presidential election, which was held on March 23, 1996, and commends Taiwan for preserving a democratic system. The resolution also expresses commitment to supporting Taiwan's self-defense.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -233,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "W000831"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:23:11.991634Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

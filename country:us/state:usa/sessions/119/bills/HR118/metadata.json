@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Law enforcement administration and funding",
+    "Presidents and presidential powers, Vice Presidents",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Federal Funds for Political Prosecutions Act</strong></p><p>This bill specifies that no funds or property received through equitable sharing by a state or local law enforcement agency with the authority to prosecute a criminal case may be used to investigate or prosecute a current or former President or Vice President, or a candidate for the office of President.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:47:04.868111Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

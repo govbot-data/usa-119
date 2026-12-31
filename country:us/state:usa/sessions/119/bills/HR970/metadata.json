@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government studies and investigations",
+    "Life, casualty, property insurance",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fairness for Servicemembers and their Families Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to periodically review and report on the maximum coverage available under the&nbsp;Servicemembers' Group Life Insurance and Veterans' Group Life Insurance programs. Specifically, the VA must review such coverage amount every five years, taking into account the average percentage by which the Consumer Price Index for All Urban Consumers (CPI-U) increased in the five fiscal years preceding the review.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Fairness for Servicemembers and their Families Act of 2025</strong></p><p>This act requires the Department of Veterans Affairs (VA) to periodically review and report on the maximum coverage available under the&nbsp;Servicemembers' Group Life Insurance and Veterans' Group Life Insurance programs. Specifically, the VA must review such coverage amount every five years, taking into account the average percentage by which the Consumer Price Index for All Urban Consumers (CPI-U) increased in the five fiscal years preceding the review.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -353,7 +366,8 @@
     ],
     "sponsor_bioguides": [
       "S001159"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -364,6 +378,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:32:01.317547Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

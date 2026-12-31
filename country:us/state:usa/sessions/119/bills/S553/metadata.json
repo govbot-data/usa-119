@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alaska",
+    "Hawaii",
+    "Health care costs and insurance",
+    "Home and outpatient care",
+    "Medicare"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Save our Lone Emergency Services Act"
+      "title": "A bill to amend title XVIII of the Social Security Act to establish a floor on payments to sole community hospitals located in Alaska and Hawaii under the hospital outpatient prospective payment system."
     },
     {
       "note": "",
-      "title": "A bill to amend title XVIII of the Social Security Act to establish a floor on payments to sole community hospitals located in Alaska and Hawaii under the hospital outpatient prospective payment system."
+      "title": "Save our Lone Emergency Services Act"
     }
   ],
   "other_identifiers": [
@@ -116,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "S001198"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:44:57.096259Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

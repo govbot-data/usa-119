@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Cultural Trade Promotion Act</strong></p><p>This bill expands certain trade activities by the Department of Commerce and its related trade agencies to promote goods and services from&nbsp;microenterprises, creative industries and occupations (e.g., businesses focused on arts or culture), and Native Hawaiian businesses.</p><p>Specifically, the bill expands the activities that must be carried out by the U.S. Commercial Service to include the promotion of U.S. goods and services that are exported by microentrepreneurs.</p><p>Additionally, the bill expands the activities that must be carried out by Trade Promotion Coordinating Committee to include in its annual strategic plan (1) recommendations to better assist microenterprises, and (2) a consideration of how to promote exports of goods and services from creative industries and occupations.</p><p>The bill authorizes Commerce to provide assistance to eligible entities (e.g., Native Hawaiian tribes and Native Hawaiian-owned businesses) for the development of foreign markets for authentic Native Hawaiian arts and crafts.&nbsp;</p><p>The bill also requires the International Trade Administration, the U.S. Commercial Service, and the U.S. Postal Service to consult and collaborate to connect&nbsp;microenterprises and small businesses to fast and reliable international shipping services.</p><p>The bill directs the U.S. Trade and Development Agency to place special emphasis on the creative industries and occupations sectors when promoting U.S. private sector participation in development projects in developing and middle-income countries.&nbsp;</p><p>Finally, Commerce must appoint a representative of creative industries and occupations to serve as a permanent member of the U.S. Travel and Tourism Advisory Board.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "S001194"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:43:57.846146Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

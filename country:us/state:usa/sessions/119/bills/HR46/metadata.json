@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Atmospheric science and weather",
+    "Federal Communications Commission (FCC)",
+    "Government trust funds",
+    "Internet, web applications, social media",
+    "Rural conditions and development",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Broadband Window of Opportunity Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to prioritize the processing of applications for certain rural broadband expansion projects that are located in areas with the shortest construction seasons (e.g., areas with long winters and heavy snowfall).</p><p>Specifically, the FCC must prioritize processing such applications for the Rural Digital Opportunity Fund (RDOF) Phase II auction, which aims to facilitate the provision of broadband service to&nbsp;areas&nbsp;that are&nbsp;partially served. (The RDOF program's first phase, which is focused on broadband service for wholly unserved areas, is underway.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +113,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:51:23.415956Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

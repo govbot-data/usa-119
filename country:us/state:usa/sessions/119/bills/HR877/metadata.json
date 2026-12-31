@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Motor vehicles",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Deliver for Veterans Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to include delivery costs when paying the full purchase price of an automobile or other conveyance for certain disabled veterans or members of the Armed Forces. Currently, the VA must pay the lesser of (1) $26,417.20 (adjusted annually for inflation), or (2) the full purchase price associated with providing an automobile or other conveyance to such individuals (not including delivery costs).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -276,7 +285,8 @@
     ],
     "sponsor_bioguides": [
       "M001219"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -287,6 +297,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:11:09.803676Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

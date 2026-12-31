@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Congressional oversight",
+    "Corporate finance and management",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supervisory Modifications for Appropriate Risk-based Testing Act of 2025 or the SMART Act of 2025</strong></p><p>This bill limits the scope of certain examinations and combines oversight procedures for certain small depository institutions and credit unions.</p><p>Specifically, depository institutions and credit unions that are considered well-capitalized and well-managed (per their most recent examination) with assets of $6 billion or less must receive a limited-scope examination, as determined by the appropriate federal regulator, in the year following a full-scope examination. In addition, upon request by the depository institution or credit union, the regulator must combine separate compliance examinations (e.g., safety and soundness examinations and information technology examinations) and perform them at the same time.</p><p>The bill provides exceptions for recently acquired depository institutions and for depository institutions and credit unions subject to certain formal enforcement proceedings or orders.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Supervisory Modifications for Appropriate Risk-based Testing Act of 2025"
+      "title": "To reduce the regulatory burden on certain well managed and well capitalized financial institutions, and for other purposes."
     },
     {
       "note": "",
-      "title": "To reduce the regulatory burden on certain well managed and well capitalized financial institutions, and for other purposes."
+      "title": "Supervisory Modifications for Appropriate Risk-based Testing Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -280,7 +292,8 @@
     ],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +304,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:23:07.612878Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

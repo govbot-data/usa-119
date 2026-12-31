@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Birds",
+    "Commemorative events and holidays",
+    "Community life and organization",
+    "Endangered and threatened species",
+    "Environmental education",
+    "Federal-Indian relations",
+    "Hunting and fishing",
+    "Outdoor recreation",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates the week beginning on October 12, 2025, as National Wildlife Refuge Week.</p><p>The resolution acknowledges the importance of national wildlife refuges for their recreational opportunities and contribution to local economies.</p><p>Finally, the resolution reaffirms the support of the Senate for wildlife conservation and the National Wildlife Refuge System.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -277,7 +293,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -288,6 +305,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:39:25.406318Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

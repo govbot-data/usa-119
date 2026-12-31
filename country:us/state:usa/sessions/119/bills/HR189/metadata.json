@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Government buildings, facilities, and property",
+    "Lease and rental services",
+    "Public contracts and procurement",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securities and Exchange Commission Real Estate Leasing Authority Revocation Act </strong></p><p>This bill revokes the authority of the Securities and Exchange Commission (SEC) to lease general purpose office space and instead provides for the General Services Administration to lease such space for the SEC. The bill's provisions do not affect those leases entered into by the SEC before this bill's enactment.</p><p>The Government Accountability Office must (1) complete a review under which it shall update a 2016 report with respect to independent leasing authorities, and (2) report to Congress on the review.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -213,7 +224,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -224,6 +236,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:32:45.606160Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

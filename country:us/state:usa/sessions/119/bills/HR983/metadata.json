@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Higher education",
+    "Student aid and college costs",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Montgomery GI Bill Selected Reserves Tuition Fairness Act of 2025</strong></p><p>This bill requires that the Department of Veterans Affairs disapprove courses of education provided by educational institutions that charge higher than in-state tuition for individuals utilizing the Montgomery GI Bill-Selected Reserve education benefits while living in the state where the education is located, regardless of the individual\u2019s state of residence.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Montgomery GI Bill Selected Reserves Tuition Fairness Act of 2025</strong></p><p>This act requires that the Department of Veterans Affairs disapprove courses of education provided by educational institutions that charge higher than in-state tuition for individuals utilizing the Montgomery GI Bill-Selected Reserve education benefits while living in the state where the education is located, regardless of the individual\u2019s state of residence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -328,7 +341,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000135"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -339,6 +353,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:23:52.516941Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

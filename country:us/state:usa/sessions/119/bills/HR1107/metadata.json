@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health personnel",
+    "Health technology, devices, supplies",
+    "Prescription drugs",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Veteran Access to Telemedicine Services Act of 2025</strong></p><p>This bill permanently authorizes certain Department of Veterans Affairs (VA) health care professionals to use&nbsp;telemedicine to deliver, distribute, or dispense controlled substances that are prescription drugs to patients who are eligible for VA health care, regardless of whether the health care professional has conducted an in-person medical examination. The health care professional must be (1) authorized to prescribe the basic class of such controlled substance under an active, current, full, and unrestricted license or certification; (2) acting in the usual course of professional practice; and (3) delivering, distributing, or dispensing the substance for a legitimate medical purpose.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -15,11 +26,11 @@
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to authorize certain heath care professionals employed by the Department of Veterans Affairs to deliver, distribute, or dispense to veterans certain controlled medications via telemedicine under certain conditions, and for other purposes."
+      "title": "To amend title 38, United States Code, to authorize certain health care professionals employed by the Department of Veterans Affairs to deliver, distribute, or dispense to veterans certain controlled medications via telemedicine under certain conditions, and for other purposes"
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to authorize certain health care professionals employed by the Department of Veterans Affairs to deliver, distribute, or dispense to veterans certain controlled medications via telemedicine under certain conditions, and for other purposes"
+      "title": "To amend title 38, United States Code, to authorize certain heath care professionals employed by the Department of Veterans Affairs to deliver, distribute, or dispense to veterans certain controlled medications via telemedicine under certain conditions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -572,7 +583,8 @@
     ],
     "sponsor_bioguides": [
       "W000809"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -583,6 +595,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T20:20:12.144566Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arkansas",
+    "Environmental assessment, monitoring, research",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Land transfers",
+    "Land use and conservation"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Crossett Experimental Forest Act of 2026</strong></p><p>This bill directs the Forest Service, upon the request of the State of Arkansas,&nbsp;to convey the Crossett Experimental Forest, the R.R. Reynolds Research Natural Area, and associated facilities to the state.&nbsp;</p><p>Upon the conveyance, Arkansas must designate the land as the&nbsp;Crossett Experimental State Forest. In order to retain the land, Arkansas must</p><ul><li>use the land for forest research, education, and demonstration purposes in a manner consistent with the historic research mission of the forest; and</li><li>use the forest in coordination with the University of Arkansas at&nbsp;Monticello and the University of Arkansas Division of Agriculture, including by providing the universities with reasonable access to the forest for research and educational purposes.</li></ul><p>The bill outlines the terms and conditions of the conveyance, including requiring the conveyance to&nbsp;be (1) subject to valid existing rights, (2) made without consideration (e.g., payment), and (3) made by&nbsp;quitclaim deed.</p><p>Arkansas must pay the costs of the conveyance, including costs for surveys and other administrative costs.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -367,7 +379,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000821"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -378,6 +391,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:15Z",
     "text_extraction_latest_update": "2026-12-24T13:09:31.682401Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:15Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:15Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

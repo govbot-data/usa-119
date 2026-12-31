@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Public-private cooperation",
+    "Spacecraft and satellites"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -234,7 +242,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -245,6 +254,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:15Z",
     "text_extraction_latest_update": "2026-12-12T15:38:34.141100Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

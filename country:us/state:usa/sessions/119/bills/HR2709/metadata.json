@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal and plant health",
+    "California",
+    "Congressional oversight",
+    "Emergency planning and evacuation",
+    "Environmental assessment, monitoring, research",
+    "Environmental education",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Land use and conservation",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Save Our Sequoias Act</b></p> <p>This bill provides for the conservation of giant sequoia trees (<i>Sequoiadendron giganteum</i>) in California. </p> <p>Specifically, it provides statutory authority for the Giant Sequoia Lands Coalition and outlines the coalition's duties. The coalition must submit a Giant Sequoia Health and Resiliency Assessment and annually update it. The information from the assessment must be made available so the information can be integrated into certain other plans. The coalition must also create and maintain a website that contains the assessment, educational materials, searchable information about individual giant sequoia groves, and a searchable database to track the status and costs of reforestation and rehabilitation activities.</p> <p>In addition, the bill declares an emergency on certain public lands and allows officials to carry out protection plans during the emergency to respond to the threat of wildfires, insects, and drought. The emergency expires after seven years.</p> <p>The Department of the Interior must develop and implement a Giant Sequoia Reforestation and Rehabilitation Strategy.</p> <p>Finally, the bill establishes a variety of programs and funds to support the conservation of giant sequoias.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -680,7 +699,8 @@
     ],
     "sponsor_bioguides": [
       "F000480"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -691,6 +711,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:02Z",
     "text_extraction_latest_update": "2026-12-25T12:52:47.840219Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:02Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:02Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

@@ -6,8 +6,24 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Department of Energy",
+    "Energy efficiency and conservation",
+    "Environmental technology",
+    "Industrial policy and productivity",
+    "Licensing and registrations",
+    "Lighting, heating, cooling",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the&nbsp;<em>Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment&nbsp;</em>rule published by the Department of Energy (DOE) on October 9, 2024. Under the rule, DOE modified its regulations on the energy efficiency of certain types of&nbsp;consumer products (e.g., washing machines and dishwashers) and&nbsp;industrial equipment (e.g., computer room air conditioners). Specifically, it modified certification requirements, labeling requirements, and enforcement provisions for these products and equipment to (1) align reporting requirements with currently applicable energy conservation standards and test procedures, and (2) provide DOE with the information necessary to determine the appropriate classification of products for the application of standards.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -88,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001104"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -99,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:22:18.551385Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

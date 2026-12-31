@@ -6,16 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Licensing and registrations",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Capping Excessive Awarding of SBLC Entrants Act or the CEASE Act</strong></p><p>This bill limits the number of for-profit small business lending companies that&nbsp;are authorized make 7(a) loans&nbsp;to not more than 16 at any time.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Small Business Act to require a limit on the number of small business lending companies, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "CEASE Act"
+      "title": "Capping Excessive Awarding of SBLC Entrants Act of 2025"
     },
     {
       "note": "",
@@ -23,7 +28,11 @@
     },
     {
       "note": "",
-      "title": "Capping Excessive Awarding of SBLC Entrants Act of 2025"
+      "title": "To amend the Small Business Act to require a limit on the number of small business lending companies, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "CEASE Act"
     }
   ],
   "other_identifiers": [
@@ -389,7 +398,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001327"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -400,6 +410,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T17:00:11.789355Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

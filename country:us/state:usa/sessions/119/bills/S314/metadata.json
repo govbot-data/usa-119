@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Inflation and prices",
+    "Internet, web applications, social media",
+    "Landlord and tenant",
+    "Marketing and advertising",
+    "Service industries",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Hotel Fees Transparency Act of 2025</strong></p><p>This bill requires providers of short-term lodging (e.g., hotels, short-term rentals, and third-party online sellers) to include certain price information when displaying, advertising, or marketing reservations for lodging.</p><p>Specifically, such providers must&nbsp;(1) display the total services price, including the base price and any service fees, if a price is displayed in an advertisement. marketing material, or a price list;&nbsp;(2) disclose the total services price at the time the services are first displayed to an individual seeking to purchase such services and anytime thereafter during the purchasing process; and&nbsp;(3) disclose, prior to the final purchase, any tax, fee, or assessment imposed&nbsp;by any government entity (or quasi-government entity) on the sale of such services.</p><p>The bill provides for enforcement by the Federal Trade Commission and state attorneys general (or other authorized state officials).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -199,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T19:03:46.857611Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on Education and Workforce",
+    "House Committee on Small Business",
+    "House Committee on Transportation and Infrastructure",
+    "House Committee on the Judiciary",
+    "House of Representatives",
+    "Members of Congress"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -112,7 +120,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:54:06.783987Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

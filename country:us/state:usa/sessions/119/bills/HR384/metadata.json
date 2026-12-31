@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>One Agency Act</strong></p><p>This bill consolidates federal antitrust enforcement authority in one department by transferring the Federal Trade Commission's (FTC) antitrust functions, employees, assets, and funding to the Department of Justice (DOJ).<br/><br/>The bill provides a one-year period for DOJ to implement the transition and allows DOJ to extend the period once for an additional 180 days. During the transition period, DOJ may restructure the department's antitrust division and deputize FTC antitrust employees to investigate and prosecute antitrust violations on behalf of DOJ prior to the completion of the transfer of personnel from the FTC to DOJ.<br/><br/>DOJ is also authorized to require businesses to file annual or special reports about the business\u2019s organization, conduct, practices, management, and relationship to other businesses filing such reports.<br/><br/></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "C001118"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:32:12.321345Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Federal-Indian relations",
+    "Indian claims",
+    "South Carolina"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p>This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina).</p><p>The&nbsp;Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 explicitly restricted the tribe\u2019s future membership to lineal descendants of people on the final base membership roll who maintained continuous political relations with the tribe. This bill removes these membership criteria and allows the tribe to determine its membership. (The tribe uses three base membership rolls and anyone who wants to be enrolled&nbsp;must prove lineal descent from someone listed on one of these base membership rolls.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -256,6 +265,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:41Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:45Z"
+      }
     }
   ],
   "sponsorships": [
@@ -444,7 +465,8 @@
     ],
     "sponsor_bioguides": [
       "N000190"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -453,8 +475,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:41Z",
+    "logs_latest_update": "2026-12-31T13:57:45Z",
     "text_extraction_latest_update": "2026-12-22T13:22:47.526378Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

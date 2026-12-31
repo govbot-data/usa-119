@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional districts and representation",
+    "Congressional elections",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Citizen Legislature Anti-Corruption Reform of Elections Act or the CLEAN Elections Act</strong></p><p>This bill establishes requirements for nonpartisan redistricting.</p><p>States must conduct congressional redistricting using a plan developed by a nonpartisan independent redistricting commission, beginning with the 2020 census.</p><p>A state may not use federal funds provided for election administration purposes unless it certifies to the Election Assistance Commission that it conducts redistricting for its state legislative districts using a plan developed by a nonpartisan independent redistricting commission.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -139,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "F000466"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:36:28.839182Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

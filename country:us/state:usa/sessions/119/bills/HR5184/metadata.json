@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Energy efficiency and conservation",
+    "Housing industry and standards",
+    "Housing supply and affordability"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Affordable Housing Over Mandating Efficiency Standards Act or the Affordable HOMES Act</strong></p><p>This bill rescinds Department of Energy (DOE) energy efficiency regulations applicable to manufactured housing and eliminates DOE\u2019s authority to issue similar regulations. Specifically, the bill rescinds the DOE final rule titled <em>Energy Conservation Program: Energy Conservation Standards for Manufactured Housing</em> and published on May 31, 2022.</p><p>Under the bill, DOE may provide recommendations to the Department of Housing and Urban Development for revisions to energy conservation standards applicable to manufactured housing. These recommendations must comply with criteria established by the bill, including by being based on the determination of the cost-effectiveness of such revision.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -19,11 +28,11 @@
     },
     {
       "note": "",
-      "title": "Affordable Housing Over Mandating Efficiency Standards Act"
+      "title": "To authorize the Secretary of Energy to transmit to the Secretary of Housing and Urban Development recommendations for changes to preemptive energy conservation standards applicable to manufactured homes"
     },
     {
       "note": "",
-      "title": "To authorize the Secretary of Energy to transmit to the Secretary of Housing and Urban Development recommendations for changes to preemptive energy conservation standards applicable to manufactured homes"
+      "title": "Affordable Housing Over Mandating Efficiency Standards Act"
     }
   ],
   "other_identifiers": [
@@ -426,7 +435,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -437,6 +447,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:45:57.246433Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

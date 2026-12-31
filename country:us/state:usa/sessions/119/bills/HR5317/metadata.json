@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business investment and capital",
+    "Interest, dividends, interest rates"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Community Bank Deposit Access Act of 2025</strong></p><p>This bill changes the treatment of certain types of deposits so they are no longer classified as brokered deposits. Brokered deposits are funds placed by a broker on behalf of a client in a depository institution to maximize interest rates and for depository insurance purposes. Currently, institutions that accept brokered deposits may be subject to additional oversight.</p><p>In particular, under the bill, custodial deposits at insured depository institutions with less than $10 billion in total assets shall not be treated as brokered deposits if the deposits do not exceed 20% of the institution\u2019s liabilities. The institution must be well-capitalized and have a specified minimum soundness rating, or be in possession of a waiver from the Federal Deposit&nbsp;Insurance Corporation.</p><p>The bill also generally applies existing interest rate limits applicable to institutions that are not well-capitalized&nbsp;to similar institutions that accept custodial deposits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -291,7 +301,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001072"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -302,6 +313,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:46:02.454017Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

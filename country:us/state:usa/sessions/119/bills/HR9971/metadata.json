@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Advancing International and Foreign Language Education Act</strong></p><p>This bill reauthorizes through FY2032 and revises international education programs. These programs provide grants to institutions of higher education and related entities to (1) enhance instruction in international and foreign language studies, and (2) promote international business skills and education.</p><p>First, the bill reauthorizes programs related to international and foreign language studies. Specifically, it extends (1) the Graduate and Undergraduate Language and Area Centers and Programs, which include the National Resource Centers program; (2) the Language Resource Centers; (3) the Undergraduate International Studies and Foreign Language Programs; and (4) the American Overseas Research Centers.</p><p>Next, the bill reauthorizes the Foreign Language and Area Studies Fellowships program. It also revises the program to permit graduate students to receive a stipend for the beginning, intermediate, or advanced study of a foreign language related to the student's area of specialization.</p><p>Further, the bill extends the Technological Innovation and Cooperation for Foreign Information Access program. It also modifies&nbsp;the program, such as by (1) revising the types of available grants, and (2) allowing the Department of Education to establish a national database on international and foreign language education.</p><p>Finally, the bill reauthorizes programs related to international business skills and education. Specifically, it reauthorizes the Centers for International Business Education program. It also reauthorizes and revises the Business and International Education program, including by (1) renaming the program; and (2) mandating certain program activities, such as&nbsp;incorporating&nbsp;specified programs and studies into professional education and technical training curricula.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "R000305"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:14Z",
     "text_extraction_latest_update": "2026-12-12T17:22:58.309693Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

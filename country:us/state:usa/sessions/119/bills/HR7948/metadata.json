@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Employee leave",
+    "Family relationships",
+    "Government employee pay, benefits, personnel management"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -104,7 +108,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000617"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:46:25.789039Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

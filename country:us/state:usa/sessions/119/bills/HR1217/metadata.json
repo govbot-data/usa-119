@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Orphan Well Grant Flexibility Act of 2025</strong></p><p>This bill removes certain requirements, including measuring methane emissions, for grants to states under the&nbsp;State Orphaned Wells Program.</p><p>Under the program, the Department of the Interior provides grants to states for the following purposes: (1) plugging,&nbsp;remediating, and reclaiming orphaned wells located on federal land; (2) identifying and characterizing undocumented orphaned wells; (3) measuring and tracking emissions of gases (e.g., methane) or contamination of water associated with orphaned wells; or (4) conducting certain other related activities.&nbsp;Generally, <em>orphaned wells</em> are oil and gas wells without solvent owners or operators responsible for cleaning up leaks from the wells.&nbsp;</p><p>In 2024, Interior issued guidance for the grant program that requires states to conduct certain measuring and tracking activities related to the orphaned wells before and after receiving grants. However, the bill specifies that states are not required to provide such information in order to receive a grant. Instead, the bill makes measuring and tracking optional.</p><p>The bill also directs Interior to enter into an agreement with the National Academies of Sciences, Engineering, and Medicine to study the effect of the plugging and remediation activity on economic development, housing trends, and other potential benefits in areas where the plugging and remediation activity reclaimed a high number of well sites.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -137,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:23:33.072958Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

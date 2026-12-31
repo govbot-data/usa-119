@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Drug safety, medical device, and laboratory regulation",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health care quality",
+    "Health programs administration and funding",
+    "Hospital care",
+    "Internet, web applications, social media",
+    "Medical tests and diagnostic methods",
+    "Medicare",
+    "Prescription drugs",
+    "Surgery and anesthesia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -109,7 +124,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001195"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:07:21.642287Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

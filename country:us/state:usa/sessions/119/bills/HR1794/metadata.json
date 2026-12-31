@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Africa",
+    "Arab-Israeli relations",
+    "Bahrain",
+    "Congressional oversight",
+    "Department of Health and Human Services",
+    "Drug safety, medical device, and laboratory regulation",
+    "Executive agency funding and structure",
+    "Food and Drug Administration (FDA)",
+    "International law and treaties",
+    "Israel",
+    "Manufacturing",
+    "Middle East",
+    "Morocco",
+    "Sudan",
+    "United Arab Emirates"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -165,7 +182,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -176,6 +194,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:25:19.521384Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

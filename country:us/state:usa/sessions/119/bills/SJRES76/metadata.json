@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the rule issued by Environmental Protection Agency titled&nbsp;<em>Extension of Deadlines in Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Final Rule&nbsp;</em>and published on July 31, 2025. The rule extended (1) certain deadlines for performance standards concerning control devices, equipment leaks, storage vessels, process controllers, and vent systems at crude oil and natural gas facilities; (2) the date for future implementation of the&nbsp;Methane Super&nbsp;Emitter Program; and (3) a state plan submittal deadline. Thus, the joint resolution restores the original deadlines that were applicable before the extensions made by the rule.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -137,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "S001150"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:43:08.286275Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

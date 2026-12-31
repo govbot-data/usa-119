@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Biological and life sciences",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Energy",
+    "Earth sciences",
+    "Intergovernmental relations",
+    "National Aeronautics and Space Administration",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>DOE and NASA Interagency Research Coordination Act</b></p><p>This bill provides statutory authority for a research and development partnership between the Department of Energy (DOE) and the National Aeronautics and Space Administration (NASA). </p> <p>Specifically, the bill authorizes DOE and NASA to enter into a memorandum of understanding to support cross-cutting and collaborative research and development that furthers the missions of both agencies. Through the partnership, DOE and NASA may conduct research in a variety of focus areas (e.g., dark matter), develop ways to support large voluntary data sets on space and aeronautical information, promote multi-agency data sharing, and support NASA's access to DOE research infrastructure.</p> <p>DOE and NASA must jointly report on their collaboration. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -232,7 +247,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -243,6 +259,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:52:13.455672Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

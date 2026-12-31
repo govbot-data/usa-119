@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Atmospheric science and weather",
+    "Floods and storm protection",
+    "Geography and mapping",
+    "Government information and archives",
+    "Intergovernmental relations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Landslide Preparedness Act Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 and expands the National Landslide Hazards Reduction Program (NLHRP) of the U.S. Geological Survey (USGS)&nbsp;and reauthorizes and expands other related programs.</p><p>The bill reauthorizes the&nbsp;NLHRP\u2019s activities including analyzing, preparing for, and responding to landslide hazards. It specifies a minimum amount of&nbsp;NLHRP funds that must be used for deploying landslide early warning systems in high-risk areas. It also specifies that tribal organizations and Native Hawaiian organizations may receive the benefits of the&nbsp;NLHRP.</p><p>Also, the bill expands the NLHRP by requiring the USGS to incorporate atmospheric rivers and extreme precipitation events into the program\u2019s national strategy, resources for communities on landslide preparedness, and emergency response activities. It requires a landslide hazards database to include information regarding identification of areas in need of additional landslide risk assessment and authorizes regional partnerships to coordinate landslide monitoring efforts. It also authorizes the&nbsp;USGS to consult with institutions of higher education when establishing priorities for grants and implementing the debris flow early warning system.</p><p>Additionally, the bill reauthorizes the USGS\u2019s 3D Elevation Program through FY2030 and requires relevant federal agencies to integrate enhanced elevation data. It also requires the National Oceanic and Atmospheric Administration\u2019s precipitation frequency estimates to include precipitation from hurricanes, atmospheric rivers, and extreme precipitation events.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -261,7 +274,8 @@
     ],
     "sponsor_bioguides": [
       "D000617"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -272,6 +286,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:30:02.779595Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

@@ -6,8 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Architect of the Capitol",
+    "Congressional Budget Office (CBO)",
+    "Congressional Research Service (CRS)",
+    "Congressional agencies",
+    "Congressional officers and employees",
+    "Government Accountability Office (GAO)",
+    "Government Publishing Office (GPO)",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Joint Committee on Taxation",
+    "Joint Economic Committee",
+    "Law enforcement officers",
+    "Libraries and archives",
+    "Library of Congress",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Legislative Branch Appropriations Act, 2026</strong></p><p>This bill provides FY2026 appropriations for the legislative branch, including the Senate and joint items such as</p><ul><li>the Joint Economic Committee,</li><li>the Joint Committee on Taxation,</li><li>the Office of the Attending Physician, and</li><li>the Office of Congressional Accessibility Services.</li></ul><p>In addition, the bill provides FY2026 appropriations for</p><ul><li>the Capitol Police;</li><li>the Office of Congressional Workplace Rights;</li><li>the Congressional Budget Office;</li><li>the Architect of the Capitol;</li><li>the Library of Congress, including the Congressional Research Service and the Copyright Office;</li><li>the Government Publishing Office;</li><li>the Government Accountability Office;</li><li>the Congressional Office for International Leadership Fund; and</li><li>the John C. Stennis Center for Public Service Training and Development.</li></ul><p>(Pursuant to the longstanding practice of each chamber of Congress determining its own requirements, funds for the House are not included in the Senate bill.)</p><p>The bill also sets forth requirements and restrictions for using funds provided by this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -135,7 +157,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001190"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +169,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:14:29.217010Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

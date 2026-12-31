@@ -6,7 +6,14 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Education of the disadvantaged",
+    "Education programs funding",
+    "Educational guidance",
+    "Elementary and secondary education",
+    "Language arts",
+    "Teaching, teachers, curricula"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -15,15 +22,15 @@
     },
     {
       "note": "",
+      "title": "Reading Excellence and Achievement for Development Act"
+    },
+    {
+      "note": "",
       "title": "Respond, Innovate, Succeed, and Empower Act"
     },
     {
       "note": "",
       "title": "RISE Act"
-    },
-    {
-      "note": "",
-      "title": "Reading Excellence and Achievement for Development Act"
     }
   ],
   "other_identifiers": [
@@ -302,7 +309,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -313,6 +321,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-16T02:06:54Z",
     "text_extraction_latest_update": "2026-12-16T02:09:25.972840Z",
-    "text_extraction_from_logs_update": "2026-12-16T02:06:54Z"
+    "text_extraction_from_logs_update": "2026-12-16T02:06:54Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

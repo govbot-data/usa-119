@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Removing Our Unsecure Technologies to Ensure Reliability and Security Act or the ROUTERS Act</strong></p><p>This bill requires the National Telecommunications and Information Administration to conduct a study on the national security risks posed by consumer routers and modems (including devices that combine a modem and router) and provide the results of the study to Congress. The study must address devices developed, manufactured, or supplied&nbsp;by persons (i.e., individuals and entities)&nbsp;owned by, controlled by, or subject to the influence of China, Iran, North Korea, or Russia.&nbsp;</p><p>&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Removing Our Unsecure Technologies to Ensure Reliability and Security Act"
+      "title": "To direct the Secretary of Commerce, acting through the Assistant Secretary of Commerce for Communications and Information, to conduct a study of the national security risks posed by consumer routers, modems, and devices that combine a modem and router, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Commerce, acting through the Assistant Secretary of Commerce for Communications and Information, to conduct a study of the national security risks posed by consumer routers, modems, and devices that combine a modem and router, and for other purposes."
+      "title": "Removing Our Unsecure Technologies to Ensure Reliability and Security Act"
     }
   ],
   "other_identifiers": [
@@ -286,7 +296,8 @@
     ],
     "sponsor_bioguides": [
       "L000566"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -297,6 +308,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T19:28:13.027491Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

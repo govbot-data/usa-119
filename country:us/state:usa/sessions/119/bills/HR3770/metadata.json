@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Federal district courts",
+    "Firearms and explosives",
+    "Judicial review and appeals",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fighting Irrational Regulatory Enforcement to Avert Retailers\u2019 Misfortune Act or the FIREARM Act</strong></p><p>This bill prohibits the Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF) from bringing an enforcement action to revoke or deny renewal of a federal firearms license on the basis of a self-reported violation that is correctable, so long as the violation did not involve the transfer of a firearm to a prohibited person.</p><p>The term <em>self-reported violation</em> means a violation of a statutory provision or implementing regulation by a federal firearms licensee (e.g., a gun dealer) that the licensee reports to the&nbsp;ATF before it is discovered during a compliance inspection.</p><p>The bill applies retroactively.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Fighting Irrational Regulatory Enforcement to Avert Retailers\u2019 Misfortune Act"
+      "title": "To provide firearm licensees an opportunity to correct statutory and regulatory violations, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide firearm licensees an opportunity to correct statutory and regulatory violations, and for other purposes."
+      "title": "Fighting Irrational Regulatory Enforcement to Avert Retailers\u2019 Misfortune Act"
     }
   ],
   "other_identifiers": [
@@ -501,7 +512,8 @@
     ],
     "sponsor_bioguides": [
       "I000056"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -512,6 +524,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:38:36.623576Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

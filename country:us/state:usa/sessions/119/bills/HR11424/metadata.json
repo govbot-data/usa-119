@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sam Graves Water Resources Development Act of 2026</strong></p><p>This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings.</p><p>The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to&nbsp;</p><ul><li>maintain harbors,</li><li>make certain waterways more navigable,</li><li>reduce flood and storm damage,</li><li>support water supply and storage projects,</li><li>support dam safety,</li><li>restore ecosystems and conserve fish and wildlife,</li><li>address harmful algal blooms, or</li><li>support other water resources infrastructure.</li></ul><p>The bill also reauthorizes through FY2030 and modifies several drinking water and wastewater infrastructure programs of the EPA, including the clean water and drinking water state revolving funds. It also provides for recycling infrastructure programs and related programs of the EPA.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Water Resources Development Act of 2026"
+      "title": "To provide for improvements to the rivers and harbors of the United States, to provide for the conservation and development of water and related resources, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for improvements to the rivers and harbors of the United States, to provide for the conservation and development of water and related resources, and for other purposes."
+      "title": "Water Resources Development Act of 2026"
     }
   ],
   "other_identifiers": [
@@ -155,7 +160,7 @@
       }
     },
     {
-      "description": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6806)",
+      "description": "Passed Senate without amendment by Unanimous Consent.",
       "date": "2026-12-19T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -308,6 +313,11 @@
       "relation_type": "companion"
     },
     {
+      "identifier": "HR 11483",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HR 10388",
       "legislative_session": "119",
       "relation_type": "companion"
@@ -423,7 +433,8 @@
     ],
     "sponsor_bioguides": [
       "G000546"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -434,6 +445,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:28Z",
     "text_extraction_latest_update": "2026-12-29T14:45:24.337217Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:28Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:28Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

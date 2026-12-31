@@ -6,16 +6,54 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Asia",
+    "Astronomy",
+    "China",
+    "Commuting",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Earth sciences",
+    "Emergency communications systems",
+    "Employment and training programs",
+    "Geography and mapping",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "International scientific cooperation",
+    "National Aeronautics and Space Administration",
+    "Photography and imaging",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Science and engineering education",
+    "Scientific communication",
+    "Space flight and exploration",
+    "Spacecraft and satellites",
+    "Technology assessment",
+    "Technology transfer and commercialization",
+    "Time and calendar",
+    "Water quality",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>NASA Transition Authorization Act of 2025</strong></p><p>This bill reauthorizes through FY2025 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also revises certain existing NASA programs and establishes new programs related to space exploration, research, and technology.</p><p>For example, the bill directs NASA to continue its efforts to support crewed lunar landings and Mars explorations, including through partnerships with the private sector (i.e., the Moon to Mars and Artemis programs).</p><p>The bill also requires NASA to maintain the capability for a continuous human presence in low-Earth orbit until and beyond the retirement of the International Space Station (ISS). NASA may solicit proposals for the development of a commercial space station in low-Earth orbit. When such a station is ready, NASA must initiate an orderly transition of operations from the ISS to the commercial station. NASA must also develop a de-orbit vehicle for the eventual retirement of the ISS. (<em>Low-Earth orbit</em> encompasses orbits at an altitude of 1,200 miles or less.)</p><p>In addition, NASA is authorized to develop an architecture for lunar communications and navigation, and must develop a strategy to implement a standardized lunar time to support operations and infrastructure on and around the moon.</p><p>NASA must also continue to conduct research relating to advanced air mobility, unmanned aircraft systems (i.e., drones), and hypersonic technologies.</p><p>Finally, the bill requires the Government Accountability Office to report on fire and emergency services at NASA launch and reentry facilities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to authorize programs for the National Aeronautics and Space Administration for fiscal year 2025, and for other purposes."
+      "title": "NASA Transition Authorization Act of 2025"
     },
     {
       "note": "",
-      "title": "NASA Transition Authorization Act of 2025"
+      "title": "A bill to authorize programs for the National Aeronautics and Space Administration for fiscal year 2025, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -280,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:09Z",
     "text_extraction_latest_update": "2026-12-12T16:26:49.175528Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:09Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

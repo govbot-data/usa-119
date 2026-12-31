@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protect Older Job Applicants Act of 2025 or the POJA Act of 2025</strong><strong></strong></p><p>This bill prohibits employers from limiting, segregating, or classifying job applicants based on an applicant's age. It also requires the Equal Employment Opportunity Commission to study and report on claims received from job applicants involving age discrimination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -301,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "G000587"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:09:12.579636Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

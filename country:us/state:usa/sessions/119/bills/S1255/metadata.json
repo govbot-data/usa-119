@@ -6,7 +6,37 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alabama",
+    "Aquaculture",
+    "Arkansas",
+    "Birds",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Lakes and rivers",
+    "Louisiana",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "New Jersey",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Wildlife conservation and habitat protection",
+    "Wisconsin"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -139,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:54:10.072781Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

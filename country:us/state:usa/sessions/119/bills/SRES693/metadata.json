@@ -6,7 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Crime prevention",
+    "Crime victims",
+    "Criminal investigation, prosecution, interrogation",
+    "Health personnel",
+    "Law enforcement officers",
+    "Mental health",
+    "Sex offenses",
+    "Social work, volunteer service, charitable organizations"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -113,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:06:46.735670Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

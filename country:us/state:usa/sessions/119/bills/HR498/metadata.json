@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child health",
+    "Health programs administration and funding",
+    "Medicaid",
+    "Prescription drugs",
+    "Sex, gender, sexual orientation discrimination",
+    "Surgery and anesthesia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Do No Harm in Medicaid Act</strong></p><p>This bill prohibits federal Medicaid payment for specified gender transition procedures for individuals under the age of 18. The bill defines these procedures to mean those that are intended to change the body of an individual to no longer correspond to the individual's biological sex (male or female), including specified surgeries, implants, and medications (e.g., hormones).</p><p>The bill excludes procedures that are provided to an individual under the age of 18 with the consent of a parent or legal guardian and that are intended to (1) rectify early puberty, genetic disorders, or chromosomal abnormalities; (2) reverse prior gender transition procedures; or (3) prevent imminent death or impairment of a major bodily function.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -322,7 +334,8 @@
     ],
     "sponsor_bioguides": [
       "C001120"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -333,6 +346,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:24:52.348937Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

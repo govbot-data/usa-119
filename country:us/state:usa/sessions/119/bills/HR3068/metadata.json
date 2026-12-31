@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Australia",
+    "Collective security",
+    "Europe",
+    "Foreign aid and international relief",
+    "International organizations and cooperation",
+    "Military assistance, sales, and agreements",
+    "Oceania",
+    "Trade agreements and negotiations",
+    "United Kingdom"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -114,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -125,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:44:22.448934Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

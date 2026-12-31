@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Jury Access for Capable Citizens and Equality in Service Selection Act of 2025 or the Jury ACCESS Act of 2025</strong></p><p>This bill prohibits the exclusion of individuals from jury service on the basis of their sexual orientation or gender identity.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -182,7 +187,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -193,6 +199,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T18:45:43.603507Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

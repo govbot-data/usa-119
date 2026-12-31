@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution commends and congratulates Petty Officer Third Class Scott&nbsp;Ruskan for his bravery and heroic efforts to rescue 165 victims during the July 2025 catastrophic flooding in central Texas.</p><p>It also extends gratitude to all members of the Coast Guard, other federal and state agencies, first responders, and volunteers who risked their lives to protect and rescue others.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -590,7 +595,8 @@
     ],
     "sponsor_bioguides": [
       "G000594"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -601,6 +607,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:36:39.398685Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

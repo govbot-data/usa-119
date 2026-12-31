@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Employee benefits and pensions",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Railroad Retirement Board",
+    "Railroads",
+    "Transportation employees",
+    "Unemployment"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to amend the Railroad Retirement Act of 1974 to establish a Railroad Retirement Board Administrative Account, and for other purposes."
+      "title": "Railroad Retirement Board Stability Act of 2026"
     },
     {
       "note": "",
-      "title": "Railroad Retirement Board Stability Act of 2026"
+      "title": "A bill to amend the Railroad Retirement Act of 1974 to establish a Railroad Retirement Board Administrative Account, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -176,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -187,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:08Z",
     "text_extraction_latest_update": "2026-12-12T16:06:34.171266Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:08Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

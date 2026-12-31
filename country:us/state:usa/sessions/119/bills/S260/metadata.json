@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Child health",
+    "Child safety and welfare",
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Health technology, devices, supplies",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Bottles and Breastfeeding Equipment Screening Enhancement Act</strong></p><p>This bill directs the Transportation Security Administration to issue or update guidance to minimize the risk for contamination of breast milk, baby formula, purified deionized water for infants, juice, and related products that are subject to re-screening or additional screening, including by ensuring adherence to hygienic standards. Related products include ice packs, freezer packs, frozen gel packs, and other accessories required to cool breast milk, baby formula, and juice.</p><p>In addition, the bill directs the Department of Homeland Security Office of Inspector General to audit compliance with these requirements and submit a report to Congress.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -425,7 +438,8 @@
     ],
     "sponsor_bioguides": [
       "D000622"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -436,6 +450,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:36:07.394985Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

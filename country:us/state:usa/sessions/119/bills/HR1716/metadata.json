@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "China",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Foreign and international banking",
+    "Fraud offenses and financial crimes",
+    "Military operations and strategy",
+    "Taiwan"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Taiwan Conflict Deterrence Act of 2025</strong></p><p>This bill, in the event of a threat to U.S. interests by China, (1) requires additional reporting on the domestic and foreign financial activity of specified Chinese officials, and (2) prohibits certain financial transactions with specified Chinese officials.</p><p>Upon a determination by the President that such a threat exists, the bill requires the Department of the Treasury to (1) report to Congress on funds held by certain members of the Chinese Communist Party, including the total amount of funds, a description of the funds, and a list of related financial institutions; and (2) brief Congress on how these funds were acquired and any illicit or corrupt means employed to acquire or use the funds.&nbsp;These requirements are subject to specified exemptions and waivers.</p><p>After such a report is made, Treasury must prohibit significant transactions between U.S. financial institutions and these individuals (and their immediate family, if appropriate). The bill provides exceptions for intelligence, law enforcement, and national security activities. The President may waive the prohibition under certain circumstances.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To deter Chinese aggression towards Taiwan by requiring the Secretary of the Treasury to publish a report on financial institutions and accounts connected to senior officials of the People's Republic of China, to restrict financial services for certain immediate family of such officials, and for other purposes."
+      "title": "To deter Chinese aggression towards Taiwan by requiring the Secretary of the Treasury to publish a report on financial institutions and accounts connected to senior officials of the People\u2019s Republic of China, to restrict financial services for certain immediate family of such officials, and for other purposes."
     },
     {
       "note": "",
-      "title": "To deter Chinese aggression towards Taiwan by requiring the Secretary of the Treasury to publish a report on financial institutions and accounts connected to senior officials of the People\u2019s Republic of China, to restrict financial services for certain immediate family of such officials, and for other purposes."
+      "title": "To deter Chinese aggression towards Taiwan by requiring the Secretary of the Treasury to publish a report on financial institutions and accounts connected to senior officials of the People's Republic of China, to restrict financial services for certain immediate family of such officials, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -295,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "M001136"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:42:39.028805Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

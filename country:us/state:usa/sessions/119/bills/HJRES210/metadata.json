@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "California",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Environmental Protection Agency (EPA)",
+    "Environmental regulatory procedures",
+    "Marine and inland water transportation",
+    "Navigation, waterways, harbors"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation. Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels. (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.)</p><p>Specifically, the joint resolution nullifies the EPA authorization decision titled <a href=\"https://www.federalregister.gov/documents/2023/10/20/2023-23261/california-state-nonroad-engine-pollution-control-standards-ocean-going-vessels-at-berth-notice-of\">California State&nbsp;Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision</a>.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -194,6 +209,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:38Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -368,7 +395,8 @@
     ],
     "sponsor_bioguides": [
       "F000480"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -377,8 +405,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:38Z",
+    "logs_latest_update": "2026-12-31T13:57:51Z",
     "text_extraction_latest_update": "2026-12-22T13:21:33.855736Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:38Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

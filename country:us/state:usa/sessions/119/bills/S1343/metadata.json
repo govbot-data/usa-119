@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Advancing Quantum Manufacturing Act of 2025</strong></p><p>This bill requires certain agencies to coordinate and support activities to advance quantum information science.</p><p>Specifically, the National Quantum Coordination Office must establish a liaison&nbsp;between the Department of Energy and the National Science Foundation to coordinate activities under the National Quantum Initiative Program. The National Academies of Sciences, Engineering, and Medicine must report on the program's progress,&nbsp;and the National Institute of Standards and Technology (NIST)&nbsp;quantum consortium must report on impediments to collaboration under the program.&nbsp;</p><p>The bill also requires NIST to establish or support a Manufacturing USA institute that focuses on manufacturing processes and the related workforce for quantum&nbsp;computing and technology.&nbsp;(Manufacturing USA is a network of research institutes that collaborate to develop advanced manufacturing technologies.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -142,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -153,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:23:57.492655Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

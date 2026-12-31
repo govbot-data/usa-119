@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Correctional facilities and imprisonment",
+    "Religion"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +96,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:10Z",
     "text_extraction_latest_update": "2026-12-12T19:21:20.584600Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:10Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

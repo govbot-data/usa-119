@@ -6,16 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Asia",
+    "China",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Higher education",
+    "Intellectual property",
+    "Intelligence activities, surveillance, classified information",
+    "Supply chain",
+    "Trade secrets and economic espionage",
+    "U.S. and foreign investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Protect America\u2019s Innovation and Economic Security from CCP Act</strong></p><p>This bill reestablishes an initiative in the National Security Division of the Department of Justice (DOJ) to combat espionage, theft of intellectual property and trade secrets, and threats to critical infrastructure posed by the Chinese government. A similar initiative was launched in 2018 and discontinued in 2022.</p><p>Specifically, this bill establishes the CCP (Chinese Communist Party) Initiative and sets forth its objectives, including to curb spying by the Chinese Communist Party on U.S. intellectual property and academic institutions; develop an enforcement strategy for technology transfers by nontraditional collectors (e.g., researchers in labs or at universities) to Chinese individuals and entities or their agents contrary to U.S. interests; and address China-related risks arising from foreign investments in U.S. businesses and real estate.</p><p>The bill further specifies that the&nbsp;CCP Initiative must prioritize the identification and prosecution of trade secret theft, hacking, and economic espionage; the protection of critical infrastructure in the United States; and the identification of intellectual property theft from U.S. businesses.</p><p>Under the bill, the CCP Initiative terminates six years after enactment.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish the CCP Initiative program, and for other purposes."
+      "title": "Protect America\u2019s Innovation and Economic Security from CCP Act of 2025"
     },
     {
       "note": "",
-      "title": "Protect America\u2019s Innovation and Economic Security from CCP Act of 2025"
+      "title": "To establish the CCP Initiative program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -300,7 +320,8 @@
     ],
     "sponsor_bioguides": [
       "G000589"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -311,6 +332,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:59:01.197151Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

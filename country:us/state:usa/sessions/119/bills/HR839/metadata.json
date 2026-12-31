@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of the Interior",
+    "New Mexico",
+    "Texas",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>No Federal Expansion Designation in West Texas Act or the No FED in West Texas Act</strong></p><p>This bill prohibits the Department of the Interior from finalizing, implementing, administering, or enforcing its 2023 final land protection plan and environmental assessment for the&nbsp;Muleshoe National Wildlife Refuge in Texas. The plan allows Interior to expand the refuge and purchase lands or acquire conservation easements on up to 700,000 acres of land in the Southern High Plains region along the Texas-New Mexico border.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the implementation of a Land Protection Plan for Muleshoe National Wildlife Refuge."
+      "title": "No Federal Expansion Designation in West Texas Act"
     },
     {
       "note": "",
-      "title": "No Federal Expansion Designation in West Texas Act"
+      "title": "To prohibit the implementation of a Land Protection Plan for Muleshoe National Wildlife Refuge."
     }
   ],
   "other_identifiers": [
@@ -217,7 +228,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:35:00.826578Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

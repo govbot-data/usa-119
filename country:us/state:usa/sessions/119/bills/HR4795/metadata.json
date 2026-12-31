@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Government information and archives",
+    "Higher education",
+    "International exchange and broadcasting",
+    "Israel",
+    "Middle East",
+    "Protest and dissent",
+    "School administration"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Protect Economic and Academic Freedom Act of 2026</strong></p><p>This bill prohibits institutions of higher education (IHEs) that participate in federal student aid programs from engaging in boycotts against Israel. Specifically,&nbsp;IHEs may not engage in a commercial action intended to limit commercial relations with Israel, or with an entity licensed by, regulated by, or organized under the laws of Israel, that is not based on a valid business reason.&nbsp;</p><p>Further,&nbsp;IHEs receiving, or applying to receive, Title VI funds (federal funding for foreign language and international education programs) must annually certify that (1) students and faculty are allowed to participate in academic programs located in Israel in the same manner and under the same terms and conditions as programs in other foreign countries, and (2) students and faculty at postsecondary institutions located in Israel may participate in such IHE\u2019s academic programs in the same manner and under the same terms and conditions as students and faculty from other foreign countries.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -330,7 +344,8 @@
     ],
     "sponsor_bioguides": [
       "F000450"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -341,6 +356,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:50Z",
     "text_extraction_latest_update": "2026-12-12T16:22:02.393589Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:50Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:50Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Floods and storm protection",
+    "Natural disasters"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NFIP Extension Act of 2026</strong></p><p>This bill reauthorizes the National Flood Insurance Program through September 30, 2026.</p><p>The bill shall take effect as if it had been enacted on September 30, 2025, the date the program is set to expire under current law.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -228,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "G000597"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -239,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:58:56.784835Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

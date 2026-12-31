@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Digital media",
+    "Geography and mapping",
+    "Internet, web applications, social media"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Data Broadband Reporting and Integration for Deployment in Geographically Essential Areas Act or the Data BRIDGE Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to update the National Broadband Map to include data on the location of agricultural areas as a layer of the map and to maintain this data in the map moving forward. (The map depicts the availability of broadband internet service across the United States.)</p><p>In incorporating this data, the FCC must consult with (1) the Department of Agriculture, including with respect to existing data on the location of agricultural areas; and (2)&nbsp;with the National Telecommunications and Information Administration, states, and other relevant stakeholders.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +289,8 @@
     ],
     "sponsor_bioguides": [
       "H001093"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:59Z",
     "text_extraction_latest_update": "2026-12-12T17:21:37.600890Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:59Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:59Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

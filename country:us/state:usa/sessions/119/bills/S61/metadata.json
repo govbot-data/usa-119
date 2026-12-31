@@ -6,8 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Crime victims",
+    "Criminal justice information and records",
+    "Department of Justice",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Human trafficking",
+    "Intergovernmental relations",
+    "Internet, web applications, social media",
+    "Smuggling and trafficking",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>National Human Trafficking Database Act</strong></p><p>This bill establishes a framework to collect comprehensive data on human trafficking.</p><p>At the federal level, the bill requires the Office for Victims of Crime (OVC) within the Department of Justice to establish an online database that includes human trafficking data for each state.</p><p>At the state level, the bill authorizes grants for covered state agencies (e.g., a state bureau of investigation or similar law enforcement agency) to collect and report human trafficking data to the OVC.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:32:03.202548Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

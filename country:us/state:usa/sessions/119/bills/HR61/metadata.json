@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Border security and unlawful immigration",
+    "Child safety and welfare",
+    "Detention of persons",
+    "Family relationships",
+    "Immigrant health and welfare",
+    "Immigration status and procedures",
+    "Licensing and registrations",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ensuring United Families at the Border Act</strong></p><p>This bill addresses the treatment of children who are non-U.S. nationals (<em>aliens</em> under federal law), including by statutorily establishing that there is no presumption that such a child (other than an unaccompanied child) should not be detained for immigration purposes.</p><p>Specifically, the bill states that the detention of such minors shall be governed by specified sections of the Immigration and Nationality Act and not any other provision of law, judicial ruling, or settlement agreement.</p><p>(A 1997 settlement agreement, commonly known as the <em>Flores</em> agreement, imposes requirements relating to the treatment of detained alien minors, including requiring such minors to be released or placed in a nonsecure facility after a certain amount of time in detention.)</p><p>If an adult enters the United States unlawfully with their child, the Department of Homeland Security must detain the adult and child together if the only criminal charge against the adult is a misdemeanor for unlawful entry.</p><p>This bill also prohibits states from imposing licensing requirements on immigration detention facilities used to detain minors or families with minors.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -138,7 +152,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +164,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:36:58.653484Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

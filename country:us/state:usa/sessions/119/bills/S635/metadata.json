@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health personnel",
+    "Licensing and registrations",
+    "Nursing",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Veterans Homecare Choice Act of 2025</strong></p><p>This bill includes any nurse registry as an eligible health care provider under the Veterans Community Care Program of the Department of Veterans Affairs. Under the bill, a nurse registry is a person who satisfies applicable state licensure requirements and procures, or attempts to procure, contracts or agreements on behalf of registered nurses, licensed practical nurses, certified nursing assistants, home health aides, companions, or homemakers under which such individuals may furnish health care-related or assistive services and receive compensation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +160,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +172,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:51:30.818661Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

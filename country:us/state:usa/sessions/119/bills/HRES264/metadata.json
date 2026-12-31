@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Government information and archives",
+    "House of Representatives",
+    "Intelligence activities, surveillance, classified information",
+    "Personnel records"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -275,7 +282,8 @@
     ],
     "sponsor_bioguides": [
       "G000598"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -286,6 +294,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T19:30:11.254277Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

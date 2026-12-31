@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Banning Unlawful Machinegun Parts Act or the BUMP Act</strong></p><p>This bill&nbsp;generally prohibits the import, sale, manufacture, transfer, receipt, or possession of</p><ul><li>a device that is primarily designed, or redesigned, to increase the rate of fire when attached to a semiautomatic firearm;</li><li>a device, part, or combination of parts that is designed and functions to increase the rate of fire of a firearm; or</li><li>a semiautomatic firearm that has been modified to materially increase the rate of fire or to approximate the action or rate of fire of a machine gun.</li></ul><p>Additionally, the bill adds to the list of firearms subject to regulation under the National Firearms Act&nbsp;semiautomatic firearms&nbsp;that have been modified to materially increase the rate of fire or approximate the action or rate of fire of a machine gun.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -368,7 +373,8 @@
     ],
     "sponsor_bioguides": [
       "H001046"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -379,6 +385,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:37:45.643046Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

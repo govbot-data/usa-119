@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Adoption and foster care",
+    "Advisory bodies",
+    "Child health",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Family services",
+    "Government information and archives",
+    "Health programs administration and funding",
+    "Mental health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -97,7 +107,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:57:03.628697Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Criminal justice information and records",
+    "Government information and archives",
+    "Missing persons"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Tracking and Reporting Absent Community-Members Everywhere Act or the TRACE Act</strong></p><p>This bill requires the National Institute of Justice to include in the National Missing and Unidentified Persons System (NamUs) an additional data field for information about whether the last known location of a missing person was on federal land or in the territorial waters of the United States.</p><p>NamUs is a national information clearinghouse and resource center for cases involving missing persons and unidentified or unclaimed remains.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to direct the Attorney General to include a data field in the National Missing and Unidentified Persons System to indicate whether the last known location of a missing person was confirmed or was suspected to have been on Federal land, and for other purposes."
+      "title": "Tracking and Reporting Absent Community-Members Everywhere Act"
     },
     {
       "note": "",
-      "title": "Tracking and Reporting Absent Community-Members Everywhere Act"
+      "title": "A bill to direct the Attorney General to include a data field in the National Missing and Unidentified Persons System to indicate whether the last known location of a missing person was confirmed or was suspected to have been on Federal land, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -263,7 +274,8 @@
     ],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +286,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:38:10.539051Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

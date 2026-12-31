@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Sports and recreation facilities"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution recognizes the 100th anniversary of the Golf Course Superintendents Association of America.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -173,7 +181,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -184,6 +193,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:17Z",
     "text_extraction_latest_update": "2026-12-12T17:25:27.780549Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

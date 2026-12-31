@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Cooperative and condominium housing",
+    "Department of Veterans Affairs",
+    "Government lending and loan guarantees",
+    "Marketing and advertising",
+    "User charges and fees",
+    "Veterans' loans, housing, homeless programs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Access to Co-ops for Veterans Act of 2025</strong></p><p>This bill revives and makes permanent the authority of the Department of Veterans Affairs (VA) home loan guarantee program to guarantee loans for a veteran\u2019s purchase of stock or membership in a cooperative housing corporation (i.e., co-op) for the purpose of entitling the veteran to occupy a single family residential unit.</p><p>For purposes of the administration of such loans, the bill</p><ul><li>establishes a fee rate of the usual fee plus&nbsp;3.25% of the total amount of the loan,</li><li>treats such cooperative housing units as residential property for purposes of imposing restrictions and liabilities, and</li><li>guarantees up to 25% of the amount of the loan for loans exceeding $144,000.&nbsp;</li></ul><p>Additionally, the bill requires the VA to advertise the availability of loan guarantees for cooperative housing unit loans, including by issuing guidance and notifying eligible veterans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -184,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "M001188"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -195,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:58:05.913861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

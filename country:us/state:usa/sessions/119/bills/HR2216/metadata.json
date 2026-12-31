@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill exempts Guam and the Northern&nbsp;Mariana Islands from specific eligibility requirements of the&nbsp;Essential Air Service (EAS) program, thus allowing&nbsp;certain communities in Guam and the Northern&nbsp;Mariana Islands to participate. As background, the Department of Transportation's EAS program subsidizes passenger airline service to eligible small and isolated communities.</p><p>To participate in the program under current law, most&nbsp;places must meet the eligibility requirements, such as be a community that received EAS in FY2011.&nbsp;Alaska and Hawaii are generally exempt from most of the EAS eligibility requirements. This bill adds Guam and the Northern Mariana Islands to that&nbsp;exemption.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -104,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "M001219"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -115,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:13:45.330864Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

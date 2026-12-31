@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><b>Credit Union Board Modernization Act </b></p> <p>This bill revises the required frequency of meetings held by a credit union's board of directors. Specifically, new credit unions and credit unions with a low soundness rating must meet monthly. All other credit unions must hold at least six meetings annually, with at least one meeting held during each fiscal quarter. Currently, all credit union boards must meet at least once a month.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -666,7 +671,8 @@
     ],
     "sponsor_bioguides": [
       "H000601"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -677,6 +683,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:55:08.695831Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

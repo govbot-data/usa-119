@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Economic development",
+    "Education programs funding",
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Income tax credits",
+    "Public contracts and procurement",
+    "Student aid and college costs",
+    "Teaching, teachers, curricula"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>New Collar Jobs Act of 2025</strong><strong></strong></p><p>This bill provides incentives for cybersecurity education.</p><p>Specifically, the bill establishes an employee&nbsp;cybersecurity education tax credit&nbsp;for an employer&nbsp;who incurs costs for an employee who earns a certain cybersecurity certificate or degree. If a business claims such a credit, then federal agencies must award a score increase to each competitive proposal submitted by the business for a federal contract valued at more than $5 million.</p><p>In addition, the Department of Education must cancel eligible student loans&nbsp;for borrowers who have (1) made 36 consecutive monthly payments, and (2) held a cybersecurity job in an economically distressed area during at least 12 months of payments.</p><p>Finally, the bill makes cybersecurity course instructors eligible for awards under the CyberCorps Scholarship for Service program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -119,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "L000582"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:54:16.910785Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -6,8 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Birth defects",
+    "Child health",
+    "Contracts and agency",
+    "Criminal procedure and sentencing",
+    "Disability and paralysis",
+    "Elementary and secondary education",
+    "Employment and training programs",
+    "Food assistance and relief",
+    "Health care coverage and access",
+    "Health personnel",
+    "Indian social and development programs",
+    "Intergovernmental relations",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicaid",
+    "Medicare",
+    "Mental health",
+    "Nursing",
+    "Nutrition and diet",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Words Matter Act of </strong><strong>2025</strong></p><p>This bill removes outdated terminology in specified statutes by replacing references to<em> mentally retarded</em> and <em>mental retardation</em> with <em>intellectual disability</em>.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -257,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "S000250"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -268,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:46:24.815059Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

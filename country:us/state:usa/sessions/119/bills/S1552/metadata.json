@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability and health-based discrimination",
+    "Disability assistance",
+    "Employee leave",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Health information and medical records",
+    "Life, casualty, property insurance",
+    "Long-term, rehabilitative, and terminal care",
+    "Organ and tissue donation and transplantation",
+    "Surgery and anesthesia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Living Donor Protection Act of </strong><strong>2025</strong></p><p>This bill prohibits life insurance, disability insurance, and long-term insurance&nbsp;carriers from denying or otherwise restricting coverage for&nbsp;living organ donors.</p><p>Specifically, carriers may not deny, cancel, vary premiums, or otherwise impose conditions on policies based on an individual's status as a living organ donor.</p><p>The bill also expressly specifies that recovery from organ-donation surgery constitutes a serious health condition that entitles eligible employees to job-protected medical leave.</p><p>In addition, the Department of Health and Human Services must update educational materials on living organ donation to include information about the benefits and risks of living organ donation and the impact of donation on insurance access, particularly with respect to the bill's changes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -663,7 +681,8 @@
     ],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -674,6 +693,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:58:59Z",
     "text_extraction_latest_update": "2026-12-12T16:31:58.691170Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:58:59Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:58:59Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

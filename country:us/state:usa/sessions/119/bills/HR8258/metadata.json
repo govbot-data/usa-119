@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strategic Assets Protection Act</strong></p><p>This bill requires the Committee on Foreign Investment in the United States (CFIUS) to review real estate, business, and other transactions completed since 2017 that involve U.S.&nbsp;nuclear triad sites. (The United States maintains a triad of strategic nuclear delivery vehicles, which includes long-range land-based intercontinental ballistic missiles, long-range submarine-launched ballistic missiles on strategic nuclear submarines, and long-range heavy bombers.)</p><p>Specifically, CFIUS must review of all transactions completed on or after January 1, 2017, that involve real estate, businesses, critical infrastructure, or assets located within, adjacent to, or functionally supporting facilities that host, maintain, modernize, test, command, or control components of the U.S. nuclear triad. This includes, among other elements, weapons storage areas, communications infrastructure, and production or research facilities of the National Nuclear Security Administration.</p><p>The review must include an assessment of whether a transaction presents a risk to U.S. national security and whether certain actions (e.g., mitigation measures) are warranted.</p><p>The Department of the Treasury must submit a classified report to Congress that details the findings of the review and any action taken or recommended. To the extent practicable, the report must include an unclassified summary. (CFIUS is an interagency body that is chaired by the Secretary of the Treasury.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "A000379"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:48:49.670272Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

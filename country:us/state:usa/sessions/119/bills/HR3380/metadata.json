@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Congressional oversight"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Taking Account of Institutions with Low Operation Risk Act of 2025 or the TAILOR Act of 2025</strong></p><p>This bill addresses the supervision of financial institutions.</p><p>Federal financial regulatory agencies must (1) tailor any regulatory actions so as to limit burdens on the institutions involved,&nbsp;with consideration of the risk profiles and business models of those institutions; and (2) report to Congress on specific actions taken to do so, as well as on other related issues. The bill's&nbsp;tailoring requirement applies to future regulatory actions and to regulations adopted within the last 15 years.</p><p>The bill also reduces certain reporting requirements for community banks eligible for a simplified capital leverage ratio.</p><p>Finally, federal banking agencies must report on the modernization of bank supervision, including examiner workforce and training and statutory changes necessary to achieve more effective supervision.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -187,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "L000583"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T20:01:28.514869Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -6,8 +6,38 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Albania",
+    "Asia",
+    "Canada",
+    "China",
+    "Congressional oversight",
+    "Congressional tributes",
+    "Department of State",
+    "Detention of persons",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Executive agency funding and structure",
+    "Foreign aid and international relief",
+    "Foreign language and bilingual programs",
+    "Germany",
+    "Government information and archives",
+    "Human rights",
+    "International exchange and broadcasting",
+    "International organizations and cooperation",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "Refugees, asylum, displaced persons",
+    "Religion",
+    "Turkey",
+    "United Nations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Uyghur Policy Act of 2025</strong></p><p>This bill addresses human rights issues concerning the Uyghurs and other minority groups residing primarily in the Xinjiang Uyghur Autonomous Region (XUAR) in China.</p><p>The bill directs the Department of State to prioritize policies and programs to support the Uyghurs and members of other ethnic and religious minority groups in the XUAR and to lead coordination efforts for the release of certain political prisoners in the XUAR.&nbsp;</p><p>The State Department's Bureau of Educational and Cultural Affairs may make certain funds available to human rights advocates working on behalf of Uyghurs and members of other persecuted minority groups from the XUAR. The funds shall be used to facilitate the presence of such human rights advocates at public diplomacy forums to speak on issues related to the human rights and religious freedoms of persecuted minority groups in China.</p><p>The State Department must ensure that Uyghur language training is available to Foreign Service officers. It must also ensure that a Uyghur-speaking member of the Foreign Service is assigned to U.S. diplomatic and consular posts in China.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -352,7 +382,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -363,6 +394,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:29:25.542798Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

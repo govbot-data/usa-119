@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Land transfers",
+    "Oregon",
+    "Watersheds"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>The Dalles Watershed Development Act</strong></p><p>This bill provides for the conveyance of approximately 150 acres of National Forest System land located in the Mount Hood National Forest in Oregon from the Forest Service to the City of The Dalles, Oregon. If the city requests Interior to convey the land within a year of this bill's enactment, then the Forest Service must convey the land to the city as soon as practicable.</p><p>The exact acreage and legal description of the National Forest System land to be conveyed must be determined by a survey satisfactory to the Forest Service.&nbsp;</p><p>The conveyance must be (1) subject to valid existing rights; (2) made without&nbsp;consideration (i.e., made without the transfer of value, such as money); (3) made by a quitclaim deed; and (4) subject to such additional terms and conditions as the Forest Service determines to be appropriate to protect the interests of the United States.</p><p>As a condition of the conveyance, the city must pay the costs associated with the conveyance, including the cost of a survey.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "The Dalles Watershed Development Act"
+      "title": "To direct the Secretary of Agriculture to convey certain Federal land to the City of The Dalles, Oregon."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Agriculture to convey certain Federal land to the City of The Dalles, Oregon."
+      "title": "The Dalles Watershed Development Act"
     }
   ],
   "other_identifiers": [
@@ -315,7 +325,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B000668"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -326,6 +337,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T17:41:07.977561Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

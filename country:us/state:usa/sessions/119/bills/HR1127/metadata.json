@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government lending and loan guarantees",
+    "Health care coverage and access",
+    "Health personnel",
+    "Higher education",
+    "Medical education",
+    "Rural conditions and development",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural America Health Corps Act</strong></p><p>This bill establishes a student loan repayment demonstration program for eligible providers who agree to work for five years in a rural area with a shortage of primary, dental, or mental health care providers. For each year of this service, the Department of Health and Human Services must pay one-fifth of the principal and interest on a provider's qualifying loans. Total payments to a provider may not exceed $200,000.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -132,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "K000392"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -143,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:55:15.361688Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

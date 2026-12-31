@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill requires the Department of Agriculture (USDA) to submit a report on the potential costs and benefits of its proposed rule governing the importation of live sheep, goats, other ruminants, and products derived from sheep and goats. It also bars USDA from finalizing, implementing, administering, or enforcing the rule until one year after the date that USDA submits the report.</p><p>As background,&nbsp;on July 18, 2016, the Animal and Plant Health Inspection Service (APHIS)&nbsp;issued a <a href=\"https://www.federalregister.gov/d/2016-16816\">proposed rule</a> entitled <em>Importation of Sheep, Goats, and Certain Other Ruminants</em>. APHIS issued a <a href=\"https://www.federalregister.gov/documents/2021/12/03/2021-26302/importation-of-sheep-goats-and-certain-other-ruminants\">final rule</a> on December 3, 2021, and issued a <a href=\"https://www.federalregister.gov/documents/2022/01/03/2021-28413/importation-of-sheep-goats-and-certain-other-ruminants-correction\">correction</a> for the final rule on January 3, 2022.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -113,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:04:14.242708Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

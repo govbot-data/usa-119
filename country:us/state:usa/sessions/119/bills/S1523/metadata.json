@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Atmospheric science and weather",
+    "Geography and mapping",
+    "Hydrology and hydrography",
+    "Lakes and rivers"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "B001319"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:07:58.588749Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

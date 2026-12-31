@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Agricultural marketing and promotion",
+    "Agricultural trade",
+    "Food supply, safety, and labeling"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Consumer Awareness of National Source Act or the American CANS Act</strong></p><p>This bill revises country-of-origin labeling requirements for canned goods.</p><p>Under current country-of-origin labeling requirements, every article of foreign origin entering the United States must be legibly marked with the English name of the country of origin of the article (with certain exemptions). This bill requires country-of-origin labeling for any agricultural product packaged in a can to (1) appear on the front label of the can; or (2) be stamped, embossed, or printed on the top of the can.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -220,7 +229,8 @@
     ],
     "sponsor_bioguides": [
       "H001090"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +241,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T19:22:33.310013Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

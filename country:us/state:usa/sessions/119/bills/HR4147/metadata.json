@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Poarch Band of Creek Indians Parity Act</strong></p><p>This bill applies the Indian Reorganization Act (IRA) to the Poarch Band of Creek Indians. Additionally, the bill reaffirms previous decisions by the Department of the Interior to take land into trust for the tribe under the IRA.</p><p>A 2009 Supreme Court case,&nbsp;<em>Carcieri v. Salazar,</em> decided that Interior could not take land into trust for a specified tribe because that tribe had not been under federal jurisdiction when the IRA was enacted in 1934. This bill (1) affirms the applicability of the IRA to the Poarch Band of Creek Indians, thereby deeming the tribe to be under federal jurisdiction as of June 18, 1934, for purposes of the IRA; and (2) reaffirms prior decisions by Interior to take land into trust for the benefit of the tribe.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +236,8 @@
     ],
     "sponsor_bioguides": [
       "R000575"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +248,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T15:51:26.070190Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

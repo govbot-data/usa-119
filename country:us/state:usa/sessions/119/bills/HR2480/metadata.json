@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Competitiveness, trade promotion, trade deficits",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Economic development",
+    "Manufacturing",
+    "Supply chain",
+    "U.S. and foreign investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Securing Semiconductor Supply Chains Act of 2025</strong><strong></strong></p><p>This bill requires the SelectUSA program to solicit comments from state economic development organizations regarding federal efforts to increase foreign direct investment in semiconductor-related manufacturing and production. SelectUSA must then report to Congress on such comments and the strategies that SelectUSA may employ to increase such investment and to secure the U.S. semiconductor supply chain.</p><p>SelectUSA is a Department of Commerce program established to coordinate federal efforts to attract and retain business investment in the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,6 +214,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:35Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -393,7 +418,8 @@
     ],
     "sponsor_bioguides": [
       "L000601"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -402,8 +428,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:35Z",
+    "logs_latest_update": "2026-12-31T13:58:03Z",
     "text_extraction_latest_update": "2026-12-22T13:21:04.889120Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:35Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:35Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

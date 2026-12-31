@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Air quality",
+    "Building construction",
+    "Congressional oversight",
+    "Education programs funding",
+    "Educational facilities and institutions",
+    "Elementary and secondary education",
+    "Environmental health",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Impact Aid Infrastructure Partnership Act</strong></p><p>This bill authorizes certain construction grants under the Impact Aid program. The Impact Aid program provides funding to local educational agencies (LEAs) that have lost property tax revenue due to the presence of tax-exempt federal property or to those that have experienced increased expenditures due to enrollment of federally connected children (e.g., children living on Indian lands or military bases).</p><p>Specifically, the bill directs the Department of Education (ED), based on applications submitted by LEAs that are eligible to receive payments under the Impact Aid program, to establish a priority listing for grant awards based on facility condition.</p><p>Further, ED must comply with specified requirements when making grant payments under this bill. For example, ED must provide a grant in full to&nbsp;an LEA that (1) has a facility in violation of a building code that represents a health hazard and which fails to meet other standards, and (2) has no capacity to issue bonds. ED must also require an LEA that has the capacity to issue bonds to pay a percentage of the total cost of the project supported with grant funds.</p><p>ED must annually report to Congress on the projects carried out under this bill and make the report publicly available.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -202,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "H001042"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -213,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:27:24.183683Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

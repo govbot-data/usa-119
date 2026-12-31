@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Federal-Indian relations",
+    "Geography and mapping",
+    "Housing supply and affordability",
+    "Hunting and fishing",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Land use and conservation",
+    "Licensing and registrations",
+    "Livestock",
+    "Nevada",
+    "Water resources funding",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -97,7 +111,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T16:48:04.134536Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

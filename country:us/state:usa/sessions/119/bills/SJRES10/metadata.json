@@ -6,8 +6,22 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Alternative and renewable resources",
+    "Building construction",
+    "Coal",
+    "Energy storage, supplies, demand",
+    "Licensing and registrations",
+    "Mining",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution terminates the national emergency relating to energy declared by the President on January 20, 2025, in Executive Order 14156. </p><p>The executive order states that the supply of&nbsp;and infrastructure&nbsp;for energy in the United States is insufficient to meet the country's needs. It defines&nbsp;<em>energy </em>as&nbsp;crude oil, natural gas, lease condensates,&nbsp;natural gas liquids, refined petroleum products, uranium, coal, biofuels, geothermal heat, the&nbsp;kinetic movement of flowing water, and critical minerals.&nbsp; </p><p>The executive&nbsp;order directs the heads of executive departments and agencies to use available emergency and other authorities to take certain actions to address this topic, including approving development of domestic energy resources, expediting the completion of authorized energy infrastructure (particularly in the Northeast, West Coast, and Alaska), and pursuing the use of emergency permitting provisions under&nbsp;certain environmental regulations.</p><p>The executive order also directs the Department of Defense to conduct an assessment of its ability to acquire and transport energy resources (particularly in the Northeast and West Coast), and invokes emergency military construction authority to address any vulnerabilities identified in the assessment.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -218,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:04:29.425524Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

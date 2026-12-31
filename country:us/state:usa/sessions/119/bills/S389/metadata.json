@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Consumer affairs",
+    "Energy storage, supplies, demand",
+    "Pedestrians and bicycling",
+    "Product safety and quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Setting Consumer Standards for Lithium-Ion Batteries Act</strong></p><p>This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in&nbsp;micromobility devices, such as electric bikes and electric scooters.</p><p>Specifically, the rule must require manufacturers and distributors of&nbsp;such products to comply with the applicable&nbsp;safety standards jointly&nbsp;established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -212,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:32:51.370390Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

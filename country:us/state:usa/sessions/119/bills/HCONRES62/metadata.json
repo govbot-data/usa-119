@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Human rights",
+    "U.S. Capitol",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -241,7 +246,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -252,6 +258,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T20:35:16.282703Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

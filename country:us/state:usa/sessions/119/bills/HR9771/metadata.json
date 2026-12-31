@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Charitable contributions",
+    "Department of the Treasury",
+    "Elections, voting, political campaign regulation",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stopping Foreign Influence in Elections Act of 2026</strong></p><p>This bill imposes on certain tax-exempt organizations federal income taxes and penalties, including loss of tax-exempt status, for contributing to a political entity within two years of receiving a contribution or gift from a foreign national (disqualified political committee contribution).</p><p>Under the bill, tax-exempt organizations described in Section 501(c) of the Internal Revenue Code (e.g., charities, social welfare organizations, labor organizations, and business or civics leagues) that make disqualified political committee contributions are subject to federal taxes in the amounts of&nbsp;100% of the contribution for the first such contribution and&nbsp;200% of the contribution for each subsequent contribution.</p><p>For a third and each subsequent contribution, the bill also revokes the organization\u2019s tax-exempt status for two years (from the date the contribution is made).</p><p>A penalty of twice the amount of any disqualified political committee contribution also is imposed on certain tax-exempt 501(c) organizations that have (1) gross receipts of $200,000 or more for the prior tax year, or (2) assets of $500,000 or more for the prior tax year.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -177,7 +188,8 @@
     ],
     "sponsor_bioguides": [
       "M000317"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:50Z",
     "text_extraction_latest_update": "2026-12-12T15:35:10.991647Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

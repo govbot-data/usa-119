@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative remedies",
+    "Congressional oversight",
+    "Government information and archives",
+    "Postal service",
+    "U.S. Postal Service",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Pony Up Act</strong></p><p>This bill requires the U.S. Postal Service (USPS) to pay a citizen for late payment fees or penalties incurred due to late delivery of mail by USPS.</p><p>Late delivery of mail means that (1) USPS received a bill or notice of bill at least 12 days prior to the payment due date and delivered such bill or notice of bill less than 6 days prior to the payment due date; or (2) USPS received a payment at least 5 days prior to the payment due date and delivered such payment after the due date.&nbsp;</p><p>USPS is not required to pay a citizen for late payment fees or penalties when a bill, notice of bill, or payment is delayed for reasons outside of USPS control (for example, if a major disaster or emergency declared by the President caused the delay).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,7 +193,8 @@
     ],
     "sponsor_bioguides": [
       "G000546"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +205,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:07:32.857415Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

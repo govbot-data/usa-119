@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Department of Commerce",
+    "Executive agency funding and structure",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Technology transfer and commercialization",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>NTIA Policy and Cybersecurity Coordination Act</strong></p><p>This bill establishes an Office of Policy Development and Cybersecurity within the National Telecommunications and Information Administration (NTIA) to analyze and develop policies related to internet and communications technologies.</p><p>Specific activities of the office include, for example, developing policies that promote (1) innovation, competition, and other elements of the communications, media, and technology markets; (2) security and resilience to cybersecurity incidents while fostering innovation; and (3) commercialization of communications technologies.</p><p>The existing Associate Administrator for Policy Analysis and Development within NTIA must be redesignated as Associate Administrator for Policy Development and Cybersecurity, and must serve as head of the office.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -317,7 +333,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -328,6 +345,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:45:37.148775Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

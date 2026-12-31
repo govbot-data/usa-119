@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability assistance",
+    "Government studies and investigations",
+    "Social Security Administration",
+    "Wages and earnings"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Removing Barriers to Work for Disabled Americans Act</strong></p><p>This bill reauthorizes through 2031 the Social Security Administration\u2019s (SSA\u2019s) authority to carry out demonstration projects within the Social Security Disability Insurance (SSDI) program. The bill also imposes requirements related to beneficiary income, project funding, and SSA reporting.</p><p>SSDI demonstration projects&nbsp;must be designed to promote attachment to the workforce&nbsp;and generally involve temporary changes to SSDI policies tested on a subset of beneficiaries. Participation in a demonstration project must be voluntary.&nbsp;SSA\u2019s authority to carry out these projects expired on December 31, 2022.</p><p>Under the bill, SSA must ensure that an individual\u2019s participation in a demonstration project does not reduce their total income. Further, the bill specifies that administrative expenses related to demonstration projects must be paid from funds appropriated for administration.</p><p>Finally, the bill requires SSA to report to Congress 120 days before initiating a demonstration project. This is an increase from 90 days under current law. This advance notification must include evaluation metrics for the relevant project.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -378,7 +389,8 @@
     ],
     "sponsor_bioguides": [
       "S001189"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -389,6 +401,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:11Z",
     "text_extraction_latest_update": "2026-12-12T15:31:55.805592Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:11Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

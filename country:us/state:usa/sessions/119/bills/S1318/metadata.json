@@ -6,16 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "American Battle Monuments Commission",
+    "Military facilities and property",
+    "Military history",
+    "Public contracts and procurement",
+    "Religion",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fallen Servicemembers Religious Heritage Restoration Act</strong></p><p>This bill requires the American Battle Monuments Commission (ABMC) to establish the Fallen Servicemembers Religious Heritage Restoration Program to identify deceased members of the Armed Forces who were Jewish and buried in a U.S. military cemetery located outside of the United States under a marker indicating the member was not Jewish. The program must&nbsp;contact survivors and descendants of such members.</p><p>The&nbsp;ABMC must seek to enter into a contract with a nonprofit organization to carry out the program during the first 10 fiscal years beginning after the date of enactment of the bill.</p>"
+    },
+    {
+      "note": "Passed House",
+      "abstract": "<p><strong>Foreign Intelligence Accountability Act and the Anti-CBDC Surveillance State Act</strong></p><p>This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until April 30, 2029, and expands protections related to surveillance under Section 702 of&nbsp;FISA. It also prohibits a Federal Reserve bank from offering financial products or services directly to an individual, maintaining an account on behalf of an individual, or issuing a central bank digital currency (CBDC).</p><p>Section 702 of FISA concerns acquiring communications of non-U.S. persons believed to be outside the United States to obtain foreign intelligence information. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently <em>queried </em>(searched) under certain circumstances.</p><p>Changes to Section 702 include requiring monthly reviews by the Office of the Director of National Intelligence (ODNI) for each U.S. person query conducted by the Federal Bureau of Investigation (FBI). ODNI must refer queries that do not comply with established standards, as well as possible abuses of civil liberties or privacy, to the Office of the Intelligence Community Inspector General.</p><p>The bill institutes criminal penalties for (1) those who knowingly and willingly falsify or materially misrepresent complying with querying procedures, and (2) FBI personnel who knowingly and willingly violate procedures related to U.S. person queries.</p><p>FBI supervisors may no longer approve U.S. person queries; only certain FBI attorneys may do so.</p><p>The  Federal Reserve System's Board of Governors&nbsp;may not use a CBDC to implement monetary policy or test, study, create, or implement a CBDC, with certain exceptions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Foreign Intelligence Accountability Act"
+      "title": "A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes."
+      "title": "Foreign Intelligence Accountability Act"
     }
   ],
   "other_identifiers": [
@@ -633,7 +649,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -644,6 +661,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:32:58.646627Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Elementary and secondary education",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Say No to Indoctrination Act</strong></p><p>This bill prohibits the use of federal elementary and secondary education funds to teach or advance concepts related to gender ideology as defined by Executive Order 14168.&nbsp;This executive order, titled&nbsp;<em>Defending Women From Gender Ideology Extremism and Restoring Biological Truth to the Federal Government</em>, was published on January 20, 2025.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -210,7 +218,8 @@
     ],
     "sponsor_bioguides": [
       "O000086"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -221,6 +230,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T18:22:52.591345Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

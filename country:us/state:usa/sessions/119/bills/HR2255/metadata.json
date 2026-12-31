@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Firearms and explosives",
+    "Government buildings, facilities, and property",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Federal Law Enforcement Officer Service Weapon Purchase Act</strong></p> <p>This bill directs the General Services Administration to establish a program under which a federal law enforcement officer may purchase a retired firearm from the agency that issued the firearm to the officer.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To allow Federal law enforcement officers to purchase retired service weapons, and for other purposes."
+      "title": "Federal Law Enforcement Officer Service Weapon Purchase Act"
     },
     {
       "note": "",
-      "title": "Federal Law Enforcement Officer Service Weapon Purchase Act"
+      "title": "To allow Federal law enforcement officers to purchase retired service weapons, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -371,7 +380,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000478"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -382,6 +392,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:39:48.956325Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

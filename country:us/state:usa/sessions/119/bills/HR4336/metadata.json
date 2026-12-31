@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>CBP SPACE Act</strong></p><p>This bill expands the&nbsp;authorities for adjusting the rate for merchandise processing fees and the requirements for using certain&nbsp;customs user fees. It also prohibits U.S. Customs and Border Protection (CBP) from requiring sea ports of entry to provide or maintain certain facilities for CBP inspection services.</p><p>Specifically, the bill authorizes the Department of the Treasury to adjust the ad valorem rate for merchandise processing and the related limits on the amount of the fees to offset&nbsp;CBP's capital costs&nbsp;for&nbsp;processing entries and releases of merchandise. (Currently, Treasury may only adjust the rate and limits&nbsp;to offset CBP's related salaries and expenses.) The bill also requires Treasury to use certain customs user fees to reimburse CBP for paying capital costs associated with passenger inspection services.</p><p>Additionally, the bill (1) prohibits CBP from requesting or requiring a sea port of entry to provide or maintain administrative, training, or recreational facilities at the port for purposes of facilitating CBP's inspection services; and (2) requires CBP to submit an annual report to appropriate congressional committees on the amount and use of proceeds from merchandise processing fees.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "L000597"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T20:22:46.993044Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

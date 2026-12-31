@@ -6,13 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Small Business Administration"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "Destroying Unnecessary, Misaligned, and Prohibitive Red Tape Act"
-    },
+      "note": "Reported to House",
+      "abstract": "<p><strong>Destroying Unnecessary, Misaligned, and Prohibitive Red Tape Act or the DUMP Red Tape Act</strong></p><p>This bill establishes a requirement for the Office of Advocacy of the Small Business Administration (SBA) to continue to operate and maintain the Red Tape Hotline, which receives notifications from small entities about the burden of complying with applicable rules, guidance, policy statements, or other activities of a federal agency.</p><p>The office must report annually to the&nbsp;SBA and Congress information about the notifications received through the hotline.&nbsp;</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "To direct the Chief Counsel for Advocacy of the Small Business Administration to establish a Red Tape Hotline to receive notifications of burdensome agency rules, and for other purposes."
@@ -20,6 +27,10 @@
     {
       "note": "",
       "title": "Destroying Unnecessary, Misaligned, and Prohibitive Red Tape Act of 2025"
+    },
+    {
+      "note": "",
+      "title": "Destroying Unnecessary, Misaligned, and Prohibitive Red Tape Act"
     }
   ],
   "other_identifiers": [
@@ -378,7 +389,8 @@
     ],
     "sponsor_bioguides": [
       "W000829"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -389,6 +401,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:33:57.419978Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

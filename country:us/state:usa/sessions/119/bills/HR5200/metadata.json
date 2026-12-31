@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Electric power generation and transmission",
+    "Emergency communications systems",
+    "Emergency medical services and trauma care",
+    "Emergency planning and evacuation",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Natural disasters",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Emergency Reporting Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to investigate and report on emergency communications outages (e.g., 9-1-1 outages).</p><p>Specifically, the FCC must publish a general report on (1) the volume and nature of 9-1-1 outages that are not required to be reported under current outage notification rules, (2) the value and practicality of including visual information in outage notifications from communications providers, and (3) recommended changes to FCC rules to address these issues.</p><p>Separately, the FCC must hold annual public hearings on events for which the Disaster Information Reporting System (DIRS) was activated for at least a week. (DIRS is a reporting system that is activated during severe weather and other events impacting communications service. It enables communications providers to report outages and other degradations to service.) After each such hearing, the FCC must issue a report that includes information about the number, duration, and nature of all associated outages, along with recommendations for improving the resiliency of affected communications services or&nbsp;networks. Such reports must generally be made public on the FCC website.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -320,7 +335,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -331,6 +347,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T17:15:23.625440Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

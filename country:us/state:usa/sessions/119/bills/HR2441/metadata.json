@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Computers and information technology",
+    "Corporate finance and management",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Disclosure for Investors Act of 2025 </strong></p><p>This bill requires the Securities and Exchange Commission (SEC) to propose and finalize rules to allow entities to deliver regulatory documents to investors electronically. The SEC must establish a mechanism for investors to opt out of electronic delivery and receive paper documents instead. If the SEC does not finalize rules within one year after enactment, the bill allows for electronic delivery of these documents.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:45:35.168566Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

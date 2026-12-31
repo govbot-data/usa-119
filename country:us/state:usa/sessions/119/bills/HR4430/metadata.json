@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business investment and capital",
+    "Corporate finance and management",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill reduces the required aggregate market value of voting and non-voting common equity shares for an issuer of securities to qualify as a well-known seasoned issuer. A <em>well-known seasoned issuer</em> is allowed to make expedited public offerings of securities through automatic shelf registrations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -294,7 +303,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -305,6 +315,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:39:46.981880Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Government information and archives",
+    "Iowa",
+    "Minnesota",
+    "Public-private cooperation",
+    "Rural conditions and development",
+    "South Dakota",
+    "Water resources funding",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Lewis and Clark Regional Water System Expansion Feasibility Study Act</strong></p><p>This bill directs the Bureau of Reclamation to determine the feasibility of constructing a project to supply municipal, rural, and industrial water to expand the capacity and reach of the Lewis and Clark Regional Water System in Iowa, Minnesota, and South Dakota.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -215,7 +231,8 @@
     ],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +243,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T16:07:10.239830Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening Medicare for Patients and Providers Act</strong></p><p>This bill modifies certain adjustments to payment amounts under the Medicare physician fee schedule.</p><p>Payment amounts under the Medicare physician fee schedule are based on a service's relative value, a conversion factor, and a geographic adjustment factor. Current law provides for separate conversion factors for physicians that are qualifying participants in advanced alternative payment models (also known as qualifying APM participants) and for other physicians beginning in 2026, with an annual update of 0.75% and 0.25%, respectively.</p><p>The bill replaces the separate conversion factors for qualifying APM participants and other physicians with a single conversion factor and provides for an update that is equal to the annual percentage increase in the Medicare Economic Index, beginning in 2026. (The Medicare Economic Index is a specialized index that is generally used to determine allowed charges for physician services based on annual price changes.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -288,7 +293,8 @@
     ],
     "sponsor_bioguides": [
       "R000599"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -299,6 +305,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:11:39.093994Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

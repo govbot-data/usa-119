@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Emergency medical services and trauma care",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Hospital care",
+    "Medical education",
+    "Medicare",
+    "Rural conditions and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Physician Workforce Production Act of </strong><strong>2025</strong></p><p>This bill allows certain hospitals to receive additional payment under Medicare for full-time equivalent residents who receive training in rural areas.</p><p>Specifically, hospitals, critical access hospitals, sole community hospitals, and rural emergency hospitals may elect to receive payment for time spent by a resident in a rural training location if the resident trains for at least eight weeks in the location and the hospital pays the salary and benefits of the resident during this time. Additionally, hospitals may receive payment for all time spent by residents in a residency program in which 50% of all training is in rural locations, regardless of where the training occurs or specialty.</p><p>Payments are based on the difference between the total amount of eligible payments (as determined by the Centers for Medicare &amp; Medicaid Services) and the amount of graduate medical education payments received (if applicable).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -189,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "H001086"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -200,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:49:17.049158Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

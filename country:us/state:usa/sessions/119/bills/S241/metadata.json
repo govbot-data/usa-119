@@ -6,16 +6,45 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative dispute resolution, mediation, arbitration",
+    "Dams and canals",
+    "Department of the Interior",
+    "Economic development",
+    "Environmental assessment, monitoring, research",
+    "Executive agency funding and structure",
+    "Federal-Indian relations",
+    "Government information and archives",
+    "Government liability",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Historical and cultural resources",
+    "Hunting and fishing",
+    "Indian lands and resources rights",
+    "Indian social and development programs",
+    "Intergovernmental relations",
+    "Lakes and rivers",
+    "Land transfers",
+    "Land use and conservation",
+    "Missouri River",
+    "Montana",
+    "Outdoor recreation",
+    "State and local government operations",
+    "Water quality",
+    "Water resources funding",
+    "Water storage",
+    "Water use and supply",
+    "Watersheds"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to provide for the settlement of the water rights claims of the Fort Belknap Indian Community, and for other purposes."
+      "title": "Fort Belknap Indian Community Water Rights Settlement Act of 2025"
     },
     {
       "note": "",
-      "title": "Fort Belknap Indian Community Water Rights Settlement Act of 2025"
+      "title": "A bill to provide for the settlement of the water rights claims of the Fort Belknap Indian Community, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -117,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:35:25.244309Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

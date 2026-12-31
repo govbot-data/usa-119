@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>SNAP Staffing Flexibility Act of 2025</strong></p><p>This bill allows a state agency to hire a contractor to perform Supplemental Nutrition Assistance Program (SNAP) certification or other state functions for SNAP&nbsp;under certain conditions.</p><p>Specifically, a state agency may hire a contractor when the state experiences an increase in SNAP applications or an inability to timely process such applications from causes that include&nbsp;(1) pandemics and other health emergencies, (2) seasonal workforce cycles, (3) temporary staffing shortages, and (4) weather or other natural disasters.&nbsp;The bill includes specific parameters for a state agency that hires a contractor based on&nbsp;temporary staffing shortages.</p><p>A contractor hired under this bill must be part of a blended workforce and&nbsp;may not supplant existing merit-based personnel in the state.&nbsp;</p><p>Further, a state agency must notify the Department of Agriculture (USDA) of the intent to hire a contractor and provide any information or data supporting state agency increases in SNAP applications or the inability to timely process applications. USDA must make the notification and accompanying information publicly available on the USDA website.</p><p>Finally, USDA must submit an annual report to Congress that includes specific information and recommendations, including information on the measures taken by USDA to address increases in SNAP applications.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T19:45:05.497815Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

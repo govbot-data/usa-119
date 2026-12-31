@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Modular Housing Production Act</strong></p><p>This bill directs the Department of Housing and Urban Development (HUD) to report on the Federal Housing Administration\u2019s construction financing programs to identify barriers to the use of modular home building methods. HUD must then initiate a rulemaking to examine alternative finance schedules for construction loans provided to modular and manufactured home developers.</p><p>HUD may also award a grant for the study of a standardized uniform commercial code for modular homes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "W000817"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T17:53:18.622383Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

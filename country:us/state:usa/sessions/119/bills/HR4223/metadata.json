@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Gun Records Restoration and Preservation Act</strong></p><p>This bill removes limitations on the authority of the Bureau of Alcohol, Tobacco, Firearms and Explosives to conduct activities related to the administration of federal firearms laws.</p><p>Specifically, the bill removes provisions that</p><ul><li>limit the use of firearms tracing data,</li><li>limit the disclosure of data under the Freedom of Information Act,</li><li>prohibit imposing a requirement that gun dealers conduct a physical inventory,</li><li>prohibit consolidating or centralizing records maintained by federal firearm licensees (e.g., gun dealers), and</li><li>require background check records to be destroyed within 24 hours.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +110,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:28:46.145877Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

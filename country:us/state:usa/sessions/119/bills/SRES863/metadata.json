@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Adult education and literacy",
+    "Commemorative events and holidays",
+    "Vocational and technical education"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This resolution supports the designation of National Adult Education and Family Literacy Week.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -194,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "R000122"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -205,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T11:01:22Z",
     "text_extraction_latest_update": "2026-12-12T19:40:50.535250Z",
-    "text_extraction_from_logs_update": "2026-09-25T11:01:22Z"
+    "text_extraction_from_logs_update": "2026-09-25T11:01:22Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

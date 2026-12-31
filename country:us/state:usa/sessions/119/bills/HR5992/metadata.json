@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stuck On Hold Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to implement automated systems for their customer phone lines that inform callers of the expected wait time and that offer callbacks for wait times of more than 10 minutes. The&nbsp;VA must also issue guidance to reduce the average wait time to no more than 10 minutes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -178,7 +183,8 @@
     ],
     "sponsor_bioguides": [
       "C000059"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -189,6 +195,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:29:22.783847Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

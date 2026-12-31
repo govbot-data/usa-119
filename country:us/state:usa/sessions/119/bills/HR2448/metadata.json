@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Energy efficiency and conservation",
+    "Historic sites and heritage areas",
+    "Housing supply and affordability",
+    "Residential rehabilitation and home repair"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -90,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001223"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -101,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:17:47.772073Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

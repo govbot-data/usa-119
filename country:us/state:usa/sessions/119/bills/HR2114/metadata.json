@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Block Organ Transplant Purchases from China Act of 2025 or the Block Act of 2025</strong></p><p>This bill prohibits Medicare, Medicaid, and private health insurers from covering organ transplants that occur in China or that involve organs that are not procured through the U.S. Organ Procurement and Transplantation Network.</p><p>The bill also prohibits health care providers from performing such a transplant or related services, except for life-saving services that are necessary as a result of such a transplant. Violations are subject to criminal and civil penalties.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "D000628"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:20:43.431858Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Food assistance and relief",
+    "Nutrition and diet",
+    "Poverty and welfare assistance",
+    "Veterans' education, employment, rehabilitation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No Veteran Should Go Hungry Act of 2025</strong></p><p>This bill requires that preseparation counseling provided to members of the Armed Forces under the Transition Assistance Program include information regarding federal food and nutrition assistance programs (e.g., the Supplemental Nutrition Assistance Program, commonly referred to as SNAP).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:53:15.793759Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

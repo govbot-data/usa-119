@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Federally chartered organizations",
+    "Military personnel and dependents",
+    "National Guard and reserves"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -105,7 +109,8 @@
     ],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:50Z",
     "text_extraction_latest_update": "2026-12-12T17:17:45.513068Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:50Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

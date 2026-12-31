@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Building construction",
+    "Energy efficiency and conservation",
+    "Government lending and loan guarantees",
+    "Low- and moderate-income housing"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Weatherization Enhancement and Readiness Act of 2025</strong></p><p>This bill reauthorizes through FY2030 and modifies the Weatherization Assistance Program. Under the program, the Department of Energy (DOE) provides grants for low-income households to improve the energy efficiency of their homes.</p><p>The bill increases the cap on the average assistance provided per home from $6,500 to $12,000.</p><p>The bill also directs DOE to include in its annual report to Congress a description of the impacts of enhancement and innovation readiness efforts on eligibility for assistance under the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -398,7 +408,8 @@
     ],
     "sponsor_bioguides": [
       "T000469"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -409,6 +420,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:48:40.279380Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

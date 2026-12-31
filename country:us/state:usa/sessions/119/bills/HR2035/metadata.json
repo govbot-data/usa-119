@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Marine and inland water transportation",
+    "Public contracts and procurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>American Cargo for American Ships Act</strong></p><p>This bill requires 100% of equipment, materials, and commodities procured, furnished, or&nbsp;financed by the Department of Transportation (DOT) and transported on ocean vessels to be transported on U.S.-flagged commercial vessels. (Current <em>cargo preference </em>laws require that a minimum percentage&nbsp;of federally financed ocean cargo be transported on U.S.-flagged commercial vessels. For civilian agencies and agricultural cargo, the minimum is generally 50%.)</p><p>Specifically, the bill imposes the requirement on DOT (for cargo it contracts for or procures for itself) and recipients of DOT funding (for cargo DOT has financed with federal funds or advanced funds for the recipient to obtain). As under current cargo preference&nbsp;laws, the requirement applies to the extent those vessels are available at fair and reasonable rates for U.S.-flagged commercial vessels,&nbsp;in a manner that will ensure fair and reasonable participation of U.S.-flagged commercial vessels by geographic area.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -316,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "C001112"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -327,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:35:35.774173Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

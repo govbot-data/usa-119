@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Plastic Pellet Free Waters Act</b></p> <p>This bill requires the Environmental Protection Agency to issue a final rule that prohibits certain discharges of plastic pellets and other preproduction plastic into waters of the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -756,7 +761,8 @@
     ],
     "sponsor_bioguides": [
       "L000593"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -767,6 +773,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:49:16.341162Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

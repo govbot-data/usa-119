@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Dams and canals",
+    "Electric power generation and transmission",
+    "Idaho",
+    "Lakes and rivers",
+    "Montana",
+    "Oregon",
+    "Washington State"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -133,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "N000189"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:37:39.724311Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

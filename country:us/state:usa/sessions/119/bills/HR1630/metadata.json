@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "State and local government operations",
+    "Time and calendar"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong></strong>This bill allows states to observe daylight saving time year-round. (States may already choose to observe standard time year-round.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -120,7 +128,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000575"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -131,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:53:44.748097Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

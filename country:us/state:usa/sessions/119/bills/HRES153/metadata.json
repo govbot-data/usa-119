@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accidents",
+    "Aviation and airports",
+    "First responders and emergency personnel"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses condolences to the families, friends, and loved ones of the victims of the crash of American Eagle Flight 5342 and the U.S. Army helicopter flying under the call sign PAT 25 near Ronald Reagan Washington&nbsp;National Airport on January 29, 2025.</p><p>The resolution also commends the heroic actions of the first responders, emergency services personnel, and all those who aided in the recovery efforts.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1009,7 +1018,8 @@
     ],
     "sponsor_bioguides": [
       "E000298"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1020,6 +1030,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:36Z",
     "text_extraction_latest_update": "2026-12-12T15:37:22.308263Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:36Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:36Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

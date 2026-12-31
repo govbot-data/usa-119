@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Operation Lone Star Reimbursement Act</strong></p><p>This bill allows Texas to receive reimbursement for expenses incurred from 2021 through 2025 related to securing the southern U.S. border. Texas must submit these expenses to the Department of Homeland Security (DHS) and the Department of the Treasury. DHS must review the submission within 120 days and determine which expenses are eligible for reimbursement. Treasury must pay such reimbursable expenses within 60 days.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -199,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:35:16.872737Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

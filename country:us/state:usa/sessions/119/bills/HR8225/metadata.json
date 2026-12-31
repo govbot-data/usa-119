@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Postal service",
+    "Utah"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\"."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -321,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "M001213"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -332,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:17Z",
     "text_extraction_latest_update": "2026-12-29T14:46:08.674598Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:17Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:17Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

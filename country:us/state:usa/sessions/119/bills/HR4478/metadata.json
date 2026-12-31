@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Corporate finance and management",
+    "Federal Deposit Insurance Corporation (FDIC)",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Tailored Regulatory Updates for Supervisory Testing Act of 2025 or the TRUST Act of 2025</strong></p><p>This bill permits additional small insured depository institutions that are considered well-capitalized and well-managed (per their most recent examination) to qualify for less frequent examinations conducted by federal&nbsp;financial&nbsp;regulators.&nbsp;Specifically, the bill raises the maximum asset level that qualifies an institution for less frequent examinations from less than $3 billion to less than $6 billion.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -280,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "M001236"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -291,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:42:16.341892Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

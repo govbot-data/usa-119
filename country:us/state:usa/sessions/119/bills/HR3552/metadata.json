@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Second Chance Reauthorization Act of 2025</strong></p><p>This bill reauthorizes through FY2030 various federal grants for state, local, and tribal governments, nonprofit organizations, and service providers to support individuals who reenter the community following a period of incarceration.&nbsp;</p><p>Specifically, the bill reauthorizes the following:</p><ul><li>grants for adult and juvenile offender reentry demonstration projects;</li><li>grants for family-based substance abuse treatment programs;</li><li>grants to evaluate and improve educational methods at prisons, jails, and juvenile facilities;</li><li>grants for career training education;&nbsp;</li><li>the offender reentry substance abuse and criminal justice collaboration&nbsp;program; and</li><li>grants to nonprofit organizations for community-based mentoring and transitional services.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -421,7 +426,8 @@
     ],
     "sponsor_bioguides": [
       "M001205"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -432,6 +438,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:33:40.866301Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

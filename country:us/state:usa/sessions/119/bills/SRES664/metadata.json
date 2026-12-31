@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional committees",
+    "Members of Congress",
+    "Senate",
+    "Senate Committee on Appropriations",
+    "Senate Committee on Armed Services",
+    "Senate Committee on Health, Education, Labor, and Pensions",
+    "Senate Committee on Indian Affairs"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -82,7 +90,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +102,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:43:23.768798Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

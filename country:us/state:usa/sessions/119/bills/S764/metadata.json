@@ -6,7 +6,42 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Air quality",
+    "Alternative and renewable resources",
+    "Animal and plant health",
+    "Climate change and greenhouse gases",
+    "Coal",
+    "Colorado",
+    "Dams and canals",
+    "Electric power generation and transmission",
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Hunting and fishing",
+    "Infrastructure development",
+    "Insects",
+    "Intergovernmental relations",
+    "Land transfers",
+    "Land use and conservation",
+    "Livestock",
+    "Mining",
+    "Motor vehicles",
+    "Oil and gas",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Pedestrians and bicycling",
+    "Roads and highways",
+    "Water storage",
+    "Water use and supply",
+    "Watersheds",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -123,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:21:20.419594Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

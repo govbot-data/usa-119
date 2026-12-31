@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Border security and unlawful immigration",
+    "Congressional oversight",
+    "Correctional facilities and imprisonment",
+    "Detention of persons",
+    "Employment and training programs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health care coverage and access",
+    "Health information and medical records",
+    "Medical tests and diagnostic methods",
+    "Right of privacy",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -292,7 +307,8 @@
     ],
     "sponsor_bioguides": [
       "M001111"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -303,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:58:23.820665Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

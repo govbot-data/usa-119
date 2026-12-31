@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>No taxpayer funding for United Nations Human Rights Council Act</strong></p><p>This bill requires the Department of State to withhold from the U.S. contribution to the United Nations (U.N.) the amount that would be allocated to the U.N. Human Rights Council. Such withheld funds must be rescinded and must not be considered arrears to be repaid to any U.N. entity.</p><p>The bill also prohibits the State Department from making voluntary contributions to the U.N. Human Rights Council.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -180,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -191,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:43:35.044689Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

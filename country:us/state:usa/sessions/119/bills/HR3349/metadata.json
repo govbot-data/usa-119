@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Healthy Dog Importation Act </strong></p><p>This bill expands Department of Agriculture (USDA) requirements&nbsp;for the importation of live dogs.</p><p>Prior to a dog's arrival into the United States, USDA&nbsp;must receive electronic documentation about the dog's health. The documentation must demonstrate that the dog&nbsp;(1) is in good health; (2) has received all necessary vaccinations and parasite treatments and demonstrated negative test results as evidenced by&nbsp;a certificate from a licensed veterinarian; and (3) is officially identified by a permanent method approved by USDA. Additionally, a dog entering the United States for transfer (e.g., for sale, adoption, exchange, or donation) must be at least six months old and accompanied by a USDA permit.</p><p>USDA must promulgate&nbsp;regulations to, among other things, deny entry of any dog in violation of the new requirements, require USDA to maintain a&nbsp;centralized database of imported dogs, and establish fees for verifying required documentation and&nbsp;issuing transfer permits.</p><p>USDA must provide an exception to any requirements under the bill for dogs that are transferred</p><ul><li>as&nbsp;a personal pet of U.S. origin returning to the United States;</li><li>as a U.S. military working dog;</li><li>for&nbsp;research purposes;</li><li>for&nbsp;veterinary treatment under certain conditions, including appropriate quarantining; or</li><li>for lawful importation into the state of Hawaii (from the British Isles, Australia, Guam, or New Zealand) if the dog is less than six months old and is not transported out of Hawaii for transfer at less than six months old.</li></ul><p>USDA also has enforcement authority under the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -200,7 +205,8 @@
     ],
     "sponsor_bioguides": [
       "J000301"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +217,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:49:36.281094Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

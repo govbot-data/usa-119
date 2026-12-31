@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "First responders and emergency personnel",
+    "Floods and storm protection",
+    "Texas"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong></strong>This resolution expresses that the House of Representatives mourns the loss of the victims of the flooding in central Texas on July 4, 2025, honors the individuals who responded, and supports rebuilding infrastructure and providing assistance for those affected by the flooding.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -425,7 +435,8 @@
     ],
     "sponsor_bioguides": [
       "R000614"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -436,6 +447,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T20:12:21.077962Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

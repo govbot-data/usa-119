@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Hazardous wastes and toxic substances",
+    "Health programs administration and funding",
+    "Infectious and parasitic diseases",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Surveilling Effluent Water for Epidemic Response Act or the SEWER Act</strong></p><p>This bill provides statutory authority for the Centers for Disease Control and Prevention (CDC) National Wastewater Surveillance System (NWSS) program, which detects and monitors pathogens in wastewater. It requires the CDC to expand and intensify the activities of the NWSS, including with respect to SARS-CoV-2&nbsp;(the virus that causes&nbsp;COVID-19), influenza, mpox, dengue, West Nile virus, and respiratory syncytial virus (RSV).&nbsp;</p><p>The&nbsp;NWSS&nbsp;provides funding and guidance to public health departments for wastewater surveillance activities.&nbsp;Under the NWSS, health departments and other partners coordinate on wastewater&nbsp;surveillance at sampling sites and share data with the CDC. The NWSS was initially&nbsp;implemented&nbsp;to monitor&nbsp;SARS-CoV-2&nbsp;and has since expanded to include influenza A, avian influenza A,&nbsp;mpox, and RSV. &nbsp; &nbsp;&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +131,8 @@
     ],
     "sponsor_bioguides": [
       "G000598"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +143,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T16:33:12.004791Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

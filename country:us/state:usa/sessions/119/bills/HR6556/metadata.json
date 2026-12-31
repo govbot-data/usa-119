@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Corporate finance and management",
+    "Economic performance and conditions",
+    "Federal Deposit Insurance Corporation (FDIC)",
+    "Financial crises and stabilization",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Failing Bank Acquisition Fairness Act</strong></p><p>This bill tightens restrictions on certain waivers granted by federal financial regulators to companies that acquire insured depository institutions. Under current law, a regulator may not approve an acquisition if it would result in&nbsp;an institution exceeding a set concentration limit (i.e., controlling more than 10% of total insured U.S. deposits). This may be waived if one or more of the institutions involved is in default or in danger of default or if the Federal Deposit Insurance Corporation (FDIC) is providing certain assistance.</p><p>In addition to these requirements, the bill requires the regulator to determine that (1) the merger is necessary to prevent significant economic disruption or financial instability, and (2)&nbsp;FDIC has not received a qualified bid from a company not subject to this concentration limit.</p><p>The bill also provides capitalization and management standards for qualified bids.</p><p>Regulators that waive these concentration limits must report to Congress on the circumstances and justification of the waiver.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -270,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "L000562"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:38:08.888947Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

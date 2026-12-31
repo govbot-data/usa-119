@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Noninsured Crop Disaster Assistance Program Enhancement Act of 2025</strong></p><p>This bill allows the Noninsured Crop Disaster Assistance Program (NAP) of the Farm Service Agency to provide additional coverage for crops and grasses used for grazing. Specifically, the bill removes an exception that prohibits certain additional coverage&nbsp;for&nbsp;crops and grasses used for grazing. (NAP provides financial assistance to producers of non-insurable crops when&nbsp;natural disasters result&nbsp;in lower yields,&nbsp;crop losses, or prevented crop planting.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -130,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "R000605"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -141,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T15:41:56.910163Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

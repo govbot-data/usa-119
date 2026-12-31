@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening Local Processing Act of 2025</strong></p><p>This bill revises provisions related to meat and poultry processing establishments, including by establishing grants and a database&nbsp;to assist smaller establishments (i.e., at least 10 but fewer than 500 employees) and very small establishments (i.e., fewer than 10 employees or annual sales of less than $2.5 million).</p><p>For example, the Department of Agriculture (USDA) must establish a searchable database of peer-reviewed validation studies for use in developing Hazard Analysis and Critical Control Points plans for smaller and very small establishments.</p><p>The bill increases the maximum federal cost shares for (1) state meat and poultry inspection programs (from 50% to 65%), and (2) the Cooperative Interstate Shipment (CIS) program (from 60% to 80%).&nbsp;The CIS program allows state-inspected facilities to operate as federally-inspected facilities and ship their products in interstate commerce and internationally.</p><p>Additionally, USDA must conduct outreach to states that have meat and poultry inspection programs, but do not participate in the CIS program. The bill also allows certain establishments with up to 50 employees (currently up to 25 employees) to participate in the program.</p><p>USDA must also award grants to increase resiliency and diversification of the meat processing system, including activities that support (1) the health and safety of meat and poultry plant employees, suppliers, and customers; (2) increased processing capacity; and (3) the resilience of the small meat and poultry processing sector.</p><p>Further, the bill establishes a grant program for meat and poultry processing career training programs,&nbsp;including structured apprenticeships.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "P000597"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:35:37.188981Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

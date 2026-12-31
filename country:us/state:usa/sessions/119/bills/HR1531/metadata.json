@@ -6,12 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Banking and financial institutions regulation",
+    "China",
+    "Foreign and international banking",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sanctions",
+    "Taiwan"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Pressure Regulatory Organizations To End Chinese Threats to Taiwan Act or the PROTECT Taiwan Act </strong></p><p>This bill requires certain federal entities to seek to exclude China from six international financial organizations if the President informs Congress that China's actions threaten Taiwan and pose a&nbsp;danger to U.S. interests.</p><p>Specifically, the bill establishes that it is U.S. policy to seek to exclude Chinese representatives from participating in the activities of six international organizations if the President informs Congress that China's actions pose any (1) threat to Taiwan's security, economic system, or social system; and (2) danger to U.S. interests.</p><p>The six specified organizations are&nbsp;</p><ul><li>the Group of Twenty,</li><li>the Bank for International Settlements,</li><li>the Financial Stability Board,</li><li>the Basel Committee on Banking Supervision,</li><li>the International Association of Insurance Supervisors, and</li><li>the International Organization of Securities Commissions.</li></ul><p>In the event that the President so informs Congress, the bill requires the Department of the Treasury, the Federal Reserve, and the Securities and Exchange Commission to take all necessary steps to advance the exclusion policy.</p><p>The President may waive the application of this policy to an organization if doing so is in the national interest of the United States.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Pressure Regulatory Organizations To End Chinese Threats to Taiwan Act"
+      "title": "To direct certain financial regulators to exclude representatives of the People's Republic of China from certain banking organizations upon notice of certain threats or danger, and for other purposes."
     },
     {
       "note": "",
@@ -19,7 +32,7 @@
     },
     {
       "note": "",
-      "title": "To direct certain financial regulators to exclude representatives of the People's Republic of China from certain banking organizations upon notice of certain threats or danger, and for other purposes."
+      "title": "Pressure Regulatory Organizations To End Chinese Threats to Taiwan Act"
     }
   ],
   "other_identifiers": [
@@ -334,7 +347,8 @@
     ],
     "sponsor_bioguides": [
       "L000491"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -345,6 +359,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T18:03:51.056877Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

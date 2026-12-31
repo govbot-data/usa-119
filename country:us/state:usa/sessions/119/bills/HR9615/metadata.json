@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Energy storage, supplies, demand",
+    "Hazardous wastes and toxic substances",
+    "Solid waste and recycling"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Battery Recycling for America\u2019s Competitive Economy Act or the BRACE Act</strong></p><p>This bill modifies the regulation of lithium-ion batteries under the Resource Conservation and Recovery Act in order to facilitate the recycling of lithium-ion batteries and the recovery of critical minerals. Specifically, the bill directs certain facilities that store lithium-ion batteries prior to recycling them to follow regulations for large quantity handlers of universal waste instead of following the more stringent hazardous waste regulations that currently apply, thereby allowing these facilities to store lithium-ion batteries without needing a special permit.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Battery Recycling for America\u2019s Competitive Economy Act"
+      "title": "To support the recycling and recovery of lithium-ion batteries."
     },
     {
       "note": "",
-      "title": "To support the recycling and recovery of lithium-ion batteries."
+      "title": "Battery Recycling for America\u2019s Competitive Economy Act"
     }
   ],
   "other_identifiers": [
@@ -322,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -333,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:22Z",
     "text_extraction_latest_update": "2026-12-12T16:06:38.918743Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:22Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

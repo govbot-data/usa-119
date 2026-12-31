@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Civil actions and liability",
+    "Crimes against children",
+    "Criminal procedure and sentencing",
+    "Domestic violence and child abuse",
+    "Internet, web applications, social media",
+    "Pornography",
+    "Sex offenses",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stopping Harmful Image Exploitation and Limiting Distribution Act of 2025 or the SHIELD Act of 2023 [<em>sic</em>]</strong></p><p>This bill establishes new federal criminal offenses related to the distribution of sexual exploitative content.&nbsp;</p><p>First, the bill makes it a crime to knowingly mail or distribute (or intentionally threaten to mail or distribute) an intimate visual depiction of a&nbsp;recognizable adult engaged in sexual conduct.&nbsp;To constitute a crime, certain elements must be met, including that the distribution must be nonconsensual; the depiction is not a matter of public concern; and the distribution must be intended to cause harm or cause harm.&nbsp;A violator is subject to a fine, a prison term of up to two years, or both; mandatory restitution; and the forfeiture of material involved in the offense, property constituting or derived from the proceeds from the offense, and property used to commit or facilitate the offense.</p><p>Second, the bill makes it a crime&nbsp;to knowingly mail or distribute (or intentionally threaten to mail or distribute) a visual depiction of a nude minor with intent to abuse, humiliate, harass, or degrade the minor, or to arouse or gratify the sexual desire of any person. A violator is subject to a fine, a prison term of up to three years, or both; mandatory restitution; and the forfeiture of material involved in the offense, property constituting or derived from the proceeds from the offense, and property used to commit or facilitate the offense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -107,7 +121,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +133,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T16:52:10.964205Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

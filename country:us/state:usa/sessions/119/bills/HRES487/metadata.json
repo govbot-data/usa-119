@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution affirms the importance of fatherhood in caring for, nurturing, and supporting children throughout their lives. It also supports efforts to encourage engaged fatherhood.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -113,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "O000086"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:19:08.074552Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

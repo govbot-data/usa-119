@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "District of Columbia",
+    "Intergovernmental relations",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Bringing Oversight to Washington and Safety to Every Resident Act"
+      "title": "A bill to repeal the District of Columbia Home Rule Act."
     },
     {
       "note": "",
-      "title": "A bill to repeal the District of Columbia Home Rule Act."
+      "title": "Bringing Oversight to Washington and Safety to Every Resident Act"
     }
   ],
   "other_identifiers": [
@@ -116,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:59:51.800368Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

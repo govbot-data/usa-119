@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Financial literacy",
+    "Fraud offenses and financial crimes",
+    "Government information and archives",
+    "Government studies and investigations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a Task Force for Recognizing and Averting Payment Scams, and for other purposes."
+      "title": "Taskforce for Recognizing and Averting Payment Scams Act"
     },
     {
       "note": "",
-      "title": "Taskforce for Recognizing and Averting Payment Scams Act"
+      "title": "To establish a Task Force for Recognizing and Averting Payment Scams, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -691,7 +701,8 @@
     ],
     "sponsor_bioguides": [
       "N000193"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -702,6 +713,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:32Z",
     "text_extraction_latest_update": "2026-12-12T17:04:47.624570Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:32Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

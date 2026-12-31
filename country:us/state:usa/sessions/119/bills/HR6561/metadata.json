@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Resources to Expand Vaccination, Education and New Treatments for HPV Cancers Act of 2025 or the PREVENT HPV Cancers Act of 2025</strong></p><p>This bill requires the Centers for Disease Control and Prevention (CDC) to carry out a campaign to raise awareness about human papilloma virus (HPV) vaccination with a particular focus on combatting misinformation and increasing vaccination rates.</p><p>The bill also reauthorizes through FY2030 the CDC's National Breast and Cervical Cancer Early Detection Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Public Health Service Act to provide for a public awareness campaign with respect to human papillomavirus, and for other purposes."
+      "title": "Promoting Resources to Expand Vaccination, Education and New Treatments for HPV Cancers Act of 2025"
     },
     {
       "note": "",
-      "title": "Promoting Resources to Expand Vaccination, Education and New Treatments for HPV Cancers Act of 2025"
+      "title": "To amend the Public Health Service Act to provide for a public awareness campaign with respect to human papillomavirus, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -175,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "C001066"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:24:06.351864Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

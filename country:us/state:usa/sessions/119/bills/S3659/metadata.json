@@ -6,7 +6,36 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advisory bodies",
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Commodities markets",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Energy revenues and royalties",
+    "Energy storage, supplies, demand",
+    "Environmental assessment, monitoring, research",
+    "Government corporations and government-sponsored enterprises",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Labor standards",
+    "Metals",
+    "Mining",
+    "Performance measurement",
+    "Pollution liability",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Retail and wholesale trades",
+    "Strategic materials and reserves",
+    "Supply chain",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -179,7 +208,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +220,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:33:19.916093Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

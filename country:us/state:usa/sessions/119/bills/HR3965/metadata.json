@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Animal protection and human-animal relationships",
+    "Border security and unlawful immigration",
+    "Government employee pay, benefits, personnel management",
+    "Law enforcement officers",
+    "Mental health",
+    "Service animals"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Providing Emotional Assistance with Relief and Love Act or the PEARL Act</strong></p><p>This bill requires U.S. Customs and Border Protection (CBP) to establish&nbsp;a pilot program to adopt dogs from local animal shelters to be trained as support dogs for CBP\u2019s Support Canine Program. Support dogs are used for grief assistance, trauma mitigation, and morale.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Providing Emotional Assistance with Relief and Love Act"
+      "title": "To establish in U.S. Customs and Border Protection a pilot program to adopt dogs from local animal shelters to be trained as support dogs, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish in U.S. Customs and Border Protection a pilot program to adopt dogs from local animal shelters to be trained as support dogs, and for other purposes."
+      "title": "Providing Emotional Assistance with Relief and Love Act"
     }
   ],
   "other_identifiers": [
@@ -415,7 +427,8 @@
     ],
     "sponsor_bioguides": [
       "G000594"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -426,6 +439,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:20:48.188977Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Processing Revival and Intrastate Meat Exemption Act or the PRIME Act</b></p> <p>This bill exempts from federal inspection requirements animals and meats that are slaughtered and prepared at custom animal slaughter facilities for distribution within the state. Under current law, a custom slaughter exemption applies if the meat is slaughtered exclusively for personal, household, guest, or employee uses. </p> <p>Specifically, the bill expands the federal inspection exemption to include the slaughter of animals or the preparation of carcasses, meat, and meat food products that are</p> <ul> <li>slaughtered and prepared at a custom slaughter facility in accordance with the laws of the state where the facility is located; and </li> <li>prepared exclusively for distribution to household consumers in the state or restaurants, hotels, boarding houses, grocery stores, or other establishments in the state that either prepare meals served directly to consumers or offer meat and food products for sale directly to consumers in the state. </li> </ul> <p>The bill does not preempt any state law concerning (1) the slaughter of animals or the preparation of carcasses, meat, and meat food products at a custom slaughter facility; or (2) the sale of meat or meat food products.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Processing Revival and Intrastate Meat Exemption Act"
+      "title": "To amend the Federal Meat Inspection Act to exempt from inspection the slaughter of animals and the preparation of carcasses conducted at a custom slaughter facility, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Federal Meat Inspection Act to exempt from inspection the slaughter of animals and the preparation of carcasses conducted at a custom slaughter facility, and for other purposes."
+      "title": "Processing Revival and Intrastate Meat Exemption Act"
     }
   ],
   "other_identifiers": [
@@ -526,7 +531,8 @@
     ],
     "sponsor_bioguides": [
       "M001184"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -537,6 +543,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T16:17:04.407112Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses the sense of Congress that it is the policy of the United States to recognize the Palestinian Nakba and support Palestinian refugees' rights. It also states that it is the policy of the United States to recognize that Palestinians are a unique people.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -206,7 +211,8 @@
     ],
     "sponsor_bioguides": [
       "T000481"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +223,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:25:37.613367Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

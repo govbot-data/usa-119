@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Firearms and explosives",
+    "Military facilities and property",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safe Bases Act</strong> <strong>of 2025</strong></p><p>This bill provides statutory authority for the Department of Defense (DOD) to allow a service member to carry a concealed firearm while on any military installation. DOD must establish a single authority within the department to issue permits for this purpose. To be eligible for a permit, the service member must be on active duty and must not be prohibited under federal law from purchasing, owning, or possessing a firearm.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T20:11:24.387354Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

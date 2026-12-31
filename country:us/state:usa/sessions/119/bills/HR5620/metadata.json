@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prioritizing Offensive Agricultural Disputes and Enforcement Act</strong></p><p>This bill establishes a joint task force to identify and address trade barriers to U.S.&nbsp;agricultural exports.</p><p>Specifically, the bill directs the President to establish the Agricultural Trade Enforcement Task Force. Members of this task force must include employees of the Department of Agriculture's Foreign Agricultural Service and the Office of the U.S. Trade Representative.</p><p>The bill requires the task force to (1) identify trade barriers to U.S. agricultural exports that are vulnerable to dispute settlement under the World Trade Organization (WTO) or other trade agreements, (2) develop and implement a strategy for enforcing violations of trade agreements related to those trade barriers, (3) identify like-minded trading partners for specific trade barriers that could act as complainants on disputes that are systemically or economically important to the United States, and (4) submit periodic reports to Congress.</p><p>In its initial report, the task force must include a plan for filing a request under the WTO dispute settlement process for consultations&nbsp;to address India's minimum price supports.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "C001087"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:21:13.779828Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

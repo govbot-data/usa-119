@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Protecting Life in Foreign Assistance Act</strong></p><p>This bill prohibits the provision of funding for purposes outside the United States to certain foreign or domestic organizations that&nbsp;perform or promote abortions, furnish or develop items intended to procure abortions, or provide financial support for an entity that conducts such activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -222,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T16:44:50.393877Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

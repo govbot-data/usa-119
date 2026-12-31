@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Government buildings, facilities, and property",
+    "Law enforcement administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -232,7 +238,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -243,6 +250,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-12T07:38:33Z",
     "text_extraction_latest_update": "2026-12-12T17:34:36.346176Z",
-    "text_extraction_from_logs_update": "2026-08-12T07:38:33Z"
+    "text_extraction_from_logs_update": "2026-08-12T07:38:33Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,7 +6,32 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Australia",
+    "China",
+    "Collective security",
+    "Computer security and identity theft",
+    "Conflicts and wars",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of State",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Government information and archives",
+    "International organizations and cooperation",
+    "Japan",
+    "New Zealand",
+    "Oceania",
+    "Russia",
+    "South Korea",
+    "Subversive activities",
+    "Terrorism",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -171,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:32:59.921449Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

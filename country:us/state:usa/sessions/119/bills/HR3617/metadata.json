@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Energy research",
+    "Energy storage, supplies, demand",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Mining",
+    "Research and development",
+    "Strategic materials and reserves",
+    "Supply chain"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Securing America's Critical Minerals Supply Act</strong></p><p>This bill requires the Department of Energy (DOE) to secure the supply of critical energy resources that are essential to the energy security of the United States. A&nbsp;<em>critical energy resource</em> means an energy resource (1) that is essential to the energy sector and energy systems of the United States, and (2) the supply chain of which is vulnerable to disruption.</p><p>As part of its duties, DOE must&nbsp;conduct ongoing assessments of</p><ul><li>energy&nbsp;resource criticality,</li><li>the U.S. supply chain of critical energy resources and its vulnerabilities,&nbsp;</li><li>the diversity of domestic critical energy resource supply chains,</li><li>capacity constraints on the domestic production of critical energy resources,</li><li>federal regulations affecting the domestic production or importation of critical energy resources,&nbsp;</li><li>how energy security is affected by reliance on imports of&nbsp;critical energy resources, and&nbsp;</li><li>how adversarial nations seek&nbsp;to exploit critical energy resource markets to undermine investment in the United States.</li></ul><p>DOE must also</p><ul><li>facilitate the&nbsp;development of strategies to&nbsp;strengthen&nbsp;critical energy resource supply chains,</li><li>develop substitutes and alternatives to critical energy resources, and</li><li>improve technology that reuses and recycles critical energy resources.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -496,7 +510,8 @@
     ],
     "sponsor_bioguides": [
       "J000307"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -507,6 +522,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:57:17.426637Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

@@ -6,17 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aviation and airports",
+    "Government trust funds",
+    "Public contracts and procurement",
+    "Transportation programs funding",
+    "Transportation safety and security",
+    "Travel and tourism",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2025 or the SAFEGUARDS Act of 2025</strong></p><p>This bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology.</p><p>As background, TSA collects passenger civil aviation security service fees (often referred to as the 9/11 security fee or passenger security fee) on air carrier passengers originating at airports in the United States. In general, these fees are deposited into the Department of the Treasury general fund and applied towards debt reduction. A portion of these fees are allocated to TSA for aviation security.</p><p>The bill requires that the first $500 million collected in each fiscal year from passenger security fees be deposited into the Aviation Security Capital Fund. This is an increase from the currently required $250 million. This fund provides for the costs associated with acquiring and installing in-line baggage screening systems (i.e., systems that use a conveyor belt infrastructure to automatically screen, sort, and track baggage) to accommodate checked baggage explosives detection equipment and for certain other airport security improvements.</p><p>The bill also requires that&nbsp;the next $250 million collected in each fiscal year from passenger security fees be deposited into a new Aviation Security Checkpoint Technology Fund for the costs associated with acquiring,&nbsp;deploying, and sustaining&nbsp;aviation security checkpoint and exit lane technology.&nbsp;TSA may use these funds retroactively for projects implemented on or after January 1, 2023.</p>"
+    }
+  ],
   "other_titles": [
-    {
-      "note": "",
-      "title": "A bill to amend title 49, United States Code, to establish funds for investments in aviation security checkpoint technology, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "SAFEGUARDS Act of 2025"
-    },
     {
       "note": "",
       "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2025"
@@ -24,6 +29,14 @@
     {
       "note": "",
       "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend title 49, United States Code, to establish funds for investments in aviation security checkpoint technology, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "SAFEGUARDS Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -345,7 +358,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -356,6 +370,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:04Z",
     "text_extraction_latest_update": "2026-12-12T15:48:29.941138Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:04Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

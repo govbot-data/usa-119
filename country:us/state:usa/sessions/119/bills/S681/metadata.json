@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government studies and investigations",
+    "Land transfers",
+    "Land use and conservation",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wyoming"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +112,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T18:04:21.300079Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

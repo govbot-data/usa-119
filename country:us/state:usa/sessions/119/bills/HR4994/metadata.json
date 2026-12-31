@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safe Air on Airplanes Act</strong></p><p>This bill directs the Federal Aviation Administration (FAA) to update regulations to phase&nbsp;out and prohibit bleed air systems in certain types of aircraft.&nbsp;In general, a bleed air system uses compressed air that is taken from an aircraft engine that is upstream of the combustion chamber and provides pressurized air for the aircraft\u2019s environmental control system (e.g., ventilation).</p><p>Under the bill, the FAA must&nbsp;</p><ul><li>prohibit new turbine and turboprop aircraft designs from using bleed air systems,</li><li>require (beginning seven years after the bill\u2019s enactment) that any bleed air system in a newly manufactured aircraft is fitted with a filter&nbsp;(i.e., a device that removes gaseous and particulate components of oil fumes), and</li><li>provide for a phaseout (over a 30-year period) of the use of bleed air systems in existing turbine and turboprop aircraft designs.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -217,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "F000476"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:44:36.603048Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

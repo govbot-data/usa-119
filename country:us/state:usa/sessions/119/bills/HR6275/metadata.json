@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "Business investment and capital",
+    "China",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Energy efficiency and conservation",
+    "Intelligence activities, surveillance, classified information",
+    "Internet, web applications, social media",
+    "Manufacturing",
+    "Research and development",
+    "Trade restrictions"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -200,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "M001219"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -211,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:50:14.876240Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

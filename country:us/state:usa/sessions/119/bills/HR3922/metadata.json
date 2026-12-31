@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Fires",
+    "Forests, forestry, trees",
+    "Government studies and investigations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cross-Boundary Wildfire Solutions Act</strong></p><p>This bill directs the Government Accountability Office to study wildfire mitigation across land ownership boundaries and make recommendations to simplify cross-boundary wildfire mitigation between federal land management agencies and state, local, and Indian tribal governments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -454,7 +464,8 @@
     ],
     "sponsor_bioguides": [
       "N000191"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -465,6 +476,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-25T12:51:14Z",
     "text_extraction_latest_update": "2026-12-25T12:52:55.766868Z",
-    "text_extraction_from_logs_update": "2026-12-25T12:51:14Z"
+    "text_extraction_from_logs_update": "2026-12-25T12:51:14Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

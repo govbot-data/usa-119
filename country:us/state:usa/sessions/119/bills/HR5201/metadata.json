@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Service industries",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Kari's Law Reporting Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to publish a report on the enforcement of Kari\u2019s Law, which requires multiline telephone systems to be preconfigured to allow users to dial 9-1-1 directly from any phone without dialing any additional code or prefix.</p><p>The report must include (1) a summary of the extent to which multiline telephone system manufacturers and vendors have complied with the law, and any obstacles to their compliance; and (2) related recommendations for improvements to FCC policy or further legislation, if necessary.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -335,7 +347,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +359,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T15:31:07.549174Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

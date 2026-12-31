@@ -6,8 +6,35 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "House Committee on Agriculture",
+    "House Committee on Appropriations",
+    "House Committee on Armed Services",
+    "House Committee on Education and Workforce",
+    "House Committee on Energy and Commerce",
+    "House Committee on Financial Services",
+    "House Committee on Foreign Affairs",
+    "House Committee on Natural Resources",
+    "House Committee on Oversight and Government Reform",
+    "House Committee on Science, Space, and Technology",
+    "House Committee on Small Business",
+    "House Committee on Transportation and Infrastructure",
+    "House Committee on Veterans' Affairs",
+    "House Committee on Ways and Means",
+    "House Committee on the Budget",
+    "House Committee on the Judiciary",
+    "House Permanent Select Committee on Intelligence",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fair Representation Amendment</strong></p><p>This resolution directs specified House committees to conduct a comprehensive review of laws within their jurisdiction and to recommend changes to eliminate excessive executive branch discretion in the application of those laws. Thereafter, the Committee on Oversight and Government Reform must report legislation containing all such recommendations with the short title<em>&nbsp;Article One Restoration Act</em>.</p><p>The requirement applies to the following House committees:</p><p>Agriculture<br/>Armed Services<br/>Budget<br/>Education and Workforce<br/>Energy and Commerce<br/>Financial Services<br/>Foreign Affairs<br/>Judiciary<br/>Natural Resources<br/>Oversight and Government Reform<br/>Science, Space, and Technology<br/>Small Business<br/>Transportation and Infrastructure<br/>Veterans\u2019 Affairs<br/>Ways and Means<br/>Permanent Select Committee on Intelligence</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T17:31:24.280174Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

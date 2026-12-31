@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Currency",
+    "Economic performance and conditions",
+    "Financial services and investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Community Bank Regulatory Tailoring Act</strong></p><p>This bill increases various statutory dollar amount thresholds applicable to financial regulations and requires periodic adjustments to such amounts in the future. By raising these thresholds, the bill expands the access of financial institutions to less stringent requirements.</p><p>The adjustments apply to several asset thresholds used to regulate insured depository institutions, bank holding companies, credit unions, and other financial entities.</p><p>Thresholds that are increased under this bill include those applicable to</p><ul><li>the Volcker Rule, which prohibits certain larger banking entities from engaging in proprietary trading or from having an interest in hedge funds or a private equity fund;</li><li>limited routine examinations of smaller insured depository institutions to assess an institution\u2019s record of meeting the credit needs of its community, including low- and moderate-income neighborhoods;</li><li>risk assessments charged to larger bank holding companies by&nbsp;the Federal Deposit Insurance Corporation in accordance with the orderly liquidation authority under the Dodd-Frank Wall Street Reform and Consumer Protection Act; and</li><li>home mortgage disclosures required by certain larger financial institutions.</li></ul><p>Every five years, the Federal Reserve Board must establish the ratio by which these amounts must be raised. This ratio shall reflect increases in the U.S. gross domestic product.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -175,7 +186,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -186,6 +198,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T17:32:26.856862Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

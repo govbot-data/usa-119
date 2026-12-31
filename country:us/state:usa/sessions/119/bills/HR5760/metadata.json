@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Agriculture Safeguards and Security Act of 2025 or the PASS Act of 2025</strong></p><p>This bill establishes requirements to address the national security risk to the agricultural sector of the United States.</p><p>Specifically, the bill prohibits a foreign person (i.e., an individual or entity) who is a citizen of or acting on behalf of China, Russia, Iran, or North Korea from purchasing or investing in U.S. agricultural land and companies. The prohibition also applies to an entity that is registered or organized in, or has a principal place of business in, any of these countries.&nbsp;The President may waive this prohibition, on a case-by-case basis, if the President determines that the waiver is vital to U.S. national security interests.</p><p>The bill also places the Secretary of Agriculture on the Committee on Foreign Investment in the United States (CFIUS) and requires CFIUS to review certain transactions involving investments by foreign persons in the U.S. agricultural sector.</p><p>Additionally, the Department of Agriculture must report on the risks that foreign purchases of U.S. businesses engaged in agriculture pose to the U.S. agricultural sector.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S001196"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T19:02:26.377048Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

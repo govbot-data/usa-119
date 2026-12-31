@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care coverage and access",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Minority health",
+    "Rural conditions and development",
+    "Sex and reproductive health",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mamas and Babies in Underserved Communities Act of 2025</strong></p><p>This bill establishes Department of Health and Human Services grants for public or nonprofit private health care providers to expand and improve maternal health care services (including prenatal, postnatal, and postpartum care) and reduce disparities in access to such care. Health care providers are eligible to apply if they serve one or more minority, low-income, or medically&nbsp;underserved communities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -450,7 +463,8 @@
     ],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -461,6 +475,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:11:26.603726Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

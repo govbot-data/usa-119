@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Educational facilities and institutions",
+    "Firearms and explosives",
+    "Government buildings, facilities, and property",
+    "Government employee pay, benefits, personnel management",
+    "Law enforcement officers",
+    "Licensing and registrations",
+    "Personnel records",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>LEOSA Reform Act of 2025</strong></p><p>This bill broadens the authority for certain law enforcement officers to carry concealed firearms across state lines.</p><p>Specifically, the bill allows qualified active and retired law enforcement officers to carry concealed firearms and ammunition (including magazines) in school zones; in national parks; on state, local, or private property that is open to the public; and in certain federal facilities that are open to the public.</p><p>Further, the bill permits states to reduce the frequency with which retired law enforcement officers must meet certain qualification standards.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -508,7 +522,8 @@
     ],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -519,6 +534,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:58:20.964883Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

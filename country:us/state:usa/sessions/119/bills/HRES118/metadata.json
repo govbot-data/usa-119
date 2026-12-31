@@ -6,7 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Aviation and airports",
+    "Congressional tributes",
+    "Department of Homeland Security",
+    "Department of Justice",
+    "Department of Transportation",
+    "Federal Bureau of Investigation (FBI)",
+    "Government information and archives",
+    "Law enforcement administration and funding",
+    "New Jersey",
+    "New York State",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:04Z",
     "text_extraction_latest_update": "2026-12-12T15:42:43.789304Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:04Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:04Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

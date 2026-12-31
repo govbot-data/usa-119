@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability and health-based discrimination",
+    "Motor vehicles",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Automotive Support Services to Improve Safe Transportation Act of 2025 or the ASSIST Act of 2025</strong></p><p>This bill expands the definition of <em>medical services</em> for purposes of veterans\u2019 benefits to include additional medically necessary automobile&nbsp;adaptations. Under the bill, the Department of Veterans Affairs may provide funding for ramp and kneeling systems, lowered floors, mobility device lifts, non-articulating trailers, and ingress or egress accessibility modifications.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -375,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -386,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:35:42.061535Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

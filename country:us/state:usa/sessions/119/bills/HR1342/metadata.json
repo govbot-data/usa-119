@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disaster relief and insurance",
+    "Economic performance and conditions",
+    "Federal Emergency Management Agency (FEMA)",
+    "Legislative rules and procedure",
+    "Political movements and philosophies",
+    "Political parties and affiliation",
+    "Sex, gender, sexual orientation discrimination"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stopping Political Discrimination in Disaster Assistance Act</strong></p><p>This bill prohibits discrimination on the basis of political affiliation by the Federal Emergency Management Agency (FEMA) and other participating entities (i.e., public or private entities providing or receiving assistance) in carrying out federal major disaster or emergency relief and assistance activities.</p><p>Current law requires&nbsp;FEMA and other participating entities to provide federal major disaster or emergency relief and assistance without discrimination on the basis of race, color, religion, nationality, sex, age, disability, English proficiency, or economic status. The bill adds political affiliation to the classes protected under this requirement.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -228,7 +241,8 @@
     ],
     "sponsor_bioguides": [
       "P000605"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -239,6 +253,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-18T13:28:33Z",
     "text_extraction_latest_update": "2026-12-12T17:06:04.375552Z",
-    "text_extraction_from_logs_update": "2026-09-18T13:28:33Z"
+    "text_extraction_from_logs_update": "2026-09-18T13:28:33Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

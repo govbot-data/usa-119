@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Consumer affairs",
+    "Criminal investigation, prosecution, interrogation",
+    "Federal preemption",
+    "Fraud offenses and financial crimes",
+    "Hybrid, electric, and advanced technology vehicles",
+    "Legal fees and court costs",
+    "Motor vehicles",
+    "Product safety and quality",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +130,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001216"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:35:45.358396Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

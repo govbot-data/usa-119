@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution expresses concern about the presence and influence of China in Panamanian ports and infrastructure, particularly in facilities with strategic significance such as the ports of Balboa and Cristobal. &nbsp;</p><p>The resolution calls on the Panamanian government to reaffirm its commitment to the permanent neutrality of the Panama Canal as defined by the Neutrality Treaty (i.e., the Treaty Concerning the Permanent Neutrality and Operation of the Panama Canal, signed in 1977) and terminate agreements allowing Chinese state-owned enterprises or private entities based in China to manage such strategic infrastructure. The resolution also urges the U.S. government to (1) leverage provisions of the Neutrality Treaty to address threats to the neutrality of the Panama Canal, and (2)&nbsp;develop a U.S.-Panama task force to oversee canal security and operations.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -134,7 +139,8 @@
     ],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:58:57.542594Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Intergovernmental relations",
+    "State and local finance"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Enhancing Stakeholder Support and Outreach for Preparedness Grants Act</strong></p><p>This bill requires the Federal Emergency Management Agency (FEMA) to provide outreach and support to stakeholders regarding grants for protecting communities from terrorist attacks.</p><p>Specifically, FEMA must provide ongoing outreach and technical assistance to public entities and other stakeholders before, during, and after awarding grants under the State Homeland Security Grant Program and the Urban Area Security Initiative. FEMA must conduct annual surveys of public entities regarding the grants and provide information on stakeholder feedback and how it was incorporated into these programs.</p><p>The Government Accountability Office and&nbsp;FEMA must report to Congress on FEMA\u2019s implementation of the bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -339,7 +348,8 @@
     ],
     "sponsor_bioguides": [
       "G000599"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -350,6 +360,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:53:40.039734Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

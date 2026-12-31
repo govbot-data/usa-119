@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Criminal procedure and sentencing",
+    "District of Columbia",
+    "Homelessness and emergency shelter"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits camping outdoors on public property in the District of Columbia. The penalty for a violation of the prohibition is a fine of up to $500, imprisonment for up to 30 days, or both.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +176,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:53:30.652535Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

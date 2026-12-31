@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crimes against property",
+    "Criminal procedure and sentencing",
+    "Firearms and explosives",
+    "Motor vehicles",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Federal&nbsp;Carjacking Enforcement Act</strong></p><p>This bill lowers the threshold the government must meet to establish that a defendant committed a federal carjacking offense.</p><p>Under current law, the federal carjacking statute prohibits taking (or attempting to take) a motor vehicle from the presence of another by force and violence or intimidation, with the intent to cause death or serious bodily harm.</p><p>This bill removes the requirement that a defendant take (or attempt to take) a motor vehicle with the specific intent to cause death or serious bodily harm. Under the bill, the government need only prove that a defendant took (or attempted to take) a motor vehicle knowingly. A violation (or attempted violation) is subject to the same criminal penalties as under current law\u2014a fine, a prison term of up to 15 years, or both.</p><p>A violation that results in death or serious bodily injury is subject to the same criminal penalties as under current law\u2014a fine, a prison term of up to 25 years, or both\u2014but only if the offense involves certain aggravating circumstances: (1) the motor vehicle is taken with the intent to cause death or serious bodily harm, or (2) a firearm is brandished or discharged during the offense.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -295,7 +306,8 @@
     ],
     "sponsor_bioguides": [
       "B001243"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +318,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T20:19:43.363252Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

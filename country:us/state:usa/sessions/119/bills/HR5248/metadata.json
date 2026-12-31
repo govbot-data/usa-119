@@ -6,8 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Department of State",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Economic development",
+    "Energy efficiency and conservation",
+    "Energy research",
+    "Executive agency funding and structure",
+    "Federal officials",
+    "Sanctions",
+    "Space flight and exploration"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill restructures the Department of State's Office of the Under Secretary for Economic Affairs, dividing the office into four bureaus and two offices. (<a href=\"https://www.state.gov/bureaus-offices/under-secretary-for-economic-affairs/\">The current structure is here.</a>)&nbsp;The bill also specifies the functions of these organizations and the responsibilities of the organizations' leaders.&nbsp;</p><p>Under the bill, the following organizations fall under the Office of the Under Secretary for Economic Affairs:</p><ul><li>the Bureau of Commercial Diplomacy covers trade and investment promotion and policy, international finance and development, and transportation affairs;</li><li>the Bureau of Water, Environment, and Space Affairs covers space, oceans, environmental quality, fisheries, wildlife, wildlife trafficking, and conservation affairs;</li><li>the Bureau of Energy Security and Diplomacy formulates and implements international energy, energy technology, critical minerals, and relevant supply chain policies;</li><li>the Bureau of Sanctions Policy develops policies governing the imposition of sanctions and sanctions strategies;</li><li>the Office of the Chief Economist&nbsp;provides expert economic advice and analysis; and</li><li>the Office of&nbsp;Subnational Diplomacy enables the department\u2019s work with state and local governments within the United States to improve the ability of those governments to attract foreign investment, counter foreign malign influence within the United States, and contribute to U.S. foreign policy priorities.</li></ul><p>An assistant secretary with specified responsibilities leads each of the four bureaus. The heads of the two offices also have specified responsibilities.</p><p>The Office of the Under Secretary for Economic Affairs shall administer and oversee the International Technology Security and Innovation Fund, which provides for technology security and semiconductor supply chain activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +254,8 @@
     ],
     "sponsor_bioguides": [
       "K000397"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +266,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T17:09:35.942443Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

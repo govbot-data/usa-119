@@ -6,7 +6,33 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advisory bodies",
+    "Business investment and capital",
+    "Caribbean area",
+    "Congressional oversight",
+    "Economic development",
+    "Elections, voting, political campaign regulation",
+    "Federal officials",
+    "Foreign aid and international relief",
+    "Free trade and trade barriers",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government trust funds",
+    "Haiti",
+    "Human rights",
+    "Infrastructure development",
+    "Manufacturing",
+    "Multilateral development programs",
+    "Public-private cooperation",
+    "Reconstruction and stabilization",
+    "Rule of law and government transparency",
+    "Sanctions",
+    "Sovereignty, recognition, national governance and status",
+    "Travel and tourism",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -190,7 +216,8 @@
     ],
     "sponsor_bioguides": [
       "C001127"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -201,6 +228,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-03T10:05:23Z",
     "text_extraction_latest_update": "2026-12-12T20:27:21.764332Z",
-    "text_extraction_from_logs_update": "2026-09-03T10:05:23Z"
+    "text_extraction_from_logs_update": "2026-09-03T10:05:23Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

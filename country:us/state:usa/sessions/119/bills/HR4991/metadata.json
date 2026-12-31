@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Disarming Felons Act</strong></p><p>This bill extends federal restrictions on the receipt, possession, shipment, and transportation of firearms and ammunition to individuals who commit an act of juvenile delinquency at 15, 16, or 17 years of age that would be a felony if committed by an adult.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000134"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:49:22.374776Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

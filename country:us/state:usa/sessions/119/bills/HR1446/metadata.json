@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Employee hiring",
+    "Employee performance",
+    "Employment and training programs",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Validate Prior Learning to Accelerate Employment Act</b></p> <p>This bill incorporates assessments that measure an individual's prior knowledge, skills, competencies, and experiences into specified state and local employment training activities under the Workforce Innovation and Opportunity Act.</p> <p>An assessment may be used, for example, to award a recognized postsecondary credential that employers use for recruitment, hiring, retention, or advancement purposes.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:32:53.605849Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

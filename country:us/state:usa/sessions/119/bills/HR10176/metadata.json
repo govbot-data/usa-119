@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Architect of the Capitol",
+    "Asia",
+    "China",
+    "Congressional operations and organization",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "House of Representatives",
+    "Seafood",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S000522"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T17:42:49Z",
     "text_extraction_latest_update": "2026-12-12T15:33:18.768824Z",
-    "text_extraction_from_logs_update": "2026-08-28T17:42:49Z"
+    "text_extraction_from_logs_update": "2026-08-28T17:42:49Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

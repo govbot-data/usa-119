@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution eliminates a requirement to include the text of H.R. 1346, the Nationwide Consumer and Fuel Retailer Choice Act of 2025, as passed by the House of Representatives, in H.R. 7567, the Farm, Food, and National Security Act of 2026 (commonly known as the farm bill). The requirement is contained in H.Res. 1224, which also provides for the consideration of both H.R. 7567 and H.R. 1346. (H.Res. 1224 was agreed to in the House on April 29, 2026.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -205,7 +213,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:35:23.730753Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

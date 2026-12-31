@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution directs the President to terminate the use of U.S. Armed Forces for hostilities against Iran unless explicitly authorized by a congressional declaration of war or a specific authorization for use of military force against Iran.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -136,7 +141,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:57:11.066368Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

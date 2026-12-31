@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution declares that every state within the United States has the sovereign right to exclude any person who does not have the right to be there. It also declares that the states along the southern border (1) were invaded by terrorists, narco-terrorist cartels, and criminal actors from 2021 through 2024; and (2) have the sovereign and unilateral authority to defend themselves against such an invasion.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -452,7 +457,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -463,6 +469,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T20:04:46.125904Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

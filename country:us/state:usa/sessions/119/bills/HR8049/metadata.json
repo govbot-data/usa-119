@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>End Special Treatment for Congress at Airports Act of 2026</strong></p><p>This bill prohibits the Transportation Security Administration (TSA) from providing a Member of Congress with expedited or preferential access to or through airport security screenings.</p><p>Specifically, TSA funds may not be used to&nbsp;</p><ul><li>exempt a Member of Congress from&nbsp;TSA passenger and baggage screening, or</li><li>provide a Member of Congress with priority or expedited access to a screening location based on their position.</li></ul><p>TSA must update its policies and procedures to ensure compliance with this&nbsp;bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +129,8 @@
     ],
     "sponsor_bioguides": [
       "H001091"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:57:04.525152Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

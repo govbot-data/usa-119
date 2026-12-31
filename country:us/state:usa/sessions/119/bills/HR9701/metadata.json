@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Daughters of the American Revolution Membership Integrity Act</strong></p><p>This bill limits membership eligibility for the National Society of the Daughters of the American Revolution (commonly known as the Daughters of the American Revolution, or DAR) to biological women.&nbsp;(Under the bill, biological women are human females who naturally have, had, will have, or would have\u2014if not for a congenital anomaly or intentional or unintentional disruption\u2014a female reproductive system.)</p><p>Members must also satisfy any genealogical and membership qualifications the organization establishes, as under current law.</p><p>As background, DAR's federal charter provides that its purposes include perpetuating the memory and spirit of the men and women who achieved American independence.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -549,7 +554,8 @@
     ],
     "sponsor_bioguides": [
       "C001118"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -560,6 +566,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:15:30.931198Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

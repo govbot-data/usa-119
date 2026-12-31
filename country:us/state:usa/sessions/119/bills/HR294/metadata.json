@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong> Dairy Farm Resiliency Act </strong></p><p>This bill updates the Dairy Margin Coverage (DMC) program.</p><p>As background, the DMC program was enacted in the 2018 farm bill to support dairy operations by allowing producers to buy a guaranteed margin for their milk production. The margin is the difference between the Department of Agriculture's (USDA's) national all milk price and a calculated feed cost, which provides producers optional risk protection on price and feed costs.</p><p>The bill&nbsp;updates the current&nbsp;requirements that a participating dairy producer have an established milk production history with USDA's Farm Service Agency. Specifically, the bill requires that a dairy operation's production history for DMC be based on the most recent three-year history and be recalculated every five years.</p><p>The bill also increases Tier I margin coverage for annual milk production to 6 million pounds or less (currently 5 million pounds or less) and Tier II margin coverage to over 6 million pounds (currently over 5 million pounds).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -164,7 +169,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -175,6 +181,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:47:54.953745Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

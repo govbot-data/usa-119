@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Animal and plant health",
+    "Data collection, sharing, protection",
+    "Fires",
+    "Forests, forestry, trees",
+    "Insects",
+    "Intergovernmental relations",
+    "Pest management"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -119,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "P000620"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:25Z",
     "text_extraction_latest_update": "2026-12-12T18:27:47.730752Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

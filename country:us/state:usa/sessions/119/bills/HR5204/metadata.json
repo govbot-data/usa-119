@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional operations and organization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill makes technical amendments to the<i> U.S. Code</i> to revise references to statutory provisions reclassified to Title 7 (Agriculture), Title 20 (Education), and Title 43 (Public Lands).</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -116,7 +123,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001217"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -127,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:32:31.902247Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

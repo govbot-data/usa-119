@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Atmospheric science and weather",
+    "Emergency communications systems",
+    "Floods and storm protection"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Tornado and Windstorm Innovation for Safety and Tracking Enhancement Research Act"
+      "title": "To amend the Weather Research and Forecasting Innovation Act of 2017 to expand the goals of the tornado warning improvement and extension program, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Weather Research and Forecasting Innovation Act of 2017 to expand the goals of the tornado warning improvement and extension program, and for other purposes."
+      "title": "Tornado and Windstorm Innovation for Safety and Tracking Enhancement Research Act"
     }
   ],
   "other_identifiers": [
@@ -93,7 +97,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001215"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:18:52.147861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

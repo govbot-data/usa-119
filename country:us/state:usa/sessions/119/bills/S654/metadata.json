@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Health care coverage and access",
+    "Health programs administration and funding",
+    "Public contracts and procurement",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill establishes within the Department of Veterans Affairs (VA) a national External Provider Scheduling Program to assist the VA in scheduling appointments for care and services under the Veterans Community Care Program (VCCP). The program must consist of technology that allows VA schedulers to view the schedules of health care providers participating in the VCCP in real time.</p><p>The VA must ensure the program reduces the time (1) from referral to the actual scheduling of appointments for care or services, and (2) for VA schedulers to schedule appointments for care or services.</p><p>The VA must also ensure the program is available to all VA medical centers by September 30, 2025.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -177,7 +189,8 @@
     ],
     "sponsor_bioguides": [
       "M000934"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -188,6 +201,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T15:46:08.513655Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

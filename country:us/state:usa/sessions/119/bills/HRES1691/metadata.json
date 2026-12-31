@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "This resolution provides for the consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -193,7 +198,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001189"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:08Z",
     "text_extraction_latest_update": "2026-12-12T17:45:11.893570Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:08Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

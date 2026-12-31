@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Congressional oversight",
+    "Health personnel",
+    "Veterans' medical care",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Women Veterans Cancer Care Coordination Act</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to hire or designate a Regional Breast Cancer and Gynecologic Cancer Care Coordinator for each Veteran Integrated Services Network (i.e., regional VA health care administrative areas). Among other duties, such coordinators must ensure the coordination of care between VA clinicians and breast and gynecologic cancer community care providers.</p><p>Under the bill, veterans are eligible for such&nbsp;care coordination if they are diagnosed with a breast or gynecologic condition and are eligible for health care through the Veterans Community Care Program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -373,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "G000587"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -384,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:18:43.412889Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

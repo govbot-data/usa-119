@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Criminal investigation, prosecution, interrogation",
+    "Government information and archives",
+    "Judicial review and appeals",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -218,7 +224,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -229,6 +236,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-07T12:28:16Z",
     "text_extraction_latest_update": "2026-12-12T15:41:37.718543Z",
-    "text_extraction_from_logs_update": "2026-10-07T12:28:16Z"
+    "text_extraction_from_logs_update": "2026-10-07T12:28:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

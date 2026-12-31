@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency communications systems",
+    "Government employee pay, benefits, personnel management"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting Accurate Views of Emergency Services Act of 2025 or the 911 SAVES Act</strong></p><p>This bill requires the Office of Management and Budget to categorize public safety telecommunicators as a protective service occupation under the Standard Occupational Classification system no later than 30 days after the enactment of this bill. (The Standard Occupational Classification system is a federal statistical standard used by federal agencies to classify workers into occupational categories for the purpose of collecting, calculating, or disseminating data.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -910,7 +918,8 @@
     ],
     "sponsor_bioguides": [
       "T000474"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -921,6 +930,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:00:39.780519Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

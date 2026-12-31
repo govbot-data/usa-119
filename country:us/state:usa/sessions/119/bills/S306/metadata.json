@@ -6,8 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Atmospheric science and weather",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Intergovernmental relations",
+    "Research and development",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fire Ready Nation Act of 2025</strong></p><p>This bill provides statutory authority for  existing wildfire response services of the&nbsp;National Oceanic and Atmospheric Administration (NOAA), and establishes new programs and collaborative efforts to improve fire forecasting and readiness.&nbsp;&nbsp;</p><p>Specifically, in addition to other efforts, the bill directs&nbsp;NOAA to&nbsp;</p><ul><li>establish a coordinated fire weather services program to support readiness for and responsiveness to wildfires, fire weather, smoke, post-fire flooding and debris, and related hazards;</li><li>develop a digital presence to promote access to and use of the services, tools, data, and information produced by the fire weather services program;</li><li>establish a fire weather test bed to facilitate the evaluation and implementation of new capabilities, including through research and development on the use of uncrewed aircraft systems (commonly known as drones) to improve data collection;</li><li>conduct an annual assessment after the close of fire weather season to investigate data gaps and update systems as needed;</li><li>evaluate and update, as appropriate, the Automated Surface Observing System (the primary surface weather network in the United States) and the system used to rate the risk of wildfire; and</li><li>establish an Incident Meteorologist Service within the National Weather Service to provide on-site support before, during, and after significant weather-related events.</li></ul><p>The bill also exempts&nbsp;federal wildland firefighters, fire management response officials, and accompanying incident meteorologists and management teams from certain premium pay limitations.&nbsp;</p><p>Finally, the bill directs the Government Accountability Office to evaluate and report on the implementation of the fire weather services program, among other topics.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -307,7 +329,8 @@
     ],
     "sponsor_bioguides": [
       "C000127"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -318,6 +341,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:48:18.042770Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

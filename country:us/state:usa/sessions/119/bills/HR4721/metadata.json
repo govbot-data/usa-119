@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Healthy Drinking Water Affordability Act or the Healthy H2O Act</b></p> <p>This bill directs the Department of Agriculture (USDA) to establish a program under which USDA awards grants for improving the quality of drinking water in certain rural areas. Grants may be given to individuals or entities, such as home owners, renters, and licensed child-care facilities, that have demonstrated the presence of one or more health contaminants in their drinking water. Grants may also be given to nonprofit organizations to help individuals and entities test their water, analyze the results of the tests, and reduce the contamination.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -326,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "R000603"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -337,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:48:31.824781Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

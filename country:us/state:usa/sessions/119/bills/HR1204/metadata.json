@@ -6,16 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Civil actions and liability",
+    "Digital media",
+    "Photography and imaging",
+    "Sex offenses"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Sue Victimizers and Offenders who Yield Explicit Unconsented Recordings Surreptitiously Act"
+      "title": "To authorize a civil right of action for individuals affected by video voyeurism, and for other purposes."
     },
     {
       "note": "",
-      "title": "To authorize a civil right of action for individuals affected by video voyeurism, and for other purposes."
+      "title": "Sue Victimizers and Offenders who Yield Explicit Unconsented Recordings Surreptitiously Act"
     }
   ],
   "other_identifiers": [
@@ -99,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:09:23.805141Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government studies and investigations",
+    "Parks, recreation areas, trails",
+    "Utah"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -118,7 +122,8 @@
     ],
     "sponsor_bioguides": [
       "K000403"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +134,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:17:11.697588Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

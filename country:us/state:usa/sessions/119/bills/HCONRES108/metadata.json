@@ -6,8 +6,21 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Lebanon",
+    "Middle East",
+    "Presidents and presidential powers, Vice Presidents",
+    "War and emergency powers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities in Lebanon within seven days of the resolution's adoption.</p><p>The resolution specifies that it shall not be construed to prevent or limit security cooperation with the Lebanese Armed Forces or the protection of diplomatic facilities.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -576,7 +589,8 @@
     ],
     "sponsor_bioguides": [
       "T000481"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -587,6 +601,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T15:35:19.056489Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

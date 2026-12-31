@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability and paralysis",
+    "Disability assistance",
+    "Government studies and investigations",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Entrepreneurs with Disabilities Reporting Act of 2025</strong></p><p>This bill requires the Small Business Administration to assess and report on the challenges that entrepreneurs with a disability encounter in starting and operating a business, including any recommendations for legislative actions to address those challenges.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -296,7 +307,8 @@
     ],
     "sponsor_bioguides": [
       "M001220"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -307,6 +319,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:54:15.023149Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

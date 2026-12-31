@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Water resources funding",
+    "Water storage"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill modifies the Infrastructure Investment and Jobs Act to allow unobligated balances of amounts made available to the Bureau of Reclamation for western water infrastructure to be made available to Reclamation for FY2026-2031 to provide financial or technical assistance for (1) groundwater recharge projects, (2) aquifer storage and recovery projects, or (3) water source substitution for aquifer protection projects.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +147,8 @@
     ],
     "sponsor_bioguides": [
       "C001059"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:33:37.657378Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

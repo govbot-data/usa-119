@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Farmers Feeding America Act of 2025</strong></p><p>This&nbsp;bill reauthorizes The Emergency Food Assistance Program (TEFAP),&nbsp;increases funding for the program,&nbsp;and provides additional delivery options for geographically isolated states (i.e., Hawaii, Alaska, Puerto Rico, the Northern Mariana Islands, the U.S. Virgin Islands, and Guam).</p><p>TEFAP is a federal program that helps supplement the diets of people with low income by providing them with emergency food assistance at no cost. Through TEFAP, the Department of Agriculture (USDA) purchases a variety of commodities and makes those food products (e.g., canned, frozen, dried, and fresh fruits and vegetables, eggs, meat, dairy, and whole-grain and enriched grain products) available to state distributing agencies.</p><p>The bill increases funding for purchasing commodities under&nbsp;the program.</p><p>Further, the bill directs USDA to coordinate with geographically isolated states to (1) establish alternative delivery options for allocated commodities, and (2) allow for the states to order commodities through the&nbsp;USDA Department of Defense Fresh Fruit and Vegetable Program.&nbsp;</p><p>USDA may also provide geographically isolated states the ability to directly purchase domestically grown food in lieu of receiving a portion of the commodities. Under this option, USDA may distribute as cash&nbsp;to the state up to 20% of the cash value of the commodities that are allocated to the state under TEFAP.&nbsp;</p><p>Further, USDA may consider additional factors beyond lowest price&nbsp;in determining winning bids for contracts for fresh produce packages&nbsp;(including product variety and transportation distance).&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -342,7 +347,8 @@
     ],
     "sponsor_bioguides": [
       "S001226"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -353,6 +359,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:58:32.316049Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

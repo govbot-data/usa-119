@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Geography and mapping",
+    "Government trust funds",
+    "Historical and cultural resources",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Property tax",
+    "State and local taxation",
+    "Water use and supply"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +124,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +136,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:13Z",
     "text_extraction_latest_update": "2026-12-12T16:56:41.361593Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:13Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

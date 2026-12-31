@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Fraud offenses and financial crimes",
+    "Intellectual property",
+    "Presidents and presidential powers, Vice Presidents",
+    "Russia",
+    "Sanctions"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -311,7 +324,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -322,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:05Z",
     "text_extraction_latest_update": "2026-12-12T19:24:54.369134Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:05Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Books and print media",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -113,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "K000383"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -124,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T18:58:43.113522Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

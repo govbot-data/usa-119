@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability and health-based discrimination",
+    "Motor vehicles",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Automotive Support Services to Improve Safe Transportation Act of 2025 or the ASSIST Act of 2025</strong></p><p>This bill expands the definition of <em>medical services</em> for purposes of veterans\u2019 benefits to include additional medically necessary automobile&nbsp;adaptations. Under the bill, the Department of Veterans Affairs may provide funding for the following medically necessary automobile adaptations for driver or passenger use:&nbsp;ramp and kneeling systems, lowered floors, occupied and unoccupied mobility lifts, ingress or egress accessibility modifications, and adapted seating.&nbsp;</p><p>The bill also extends the limitation on pension amounts for certain hospitalized or institutionalized veterans through September 30, 2032.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -192,7 +201,8 @@
     ],
     "sponsor_bioguides": [
       "T000278"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -203,6 +213,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:25:41.689516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

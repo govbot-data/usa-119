@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Due process and equal protection",
+    "Historical and cultural resources",
+    "Rule of law and government transparency",
+    "Sovereignty, recognition, national governance and status",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Declaration of Independence Reaffirmation Act of 2026</strong></p><p>This bill reaffirms and readopts the Declaration of Independence as an organic law of the United States and as the enduring charter of American independence, national sovereignty, natural rights, equal citizenship, and government by consent. (Organic laws are the laws that form the original foundation of a government.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -152,7 +163,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -163,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:37:08.213462Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

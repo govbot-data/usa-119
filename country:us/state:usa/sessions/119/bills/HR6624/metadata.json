@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "China",
+    "Data collection, sharing, protection",
+    "Europe",
+    "Genetics",
+    "Intellectual property",
+    "Iran",
+    "Licensing and registrations",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "Trade restrictions",
+    "Trade secrets and economic espionage"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -215,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "D000626"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:53:27.854872Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

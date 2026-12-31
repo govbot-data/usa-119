@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>FCRA Liability Harmonization Act </strong></p><p>This bill limits the amount of damages and costs consumer credit reporting agencies must pay for violations of the Fair Credit Reporting Act (FCRA), which regulates the use of consumer information for credit reporting purposes. Under FCRA, consumer credit reporting agencies may be found civilly liable to consumers for willful or negligent noncompliance.</p><p>The bill eliminates the ability of courts to award unlimited punitive damages to a consumer for a consumer credit reporting agency\u2019s willful noncompliance with&nbsp;FCRA.</p><p>Regarding a consumer credit reporting agency\u2019s willful or negligent noncompliance with&nbsp;FCRA, the bill limits the amount that may be awarded to consumers</p><ul><li>for court costs, and</li><li>in class action lawsuits, specifically by prohibiting the court from applying a minimum amount of damages for each class member and by limiting the total recovery amount of the class.&nbsp;</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001305"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:15Z",
     "text_extraction_latest_update": "2026-12-12T18:06:43.279390Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:15Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:15Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Land transfers",
+    "Ohio",
+    "Veterans' organizations and recognition"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Dayton National Cemetery Expansion Act of 2025</strong></p><p>This bill requires the Department of Veterans Affairs (VA) to begin the process of entering into an agreement with the Montgomery County Land Bank not later than 30 days after the date on which the land bank makes an offer to transfer at no cost a specified parcel of land in Dayton, Ohio, to the VA to expand the Dayton National Cemetery.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -135,7 +145,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000463"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -146,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T16:57:40.309472Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

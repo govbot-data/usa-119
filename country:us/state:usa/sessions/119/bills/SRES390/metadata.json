@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution</p><ul><li>designates September 2025 as National Voting Rights Month,</li><li>encourages people to uphold the right to vote,</li><li>encourages Congress to pass certain voting rights legislation,</li><li>recommends the development of a curriculum in public schools and universities regarding voting,</li><li>expresses appreciation for the U.S. Postal Service having issued a special Representative John R. Lewis stamp, and</li><li>invites Congress to allocate funds for public service announcements regarding elections.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -337,7 +342,8 @@
     ],
     "sponsor_bioguides": [
       "W000779"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -348,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:41:04.754873Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

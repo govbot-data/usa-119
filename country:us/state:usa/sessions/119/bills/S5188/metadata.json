@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Contracts and agency",
+    "Emergency medical services and trauma care",
+    "Internet, web applications, social media",
+    "Medical tests and diagnostic methods",
+    "Neurological disorders",
+    "Sports and recreation facilities",
+    "State and local government operations",
+    "Women's health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -160,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-01T23:23:44Z",
     "text_extraction_latest_update": "2026-12-12T17:49:55.495954Z",
-    "text_extraction_from_logs_update": "2026-12-01T23:23:44Z"
+    "text_extraction_from_logs_update": "2026-12-01T23:23:44Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

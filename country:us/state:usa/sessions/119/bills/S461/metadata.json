@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Filipino Veterans Family Reunification Act of 2025 </strong></p><p>This bill exempts from immigrant visa limitations the children of certain individuals who were naturalized due to their military service during World War II. Specifically, this applies to the children of veterans who served honorably during World War II in the U.S. Armed Forces or in Filipino military units such as the Philippine Army, Philippine Scouts, or recognized guerilla units.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -202,7 +207,8 @@
     ],
     "sponsor_bioguides": [
       "H001042"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -213,6 +219,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:30:51.548821Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

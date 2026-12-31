@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Veteran Education Empowerment Act</strong></p><p>This bill reauthorizes through FY2033 and otherwise revises a Department of Education (ED) grant program for student veteran centers.</p><p>Specifically, ED must make grants to institutions of higher education (IHEs) or consortia of IHEs to establish, maintain, improve, or operate a student veteran center. A student veteran center is a dedicated space on a campus that provides students who are veterans or members of the Armed Forces with (1) a lounge or meeting space for themselves, their spouses or partners, their children, and veterans in the community; and (2) a centralized office for student veteran services that serves as a single point of contact to coordinate comprehensive support services for student veterans.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -503,7 +508,8 @@
     ],
     "sponsor_bioguides": [
       "F000462"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -514,6 +520,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:57:19.371635Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

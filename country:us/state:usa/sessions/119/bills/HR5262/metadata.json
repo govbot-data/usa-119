@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Competition and antitrust",
+    "Corporate finance and management",
+    "Performance measurement"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Bank Competition Modernization Act</strong></p><p>This bill allows financial regulators to approve certain bank mergers without&nbsp;considering if the merger is noncompetitive or monopolistic.</p><p>Currently, regulators are prohibited from approving a bank acquisition, merger, or consolidation that would result in a monopoly, that would be in furtherance of a conspiracy or attempt to create a monopoly, the approval of which would substantially lessen competition, or that would otherwise restrain trade.</p><p>The bill prohibits regulators from considering these factors&nbsp;for mergers that would result in an entity with less than $10 billion in assets. This threshold must be adjusted annually to reflect increases in the U.S. nominal gross domestic product.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -162,7 +174,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000471"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -173,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:46:24.630341Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

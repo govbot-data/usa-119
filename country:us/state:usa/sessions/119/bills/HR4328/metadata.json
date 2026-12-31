@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Education programs funding",
+    "Government trust funds",
+    "Land use and conservation",
+    "Wyoming"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Wyoming Education Trust Modernization Act</strong></p><p>This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest.</p><p>By way of background, Congress created the fund when Wyoming became a state by granting certain federal lands to be held in a trust for the state. Proceeds from school trust land sales, exchanges, or disposals are deposited into the fund to support public schools.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -115,7 +125,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:11Z",
     "text_extraction_latest_update": "2026-12-12T17:23:41.368137Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

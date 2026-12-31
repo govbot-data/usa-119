@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>PI Post Acute Access Act</b></p> <p>This bill allows for separate payment under Medicare to skilled nursing facilities for items and services that are needed to administer intravenous immune globin (IVIG) to patients with primary immune deficiency diseases (rare genetic disorders that impair the immune system and increase vulnerability for other infections).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "S001172"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T17:13:13.692326Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

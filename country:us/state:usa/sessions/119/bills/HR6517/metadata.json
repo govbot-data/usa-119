@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office (GPO), and the Comptroller General by giving Congress the sole authority to appoint and remove these positions.</p><p>Specifically, the bill requires the Librarian and the Director of GPO to each be selected by a bipartisan congressional commission (as established by the bill) and appointed by Congress through the adoption of a concurrent resolution. (Currently, these positions are appointed by the President with the advice and consent of the Senate.) The Librarian and the Director of GPO may only be removed from office by an affirmative three-fifths vote in each chamber.</p><p>Additionally, the bill revises the appointment process for the Comptroller General. (Currently, the Comptroller General is appointed by the President with the advice and consent of the Senate. A bipartisan congressional commission recommends at least three individuals to the President, who may ask the commission to recommend additional individuals.) This bill instead requires the bipartisan congressional commission to recommend one individual to Congress, and Congress may ask the commission to recommend additional individuals.&nbsp;Congress must then appoint the selected individual through the adoption of a concurrent resolution.&nbsp;</p><p>Further, the bill revises the removal process for the Comptroller General. (Currently, the Comptroller General may be removed from office by impeachment or by joint resolution of Congress.) This bill changes the removal process so the individual may only be removed by impeachment or by concurrent (instead of joint) resolution of Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -112,7 +117,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +129,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:15:31.591436Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

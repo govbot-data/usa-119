@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Higher education",
+    "School administration",
+    "Student records"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mel's Law</strong></p><p>This bill requires institutions of higher education (IHEs) that participate in federal student aid programs to establish policies for awarding posthumous degrees.</p><p>Specifically, the IHE must certify that it has a policy to award a posthumous degree to a deceased student who (1) was enrolled in a degree program at the IHE; (2) died prior to completing such program; and (3) at the time of death, was in academic standing consistent with the requirements for graduation from such program (as determined by the IHE).</p><p>The bill prohibits accrediting agencies from taking into consideration the number of posthumous degrees awarded to deceased students by the&nbsp;IHE. (Under current law, an IHE must be accredited by an accrediting agency to participate in federal student aid programs.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "V000081"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:42:42.605168Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

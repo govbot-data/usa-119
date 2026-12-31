@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "First responders and emergency personnel",
+    "Government information and archives",
+    "Health promotion and preventive care",
+    "Law enforcement administration and funding",
+    "Law enforcement officers",
+    "Mental health",
+    "Neurological disorders"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fighting Post-Traumatic Stress Disorder Act of 2025&nbsp;</strong></p><p>This bill requires the Office of Community Oriented Policing Services within the Department of Justice (DOJ) to report on one or more proposed programs for providing mental health care to public safety officers and related personnel.</p><p>Under the bill, a proposed program must be administered by DOJ and&nbsp;must make treatment and preventative care available to public safety officers and public safety telecommunicators for job-related post-traumatic stress disorder or acute stress disorder.</p><p>The bill requires the report to also include draft legislative language related to each proposed program, as well as the estimated cost for administering each proposed program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -411,7 +425,8 @@
     ],
     "sponsor_bioguides": [
       "G000386"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -422,6 +437,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:48:23.830562Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

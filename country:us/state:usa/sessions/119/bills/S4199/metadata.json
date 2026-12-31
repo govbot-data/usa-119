@@ -6,7 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Child safety and welfare",
+    "Civil actions and liability",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Consumer affairs",
+    "Data collection, sharing, protection",
+    "Employment discrimination and employee rights",
+    "Fraud offenses and financial crimes",
+    "Internet, web applications, social media",
+    "Mental health",
+    "Product safety and quality",
+    "Right of privacy",
+    "State and local courts"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -144,7 +159,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +171,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T13:59:00Z",
     "text_extraction_latest_update": "2026-12-12T19:36:17.112122Z",
-    "text_extraction_from_logs_update": "2026-12-05T13:59:00Z"
+    "text_extraction_from_logs_update": "2026-12-05T13:59:00Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes the cultural and historical significance of the Lunar New Year.</p><p>The resolution expresses, in observance of this Lunar New Year, the Year of the Snake, the deepest respect of the House of Representatives for Asian Americans and all individuals throughout the world who celebrate this significant occasion.</p><p>The resolution wishes Asian Americans and all individuals who observe this holiday a happy and prosperous new year.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -563,7 +568,8 @@
     ],
     "sponsor_bioguides": [
       "M001188"
-    ]
+    ],
+    "policy_area": "Arts, Culture, Religion"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -574,6 +580,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:20Z",
     "text_extraction_latest_update": "2026-12-12T15:30:56.958084Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:20Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:20Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

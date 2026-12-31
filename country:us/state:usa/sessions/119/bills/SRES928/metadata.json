@@ -6,7 +6,11 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Evidence and witnesses",
+    "Lawyers and legal services",
+    "Senate"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -92,7 +96,8 @@
     ],
     "sponsor_bioguides": [
       "T000250"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:11Z",
     "text_extraction_latest_update": "2026-12-12T20:19:40.880560Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:11Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

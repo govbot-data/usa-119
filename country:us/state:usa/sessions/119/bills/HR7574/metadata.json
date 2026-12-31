@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of Homeland Security",
+    "Executive agency funding and structure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>ELO Realignment and Strategic Engagement Reform Act of 2026</strong></p><p>This bill&nbsp;requires the Department of Homeland Security (DHS) to develop a comprehensive plan to reorganize its Engagement, Liaison, and Outreach (ELO) Office and submit such plan to Congress. The bill also limits certain DHS actions until DHS submits the plan to Congress and certifies that it is being implemented.</p><p>ELO is part of DHS's Office of Intelligence and Analysis (I&amp;A). ELO manages strategic relationships with I&amp;A\u2019s international stakeholders&nbsp;and&nbsp;federal, state, local, tribal, territorial, and&nbsp;private sector partners, including by facilitating intelligence and information sharing.</p><p>Under the bill, the plan must</p><ul><li>identify redundant or non-essential positions, programs, or functions within&nbsp;ELO;&nbsp;</li><li>specify how reorganization of ELO will address such redundant or non-essential positions, programs, or functions;</li><li>realign essential functions and personnel of&nbsp;ELO within the Partner Engagement directorate of I&amp;A; and</li><li>improve the management and coordination of strategic relationships with priority law enforcement agencies.</li></ul><p>Until DHS submits this plan to Congress and certifies that it is being implemented, DHS may not (1) expand the staffing, budget, or programmatic scope of&nbsp;ELO; or (2) establish new offices duplicating the mission of ELO or the Partner Engagement directorate without congressional authorization.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -309,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "E000300"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -320,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:58:59.713551Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

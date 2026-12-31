@@ -6,7 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Animal protection and human-animal relationships",
+    "Athletes",
+    "Business ethics",
+    "Contracts and agency",
+    "Gambling",
+    "Mammals",
+    "Medical tests and diagnostic methods",
+    "Professional sports",
+    "Sports and recreation facilities",
+    "State and local finance",
+    "State and local government operations",
+    "Veterinary medicine and animal diseases"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +107,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Sports and Recreation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +119,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:01:34.331672Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

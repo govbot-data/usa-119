@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Child health",
+    "Family planning and birth control",
+    "Government information and archives",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Medicaid",
+    "Sex and reproductive health",
+    "State and local government operations",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ensuring Accurate and Complete Abortion Data Reporting Act of 2025</strong><strong></strong></p><p>This bill requires states, as a condition of federal payment under Medicaid for family planning services, to report certain abortion data to the Centers for Disease Control and Prevention (CDC). (Currently, reporting is voluntary.) The CDC must develop standardized questions for states with respect to specified variables (e.g., maternal demographics and methods of abortion).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -193,7 +209,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +221,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:29:31.960592Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

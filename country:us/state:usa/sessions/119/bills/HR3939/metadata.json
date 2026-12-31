@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Data collection, sharing, protection",
+    "Health information and medical records",
+    "Higher education",
+    "School administration",
+    "Special education",
+    "Student records"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Respond, Innovate, Succeed, and Empower Act"
+      "title": "To amend the Higher Education Act of 1965 to provide students with disabilities and their families with access to critical information needed to select the right college and succeed once enrolled."
     },
     {
       "note": "",
-      "title": "To amend the Higher Education Act of 1965 to provide students with disabilities and their families with access to critical information needed to select the right college and succeed once enrolled."
+      "title": "Respond, Innovate, Succeed, and Empower Act"
     }
   ],
   "other_identifiers": [
@@ -265,7 +272,8 @@
     ],
     "sponsor_bioguides": [
       "B001278"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -276,6 +284,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:27:51.768429Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

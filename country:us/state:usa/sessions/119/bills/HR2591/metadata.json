@@ -6,8 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Aviation and airports",
+    "Congressional oversight",
+    "Department of Transportation",
+    "Drug therapy",
+    "Government information and archives",
+    "Health promotion and preventive care",
+    "Internet, web applications, social media",
+    "Mental health",
+    "Transportation employees",
+    "Transportation safety and security"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Mental Health in Aviation Act of 2025</strong></p><p>This bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental&nbsp;health for pilots and air traffic controllers.</p><p>The FAA must update regulations and take any other actions necessary to implement the recommendations of (1) the Aviation Workforce Mental Health Task Group, and (2) the&nbsp;Mental Health and Aviation Medical Clearances Aviation Rulemaking Committee (the ARC).</p><p>The FAA must also annually review and update, as appropriate, the applicable regulations and policies on&nbsp;mental health-related special issuance for pilots and air traffic controllers. As background, an Authorization for Special Issuance of a Medical Certificate is a discretionary document from the FAA which allows an airman with a disqualifying medical condition to fly under a restricted medical certificate.</p><p>Among other things, the review and update must</p><ul><li>reclassify and approve additional medications that may be safely prescribed to airmen to treat mental health conditions,</li><li>delegate additional authority to aviation medical examiners (AMEs) consistent with the ARC recommendations, and</li><li>improve the special issuance process for pilots and air traffic controllers.</li></ul><p>&nbsp;The bill authorizes the FAA to take actions to recruit and train additional AMEs.</p><p>The bill also authorizes an FAA public information campaign or education efforts to (1) destigmatize individuals in (or interested in joining) the aviation industry who seek mental health care, (2) broaden awareness of available supportive services, and (3) establish trust with pilots and air traffic controllers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -679,7 +696,8 @@
     ],
     "sponsor_bioguides": [
       "C001117"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -690,6 +708,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:06:49.842170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

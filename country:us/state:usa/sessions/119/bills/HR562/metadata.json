@@ -6,7 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computer security and identity theft",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Economic development",
+    "Emergency planning and evacuation",
+    "Fiji",
+    "Foreign aid and international relief",
+    "Infrastructure development",
+    "International organizations and cooperation",
+    "Internet, web applications, social media",
+    "Marshall Islands",
+    "New Zealand",
+    "Papua New Guinea",
+    "Telephone and wireless communication",
+    "U.S. International Development Finance Corporation",
+    "Vanuatu",
+    "World health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -220,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -231,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:37:07.967187Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

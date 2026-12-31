@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Racial and ethnic relations",
+    "School administration",
+    "Sex, gender, sexual orientation discrimination",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Eliminate DEI in Colleges Act</strong></p><p>This bill prohibits an institution of higher education (IHE) from receiving federal funds or participating in federal student aid programs if the IHE carries out diversity, equity, and inclusion (DEI) initiatives.</p><p>Specifically, the bill requires an IHE to certify to the Department of Education (ED) that the&nbsp;IHE (1) does not and will not carry out any program, project, initiative, or other activity that advocates, promotes, or otherwise supports DEI;&nbsp;and (2) does not and will not maintain any office or other entity within the IHE that advocates, promotes, or otherwise supports DEI.</p><p>Each IHE that provides the certification must, upon request, make available to ED any information necessary to verify the accuracy of the certification.&nbsp;</p><p>ED must publish regulations to implement and enforce the bill's provisions.&nbsp;</p><p>The bill establishes a process through which an IHE may appeal ED's decision to terminate the IHE's financial assistance for failure to comply with the bill's provisions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "B001257"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:51:16.237668Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

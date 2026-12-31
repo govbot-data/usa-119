@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Abortion",
+    "Drug therapy",
+    "Postal service",
+    "Prescription drugs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution&nbsp;expresses that the House of Representatives (1) affirms that federal law authorizes the distribution of medication abortion, including by mail, as stated in a 2022 Department of Justice memorandum; and (2) condemns restrictions on the access and coverage of reproductive health care, including medication abortion.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -82,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000583"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:46Z",
     "text_extraction_latest_update": "2026-12-12T17:49:47.467708Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:46Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:46Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

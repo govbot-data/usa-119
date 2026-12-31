@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Dark Web Interdiction Act of 2025</strong></p><p>This bill establishes enhanced criminal penalties for distributing controlled substances via the dark web. It also establishes other programs and requirements to address the use of the dark web for illicit drug activities. (<em>Dark web</em> means the portions of the internet with hidden sites and services that (1) are not generally searchable, and (2) can only be accessed with specialized devices or services that conceal the identities and locations of users.)</p><p>Specifically, the bill provides an enhanced criminal penalty for delivering, distributing, or dispensing controlled substances via the dark web.</p><p>The bill also provides statutory authority for the Joint Criminal Opioid and Darknet Enforcement Task Force, which supports the investigation and prosecution of drug offenses committed via the dark web domestically and internationally. In addition, the Department of Justice must report on how and to what extent virtual currencies are used for opioid distribution via the dark web.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -123,7 +128,8 @@
     ],
     "sponsor_bioguides": [
       "H001076"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -134,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T16:46:19.759842Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

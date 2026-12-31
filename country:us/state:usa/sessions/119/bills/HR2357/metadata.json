@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Food Secure Strikers Act of 2025&nbsp;</strong></p><p>This bill allows certain&nbsp;striking workers&nbsp;and their households&nbsp;to&nbsp;maintain their eligibility for the&nbsp;Supplemental Nutrition Assistance Program (SNAP).</p><p>Specifically, the bill provides that a household that would otherwise be eligible to participate in SNAP is eligible for benefits&nbsp;if any member of the household is&nbsp;on strike because of a labor dispute. Current law generally prohibits a household from participating in SNAP if any member of the household is on strike unless the household was eligible for SNAP immediately prior to the strike. Also, under current law, households are not eligible for an increased SNAP allotment as a result of the decreased income of a striking member of the household. The bill expands SNAP eligibility for households with striking workers by repealing both of these restrictions.</p><p>The bill also allows&nbsp;a government employee who is dismissed for&nbsp;striking and their household&nbsp;to maintain SNAP program eligibility. Specifically, current law prohibits certain individuals who voluntarily and without good cause quit a job from participating in SNAP. Further, a federal, state, or local government&nbsp;employee who participates in a strike against the government that results in their dismissal is considered&nbsp;to have voluntarily quit without good cause. The bill eliminates the provision that considers the&nbsp;dismissed government employee to have voluntarily quit without good cause, thereby allowing the employee and their household&nbsp;to maintain SNAP program eligibility if they are otherwise eligible for the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -907,7 +912,8 @@
     ],
     "sponsor_bioguides": [
       "A000370"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -918,6 +924,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T20:07:04.270443Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Police Misuse of Force Investigation Board Act of 2025</strong></p><p>This bill establishes the National Police Misuse of Force Investigation Board as an independent federal entity.</p><p>Among other duties, the board must investigate deaths that occur in police custody, officer-involved shootings, and uses of force that result in severe bodily injury in police custody. The board must also report periodically to Congress, federal entities, and state and local governments on recommendations to reduce incidents of misuse of force by law enforcement.</p><p>The bill requires a state or local government that receives funding under the Edward Byrne Memorial Justice Assistance Grant program to (1) allow findings and recommendations of the board to be admissible in court, and (2) report on actions taken to address the recommendations of the board. The Department of Justice may reduce allocations to states and local governments that fail to comply with these requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -141,7 +146,8 @@
     ],
     "sponsor_bioguides": [
       "O000173"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -152,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:41:51.074149Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

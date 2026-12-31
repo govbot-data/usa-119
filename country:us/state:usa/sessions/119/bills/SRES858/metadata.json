@@ -6,7 +6,12 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Criminal justice information and records",
+    "Higher education",
+    "School administration"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:24Z",
     "text_extraction_latest_update": "2026-12-12T18:56:40.598236Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:24Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:24Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

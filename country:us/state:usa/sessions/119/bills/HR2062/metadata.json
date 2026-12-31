@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill provides that amounts paid for membership in a health care sharing ministry, including amounts paid for the sharing of medical expenses and administrative fees, are a tax-deductible medical expense. (Health care sharing ministries are faith-based organizations with members who share a common set of ethical or religious beliefs and who contribute regular payments to cover the medical expenses of other members.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -172,7 +177,8 @@
     ],
     "sponsor_bioguides": [
       "K000376"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +189,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:24:38.313194Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

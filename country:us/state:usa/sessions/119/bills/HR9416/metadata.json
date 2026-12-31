@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Geography and mapping",
+    "Georgia",
+    "Hunting and fishing",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed House",
+      "abstract": "<p><em></em><strong>Ocmulgee Mounds National Park Redesignation Act</strong></p><p>This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.</p><p>The National Park Service (NPS) must allow fishing on the waters of the national park. However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies.</p><p>Upon the request of the Muscogee (Creek) Nation, the Department of the Interior must take into trust approximately 133.88 acres of land owned by the Tribe for the benefit of the&nbsp;Tribe. Land taken into trust must be considered part of the&nbsp;Muscogee Creek Indian Reservation. The bill prohibits the Tribe from conducting gaming activities on such land.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -231,6 +243,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:26Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -445,7 +469,8 @@
     ],
     "sponsor_bioguides": [
       "S001189"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -454,8 +479,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:26Z",
+    "logs_latest_update": "2026-12-31T13:58:05Z",
     "text_extraction_latest_update": "2026-12-22T13:22:38.652694Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

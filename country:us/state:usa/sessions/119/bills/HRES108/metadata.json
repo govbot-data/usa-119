@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Committee on the Budget",
+    "House of Representatives",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution elects Representative Judy&nbsp;Chu of California to the Committee on the Budget,&nbsp;ranking immediately after Representative Pramila&nbsp;Jayapal of Washington.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -117,7 +127,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000371"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -128,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:51:05Z",
     "text_extraction_latest_update": "2026-12-12T15:32:20.073458Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:51:05Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:51:05Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

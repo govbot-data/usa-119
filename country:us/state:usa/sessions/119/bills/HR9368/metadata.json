@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Computers and information technology",
+    "Election Assistance Commission",
+    "Elections, voting, political campaign regulation",
+    "Federal-Indian relations",
+    "Intergovernmental relations",
+    "Licensing and registrations",
+    "Photography and imaging",
+    "State and local government operations",
+    "Voting rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Voter ID Act</strong></p><p>This bill establishes certain photo identification requirements for voting in federal elections.</p><p>Specifically, the bill prohibits a state or local election official from providing a ballot for a federal election to an individual who does not present valid physical photo identification.</p><p>Next, the bill outlines the availability of provisional ballots and the requirements for counting those ballots. An individual who does not present a valid photo identification must be permitted to cast a provisional ballot. However, an election official may not determine that the individual is eligible under state law to vote in the election unless, not later than three days after casting the provisional ballot, the individual presents (1) the identification required, or (2) an affidavit attesting that the individual does not possess the identification because of a religious objection to being photographed.</p><p>An election official may not allow for voting methods other than in-person voting unless the individual (1) submits the ballot with a copy of their photo identification or the last four digits of their Social Security number with an affidavit attesting that the individual is unable to obtain a copy of a valid photo identification after making reasonable efforts to obtain a copy, or (2) includes a notarization attesting that the individual has personally marked the ballot. This prohibition shall not apply to overseas military voters and certain disabled or elderly voters.</p><p>The Election Assistance Commission must make grants to states and tribal governments that provide eligible individuals with free valid photo identification.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +251,8 @@
     ],
     "sponsor_bioguides": [
       "S001213"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +263,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:51:46.998605Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

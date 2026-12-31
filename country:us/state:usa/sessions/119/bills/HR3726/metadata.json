@@ -6,9 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Military medicine",
+    "Veterans' loans, housing, homeless programs",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Fisher House Availability Act of 2026</strong></p><p>This bill expands eligibility for temporary lodging at a Fisher House to additional individuals receiving medical care or treatment at a Department of Veteran Affairs (VA) or non-VA facility or those accompanying individuals receiving such treatment. (Fisher Houses are where the VA furnishes no-cost lodging to veterans and other eligible individuals when receiving treatment or accompanying an individual receiving treatment.)</p><p>Specifically, the bill authorizes the VA to provide lodging at a Fisher House on a space-available basis to</p><ul><li>members of the uniformed services performing active duty (i.e., covered beneficiaries) who must travel a significant distance to receive care or services;</li><li>family members and others accompanying such covered beneficiaries to receive care or services;</li><li>veterans, members of a veteran's family, and others who must travel a significant distance for a member of a veteran's family to receive care or services; and</li><li>covered beneficiaries, members of a covered beneficiary\u2019s family, and others who must travel a significant distance for a member of a beneficiary\u2019s family to receive care or services.</li></ul><p>Finally, the bill extends the limitation on pension amounts for certain hospitalized or institutionalized veterans through July 31, 2033.</p>"
+    }
+  ],
   "other_titles": [
+    {
+      "note": "",
+      "title": "Fisher House Availability Act of 2025"
+    },
     {
       "note": "",
       "title": "To amend title 38, United States Code, to direct the Secretary of Veterans Affairs to make temporary lodging facilities of the Department of Veterans Affairs available for certain TRICARE beneficiaries on a space-available basis, and for other purposes."
@@ -16,10 +29,6 @@
     {
       "note": "",
       "title": "To amend title 38, United States Code, to direct the Secretary of Veterans Affairs to make temporary lodging facilities of the Department of Veterans Affairs available for certain individuals on a space available basis, and for other purposes."
-    },
-    {
-      "note": "",
-      "title": "Fisher House Availability Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -343,7 +352,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -354,6 +364,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:31:58.037591Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

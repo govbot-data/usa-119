@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Advisory bodies",
+    "Budget process",
+    "Department of Veterans Affairs",
+    "Executive agency funding and structure"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -217,7 +223,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-10T11:31:48Z",
     "text_extraction_latest_update": "2026-12-12T18:29:45.113953Z",
-    "text_extraction_from_logs_update": "2026-10-10T11:31:48Z"
+    "text_extraction_from_logs_update": "2026-10-10T11:31:48Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

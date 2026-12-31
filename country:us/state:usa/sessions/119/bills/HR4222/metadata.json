@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fire Sale Loophole Closing Act of 2025</strong></p><p>This bill establishes restrictions on the transfer of business inventory firearms by a federally licensed dealer, importer, or manufacturer of firearms (i.e., a federal firearms licensee, or FFL) whose license is revoked or denied.&nbsp;The term <em>business inventory firearm</em> means a firearm that is required to be recorded in the acquisition and disposition logs of&nbsp;a firearms business.</p><p>Among the restrictions, the bill generally prohibits the transfer of a business inventory firearm by an FFL to their personal collection or employee after they receive written notice revoking or denying their license or by a former FFL to any non-FFL on or after the date their license is revoked. The bill also prohibits the transfer of a former business inventory firearm from a personal collection within one year of&nbsp;the date the firearm was transferred to the personal collection.</p><p>An individual who violates the restrictions is subject to criminal penalties\u2014a fine, prison term of up to one year (or five years if the violation was willful), or both.</p><p>Finally, the bill requires the written notice revoking or denying a license to include the federal statutes and regulations that prohibit a non-FFL from engaging in the business of dealing in firearms, as well as the restrictions on transferring business inventory firearms by an FFL or former FFL whose license is revoked or denied.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:31:06.563888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

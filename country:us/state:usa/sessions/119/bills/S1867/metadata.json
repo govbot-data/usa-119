@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Closing the De Minimis Loophole Act</strong></p><p>This bill immediately terminates de minimis treatment for goods originating in China and phases out such treatment for goods originating from all other countries. (Current law allows for U.S. imports under a de minimis threshold of $800 per shipment to enter free of tariffs, fees, and taxes.)</p><p>Specifically, de minimis treatment ends (1) with respect to goods from China, beginning on the bill's enactment date (with an exception for goods already loaded onto a vessel or in transit during the three-day period that ends on the enactment date); and (2) with respect to goods from any other country, 120 days after the bill's enactment.</p><p>During the 120-day period beginning on the date of the bill's enactment, the Department of the Treasury must carry out a rulemaking process. Among other elements, the rulemaking process must ensure that data requirements and entry procedures for informal modes of entry are sufficient to ensure the effective enforcement of U.S. laws and the efficient and accurate collection of duties, fees, and taxes.</p><p>The bill directs Treasury, in the case of shipments sent through the international postal network, to determine appropriate fees and procedures to ensure consistency between the treatment of shipments by the U.S. Postal Service and other shipments.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:54:40.621591Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

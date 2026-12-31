@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Law enforcement officers",
+    "Museums, exhibitions, cultural centers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>National Law Enforcement Officers Remembrance, Support and Community Outreach Act. [<em>sic</em>]</strong></p><p>This&nbsp;bill temporarily&nbsp;directs the Department of the Interior&nbsp;to award a grant to the National Law Enforcement Officers Memorial Fund for the expenses associated with operating and enhancing the community outreach, public education, and officer safety and wellness programs of the National Law Enforcement Museum.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "National Law Enforcement Officers Remembrance, Support and Community Outreach Act."
+      "title": "To authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, and for other purposes."
     },
     {
       "note": "",
-      "title": "To authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, and for other purposes."
+      "title": "National Law Enforcement Officers Remembrance, Support and Community Outreach Act."
     }
   ],
   "other_identifiers": [
@@ -1396,7 +1407,8 @@
     ],
     "sponsor_bioguides": [
       "N000026"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1407,6 +1419,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:41Z",
     "text_extraction_latest_update": "2026-12-12T17:58:21.044210Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:41Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

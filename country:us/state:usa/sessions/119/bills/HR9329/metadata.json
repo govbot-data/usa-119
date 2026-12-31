@@ -6,7 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Financial services and investments",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Licensing and registrations",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -204,7 +215,8 @@
     ],
     "sponsor_bioguides": [
       "W000812"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -215,6 +227,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-04T10:16:15Z",
     "text_extraction_latest_update": "2026-12-12T20:37:40.132067Z",
-    "text_extraction_from_logs_update": "2026-09-04T10:16:15Z"
+    "text_extraction_from_logs_update": "2026-09-04T10:16:15Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

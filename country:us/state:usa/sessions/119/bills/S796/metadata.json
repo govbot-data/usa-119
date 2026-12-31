@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Book Minimum Tax Repeal Act </strong></p><p>This bill repeals the corporate alternative minimum tax (CAMT) and makes related modifications to the  general business tax credit.</p><p>Under current law, a 15% CAMT is imposed on a corporation with adjusted financial statement income (also known as book income) exceeding an average of $1 billion for a consecutive three-year period (or an average of $100 million for a U.S. corporation that is part of a foreign parent multinational group if the adjusted financial statement income of such group exceeds an average of $1 billion for a consecutive three-year period). Adjusted financial statement income generally is the net income or loss reported on the corporation\u2019s applicable financial statement for a tax year, with adjustments for specific items.</p><p>The bill repeals the CAMT and modifies a related limit on the amount of general business tax credits allowed for a corporation. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -160,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "B001261"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -171,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T19:29:01.014123Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

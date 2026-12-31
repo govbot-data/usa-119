@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Federal-Indian relations",
+    "Historical and cultural resources",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Indian social and development programs",
+    "Land transfers",
+    "Minority education",
+    "Minority health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Unrecognized Southeast Alaska Native Communities Recognition and Compensation Act</strong></p><p>This bill allows five Alaska Native communities in Southeast Alaska to form urban corporations and receive land entitlements.</p><p>Specifically, the bill allows the Alaska Native residents of each of the Alaska Native villages of Haines, Ketchikan, Petersburg, Tenakee, and Wrangell, Alaska, to organize as Alaska Native urban corporations and to receive certain settlement land.</p><p>The bill directs the Department of the Interior to convey specified land to each urban corporation. Further, Interior must convey the subsurface estate for that land to the regional corporation for Southeast Alaska.</p><p>The land conveyed to each urban corporation must include any U.S. interest in all roads, trails, log transfer facilities, leases, and appurtenances on or related to the land conveyed to the urban corporation.</p><p>The bill also allows each urban corporation to establish a settlement trust to (1) promote the health, education, and welfare of the trust beneficiaries; and (2) preserve the Alaska Native heritage and culture of their communities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -272,7 +288,8 @@
     ],
     "sponsor_bioguides": [
       "B001323"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -283,6 +300,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T18:00:36.931358Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Data collection, sharing, protection",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Technology assessment"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Resources for Evaluating and Documenting AI Models or the READ AI Models Act</strong></p><p>This bill requires the National Institute of Standards and Technology (NIST) to develop a customizable template for information to accompany artificial intelligence (AI) models.</p><p>Specifically, NIST must initiate a pilot program to establish a structured template that may be used to document information about an artificial intelligence model and any associated data, such as the model\u2019s name, the developer, and the cutoff date for the model\u2019s training data. The template must be modular to enable users to adopt and complete various sections to suit their needs and intended audience. NIST must also provide technical guidelines to accompany the template that incorporate consensus-based standards and industry best practices, as appropriate.</p><p>In developing these materials, NIST must collaborate with and conduct periodic outreach to various stakeholders, including private sector entities, international standards organizations, and institutions of higher education.</p><p>NIST must publish and solicit public comment on a draft of the template and guidelines. Within 12 months of the start of the pilot program, NIST must publish the finished products and report to Congress with an assessment of the program.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Resources for Evaluating and Documenting AI Models"
+      "title": "To direct the National Institute of Standards and Technology to develop best practices and technical guidance on artificial intelligence model documentation, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the National Institute of Standards and Technology to develop best practices and technical guidance on artificial intelligence model documentation, and for other purposes."
+      "title": "Resources for Evaluating and Documenting AI Models"
     }
   ],
   "other_identifiers": [
@@ -225,7 +237,8 @@
     ],
     "sponsor_bioguides": [
       "M001238"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -236,6 +249,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:55:28.839402Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

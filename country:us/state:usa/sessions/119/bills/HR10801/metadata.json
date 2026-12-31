@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Congressional oversight",
+    "Department of Education",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Executive agency funding and structure",
+    "Federal preemption",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Higher education",
+    "Income tax deductions",
+    "Income tax exclusion",
+    "Intergovernmental relations",
+    "State and local finance",
+    "State and local government operations",
+    "Student aid and college costs",
+    "Tax treatment of families",
+    "Transfer and inheritance taxes",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -89,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000194"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-15T10:14:39Z",
     "text_extraction_latest_update": "2026-12-12T15:41:54.337164Z",
-    "text_extraction_from_logs_update": "2026-10-15T10:14:39Z"
+    "text_extraction_from_logs_update": "2026-10-15T10:14:39Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

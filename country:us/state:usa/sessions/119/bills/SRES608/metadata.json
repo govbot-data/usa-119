@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Crimes against children",
+    "Criminal procedure and sentencing",
+    "Human trafficking",
+    "Presidents and presidential powers, Vice Presidents",
+    "Sex offenses"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -127,7 +134,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +146,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:07Z",
     "text_extraction_latest_update": "2026-12-12T17:30:46.891731Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:07Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

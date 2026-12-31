@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Computers and information technology",
+    "Congressional oversight",
+    "Department of Veterans Affairs",
+    "Employment and training programs",
+    "Federal officials",
+    "Public contracts and procurement",
+    "Research administration and funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Acquisition Reform and Cost Assessment Act of 2025"
+      "title": "To amend title 38, United States Code, to reorganize the acquisition structure of the Department of Veterans Affairs and to establish the Director of Cost Assessment and Program Evaluation in the Department, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to reorganize the acquisition structure of the Department of Veterans Affairs and to establish the Director of Cost Assessment and Program Evaluation in the Department, and for other purposes."
+      "title": "Acquisition Reform and Cost Assessment Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -129,7 +137,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -140,6 +149,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:13:26.432316Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

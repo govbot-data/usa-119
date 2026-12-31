@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Financial services and investments",
+    "Fraud offenses and financial crimes",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>OFAC Licensure for Investigators Act</strong></p><p>This bill requires the Office of Foreign Assets Control (OFAC) to establish a pilot program to license eligible private sector firms to conduct nominal financial transactions as part of the firm's sanctions-related investigations.</p><p>A firm that receives a license must submit monthly reports to OFAC on activities conducted under the license.</p><p>(OFAC, within the Department of the Treasury, is one of the primary agencies responsible for enforcing economic sanctions. OFAC requires firms to take various actions, such as ensuring that they are not engaging in transactions with entities subject to U.S. sanctions. A firm may also provide voluntary self-disclosures to OFAC with information from a firm's investigation of suspicious activities.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Office of Foreign Assets Control to develop a program under which private sector firms may receive a license to conduct nominal financial transactions in furtherance of the firms' investigations, and for other purposes."
+      "title": "To require the Office of Foreign Assets Control to develop a program under which private sector firms may receive a license to conduct nominal financial transactions in furtherance of the firms\u2019 investigations, and for other purposes."
     },
     {
       "note": "",
-      "title": "To require the Office of Foreign Assets Control to develop a program under which private sector firms may receive a license to conduct nominal financial transactions in furtherance of the firms\u2019 investigations, and for other purposes."
+      "title": "To require the Office of Foreign Assets Control to develop a program under which private sector firms may receive a license to conduct nominal financial transactions in furtherance of the firms' investigations, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -295,7 +305,8 @@
     ],
     "sponsor_bioguides": [
       "B001281"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -306,6 +317,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T19:44:22.453359Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

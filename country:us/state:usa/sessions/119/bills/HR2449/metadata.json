@@ -6,16 +6,34 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Broadcasting, cable, digital technologies",
+    "Computer security and identity theft",
+    "Congressional oversight",
+    "Executive agency funding and structure",
+    "Federal Communications Commission (FCC)",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Public-private cooperation",
+    "State and local government operations",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Future Uses of Technology Upholding Reliable and Enhanced Networks Act or the FUTURE Networks Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to establish a 6G Task Force to report on industry-led efforts to set standards for sixth-generation wireless technology and the possible uses and limitations of such technology, among other topics. The task force must publish and solicit public comment on a draft of the report, and must take such comments into consideration in preparing the final report. &nbsp;</p><p>Members of the task force must include, to the extent practicable, representatives of companies in the communications industry; public interest organizations or academic institutions; and federal, state, tribal, and local governments (with at least one member representing each level of government). Members are to be selected by the chair of the FCC, and generally may not include representatives of entities owned or controlled by, or subject to the influence of, a foreign adversary, or otherwise deemed to pose a threat to U.S. national security.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Future Uses of Technology Upholding Reliable and Enhanced Networks Act"
+      "title": "To direct the Federal Communications Commission to establish a task force to be known as the \"6G Task Force\", and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Federal Communications Commission to establish a task force to be known as the \"6G Task Force\", and for other purposes."
+      "title": "Future Uses of Technology Upholding Reliable and Enhanced Networks Act"
     }
   ],
   "other_identifiers": [
@@ -310,7 +328,8 @@
     ],
     "sponsor_bioguides": [
       "M001163"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -321,6 +340,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:24:37.473416Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

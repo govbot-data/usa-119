@@ -6,16 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Criminal investigation, prosecution, interrogation",
+    "Department of State",
+    "Drug trafficking and controlled substances",
+    "Federal officials",
+    "Foreign property",
+    "Latin America",
+    "Venezuela"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Securing Timely Opportunities for Payment and Maximizing Awards for Detaining Unlawful Regime Officials Act of 2025"
+      "title": "A bill to increase the maximum reward amount for information leading to the arrest and conviction of Nicolas Maduro Moros to $100,000,000, which shall be paid out by the Federal Government from all assets being withheld from Nicolas Maduro Moros, officials of the Maduro regime and their co-conspirators."
     },
     {
       "note": "",
-      "title": "A bill to increase the maximum reward amount for information leading to the arrest and conviction of Nicolas Maduro Moros to $100,000,000, which shall be paid out by the Federal Government from all assets being withheld from Nicolas Maduro Moros, officials of the Maduro regime and their co-conspirators."
+      "title": "Securing Timely Opportunities for Payment and Maximizing Awards for Detaining Unlawful Regime Officials Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -134,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -145,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:48:50.790384Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

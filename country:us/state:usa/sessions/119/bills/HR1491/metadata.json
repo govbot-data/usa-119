@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Fires",
+    "Forests, forestry, trees",
+    "Natural disasters",
+    "Tax administration and collection, taxpayers",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Disaster Related Extension of Deadlines Act</strong></p><p>This bill requires the Internal Revenue Service (IRS) to treat the postponement of the federal tax return deadline due to a federally declared disaster or certain other events as an extension of such deadline for purposes of calculating the limit on a tax refund. The bill also provides that the IRS\u2019s deadline for sending certain notices includes such postponement.</p><p>Under current law, a tax refund claim must be filed within three years of the date that the federal tax return is filed. (Some exceptions apply.) The tax refund amount generally is limited to federal taxes paid within the three years preceding the tax refund claim plus any extension of the federal tax return deadline (lookback period). The postponement of the federal tax return deadline is not an extension for purposes of the&nbsp;lookback period. (Thus, certain tax payments made before the federal tax return is filed may be excluded from the lookback period.)</p><p>Under the bill, a federal tax return deadline postponed due to a federally declared disaster or certain other events must be treated as an extension of such deadline for purposes of the lookback period.</p><p>Under current law, the IRS is required to mail a notice and demand for tax payment within 60 days of an assessment but not before the tax payment due date.&nbsp;</p><p>The bill provides that the tax payment due date includes the postponement of the tax payment deadline due to a federally declared disaster or certain other events.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Disaster Related Extension of Deadlines Act</strong></p><p>This act requires the Internal Revenue Service (IRS) to treat the postponement of the federal tax return deadline due to a federally declared disaster or certain other events as an extension of such deadline for purposes of calculating the limit on a tax refund. The act also provides that the IRS\u2019s deadline for sending certain notices includes such postponement.</p><p>Under current law, a tax refund claim must be filed within three years of the date that the federal tax return is filed. (Some exceptions apply.) The tax refund amount generally is limited to federal taxes paid within the three years preceding the tax refund claim plus any extension of the federal tax return deadline (known as the lookback period). Under the law in effect prior to this act, the postponement of the federal tax return deadline is not an extension for purposes of the&nbsp;lookback period. Thus, under prior law, certain tax payments (e.g., amounts withheld from a paycheck for federal taxes) made before the federal tax return is filed may be outside the lookback period and non-refundable.</p><p>Under the act, a federal tax return deadline postponed due to a federally declared disaster or certain other events must be treated as an extension of such deadline for purposes of the lookback period.</p><p>Further,&nbsp;under current law, the IRS is required to mail a notice and demand for tax payment within 60 days of an assessment but not before the tax payment due date.&nbsp;</p><p>The act provides that the tax payment due date includes the postponement of the tax payment deadline due to a federally declared disaster or certain other events.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -441,7 +456,8 @@
     ],
     "sponsor_bioguides": [
       "M001210"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -452,6 +468,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:01:55.105277Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

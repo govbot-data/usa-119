@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Financial services and investments",
+    "Licensing and registrations",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Accredited Investor Definition Review Act </strong></p><p>This bill revises who may be considered an accredited investor for purposes of participating in private offerings of securities. Certain unregistered securities may only be offered to accredited investors.</p><p>Specifically, the bill allows the Securities and Exchange Commission (SEC) discretion in determining what certifications, designations, or credentials investors must possess for purposes of investor protection, provided that the credentials are at least as broad as the existing regulations&nbsp;and include those professional licenses currently approved by the SEC. Additionally, the SEC must review these credentials every five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -167,7 +178,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -178,6 +190,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T18:23:41.454155Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

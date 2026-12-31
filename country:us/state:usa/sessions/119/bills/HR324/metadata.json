@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>PPP Shell Company Discovery Act</strong></p><p>This bill requires the Internal Revenue Service (IRS) to compile a list of Paycheck Protection Program (PPP) loan recipients whose loans were forgiven under the program.</p><p>Additionally, the IRS must compile (1) a list of such loan recipients who did not withhold payroll taxes in 2019, and (2) a list of loan such recipients for which the aggregate amount of PPP loans exceeded four times the greatest amount of wages paid by the recipient during a calendar month in 2019.</p><p>The IRS must notify the Department of Justice when the lists are complete.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000480"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:38:42.402695Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

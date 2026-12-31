@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Second Chances for Rural Hospitals Act</strong></p><p>This bill allows additional hospitals to qualify as rural emergency hospitals (REHs) under Medicare.</p><p>In 2020, Congress established REHs as a new Medicare provider designation for hospitals in rural areas providing emergency department services, observation care, and other outpatient medical and health services for which the annual per patient average length of stay does not exceed 24 hours. These hospitals must have been open as of December 27, 2020, in order to qualify for the new REH designation.&nbsp;</p><p>The bill allows hospitals that were open between January 1, 2014, and December 26, 2020, to also qualify for the REH designation, and it provides for a specific payment structure for these hospitals. The bill's changes take effect beginning in 2027.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "A000375"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T18:35:49.958661Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

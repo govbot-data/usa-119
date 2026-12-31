@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Self-Initiation Trade Enforcement Act of 2026</strong></p><p>This bill establishes within the Department of Commerce a task force to identify and recommend actions related to potential countervailable subsidies, dumping, and circumvention.</p><p>Dumping and countervailable subsidies are unfair trade practices that cause (or threaten to cause) material injury to U.S. industries by importing products (1) that are sold or are likely to be sold in the U.S market at less than fair value (dumping), or (2) with the assistance of subsidies from a foreign government or public entity (countervailable subsidies).</p><p>Specifically, the task force shall identify (1) potential countervailable subsidies and dumping that may be causing (or threatening to cause) material injury to an industry in the United States, and (2) potential circumvention of existing antidumping or countervailing duty orders. The task force must make recommendations with respect to initiating antidumping or countervailing duty investigations and circumvention inquiries.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:18:59.289537Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

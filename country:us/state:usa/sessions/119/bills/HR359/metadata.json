@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Energy research",
+    "Research administration and funding",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cost-Share Accountability Act of 2025</strong></p><p>This bill requires the Department of Energy (DOE) to report on the use of its authority to reduce or eliminate the nonfederal&nbsp;cost-sharing requirements for federally-funded projects regarding research, development, demonstration, and commercial application activities under the Energy Policy Act of 2005. DOE must submit a report within 120 days of the enactment of this bill and at least quarterly thereafter.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -229,7 +239,8 @@
     ],
     "sponsor_bioguides": [
       "O000019"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +251,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:21:11.469271Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

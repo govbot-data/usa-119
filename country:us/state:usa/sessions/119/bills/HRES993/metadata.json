@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns Iran\u2019s use of military force to suppress civilian protestors and commends the Iranian people in their fight for a democratic Iran. The resolution calls for Iran to cease all threats, intimidation, and violence against peaceful protesters and urges expansion of unrestricted internet access and lines of communication. Lastly, the resolution urges the United States to coordinate with its allies to consider and implement measures to prevent further violence against protesters.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -1018,7 +1023,8 @@
     ],
     "sponsor_bioguides": [
       "A000381"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1029,6 +1035,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T18:44:06.260271Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

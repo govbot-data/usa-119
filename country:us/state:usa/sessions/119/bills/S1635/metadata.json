@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Appraisal Industry Improvement Act</strong></p><p>This bill revises the eligibility criteria for real estate appraisers who are authorized to perform appraisals for federally related mortgage loans.</p><p>As background, the Federal Financial Institutions Examination Council\u2019s Appraisal Subcommittee oversees state licensing and certification of appraisers and maintains a registry of appraisers&nbsp;who are eligible to perform federally related appraisals\u2014those tied to mortgages involving federally insured banks,&nbsp;federally backed programs (e.g., programs administered by the Federal Housing Administration),  or government sponsored enterprises (e.g., Fannie Mae).</p><p>The bill</p><ul><li>allows federal employees who are state certified or licensed as an appraiser to perform federally related appraisals in states and territories other than the state or territory in which they are certified or licensed,</li><li>requires appraisers to meet competency requirements established in the Uniform Standards of Professional Appraisal Practice, and</li><li>prohibits an appraiser who is only certified by a nationally recognized professional appraisal organization from performing federally related appraisals.&nbsp;</li></ul><p>The bill also establishes requirements for qualifying education for these appraisers.</p><p>The bill expands the national registry of state certified and licensed appraisers to include credentialed trainees. The bill also allows state certified appraisers to use the assistance of a credentialed trainee or an unlicensed trainee.</p><p>Finally, under the bill, the subcommittee (1) must make grants to state certifying and licensing agencies for the purpose of addressing appraiser workforce needs, and (2) may&nbsp;decrease certain&nbsp;fees for appraisal management companies if the subcommittee determines that the fees result in adverse consequences or are not appropriately tailored.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "C001096"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:04:55.294833Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

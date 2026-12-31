@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Cancer",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Health care costs and insurance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Esophageal Cancer Awareness Act</strong></p><p>This bill requires the Government Accountability Office to report to Congress on (1) the impact of esophageal cancer-related health care spending under the Federal Employees Health Benefits Program (FEHBP) for federal employees and retirees diagnosed with esophageal cancer, and (2) how often FEHBP participants with a high risk of esophageal cancer undergo screenings according to established guidelines.&nbsp;</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Gerald E. Connolly Esophageal Cancer Awareness Act&nbsp;of 2025</strong></p><p>This act&nbsp;requires the Government Accountability Office to report to Congress on (1) the impact of esophageal cancer-related health care spending under the Federal Employees Health Benefits Program (FEHBP) for federal employees and retirees diagnosed with esophageal cancer, and (2) how often FEHBP participants with a high risk of esophageal cancer undergo screenings according to established guidelines.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -370,7 +384,8 @@
     ],
     "sponsor_bioguides": [
       "C001078"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -381,6 +396,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T15:32:03.380192Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

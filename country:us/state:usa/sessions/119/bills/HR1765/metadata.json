@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "International organizations and cooperation",
+    "Public-private cooperation",
+    "Technology assessment",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting United States Wireless Leadership Act of 2025</strong></p><p>This bill requires the National Telecommunications and Information Administration (NTIA) to encourage companies and other relevant stakeholders to participate in organizations that set standards for wireless communications networks and equipment. NTIA must also offer technical assistance to facilitate such participation.&nbsp;</p><p>NTIA may not encourage or facilitate participation by companies and stakeholders determined to pose a threat to U.S. national security.&nbsp;</p><p></p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -320,7 +331,8 @@
     ],
     "sponsor_bioguides": [
       "K000398"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -331,6 +343,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T16:07:06.887363Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

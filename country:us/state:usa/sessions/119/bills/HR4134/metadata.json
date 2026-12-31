@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Flood Resiliency and Land Stewardship Act</strong></p><p>This bill amends the purpose of the Regional Conservation Partnership Program (RCPP) of the Department of Agriculture (USDA) to include the prevention and mitigation of the effects of flooding and drought and the improvement or expansion of flood resiliency. </p><p>Under the&nbsp;RCPP, USDA enters into agreements with eligible partners to deliver conservation projects in specific geographical areas. Within an RCPP project, producers enter into contracts and agreements with USDA to carry out eligible conservation activities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "H001091"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T18:33:15.092779Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

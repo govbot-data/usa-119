@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Energy revenues and royalties",
+    "Intergovernmental relations",
+    "Mining",
+    "Oil and gas",
+    "State and local finance"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -103,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001242"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:17Z",
     "text_extraction_latest_update": "2026-12-12T15:34:16.322336Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:17Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:17Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

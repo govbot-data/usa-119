@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Climate change and greenhouse gases",
+    "Congressional oversight",
+    "Electric power generation and transmission",
+    "Environmental Protection Agency (EPA)",
+    "Indiana"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution nullifies the&nbsp;Environmental Protection Agency interim final rule titled&nbsp;<em>Emissions Budget and Allowance Allocations for Indiana Under the Revised Cross-State Air Pollution Rule Update</em> published on May 20, 2025 (<a href=\"https://www.federalregister.gov/documents/2025/05/20/2025-08964/emissions-budget-and-allowance-allocations-for-indiana-under-the-revised-cross-state-air-pollution\">90 <em>Federal Register</em>&nbsp;21423</a>).</p><p>The interim final rule increases the permissible nitrogen oxides (NO<sub>X</sub>) emissions from Indiana electricity generating units (EGUs) from May through September during&nbsp;2024 and subsequent years.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -127,7 +139,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000802"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -138,6 +151,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:43:01.363160Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

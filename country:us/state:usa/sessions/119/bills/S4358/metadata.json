@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Survival Aid For Emergencies through Medicare Act or the SAFE through Medicare Act</strong></p><p>This bill provides for Medicare coverage of medically necessary services for beneficiaries who are determined to be medically at-risk during a climate or manmade disaster (i.e., home resiliency services), such as heat pumps, batteries for medical equipment, and energy efficient storage for medical supplies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Survival Aid For Emergencies through Medicare Act"
+      "title": "A bill to amend title XVIII of the Social Security Act to provide coverage of medically necessary home resiliency services under Medicare."
     },
     {
       "note": "",
-      "title": "A bill to amend title XVIII of the Social Security Act to provide coverage of medically necessary home resiliency services under Medicare."
+      "title": "Survival Aid For Emergencies through Medicare Act"
     }
   ],
   "other_identifiers": [
@@ -107,7 +112,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -118,6 +124,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T18:16:17.902935Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

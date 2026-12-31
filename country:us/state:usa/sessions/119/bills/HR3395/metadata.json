@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Congressional oversight",
+    "Financial services and investments",
+    "Government studies and investigations",
+    "Securities",
+    "Small business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Middle Market IPO Cost Act </strong></p><p>This bill requires the Government Accountability Office to study and report on the costs encountered by small- and medium-sized companies when undertaking initial public offerings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -290,7 +302,8 @@
     ],
     "sponsor_bioguides": [
       "H001047"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -301,6 +314,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T15:48:01.726636Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

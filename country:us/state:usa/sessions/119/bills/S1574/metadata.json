@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Evidence and witnesses",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Tribal Access to Electronic Evidence Act</strong></p><p>This bill allows tribal courts to execute warrants for electronic material.</p><p>The Stored Communications Act (SCA) generally prohibits&nbsp;providers of electronic communication services (e.g., cell phone providers, email providers, or social media platforms) and remote computing services (e.g., cloud computing providers) from&nbsp;knowingly disclosing stored electronic communications or records (e.g., emails) or information pertaining to customers or subscribers. However, the SCA authorizes governmental entities to compel service providers to disclose electronic communication information through a court-issued warrant, a court order, or an administrative subpoena.</p><p>This bill&nbsp;gives tribal courts the same authority as other governmental entities (e.g., state courts) to compel service providers to disclose stored electronic communication information through court-issued warrants, court orders, or administrative subpoenas.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -236,7 +244,8 @@
     ],
     "sponsor_bioguides": [
       "C001113"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -247,6 +256,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:17Z",
     "text_extraction_latest_update": "2026-12-12T16:33:14.493632Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

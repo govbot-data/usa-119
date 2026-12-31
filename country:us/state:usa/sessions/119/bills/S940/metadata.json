@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Transparency in Banking Act</strong></p><p>This bill requires the Board of Governors of the Federal Reserve System, the Federal Reserve Bank of New York, the Office of the Comptroller of the Currency, and the Federal Deposit Insurance Corporation to jointly publish an annual report on their planned participation in the Basel Committee on Bank Supervision. The report must include their goals in attending the committee meeting. The committee is comprised of different national banking supervisory authorities and sets non-binding standards for capital, liquidity, and funding.&nbsp; &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -93,7 +98,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +110,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:35:39.125145Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

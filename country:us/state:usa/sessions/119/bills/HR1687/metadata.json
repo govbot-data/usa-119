@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Electric power generation and transmission",
+    "Land transfers",
+    "Mining"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Committing Leases for Energy Access Now Act or the CLEAN Act</strong></p><p>This bill directs the Department of the Interior to increase the frequency of lease sales for developing and utilizing geothermal energy on federal land.</p><p>Specifically, Interior must hold lease sales at least once a year (rather than two years) in states with pending nominations of federal land to be leased for geothermal energy development.</p><p>In conducting such lease sales,&nbsp;Interior must offer all of the pending nominated parcels eligible for geothermal development and utilization under the resource management plan in effect for the state.</p><p>If a lease sale is canceled or delayed, Interior must conduct a replacement sale during the same year.</p><p>Finally, the bill establishes deadlines for Interior to respond to applications for geothermal drilling permits.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -352,7 +362,8 @@
     ],
     "sponsor_bioguides": [
       "F000469"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -363,6 +374,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:37:30.415835Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

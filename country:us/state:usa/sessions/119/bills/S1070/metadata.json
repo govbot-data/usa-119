@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Community life and organization",
+    "Congressional oversight",
+    "Education programs funding",
+    "Educational guidance",
+    "Science and engineering education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>National STEM Week Act</strong></p><p>This bill&nbsp;requires the National Science and Technology Council's&nbsp;Committee on STEM to designate a week each calendar year as National STEM Week. (STEM refers to science, technology, engineering, and mathematics.)</p><p>During this established week, the committee must encourage educational institutions (i.e., elementary schools, secondary schools, and institutions of higher education) to participate in the week and also encourage families of students&nbsp;attending these educational institutions to participate in STEM activities. Additionally, the committee must encourage STEM industries to (1) engage with students enrolled in educational institutions by providing mentorship programs, site visits, and guest lectures; and (2) support STEM education initiatives at these educational institutions through funding, resources, and expertise.</p><p>The committee must annually report to Congress on the activities conducted during the established week.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -240,7 +251,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +263,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:34:13.451005Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional leadership",
+    "Historical and cultural resources",
+    "U.S. Capitol",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Semiquincentennial Congressional Time Capsule Act</strong></p><p>This bill requires the Architect of the Capitol to create a congressional time capsule in honor of the 250<sup>th</sup> anniversary of the Declaration of Independence to be buried on the west lawn of the Capitol on or before July 4, 2026. Congressional leadership will determine the contents of the time capsule, and the time capsule shall be sealed until July 4, 2276.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -444,7 +454,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -455,6 +466,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T19:54:04.724037Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

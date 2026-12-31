@@ -6,8 +6,30 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Assault and harassment offenses",
+    "Business records",
+    "Department of Labor",
+    "Emergency medical services and trauma care",
+    "Employment discrimination and employee rights",
+    "Firearms and explosives",
+    "Government information and archives",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Home and outpatient care",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicare",
+    "Social work, volunteer service, charitable organizations",
+    "Violent crime",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Workplace Violence Prevention for Health Care and Social Service Workers Act</strong></p><p>This bill requires the Department of Labor to address workplace violence in health care, social service, and similar sectors.</p><p>Specifically, Labor must issue an occupational safety and health standard that requires certain employers to take actions to protect workers and other personnel from workplace violence. The standard applies to employers in the health care sector, in the social service sector, and in sectors that conduct activities similar to those in the health care and social service sectors. Among other elements, the standard must require each employer to (1) develop a workplace violence prevention plan, (2) promptly investigate incidents of workplace violence, and (3) provide relevant training and education to employees.&nbsp;</p><p>The bill requires certain hospitals and skilled nursing facilities to comply with this standard as a condition of Medicare participation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1336,7 +1358,8 @@
     ],
     "sponsor_bioguides": [
       "C001069"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1347,6 +1370,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:27:16.044237Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

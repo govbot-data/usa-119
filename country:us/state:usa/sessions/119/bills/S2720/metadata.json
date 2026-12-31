@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disability assistance",
+    "Government information and archives",
+    "Higher education",
+    "Homelessness and emergency shelter",
+    "Housing and community development funding",
+    "Housing supply and affordability",
+    "Low- and moderate-income housing",
+    "Religion",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -144,7 +154,8 @@
     ],
     "sponsor_bioguides": [
       "W000805"
-    ]
+    ],
+    "policy_area": "Housing and Community Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +166,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T20:11:25.626740Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

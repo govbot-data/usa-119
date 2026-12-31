@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Education programs funding",
+    "Elementary and secondary education",
+    "Special education"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Keep Our Promise to America's Children and Teachers Act or the Keep Our PACT Act </strong></p><p>This bill provides funding through FY2035 for grant programs operated by local educational agencies to provide supplementary educational and related services to low-achieving students and other students who attend elementary and secondary schools with relatively high concentrations of students from low-income families. Additionally, the bill permanently reauthorizes the grant program to assist states and outlying areas in providing special education and related services to children with disabilities.</p><p>The amounts provided by the bill are designated as an emergency requirement for the purposes of Pay-As-You-Go (PAYGO) rules and other budget enforcement procedures.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require full funding of part A of title I of the Elementary and Secondary Education Act of 1965 and the Individuals with Disabilities Education Act."
+      "title": "Keep Our Promise to America\u2019s Children and Teachers Act"
     },
     {
       "note": "",
-      "title": "Keep Our Promise to America\u2019s Children and Teachers Act"
+      "title": "To require full funding of part A of title I of the Elementary and Secondary Education Act of 1965 and the Individuals with Disabilities Education Act."
     }
   ],
   "other_identifiers": [
@@ -362,7 +372,8 @@
     ],
     "sponsor_bioguides": [
       "L000590"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -373,6 +384,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T19:28:57.518442Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

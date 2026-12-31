@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Fires",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Land use and conservation",
+    "Parks, recreation areas, trails",
+    "Pest management",
+    "Virginia",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Shenandoah Mountain Act</strong></p><p>This bill establishes the Shenandoah Mountain National Scenic Area, consisting of approximately 92,562 acres of National Forest System land in Virginia in the George Washington&nbsp;and Jefferson National Forest.</p><p>The bill designates specified lands in the forest&nbsp;as wilderness and as components of the National Wilderness Preservation System, including approximately (1)&nbsp;5,088 acres as the&nbsp;Skidmore Fork Wilderness, (2)&nbsp;3,568 acres as the&nbsp;Lynn Hollow Wilderness, (3)&nbsp;12,461 acres as the&nbsp;Little River Wilderness, and (4)&nbsp;5,779 acres as the&nbsp;Beech Lick Knob Wilderness. It also incorporates approximately 6,961 acres&nbsp;into the Ramseys Draft Wilderness.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -217,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:56Z",
     "text_extraction_latest_update": "2026-12-18T11:58:40.957117Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:56Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:56Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

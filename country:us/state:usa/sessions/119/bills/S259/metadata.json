@@ -6,8 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Asia",
+    "Caribbean area",
+    "China",
+    "Corporate finance and management",
+    "Cuba",
+    "Foreign and international corporations",
+    "Government information and archives",
+    "Iran",
+    "Latin America",
+    "Licensing and registrations",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "Venezuela"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Foreign Adversary Communications Transparency Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to annually publish a list of entities that hold a license or other authorization granted by the FCC and have ties to specified foreign countries.</p><p>With respect to entities holding cable landing licenses (for the placement and operation of submarine communications cables) or other licenses granted via competitive auction, the FCC must publish a list of all such entities (1) in which a covered entity holds a specified voting or equity interest, or (2) that have been determined by a national security agency to be subject to the control of a covered entity.&nbsp;</p><p>With respect to entities holding all other categories of FCC licenses or other&nbsp;authorizations, the FCC must first issue rules facilitating the collection of information on such licensees\u2019 ownership structure. After that information is obtained, the FCC must add to the published list any such entity in which a covered entity holds a specified voting or equity interest.&nbsp;</p><p>Under the bill, a <em>covered entity</em> is defined as an entity organized in China, Iran, North Korea, or Russia; a subsidiary of such an entity; or the government of China, Iran, North Korea, or Russia.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -263,7 +283,8 @@
     ],
     "sponsor_bioguides": [
       "F000463"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -274,6 +295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:58:06.257701Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bankruptcy",
+    "Financial services and investments",
+    "Specialized courts",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Bankruptcy Administration Improvement Act of 2025</strong></p><p>This bill makes several changes to the administration of bankruptcy cases, particularly by increasing certain fees, extending the sunset date of various fees, and extending the term of specified bankruptcy judgeships.</p><p>The bill increases the fees paid to the trustee in Chapter 7 (liquidation) cases.</p><p>The bill extends for an additional five years the fees paid quarterly to the U.S. trustee in Chapter 11 (reorganization) cases. The bill also increases the fee percentage for cases with large disbursements, subject to limitations.&nbsp;</p><p>Finally, temporary bankruptcy judgeships in various districts are extended for an additional five years.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Bankruptcy Administration Improvement Act of 2025</strong></p><p>This act makes several changes to the administration of bankruptcy cases, particularly by increasing amounts received by certain&nbsp;trustees, extending the sunset date of various fees, and extending the term of specified bankruptcy judgeships.</p><p>(Sec. 3) The act increases the amounts paid out of fees to the trustee in Chapter 7 (liquidation) cases.</p><p>(Sec. 4) The act extends for an additional five years the fees paid quarterly to the U.S. trustee in Chapter 11 (reorganization) cases. The act also increases the fee percentage for cases with large disbursements, subject to limitations.&nbsp;</p><p>(Sec. 5) Finally, temporary bankruptcy judgeships in various districts are extended for an additional five years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -332,7 +346,8 @@
     ],
     "sponsor_bioguides": [
       "C001088"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -343,6 +358,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:34:55.730669Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

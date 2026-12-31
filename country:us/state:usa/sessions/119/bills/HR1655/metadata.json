@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Environmental assessment, monitoring, research",
+    "Fires",
+    "Forests, forestry, trees",
+    "Historic sites and heritage areas",
+    "Infrastructure development",
+    "Natural disasters",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Wildfire Communications Resiliency Act</strong></p><p>This bill exempts certain post-wildfire communications infrastructure projects from specified federal environmental and historic preservation review requirements.&nbsp;</p><p>Specifically, the bill exempts from review projects that (1) are to be carried out within five years of the declaration of a wildfire-related major disaster or emergency in a given area; (2) are to be carried out entirely within the area for which the major disaster or emergency was declared; and (3) will replace a communications facility damaged by the major disaster or emergency, or make improvements to a communications&nbsp;facility that are necessary for recovery or to prevent or mitigate a future major disaster or emergency. To qualify under the bill, a major disaster or emergency must have been declared by the President, a state governor, or a tribal chief executive.&nbsp;</p><p>The bill specifies that these projects are not considered <em>major federal actions</em> under the National Environmental Policy Act of 1969 or <em>undertakings</em> under the National Historic Preservation Act, thus exempting such projects from the review procedures required under those acts.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -115,7 +128,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B000668"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +140,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:47:05.639526Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

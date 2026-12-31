@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Alliances",
+    "Asia",
+    "Australia",
+    "Canada",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Japan",
+    "Military operations and strategy",
+    "Military readiness",
+    "New Zealand",
+    "Pacific Ocean",
+    "South Asia",
+    "South Korea",
+    "United Kingdom"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -109,7 +125,8 @@
     ],
     "sponsor_bioguides": [
       "M001213"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +137,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:40:46.528820Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

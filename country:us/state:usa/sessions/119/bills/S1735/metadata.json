@@ -6,7 +6,11 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Government information and archives",
+    "Internet, web applications, social media",
+    "Licensing and registrations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -187,7 +191,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +203,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:17Z",
     "text_extraction_latest_update": "2026-12-12T17:16:32.339566Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:17Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:17Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

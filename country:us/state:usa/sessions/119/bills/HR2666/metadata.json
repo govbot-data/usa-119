@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>CBO Scoring Accountability Act</strong></p><p>This bill requires the Congressional Budget Office (CBO) to provide additional cost&nbsp;estimates and reports regarding&nbsp;major legislation that has been enacted into law.</p><p>Under the bill, <em>major legislation</em> is any bill or joint resolution that would be projected to result in outlays of mandatory spending or receipts of federal revenue equal to or greater than 0.25% of the current projected gross domestic product of the United States for that year.</p><p>For the first 10 years after&nbsp;major legislation has been enacted into law, the bill requires CBO to annually prepare and make publicly available an analysis of the results of carrying out the provisions of the legislation. The analysis must include</p><ul><li>an estimate of the costs and the change in federal revenue as a result of the legislation,</li><li>a comparison of the current and previous estimates of the costs and change in revenue, and</li><li>any applicable updates to the estimates.</li></ul><p>The bill also requires CBO to submit reports to Congress that explain any discrepancy between the actual and estimated costs and change in revenue that is greater than or equal to 10%.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -288,7 +293,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -299,6 +305,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:49:12.114684Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Correctional facilities and imprisonment",
+    "Criminal procedure and sentencing",
+    "Presidents and presidential powers, Vice Presidents",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution condemns the&nbsp;commutation of the death sentence of Marvin Charles Gabrion II by President Biden.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -82,7 +92,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001095"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:01:31.844474Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong> District of Columbia Government Title Equality Act</strong></p><p>This bill amends the District of Columbia (DC) Home Rule Act to change the titles of DC elected&nbsp;officials and offices so that the titles correspond to terms used by state governments. Under the bill, the Office of the Mayor becomes the Office of the Governor, the Council becomes the Legislative Assembly, and the Chairman of the Council becomes the Speaker of the Legislative Assembly.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "N000147"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T15:50:58.095202Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

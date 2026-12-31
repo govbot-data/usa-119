@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business records",
+    "Personnel records",
+    "Right of privacy",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Taxpayer Notification and Privacy Act</strong></p><p>This bill expands the Internal Revenue Service (IRS) notice requirements for contacting a third party (e.g., employer or bank) for information related to a taxpayer\u2019s federal tax liability and the rights of&nbsp;the&nbsp;taxpayer in such situation. (Conditions and exceptions apply.)</p><p>Currently, the IRS must notify a taxpayer at least 45 days in advance of a time period during which the IRS intends to contact a third party for information related to the taxpayer\u2019s tax liability but is not required to specify what information is being sought.</p><p>The bill requires the IRS to specify in a notice to a taxpayer each item of information sought from a third party when (1) the IRS has not previously requested such information from the taxpayer, and (2) the taxpayer can reasonably provide such information. This requirement does&nbsp;not apply&nbsp;if the IRS determines such third-party information is necessary.</p><p>Further, under the bill, a taxpayer is allowed no less than 45 days (or more if requested by the taxpayer and deemed reasonable) to respond before the IRS contacts such third party.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -287,7 +297,8 @@
     ],
     "sponsor_bioguides": [
       "S001214"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -298,6 +309,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:37:34.204172Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

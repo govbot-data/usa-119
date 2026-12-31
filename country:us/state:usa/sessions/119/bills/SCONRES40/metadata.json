@@ -6,8 +6,33 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Budget deficits and national debt",
+    "Budget process",
+    "Congressional committees",
+    "Disability assistance",
+    "Disaster relief and insurance",
+    "Employee hiring",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Fraud offenses and financial crimes",
+    "Health care costs and insurance",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Postal service",
+    "Senate",
+    "Social Security Administration",
+    "Social security and elderly assistance",
+    "U.S. Postal Service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This concurrent resolution establishes the congressional budget for the federal government for FY2027 and sets forth budgetary levels for FY2028-FY2036.</p><p>The resolution recommends levels and amounts for FY2027-FY2036 for</p><ul><li>federal revenues,</li><li>new budget authority,</li><li>budget outlays,</li><li>deficits,</li><li>public debt,</li><li>debt held by the public, and</li><li>the major functional categories of spending.</li></ul><p>It also recommends levels and amounts for Social Security and U.S. Postal Service (USPS) discretionary administrative expenses for the purpose of budget enforcement in the Senate.&nbsp;</p><p>Finally, the resolution sets forth budget enforcement procedures that address issues such as</p><ul><li>adjustments to committee allocations and other budgetary levels;</li><li>the budgetary treatment of discretionary administrative expenses for the Social Security Administration and the USPS;</li><li>emergency spending requirements in the House; and</li><li>additional adjustments in the House for disaster relief, wildfire suppression, health care fraud and abuse control, continuing disability reviews and&nbsp;redeterminations, and reemployment services and eligibility assessments.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -121,7 +146,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "P000603"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +158,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:05Z",
     "text_extraction_latest_update": "2026-12-12T15:33:09.063815Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:05Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

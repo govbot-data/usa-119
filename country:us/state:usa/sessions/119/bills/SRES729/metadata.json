@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional tributes",
+    "Geography and mapping",
+    "Louisiana",
+    "Mississippi River",
+    "Missouri",
+    "U.S. history"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -82,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S001227"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -93,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T17:15:06.541591Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Motor carriers",
+    "North Carolina",
+    "Racial and ethnic relations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Sarah Keys Evans Congressional Gold Medal Act</b></p> <p>This bill provides for the award of a Congressional Gold Medal to Sarah Keys Evans in recognition of her achievements relating to the desegregation of passengers on interstate buses in the 1950s.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -153,7 +163,8 @@
     ],
     "sponsor_bioguides": [
       "D000230"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +175,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:59Z",
     "text_extraction_latest_update": "2026-12-12T15:33:54.606946Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:59Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Forests, forestry, trees",
+    "Hazardous wastes and toxic substances",
+    "Roads and highways",
+    "Watersheds"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -151,7 +156,8 @@
     ],
     "sponsor_bioguides": [
       "H001096"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -162,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-20T06:04:17Z",
     "text_extraction_latest_update": "2026-12-12T18:17:00.673235Z",
-    "text_extraction_from_logs_update": "2026-08-20T06:04:17Z"
+    "text_extraction_from_logs_update": "2026-08-20T06:04:17Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

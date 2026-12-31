@@ -6,16 +6,45 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Accounting and auditing",
+    "Advisory bodies",
+    "Asia",
+    "China",
+    "Civil actions and liability",
+    "Commodities markets",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Energy revenues and royalties",
+    "Energy storage, supplies, demand",
+    "Environmental assessment, monitoring, research",
+    "Government corporations and government-sponsored enterprises",
+    "Government employee pay, benefits, personnel management",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Labor standards",
+    "Metals",
+    "Mining",
+    "Performance measurement",
+    "Pollution liability",
+    "Public contracts and procurement",
+    "Public-private cooperation",
+    "Retail and wholesale trades",
+    "Strategic materials and reserves",
+    "Supply chain",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a Strategic Resilience Reserve of the United States, and for other purposes."
+      "title": "Securing Essential and Critical U.S. Resources and Elements Minerals Act of 2026"
     },
     {
       "note": "",
-      "title": "Securing Essential and Critical U.S. Resources and Elements Minerals Act of 2026"
+      "title": "To establish a Strategic Resilience Reserve of the United States, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -174,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "W000804"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -185,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T19:01:08.931129Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

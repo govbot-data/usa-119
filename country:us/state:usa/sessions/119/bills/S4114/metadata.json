@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Student Protection and Success Act </strong></p><p>This bill establishes certain consequences for institutions of higher education (IHEs) that have low student loan repayment rates or high student loan balances among their students.</p><p>Specifically, the bill makes an IHE ineligible for federal student financial aid programs for three fiscal years if only 15% or less of its students are able to start repaying the principal of their loans by specified deadlines.</p><p>Additionally, the bill creates a grant program through which&nbsp;the Department of Education must award grants to eligible IHEs (i.e.,&nbsp;IHEs with a student loan repayment rate above 25%) that have a strong record of supporting low- and moderate-income students. The bill funds the grants by requiring IHEs with certain nonrepayment loan balances to make risk-sharing payments. Grants may be used to increase college access and success for the students using investments and practices such as awarding additional need-based financial aid, enhancing academic and student support services, and establishing or expanding accelerated learning opportunities.</p><p>The bill also requires the National Center for Education Statistics to collect information on student service expenditures, student service resources, and recruitment and marketing expenditures.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:17Z",
     "text_extraction_latest_update": "2026-12-12T17:31:08.233486Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

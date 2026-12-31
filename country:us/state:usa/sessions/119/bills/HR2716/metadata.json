@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Disability assistance",
+    "Intergovernmental relations",
+    "Social security and elderly assistance"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Ending Improper Payments to Deceased People Act</strong></p><p>This bill permanently allows the Department of the Treasury to access certain death records maintained by the Social Security Administration (SSA) in order to facilitate the identification&nbsp;and prevention of improper payments (e.g., payments&nbsp;to deceased individuals).&nbsp;</p><p>Current law requires the SSA to share its Death Master File with the Do Not Pay system maintained by Treasury for three years.&nbsp;The bill makes this requirement permanent.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -181,7 +190,8 @@
     ],
     "sponsor_bioguides": [
       "H001077"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -192,6 +202,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T17:29:59.607480Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

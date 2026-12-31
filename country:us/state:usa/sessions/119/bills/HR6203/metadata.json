@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>United States Cadet Nurse Corps Service Recognition Act of 2025</strong></p><p>This bill recognizes service as a member of the U.S. Cadet Nurse Corps between July 1, 1943, and December 31, 1948, as active duty service. The active duty designation entitles qualifying individuals to certain benefits afforded to veterans, such as burial benefits (not including interment or inurnment at Arlington National Cemetery) and honorary veteran status.</p><p>Under the bill, the Department of Defense (DOD) must issue individuals who served in the corps during the specified period a discharge from their service under honorable conditions if such a discharge is warranted based on the duration and nature of the service.</p><p>Such individuals are not entitled to Department of Veterans Affairs benefits aside from those related to burials and memorials.</p><p>The bill also authorizes DOD to produce a service medal or other commendation, memorial plaque, or grave marker to honor the individuals.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -205,7 +210,8 @@
     ],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -216,6 +222,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:24:04.240144Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

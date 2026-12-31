@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Accounting and auditing",
+    "Administrative law and regulatory procedures",
+    "Business records",
+    "Government information and archives",
+    "Licensing and registrations",
+    "Securities",
+    "Securities and Exchange Commission (SEC)"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Greenlighting Growth Act</strong></p><p>This bill limits the financial information an emerging growth company (EGC) must submit to the Securities and Exchange Commission. An EGC is a type of issuer that qualifies for reduced disclosures after its initial public offering (IPO) if its annual gross revenues are below a specific dollar amount. For example, an EGC must currently provide two years of financial statements after its IPO, rather than the three required for other companies.&nbsp;</p><p>Under the bill, an emerging growth company is not required to present certain financial statements from acquired companies. This applies to statements from the time period prior to the earliest audited period presented in connection with the EGC\u2019s IPO. In addition, the bill provides that no issuer that was formerly an EGC is required to present financial statements older than its earliest audit performed in connection with its IPO.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -276,7 +289,8 @@
     ],
     "sponsor_bioguides": [
       "H001099"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -287,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T17:32:35.127904Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

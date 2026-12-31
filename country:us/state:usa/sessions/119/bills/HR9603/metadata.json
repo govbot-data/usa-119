@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Area studies and international education",
+    "Cultural exchanges and relations",
+    "Department of Education",
+    "Department of State",
+    "Executive agency funding and structure",
+    "Higher education",
+    "International exchange and broadcasting",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Less Bureaucracy, Better International Education Oversight Act</strong></p><p>This bill transfers specified functions relating to international and foreign language studies programs from the Department of Education (ED) to the Department of State.</p><p>Specifically, the bill transfers to the State Department all the functions and authorities exercised by ED before the bill's effective date related to international education programs in higher education (e.g., programs including National Resource Centers, Foreign Language and Area Studies Fellowships, and International Research and Studies) and the&nbsp;Fulbright-Hays Program. (On November 18, 2025, ED announced an interagency agreement with the State Department for the State Department to manage competitions, provide technical assistance, and integrate ED's programs with the State Department's existing programs, while ED must maintain its statutory responsibilities and program&nbsp;oversight.)</p><p>The bill also repeals the Institute for International Public Policy.</p><p>Additionally, the bill transfers to the State Department all personnel and appropriations related to the functions that are transferred under this bill.</p><p>The bill outlines the authority of the Office of Management and Budget (OMB) related to the functions that are transferred under this bill, including that OMB must ensure that this bill does not create a net increase in full-time equivalent employees at the State Department or ED. Further, OMB must certify compliance with the bill to specified congressional&nbsp;committees.</p><p>The transfer of these functions does not affect any suits, proceedings, or applications for benefits, services, licenses, permits, certificates, or financial assistance that are pending on the date of this bill's effective date.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -115,7 +129,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000795"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:39:24.299888Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

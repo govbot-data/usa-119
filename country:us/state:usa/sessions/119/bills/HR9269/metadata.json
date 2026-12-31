@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government buildings, facilities, and property",
+    "Government studies and investigations",
+    "Historic sites and heritage areas",
+    "Parks, recreation areas, trails",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Renewing the African American Civil Rights Network Act</strong></p><p>This bill reauthorizes for seven years the African American Civil Rights Network. The network is a National Park Service (NPS) program that designates historical sites and educational resources that are connected to the African American civil rights movement. The program expired on January 8, 2025.</p><p>Locations, facilities, and resources included in the network are eligible to use the network logo and receive technical support from the NPS.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -392,7 +405,8 @@
     ],
     "sponsor_bioguides": [
       "C000537"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -403,6 +417,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:21Z",
     "text_extraction_latest_update": "2026-12-12T17:10:34.505288Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

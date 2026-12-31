@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alaska Natives and Hawaiians",
+    "Congressional tributes",
+    "Federal-Indian relations",
+    "Indian social and development programs",
+    "Racial and ethnic relations",
+    "Women's rights"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution celebrates the successes of American Indian, Alaska Native, and Native Hawaiian women and the contributions they have made in the United States. The resolution also recognizes the importance of providing for the safety and upholding the interests of these women.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -440,7 +452,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -451,6 +464,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T19:43:34.169324Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Texas",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Jocelyn Nungaray National Wildlife Refuge Act</strong></p><p>This bill renames the Anahuac National Wildlife Refuge located in Anahuac, Texas, as the Jocelyn Nungaray National Wildlife Refuge.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>Jocelyn Nungaray National Wildlife Refuge Act</strong></p><p>This act renames the Anahuac National Wildlife Refuge located in Anahuac, Texas, as the Jocelyn Nungaray National Wildlife Refuge.</p><p>The act provides statutory authority for <a href=\"https://www.federalregister.gov/documents/2025/03/10/2025-03869/honoring-jocelyn-nungaray\">Executive Order 14229</a>, which also renamed&nbsp;the refuge as the Jocelyn Nungaray National Wildlife Refuge.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -349,7 +362,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -360,6 +374,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T20:31:06.968486Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

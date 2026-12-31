@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Animal Violence Exposes Real Threat of Future Violence Act of 2026 or the AVERT Future Violence Act of 2026</strong></p><p>This bill directs the National Institute of Justice (NIJ) within the Department of Justice (DOJ) to study the factors that contribute to acts of animal cruelty and analyze&nbsp;acts of animal cruelty as a predictor of future violence against humans.</p><p>Additionally, the bill requires the NIJ to make legislative and regulatory policy recommendations to Congress to address the risk factors and develop effective interventions and diversion strategies at the federal, state, and local levels.</p><p>Finally,&nbsp;the bill authorizes DOJ to establish a grant program to support the development and strengthening of detection strategies and&nbsp;early intervention or diversion resources to stop acts of animal cruelty and rehabilitate offenders.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "A bill to direct the Attorney General to conduct a study on animal cruelty, and for other purposes."
+      "title": "Animal Violence Exposes Real Threat of Future Violence Act of 2026"
     },
     {
       "note": "",
-      "title": "Animal Violence Exposes Real Threat of Future Violence Act of 2026"
+      "title": "A bill to direct the Attorney General to conduct a study on animal cruelty, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -136,7 +141,8 @@
     ],
     "sponsor_bioguides": [
       "P000595"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -147,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T15:32:21.892503Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Energy Consumer Protection Act of 2026</strong></p><p>This bill expands enforcement provisions under the Federal Power Act and the Natural Gas Act to protect consumers from price manipulation, including by allowing the Federal Energy Regulatory Commission to temporarily or permanently ban any person from trading in energy markets if the person (1) violates those acts by manipulating the electricity or natural gas markets, or (2) files false information regarding those markets.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -229,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -240,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T17:45:58.021172Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

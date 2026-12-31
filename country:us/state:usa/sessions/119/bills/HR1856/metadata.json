@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Federal district courts",
+    "Judges"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Creating Additional Seats to Ease Legally Overburdened Adjudicators\u2019 Dockets Act of 2025"
+      "title": "To authorize additional district judges for the district court for the eastern district of California."
     },
     {
       "note": "",
-      "title": "To authorize additional district judges for the district court for the eastern district of California."
+      "title": "Creating Additional Seats to Ease Legally Overburdened Adjudicators\u2019 Dockets Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -109,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "C001059"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T20:21:11.383211Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

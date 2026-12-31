@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Caribbean area",
+    "Haiti",
+    "Tariffs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Haiti Economic Lift Program Extension Act of 2025</strong></p><p>This bill extends through FY2035 the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti.</p><p>The bill directs the President to&nbsp;proclaim such modifications&nbsp;to the Harmonized Tariff Schedule of the United States (HTS) that may be necessary to restore preferential treatment to articles that became ineligible for such treatment due to prior&nbsp;revisions to the HTS.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -158,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "C001075"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -169,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T18:51:11.882749Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

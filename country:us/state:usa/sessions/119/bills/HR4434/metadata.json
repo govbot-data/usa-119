@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cosmetic Supply Chain Transparency Act of 2025</strong><strong></strong></p><p>This bill requires the Food and Drug Administration (FDA) to maintain a list of certain chemicals incidentally present in cosmetics, known as <em>nonfunctional constituents</em>, that are harmful to human health or the environment. The bill also imposes certain testing and disclosure requirements on cosmetics brand owners (i.e., entities bringing cosmetics to market) and suppliers of cosmetics, packaging, and ingredients.</p><p>For each listed nonfunctional constituent, the FDA must identify the ingredient or cosmetic in which the constituent is known or reasonably expected to be present. The FDA must also (1) accept petitions to add substances to the list, (2) issue guidance for industry related to testing and detecting such nonfunctional constituents, and (3) establish a committee to provide advice on creating the list and developing the required industry guidance.</p><p>Within a year of a nonfunctional constituent being added to the list, a supplier of an ingredient or cosmetic must test for that constituent and provide a brand owner the results and other information before selling the ingredient or cosmetic to the brand owner. A supplier of an ingredient or cosmetic must provide additional information about the item upon a brand owner's request.</p><p>Brand owners and other entities in the supply chain of a cosmetic must maintain records with information about the suppliers of ingredients and raw materials used in their cosmetics and provide such information to the FDA upon request.</p><p>The bill also imposes civil penalties for entities that violate this bill's provisions.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -225,7 +230,8 @@
     ],
     "sponsor_bioguides": [
       "S001145"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -236,6 +242,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:41:59.584567Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,8 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Africa",
+    "Caribbean area",
+    "Competitiveness, trade promotion, trade deficits",
+    "Congressional oversight",
+    "Department of Commerce",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Employment and training programs",
+    "Federal officials",
+    "Free trade and trade barriers",
+    "Government employee pay, benefits, personnel management",
+    "Latin America",
+    "Multilateral development programs",
+    "Presidents and presidential powers, Vice Presidents",
+    "Trade agreements and negotiations",
+    "U.S. and foreign investments"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Increasing American Jobs Through Greater United States Exports to Africa and Latin America Act of </strong><strong>2025</strong></p><p>This bill requires the President to establish a comprehensive U.S. strategy&nbsp;and a standardized training plan to increase U.S. exports to Africa, Latin America, and the Caribbean.</p><p>Specifically, the bill directs the President to establish and submit to Congress a comprehensive U.S. strategy for public and private investment, trade, and development in Africa, Latin America, and the Caribbean. The strategy shall focus on increasing exports of U.S. goods and services to Africa, Latin America, and the Caribbean by at least 200% in real dollar value within 10 years.</p><p>Additionally, the bill directs the President to&nbsp;develop a plan for standardized training of (1)&nbsp;U.S. and&nbsp;Foreign Commercial Service officers,&nbsp;and (2) economic officers of the Department of State and the U.S. Agency for International Development.&nbsp;</p><p>The bill also directs the Department of Commerce to (1)&nbsp;designate a Special Africa Export Strategy Coordinator, and (2)&nbsp;designate a Special Latin America and the Caribbean Export Strategy Coordinator. These coordinators shall oversee the development and implementation of the strategy to increase U.S. exports to Africa, Latin America, and the Caribbean.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -124,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:29:27.870684Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

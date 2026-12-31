@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Financial services and investments",
+    "Securities"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Protecting Private Job Creators Act</strong></p><p>This bill provides statutory authority for an exemption from specified disclosure requirements applicable to fixed-income securities (e.g., corporate bonds or a certificate of deposit).</p><p>Under current securities regulations, brokers and dealers are generally prohibited from publishing securities quotations (i.e., the sale price) in over-the-counter (i.e., not on a national exchange) markets unless they have certain information about the securities issuer in their records. The Securities and Exchange Commission issued a series of orders (with the latest order issued in November 2024) granting an exemption to this rule to fixed-income securities that comply with specified safe-harbor rules. The bill provides statutory authority for this exemption.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -237,7 +246,8 @@
     ],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -248,6 +258,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T17:53:27.872843Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

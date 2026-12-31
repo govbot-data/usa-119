@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Bank accounts, deposits, capital",
+    "Banking and financial institutions regulation",
+    "Business records",
+    "Corporate finance and management",
+    "Federal Deposit Insurance Corporation (FDIC)",
+    "Interest, dividends, interest rates",
+    "Licensing and registrations",
+    "Performance measurement"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -118,7 +127,8 @@
     ],
     "sponsor_bioguides": [
       "H000601"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -129,6 +139,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T20:44:14.974170Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

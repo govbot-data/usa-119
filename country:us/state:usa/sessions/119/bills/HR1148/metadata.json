@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Misappropriating&nbsp;Ratepayer Tariffs for Excessive Resources Act or the SMARTER Act</strong></p><p>This bill requires nonregulated utilities and state regulators of utilities to consider implementing a standard&nbsp;to prohibit electric utilities from recovering costs relating to the deployment of any smart grid system from their consumers. It also repeals the current requirement for states to consider authorizing electric utilities to recover costs relating to the deployment of certain smart grid systems from their consumers.</p><p>Within a year, each nonregulated&nbsp;utility and state regulatory authority must consider adopting the prohibition. Within two years, they must determine whether or not to implement the prohibition. However, the deadlines do not apply if a state has already considered or implemented a comparable standard.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Public Utility Regulatory Policies Act of 1978 to require States to consider prohibiting cost recovery related to smart grid projects, and for other purposes."
+      "title": "Stop Misappropriating Ratepayer Tariffs for Excessive Resources Act"
     },
     {
       "note": "",
-      "title": "Stop Misappropriating Ratepayer Tariffs for Excessive Resources Act"
+      "title": "To amend the Public Utility Regulatory Policies Act of 1978 to require States to consider prohibiting cost recovery related to smart grid projects, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:57:52.543972Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

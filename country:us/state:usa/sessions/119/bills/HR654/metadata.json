@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Taking Account of Bureaucrats' Spending Act of 2025 or the TABS Act of 2025 </strong></p><p>This bill restructures the Consumer Financial Protection Bureau and renames it as the Consumer Financial Empowerment Agency. The new agency is established as an independent agency outside of the Federal Reserve System.</p><p>The bill also changes the funding structure of the agency by prohibiting the transfer of funds to the agency from the Federal Reserve System and by authorizing congressional appropriations for FY2026-FY2027.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To change the Bureau of Consumer Financial Protection into an independent agency named the Consumer Financial Empowerment Agency, to transition the Agency to the regular appropriations process, and for other purposes."
+      "title": "Taking Account of Bureaucrats\u2019 Spending Act of 2025"
     },
     {
       "note": "",
-      "title": "Taking Account of Bureaucrats\u2019 Spending Act of 2025"
+      "title": "To change the Bureau of Consumer Financial Protection into an independent agency named the Consumer Financial Empowerment Agency, to transition the Agency to the regular appropriations process, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -238,7 +243,8 @@
     ],
     "sponsor_bioguides": [
       "B001282"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -249,6 +255,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T15:30:45.557712Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

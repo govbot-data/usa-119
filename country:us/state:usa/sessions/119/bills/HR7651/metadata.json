@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child health",
+    "Civil actions and liability",
+    "Health personnel",
+    "Prescription drugs",
+    "Sex and reproductive health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -992,7 +998,8 @@
     ],
     "sponsor_bioguides": [
       "O000177"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1003,6 +1010,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:33:34.743167Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

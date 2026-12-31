@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Dental, Vision, and Hearing Benefit Act of 2025</strong></p><p>This bill provides for Medicare coverage of dental, vision, and hearing care. Coverage includes (1) routine dental cleanings and exams, basic and major dental services, emergency dental care, and dentures; (2) routine eye exams, eyeglasses, and contact lenses; and (3) routine hearing exams, hearing aids, and exams for hearing aids. With respect to such care, the bill establishes special payment rules, limitations, and coinsurance requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1278,7 +1283,8 @@
     ],
     "sponsor_bioguides": [
       "D000399"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1289,6 +1295,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:53:10.032401Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

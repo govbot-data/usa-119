@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural Community Hospital Demonstration Program Reauthorization</strong></p><p>This bill extends the Rural Community Hospital Demonstration Program for an additional five years. The&nbsp;program tests the feasibility of cost-based reimbursement under Medicare for small rural hospitals that are too large to qualify for special payment as critical access hospitals.</p><p>The bill specifies that hospitals that participate in the program between December 30, 2024, and January 1, 2027, may continue to participate during the five-year extension period.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -285,7 +290,8 @@
     ],
     "sponsor_bioguides": [
       "F000446"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -296,6 +302,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:09:20.442042Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

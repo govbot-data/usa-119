@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Improving Justice Programs through Science Act of 2026</strong></p><p>This bill reestablishes the Science Advisory Board within the Department of Justice (DOJ).</p><p>The board was created by DOJ in 2010 and terminated in 2018.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     ],
     "sponsor_bioguides": [
       "D000631"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-06T13:29:17Z",
     "text_extraction_latest_update": "2026-12-12T17:32:43.453582Z",
-    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z"
+    "text_extraction_from_logs_update": "2026-10-06T13:29:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Appropriations",
+    "Budget process",
+    "Crime victims",
+    "Government trust funds",
+    "Law enforcement administration and funding",
+    "Legislative rules and procedure"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Fairness for Crime Victims Act of 2025</strong></p><p>This bill establishes budget points of order in the House of Representatives and the Senate against considering provisions in appropriations legislation that contain changes in mandatory programs (CHIMPs) that would cause the amount available for obligation during the fiscal year from the Crime Victims Fund to be less than the annual average for the three previous fiscal years.</p><p>A CHIMP is a provision that (1) would have been estimated as affecting direct spending or receipts if the provision were included in legislation other than an appropriations bill; and (2) results in a net decrease in budget authority in the current year or the budget year, but does not result in a net decrease in outlays over the period of the total of the current year, the budget year, and all fiscal years covered under the most recently adopted budget resolution.</p><p>The points of order do not apply if the difference between the amount in the Crime Victims Fund as of September 30 of the fiscal year immediately preceding the fiscal year to which the CHIMP relates and the amount available for obligation under the CHIMP is not more than $2 billion.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +118,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T15:38:29.863468Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

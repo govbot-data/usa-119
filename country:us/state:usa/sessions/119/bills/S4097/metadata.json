@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Government lending and loan guarantees",
+    "Higher education",
+    "Interest, dividends, interest rates",
+    "State and local government operations",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>State-Based Education Loan Awareness Act</strong></p><p>This bill excludes certain arrangements or agreements regarding education loans from the definition of a <em>preferred lender arrangement</em>.</p><p>A preferred lender arrangement is an arrangement or agreement between a lender and an institution of higher education (IHE) that receives federal funding or assistance (1) under which a lender issues education loans to students attending the IHE; and (2) that relates to the IHE recommending, promoting, or endorsing the education loan products of the lender.</p><p>The bill provides that arrangements or agreements made under a state-based education loan program do not meet the definition of a preferred lender agreement for purposes of certain required disclosures to student borrowers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -209,7 +220,8 @@
     ],
     "sponsor_bioguides": [
       "M001153"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +232,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:15Z",
     "text_extraction_latest_update": "2026-12-12T20:21:46.494353Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:15Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

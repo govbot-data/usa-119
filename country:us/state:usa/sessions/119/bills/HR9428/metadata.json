@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>COVID-19 Commuter Benefits Distribution Act</strong></p><p>This bill allows a one-time withdrawal of certain unused amounts in an employee transportation fringe benefit account.&nbsp;(Conditions apply.)</p><p>As background, an employer may provide qualified transportation fringe benefits (e.g., transit passes and parking) to employees through a compensation reduction agreement, under which the employee designates a portion of their compensation for such benefits. Under current law, the amount designated under such an agreement (1) is excluded from the employee\u2019s gross income (for federal tax purposes), up to a maximum monthly amount; and (2) may be used only for qualified transportation expenses.</p><p>Under the bill, an employee&nbsp;may withdraw unused amounts from a qualified transportation fringe benefit account, established through a compensation reduction agreement, without any conditions being placed on the use of such amounts. Only one withdrawal is allowed. Further, the withdrawal&nbsp;</p><ul><li>must occur within a specified period of time;</li><li>may not exceed the highest balance in the employee\u2019s transportation fringe benefit account during the period beginning on March 13, 2020, and ending on December 31, 2023; and</li><li>must be included in the employee\u2019s gross income.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -143,7 +148,8 @@
     ],
     "sponsor_bioguides": [
       "G000602"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -154,6 +160,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T18:10:30.848195Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

@@ -6,16 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug therapy",
+    "Drug, alcohol, tobacco use",
+    "Emergency medical services and trauma care",
+    "Medical education",
+    "Worker safety and health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Workplace Overdose Reversal Kits to Save Lives Act or the WORK to Save Lives Act</strong></p><p>This bill directs the Occupational Safety and Health Administration (OSHA) to take actions to make opioid overdose reversal medications available in workplaces.</p><p>Specifically, OSHA must issue regulations that require federal agencies to acquire and maintain opioid overdose reversal medications and offer voluntary&nbsp;annual training to employees on the use of the medications. OSHA must also issue nonmandatory guidance to private employers on the same topics.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To require the Secretary of Labor to issue guidance and regulations regarding opioid overdose reversal medication and employee training."
+      "title": "Workplace Overdose Reversal Kits to Save Lives Act"
     },
     {
       "note": "",
-      "title": "Workplace Overdose Reversal Kits to Save Lives Act"
+      "title": "To require the Secretary of Labor to issue guidance and regulations regarding opioid overdose reversal medication and employee training."
     }
   ],
   "other_identifiers": [
@@ -244,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "W000822"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:19:03.132586Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

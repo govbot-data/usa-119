@@ -6,8 +6,23 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Aging",
+    "Commemorative events and holidays",
+    "Congressional tributes",
+    "Consumer affairs",
+    "Fraud offenses and financial crimes",
+    "Government studies and investigations",
+    "Social security and elderly assistance",
+    "Tax administration and collection, taxpayers",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution designates March 6, 2025, as National Slam the Scam Day to</p><ul><li>raise awareness and amplify the messaging about scams involving individuals impersonating government employees,</li><li>encourage policies and programs to prevent such scams,</li><li>recognize those who work to prevent such scams, and</li><li>encourage the public to report and share information about such scams.</li></ul>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -155,7 +170,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +182,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:19:21.012380Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

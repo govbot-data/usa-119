@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fairness for High-Skilled Americans Act of 2025 </strong></p><p>This bill eliminates the Optional Practical Training Program or any successor program, unless Congress expressly authorizes such a program. (The program provides an F-1 student visa holder temporary employment authorization before or after completion of the student's studies, or both.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -450,7 +455,8 @@
     ],
     "sponsor_bioguides": [
       "G000565"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -461,6 +467,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:36:48.511560Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

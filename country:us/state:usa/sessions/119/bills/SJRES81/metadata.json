@@ -6,8 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Brazil",
+    "Latin America",
+    "Presidents and presidential powers, Vice Presidents",
+    "Tariffs",
+    "War and emergency powers"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This joint resolution terminates the national emergency that was declared by President Donald J. Trump in an executive order on July 30, 2025,&nbsp;that also imposed an&nbsp;additional 40% tariff on certain imports from Brazil based on the emergency declaration. (The executive order exempted certain products, such as civil aircraft and parts, wood pulp, precious metals, energy and energy products, and fertilizers, from this additional tariff.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -268,7 +279,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -279,6 +291,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T19:17:56.992872Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

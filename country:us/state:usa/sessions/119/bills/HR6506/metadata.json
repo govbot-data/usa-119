@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Income tax credits",
+    "Jurisdiction and venue",
+    "Specialized courts",
+    "Tax administration and collection, taxpayers"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>Taxpayer Due Process Enhancement Act</strong></p><p>This bill suspends the period of time allowed for claiming a federal tax refund (limitations period) during collection due process (CDP) proceedings, prohibits the Internal Revenue Service (IRS) from applying tax overpayments to a tax liability that is disputed in such proceedings, and expands the Tax Court\u2019s jurisdiction.</p><p>As background, IRS collection actions and the underlying tax liability (in some circumstances) may be disputed in a CDP hearing. Collection actions are suspended during CDP proceedings, but the IRS may apply tax overpayments from other tax years to the disputed tax liability.&nbsp;The Tax Court may review an appeal of a CDP hearing determination. However, the Supreme Court held in <em>Commissioner v. Zuch</em> that&nbsp;the Tax Court loses jurisdiction over a CDP appeal if the CDP hearing determination is revoked because tax overpayments are applied to and fully satisfy the tax liability.&nbsp;In such circumstances, the taxpayer may claim a refund and seek redress in federal district court. Currently, the limitations period to file a refund claim is not suspended during CDP proceedings.</p><p>The bill</p><ul><li>suspends the limitations period for claiming a tax refund during CDP proceedings (with exceptions),</li><li>prohibits the IRS from applying tax overpayments to a properly disputed tax liability during CDP proceedings (unless waived or an exception applies),</li><li>expands the Tax Court's jurisdiction in CDP cases to include jurisdiction over the underlying tax liability amount (if properly disputed), and</li><li>provides that the Tax Court retains its jurisdiction if the IRS abandons collection actions.</li></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -281,7 +291,8 @@
     ],
     "sponsor_bioguides": [
       "M001224"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -292,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:38:11.293074Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

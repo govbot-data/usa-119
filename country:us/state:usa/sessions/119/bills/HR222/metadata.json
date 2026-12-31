@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advisory bodies",
+    "Budget deficits and national debt",
+    "Budget process",
+    "Congressional operations and organization",
+    "Government information and archives",
+    "Government studies and investigations",
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Presidents and presidential powers, Vice Presidents",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sustainable Budget Act of 2025</strong></p><p>This bill establishes the National Commission on Fiscal Responsibility and Reform within the legislative branch to identify policies to improve the fiscal situation in the medium term and achieve fiscal sustainability over the long term.</p><p>The commission must propose recommendations that (1) are designed to balance the budget, excluding interest payments on the debt, within 10 years; and (2) meaningfully improve the long-term fiscal outlook, including changes to address the growth of entitlement spending and the gap between projected federal revenues and expenditures.</p><p>Congress must consider the commission's recommendations using specified expedited legislative procedures.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -169,7 +185,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -180,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:57:54.035631Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

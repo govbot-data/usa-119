@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Illinois",
+    "Land use and conservation",
+    "Parks, recreation areas, trails"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p><strong>Route 66 National Historic Trail Designation Act</strong></p><p>This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature.&nbsp;Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes. Interior may not use eminent domain or condemnation in carrying out this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -211,6 +221,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:31Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:46Z"
+      }
     }
   ],
   "sponsorships": [
@@ -384,7 +406,8 @@
     ],
     "sponsor_bioguides": [
       "C001098"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -393,8 +416,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:31Z",
+    "logs_latest_update": "2026-12-31T13:57:46Z",
     "text_extraction_latest_update": "2026-12-22T13:21:42.273476Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:31Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

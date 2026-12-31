@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Military history",
+    "Military personnel and dependents"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Master Sergeant Roddie Edmonds Congressional Gold Medal Act</strong></p> <p>This bill provides for the posthumous award of a Congressional Gold Medal to Roddie Edmonds in recognition of his achievements and heroic actions during World War II. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -240,7 +250,8 @@
     ],
     "sponsor_bioguides": [
       "B001309"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:41:33.532121Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

@@ -6,7 +6,14 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "District of Columbia",
+    "Income tax deductions",
+    "State and local finance",
+    "State and local government operations",
+    "Tax administration and collection, taxpayers",
+    "Wages and earnings"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -206,7 +213,8 @@
     ],
     "sponsor_bioguides": [
       "S001217"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -217,6 +225,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T19:12:30.117845Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

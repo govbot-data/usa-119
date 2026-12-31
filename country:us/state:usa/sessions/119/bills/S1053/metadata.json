@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Foreign Investment Guardrails to Help Thwart China Act of 2025 or FIGHT China Act of 2025</strong><br/>&nbsp;<br/>This bill authorizes sanctions on certain foreign persons (individuals and entities) that are involved with China's defense or surveillance technology sectors. The bill also requires U.S. persons to notify the&nbsp;Department of the Treasury about their investments with certain foreign persons in various technologies, and (2) authorizes Treasury to prohibit U.S. persons from making investments with such foreign persons in some of these technologies.&nbsp;<br/>&nbsp;<br/>Specifically, the President is authorized to impose property-blocking sanctions on certain foreign persons (including members of the Chinese Communist Party Central Committee, Chinese businesses, Chinese governmental entities, and businesses with equity securities primarily traded on Chinese stock exchanges) that Treasury determines to be knowingly engaged in significant operations in China's defense, defense-related material, or surveillance technology sectors.&nbsp;<br/>&nbsp;<br/>Additionally, the bill authorizes Treasury to bar U.S. persons from knowingly engaging in certain transactions (such as acquiring an equity interest, providing a loan, or entering into a joint venture) with most of these categories of foreign persons if they involve a prohibited technology. Prohibited technologies include those that</p><ul><li>develop a quantum computer;&nbsp;</li><li>develop, design, or produce materials, components, or systems for hypersonic systems; or</li><li>develop, design, or produce artificial intelligence models for use by the Chinese government.</li></ul><p>Treasury must require U.S. persons to notify Treasury if they engage in such transactions involving a range of technologies, including the prohibited technologies.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -215,7 +220,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -226,6 +232,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:38:14.003844Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

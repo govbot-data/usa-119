@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Health care coverage and access",
+    "Hospital care",
+    "Prescription drugs",
+    "Rural conditions and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Rural 340B Access Act of 2025</strong></p><p>This bill makes rural emergency hospitals (REHs) eligible to purchase drugs from manufacturers at discounted prices by participating in the Health Resources and Services Administration\u2019s (HRSA\u2019s) 340B drug pricing program. HRSA\u2019s 340B program requires drug manufacturers that participate in the Medicaid program to sell certain outpatient drugs at discounted prices to entities listed as eligible under current law. Additionally, in 2020, Congress established REHs as a new Medicare provider designation for hospitals in rural areas providing emergency department services, observation care, and other outpatient medical and health services for which the annual per patient average length of stay does not exceed 24 hours. The bill adds qualifying REHs to the list of entities that are eligible to participate in the 340B program.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -144,7 +155,8 @@
     ],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +167,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:27:15.263318Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

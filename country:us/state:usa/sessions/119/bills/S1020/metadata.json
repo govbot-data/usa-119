@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Dams and canals",
+    "Electric power generation and transmission",
+    "Infrastructure development",
+    "Licensing and registrations"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p>This bill authorizes the Federal Energy Regulatory Commission (FERC) to extend construction deadlines for hydropower projects that were issued a license before March 13, 2020. FERC is authorized, upon the request of the licensees, to extend the deadline for beginning construction on such projects&nbsp;an additional six years beyond the eight-year extension FERC is authorized to provide under current law. The extension must&nbsp;consist of no more than three consecutive two-year periods.</p><p>The bill also provides that&nbsp;FERC may reinstate certain expired licenses for projects with construction deadlines extended under this bill, effective as of the date they expire.</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p>This act authorizes the Federal Energy Regulatory Commission (FERC) to extend construction deadlines for hydropower projects that were issued a license before March 13, 2020. FERC is authorized, upon the request of the licensees, to extend the deadline for beginning construction on such projects&nbsp;an additional six years beyond the eight-year extension FERC is authorized to provide under current law. The extension must&nbsp;consist of no more than three consecutive two-year periods.</p><p>The act also provides that&nbsp;FERC may reinstate certain expired licenses for projects with construction deadlines extended under this act, effective as of the date they expire.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -403,7 +418,8 @@
     ],
     "sponsor_bioguides": [
       "D000618"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -414,6 +430,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T16:30:04.738590Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

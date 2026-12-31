@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Advancing Maternal Health Equity Under Medicaid Act</b></p> <p>This bill provides a 90% federal matching rate for Medicaid maternal health care expenditures that exceed 2019 levels. Qualifying services must be provided by maternity care providers or perinatal health workers (e.g., doulas) and include prenatal and postpartum telehealth services, home visits, and behavioral health care.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -279,7 +284,8 @@
     ],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -290,6 +296,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T19:35:35.365935Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill increases civil penalties for&nbsp;violations of U.S. export control laws.&nbsp;</p><p>Specifically, the bill increases the maximum statutory civil penalty for each violation of any regulation, order, or license issued under the Export Control Reform Act of 2018 (ECRA) to $1.2 million or four times the value of the transaction, whichever is greater. (Currently, the maximum statutory civil penalty for each violation of ECRA is&nbsp;$300,000 or twice the value of the transaction, whichever is greater. The Department of Commerce's Bureau of Industry and Security adjusts this maximum amount annually for inflation.)</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -98,7 +103,8 @@
     ],
     "sponsor_bioguides": [
       "K000393"
-    ]
+    ],
+    "policy_area": "Foreign Trade and International Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -109,6 +115,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T19:44:18.836409Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

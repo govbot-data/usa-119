@@ -6,8 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Electric power generation and transmission"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Opportunities to Widen Electrical Resilience Act of 2025 or the POWER Act of 2025</strong></p><p>This bill authorizes electric utilities receiving certain emergency assistance for the restoration of power&nbsp;to also carry out cost-effective hazard mitigation activities in combination with the power restoration activities. &nbsp;</p><p>Additionally, the bill specifies that electric utilities receiving such assistance for a facility may, if otherwise eligible, also receive hazard mitigation assistance for the same facility under the Federal Emergency Management Agency's Public Assistance program.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -248,7 +255,8 @@
     ],
     "sponsor_bioguides": [
       "H001094"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +267,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T15:35:14.701800Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Environmental assessment, monitoring, research",
+    "Intergovernmental relations",
+    "Pest management",
+    "Public-private cooperation",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>National Wildlife Refuge System Invasive Species Strike Team Act of 2025</strong></p><p>This bill provides statutory authority for the Invasive Species Strike Team program carried out by the National Wildlife Refuge System within the U.S. Fish and Wildlife Service (FWS). This program operates teams in each FWS region&nbsp;that coordinate with public and private entities to address invasive species and related conservation issues in and around&nbsp;the National Wildlife Refuge System.</p><p>The bill requires FWS to report to Congress on the program's work and progress towards addressing invasive species that pose a major concern to the environment, human health, or the economy.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -341,7 +354,8 @@
     ],
     "sponsor_bioguides": [
       "C001055"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -352,6 +366,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-17T13:14:40Z",
     "text_extraction_latest_update": "2026-12-12T15:44:46.443512Z",
-    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z"
+    "text_extraction_from_logs_update": "2026-09-17T13:14:40Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

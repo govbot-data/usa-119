@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Consolidating Aerospace Programs Efficiently at Canaveral Act or the CAPE Canaveral Act</strong></p><p>This bill requires the headquarters of the National Aeronautics and Space Administration to be relocated to Brevard County, Florida within one year of the bill\u2019s enactment.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -244,7 +249,8 @@
     ],
     "sponsor_bioguides": [
       "D000032"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -255,6 +261,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T19:00:46.944295Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

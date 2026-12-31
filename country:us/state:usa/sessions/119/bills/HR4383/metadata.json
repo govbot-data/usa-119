@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Sound Insulation Treatment Repair and Replacement Program Act</strong></p><p>This bill establishes a pilot program to allow airports to repair and replace sound insulation in residential buildings using funds provided under the Airport Improvement Program (AIP). Currently, airports may use AIP funds for one-time sound insulation projects for residential buildings.</p><p>Under the bill, the&nbsp;Federal Aviation Administration must establish a pilot program to allow up to four airports to have a one-time waiver to use AIP funds for the repair and replacement of sound insulation in residential buildings if the airport previously received federal assistance or federally authorized airport assistance for the insulation. </p><p>For a property to qualify under the waiver, additional requirements include that</p><ul><li>the insulation previously installed was done prior to 2002 and has resulted in structural deterioration;</li><li>interior and exterior sound decibel levels for the residence meet certain criteria;</li><li>current interior noise levels will be reduced by new insulation; and</li><li>the airport and the property owner have exhausted funding available through warranties, insurance coverage, and legal remedies for the previously installed insulation.</li></ul><ul></ul>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -110,7 +115,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "S000510"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -121,6 +127,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T16:14:38.336490Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

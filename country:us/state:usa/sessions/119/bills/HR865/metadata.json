@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Service-Disabled Veteran Opportunities in Small Business Act</strong></p><p>This bill requires the Small Business Administration (SBA) to provide employees at any federal agency that has not met the goal of awarding at least 3% of its prime contracts and subcontracts to small businesses owned by service-disabled veterans with training to increase the number of such contracts awarded.</p><p>For each fiscal year, the SBA must report a list of each agency that did not meet the contracting goal and the number of trainings the SBA provided.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -187,7 +192,8 @@
     ],
     "sponsor_bioguides": [
       "L000598"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -198,6 +204,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T19:00:57.829214Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

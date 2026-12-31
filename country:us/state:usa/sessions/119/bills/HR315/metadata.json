@@ -6,8 +6,24 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "American Samoa",
+    "Buy American requirements",
+    "Disaster relief and insurance",
+    "District of Columbia",
+    "Federal Emergency Management Agency (FEMA)",
+    "Public contracts and procurement",
+    "Puerto Rico",
+    "U.S. territories and protectorates",
+    "Virgin Islands"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits the Federal Emergency Management Agency from requiring the application of the Buy American requirements (requirements for the use of goods mined, produced, or manufactured in the United States) with respect to purchases made or contracts issued by Puerto Rico, the District of Columbia, American Samoa, or the U.S. Virgin Islands&nbsp;in the case of an emergency declaration.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -94,7 +110,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000600"
-    ]
+    ],
+    "policy_area": "Emergency Management"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -105,6 +122,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T15:48:54.926862Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

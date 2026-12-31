@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Increasing Access to Lung Cancer Screening Act</strong></p><p>This bill provides for coverage without prior authorization requirements of annual lung cancer screenings under Medicaid, Medicare, and private health insurance for individuals for whom screenings are recommended under U.S. Preventive Services Task Force guidelines (as of&nbsp;March 9, 2021).</p><p>It also expands Medicaid coverage of counseling and pharmacotherapy for cessation of tobacco use to&nbsp;include such services for (1)&nbsp;all individuals, rather than only pregnant women; and (2) the use of vapes and e-cigarettes.</p><p>The Department of Health and Human Services must conduct outreach on the importance of lung cancer screenings and who should be screened, and the Government Accountability Office must report on the demographics of those diagnosed with lung cancer and recommend ways the federal government can improve screenings.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -103,7 +108,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -114,6 +120,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T16:24:55.056476Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:58:13Z"
   }
 }

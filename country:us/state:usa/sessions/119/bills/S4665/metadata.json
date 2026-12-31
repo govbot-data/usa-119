@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Broadcasting, cable, digital technologies",
+    "Fraud offenses and financial crimes",
+    "Higher education",
+    "Iran",
+    "Latin America",
+    "Mining",
+    "Political movements and philosophies",
+    "Sanctions",
+    "Subversive activities"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Barring Adversarial Networks and Notorious Extremist Destabilizers in Latin America Act"
+      "title": "A bill to require the Secretary of State to submit a strategy to Congress for countering Iranian and Hezbollah influence operations in Latin America."
     },
     {
       "note": "",
-      "title": "A bill to require the Secretary of State to submit a strategy to Congress for countering Iranian and Hezbollah influence operations in Latin America."
+      "title": "Barring Adversarial Networks and Notorious Extremist Destabilizers in Latin America Act"
     }
   ],
   "other_identifiers": [
@@ -154,7 +164,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001114"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -165,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:09Z",
     "text_extraction_latest_update": "2026-12-12T15:39:15.728013Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:09Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

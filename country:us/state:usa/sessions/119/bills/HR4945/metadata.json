@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Growing Opportunities in Agriculture Act or the GO Ag Act</strong></p><p>This bill directs the Department of Education to award competitive grants to eligible entities (e.g., local educational agencies) to create new agricultural education programs in secondary schools. <em>Agricultural education</em> refers to career and technical education that is focused on agriculture, including classroom or laboratory instruction, work-based learning, and leadership education that is delivered through career and technical student organizations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Growing Opportunities in Agriculture Act"
+      "title": "To direct the Secretary of Education to award grants for new agricultural education programs in secondary schools."
     },
     {
       "note": "",
-      "title": "To direct the Secretary of Education to award grants for new agricultural education programs in secondary schools."
+      "title": "Growing Opportunities in Agriculture Act"
     }
   ],
   "other_identifiers": [
@@ -199,7 +204,8 @@
     ],
     "sponsor_bioguides": [
       "T000467"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -210,6 +216,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T17:27:53.548861Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

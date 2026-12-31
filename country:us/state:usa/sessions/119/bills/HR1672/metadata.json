@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Genetics",
+    "Medicare",
+    "Prescription drugs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Maintaining Investments in New Innovation Act</b></p> <p>This bill requires drug products with genetically targeted technology to have had market approval for at least 11 years in order to qualify for the Medicare Drug Price Negotiation Program. (The program requires the Centers for Medicare &amp; Medicaid Services to negotiate the prices of certain prescription drugs under Medicare beginning in 2026. Among other requirements, drugs must have had market approval for at least 7 years (for drug products) or 11 years (for biologics) to qualify for negotiation.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -567,7 +576,8 @@
     ],
     "sponsor_bioguides": [
       "D000230"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -578,6 +588,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:01:05.588802Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

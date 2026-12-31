@@ -6,7 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Civil actions and liability",
+    "Congressional oversight",
+    "Family relationships",
+    "Fraud offenses and financial crimes",
+    "Income tax credits",
+    "Licensing and registrations",
+    "Marriage and family status",
+    "Religion",
+    "Social work, volunteer service, charitable organizations",
+    "State and local government operations",
+    "Tax treatment of families"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -93,7 +106,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001299"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -104,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:51:45.801217Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

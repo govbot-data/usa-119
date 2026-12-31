@@ -6,16 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Metals",
+    "Mining",
+    "Strategic materials and reserves"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Critical Mineral Consistency Act of 2025</strong></p><p>This bill modifies the Energy Act of 2020 to expand the definition of&nbsp;<em>critical minerals</em> to include <em>critical materials</em> designated by the Department of Energy (DOE).</p><p>Under current law, DOE's critical materials list contains certain materials that are essential for energy, including those on the critical minerals list of the U.S. Geological Survey (USGS). The USGS's list, which contains certain minerals that are essential to the nation's economic or national security, is not required to include the materials on DOE's list. Currently, both lists include minerals with a high risk of supply chain disruptions, and both DOE and USGS must conduct a variety of efforts to ensure a secure and reliable supply chain of the minerals.&nbsp;</p><p>By expanding the definition of <em>critical minerals</em>, this bill requires the USGS to include on its list the materials on DOE's list. Within 45 days of DOE adding a &nbsp;mineral, element, substance, or material to its critical materials list, the USGS must update its list to include such mineral, element, substance, or material.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Energy Act of 2020 to include critical materials in the definition of critical mineral, and for other purposes."
+      "title": "To amend the Energy Act of 2020 to harmonize the lists of critical minerals and critical materials, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Energy Act of 2020 to harmonize the lists of critical minerals and critical materials, and for other purposes."
+      "title": "To amend the Energy Act of 2020 to include critical materials in the definition of critical mineral, and for other purposes."
     },
     {
       "note": "",
@@ -396,7 +405,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -407,6 +417,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:42:45.853715Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

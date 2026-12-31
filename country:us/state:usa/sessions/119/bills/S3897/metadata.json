@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Disability assistance",
+    "Employee benefits and pensions",
+    "Government studies and investigations",
+    "Law enforcement officers"
+  ],
+  "abstracts": [
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026</strong></p><p>This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.&nbsp;The PSOB program provides death, disability, and education benefits to public safety officers who are killed or injured in the line of duty and their survivors.</p><p>This bill&nbsp;requires the Department of Justice's Bureau of Justice Assistance (BJA) to notify a claimant of any missing information required to process a claim within 90 days&nbsp;of receiving the claim and&nbsp;generally requires the BJA to&nbsp;determine eligibility within 270 days of a completed claim.</p><p>In addition, the bill&nbsp;requires the BJA to use its subpoena authority to obtain information or documentation that is necessary to adjudicate a claim if a public agency fails to provide it&nbsp;30 days after a request.</p><p>Under the bill, the BJA must conduct ongoing outreach to promote awareness of the PSOB program. The BJA must also report on&nbsp;whether a delay in processing a claim was due to the inaction of the claimant or the public agency from which information is required.</p><p>The bill requires the BJA to implement the recommendations of the Government Accountability Office (GAO) in the 2024 report, <em>Public Safety Officers' Benefits Program: Transparency, Claims Assistance, and Program Management Improvements Needed</em>.</p><p>Finally, the GAO must conduct an annual audit of PSOB claims that have been pending for more than one year.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -240,6 +251,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-22T13:17:34Z"
+      }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:57:45Z"
       }
     }
   ],
@@ -506,7 +529,8 @@
     ],
     "sponsor_bioguides": [
       "G000555"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -515,8 +539,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:34Z",
+    "logs_latest_update": "2026-12-31T13:57:45Z",
     "text_extraction_latest_update": "2026-12-22T13:19:37.501924Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

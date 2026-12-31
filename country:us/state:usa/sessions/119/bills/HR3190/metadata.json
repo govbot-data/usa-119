@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "ASEAN countries",
+    "Asia",
+    "Bangladesh",
+    "Burma",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Federal officials",
+    "Foreign and international banking",
+    "India"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Bringing Real Accountability Via Enforcement in Burma Act or the BRAVE Burma Act</strong></p><p>This bill extends and expands a law imposing sanctions on Burma. The bill also requires the President to appoint a Special Envoy for Burma.</p><p>Current law&nbsp;authorizes, and in some cases requires, the President to impose sanctions on certain Burmese state-owned enterprises, Burmese officials and family members, and other foreign persons. The bill extends this law through December 23, 2032.&nbsp;The bill also requires the President to annually determine, for the next seven years, whether the Myanma Oil and Gas Enterprise, the Myanma Economic Bank, or foreign persons operating in Burma's jet fuel sector meet the criteria for required sanctions under (1) the previously mentioned law; or (2) <a href=\"https://www.federalregister.gov/documents/2021/02/12/2021-03139/blocking-property-with-respect-to-the-situation-in-burma\">Executive Order 14014</a>, <em>Blocking Property With Respect to the Situation in Burma</em>.&nbsp;</p><p>The U.S. Executive Director at the International Monetary Fund (IMF) must advocate and vote to limit any increase to Burma's IMF shareholding while Burma's State Administrative Council is in power. (The State Administrative Council is the junta installed after Burma's 2021 military coup.)&nbsp;</p><p>The President must appoint a Special Envoy for Burma with the advice and consent of the Senate. The envoy shall have the rank and status of ambassador and be responsible for coordinating all aspects of U.S. policy regarding Burma, including sanctions, arms embargoes, and assistance to the people of Burma.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -410,7 +425,8 @@
     ],
     "sponsor_bioguides": [
       "H001058"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -421,6 +437,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:05:45.663098Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

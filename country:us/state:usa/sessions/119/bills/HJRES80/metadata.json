@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution provides that the Equal Rights Amendment, which prohibits discrimination on the basis of sex, was ratified by three-fourths of the states and is therefore a valid constitutional amendment, regardless of any time limit that was in the original proposal. </p> <p>The Equal Rights Amendment was originally proposed to the states in 1972. The original proposal included a deadline for ratification of March 22, 1979; Congress subsequently extended the deadline to June 30, 1982. Although the requisite 38 states have ratified the amendment, three of these states did so after the deadlines, and five states subsequently rescinded their ratifications. The status of the amendment has been the subject of litigation.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -2080,7 +2085,8 @@
     ],
     "sponsor_bioguides": [
       "P000617"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -2091,6 +2097,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:45:09.700733Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

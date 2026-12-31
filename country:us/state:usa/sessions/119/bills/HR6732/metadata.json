@@ -6,12 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Child safety and welfare",
+    "Crimes against animals and natural resources",
+    "Crimes against children",
+    "Criminal investigation, prosecution, interrogation",
+    "Domestic violence and child abuse"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Coercion and Sexual Abuse Free Environment Act of 2025 or the CSAFE Act of 2025</strong></p><p>This bill establishes a new federal criminal offense for compelling a minor to engage in certain acts: animal crushing, self-harm, obscene speech, sexually explicit conduct, or abusive or degrading nonsexual conduct.</p><p>An offense, or an attempt or conspiracy to commit an offense, is punishable by a fine, prison term, or both.&nbsp;</p><p>Additionally, in the case of an offense committed by a minor who is at least 13 years of age, the bill allows the minor to be prosecuted as an adult in federal court if certain criteria are met (e.g., possession of a firearm during the offense).&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Coercion and Sexual Abuse Free Environment Act of 2025"
+      "title": "To prohibit unlawful coercion of a minor, and for other purposes."
     },
     {
       "note": "",
@@ -23,7 +34,7 @@
     },
     {
       "note": "",
-      "title": "To prohibit unlawful coercion of a minor, and for other purposes."
+      "title": "Coercion and Sexual Abuse Free Environment Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -307,7 +318,8 @@
     ],
     "sponsor_bioguides": [
       "B001302"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -318,6 +330,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T15:38:33.854468Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

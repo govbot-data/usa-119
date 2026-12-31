@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill prohibits the Government Accountability Office (GAO) from bringing a civil action under the Impoundment Control Act of 1974 (ICA) to compel the release of appropriated funds&nbsp;unless Congress has enacted a concurrent resolution authorizing GAO to bring the action.</p><p>The ICA generally limits the authority of the President to impound (i.e., withhold from obligation or expenditure) funds that have been appropriated by Congress and establishes related procedures. Under current law, GAO is authorized to bring a civil action to compel a federal agency to release budget authority for obligation if the budget authority is required to be released under the ICA, and the agency has not released the funds. This bill prohibits GAO from bringing such an action without prior congressional approval.&nbsp;</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -139,7 +144,8 @@
     ],
     "sponsor_bioguides": [
       "H001052"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -150,6 +156,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T17:55:14.438517Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

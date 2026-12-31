@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "California",
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in San Jose, California, as the Corporal Patrick&nbsp;D. Tillman Department of Veterans Affairs Clinic or the Pat Tillman VA Clinic.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -740,7 +750,8 @@
     ],
     "sponsor_bioguides": [
       "P000613"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -751,6 +762,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:09Z",
     "text_extraction_latest_update": "2026-12-29T14:45:56.326619Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:09Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

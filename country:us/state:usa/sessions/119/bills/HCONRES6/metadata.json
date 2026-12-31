@@ -6,8 +6,17 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Legislative rules and procedure",
+    "Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Majority Rule Resolution</strong></p><p>This concurrent resolution provides that the House of Representatives and the Senate may not require more than a simple majority of those voting, a quorum being present, in order to bring debate to a close in such chamber.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -87,7 +96,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000788"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:15Z",
     "text_extraction_latest_update": "2026-12-12T17:40:17.339064Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:15Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

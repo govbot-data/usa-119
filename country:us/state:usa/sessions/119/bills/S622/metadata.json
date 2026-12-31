@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Federal-Indian relations",
+    "Forests, forestry, trees",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Land transfers",
+    "Minnesota"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Leech Lake Reservation Restoration Amendments Act of 2025</strong></p><p>This bill transfers certain federal land located in the Chippewa National Forest in Cass County, Minnesota, to the Department of the Interior for the benefit of the Leech Lake Band of Ojibwe.</p><p>Specifically, the bill requires the Department of Agriculture (USDA) to transfer for the benefit of the tribe land in the Chippewa National Forest that records maintained by the Bureau of Indian Affairs show was sold without the unanimous consent of the rightful landowners.</p><p>Upon agreement between USDA and the tribe, USDA shall substitute alternative National Forest System land located in Cass County, Minnesota, on an acre-for-acre basis for those parcels of federal land to be transferred in a manner that avoids inholdings and provides a preference for land adjacent to or near existing Leech Lake trust lands and lands of cultural importance to the tribe, to the maximum extent practicable.</p><p>USDA may transfer land to Interior on a rolling basis as that land is identified and surveys are completed.</p><p>USDA, acting through the&nbsp;U.S. Forest Service, must&nbsp;provide for public engagement and comment to implement this bill.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -240,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "S001203"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -251,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:30:56.442635Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

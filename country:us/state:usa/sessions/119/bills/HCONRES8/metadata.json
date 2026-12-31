@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This concurrent resolution calls on the President to abandon the One China policy in favor of one that recognizes Taiwan as an independent country that is not a part of China. The resolution also urges the President to bolster diplomatic and economic relations between the United States and Taiwan through specified means.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -436,7 +441,8 @@
     ],
     "sponsor_bioguides": [
       "T000165"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -447,6 +453,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-03T05:02:19Z",
     "text_extraction_latest_update": "2026-12-12T18:25:22.713949Z",
-    "text_extraction_from_logs_update": "2026-10-03T05:02:19Z"
+    "text_extraction_from_logs_update": "2026-10-03T05:02:19Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

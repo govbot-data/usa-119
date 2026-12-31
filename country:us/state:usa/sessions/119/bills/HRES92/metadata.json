@@ -6,8 +6,16 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional committees",
+    "House Permanent Select Committee on Intelligence"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution provides amounts for the expenses of the House Permanent Select Committee on Intelligence for the 119th Congress.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +100,8 @@
     ],
     "sponsor_bioguides": [
       "C001087"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:53Z",
     "text_extraction_latest_update": "2026-12-12T20:29:57.013820Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:53Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:53Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

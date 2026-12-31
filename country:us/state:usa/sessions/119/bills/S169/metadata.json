@@ -6,7 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Congressional oversight",
+    "Education programs funding",
+    "Higher education",
+    "Indian social and development programs",
+    "Student aid and college costs",
+    "Teaching, teachers, curricula",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -157,7 +166,8 @@
     ],
     "sponsor_bioguides": [
       "K000367"
-    ]
+    ],
+    "policy_area": "Families"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -168,6 +178,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:43:35.207792Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:16Z"
   }
 }

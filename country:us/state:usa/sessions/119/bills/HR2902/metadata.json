@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supplemental Oxygen Access Reform Act of 2025&nbsp;or the SOAR Act of 2025</strong></p><p>This bill establishes certain requirements with respect to the payment and provision of supplemental oxygen and related services under Medicare.</p><p>For example, the bill provides for separate payments, indexed to inflation, of oxygen and related equipment, supplies, and services under Medicare (rather than under the competitive acquisition program). It also specifically covers services that are provided by respiratory therapists under Medicare and provides for an additional payment adjustment for these services.</p><p>Additionally, the bill (1) requires the Centers for Medicare &amp; Medicaid Services to develop an electronic template for providers to use when prescribing oxygen and related equipment, supplies, and services; and (2) establishes certain rights for beneficiaries receiving these items and services, such as the right to choose their suppliers and to receive clear communications and be informed about the services provided.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -748,7 +753,8 @@
     ],
     "sponsor_bioguides": [
       "V000129"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -759,6 +765,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:28:27.383751Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

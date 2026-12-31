@@ -6,7 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cancer",
+    "Cardiovascular and respiratory health",
+    "Government buildings, facilities, and property",
+    "Hazardous wastes and toxic substances",
+    "Musculoskeletal and skin diseases",
+    "U.S. history",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -212,7 +222,8 @@
     ],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -223,6 +234,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T17:17:49.508938Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

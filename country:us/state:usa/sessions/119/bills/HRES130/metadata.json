@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns China's efforts to suppress free speech, assembly, and academic freedom in the United States and reaffirms the U.S. commitment to defending the rights of individuals to express themselves freely both domestically and globally. The resolution also calls on U.S. federal and local law enforcement agencies to take swift action against China's attempts to extend its intolerance of dissent into the United States.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -92,7 +97,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -103,6 +109,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:35Z",
     "text_extraction_latest_update": "2026-12-12T18:59:55.188308Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:35Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

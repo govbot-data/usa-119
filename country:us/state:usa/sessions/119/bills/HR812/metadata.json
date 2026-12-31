@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Making Advances Kinetic Education, Research, and Skills Act or the MAKERS Act</strong></p><p>This bill requires the National Science Foundation (NSF) to award competitive grants to institutions of higher education to support research and development related to makerspaces. Under the bill, <em>makerspaces</em> are defined as community spaces that provide learners and entrepreneurs with tools, technology, and knowledge, and support educational opportunities for personal growth, workforce training, and early-stage business ventures.</p><p>Grant funds may be used to support research on the effectiveness of makerspaces in engaging students and communities in science, technology, engineering, and math (STEM), among other functions.</p><p>In awarding&nbsp;grants, the NSF must prioritize certain applicants, including (1) community colleges and minority-serving institutions; and (2) institutions that apply in partnership with workforce development entities, high-need local educational agencies, or independent nonprofit or academic makerspaces.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Making Advances Kinetic Education, Research, and Skills Act"
+      "title": "To direct the Director of the National Science Foundation to award grants for, and support research on, the development of makerspaces, and for other purposes."
     },
     {
       "note": "",
-      "title": "To direct the Director of the National Science Foundation to award grants for, and support research on, the development of makerspaces, and for other purposes."
+      "title": "Making Advances Kinetic Education, Research, and Skills Act"
     }
   ],
   "other_identifiers": [
@@ -193,7 +198,8 @@
     ],
     "sponsor_bioguides": [
       "S001157"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -204,6 +210,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T16:33:42.014133Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

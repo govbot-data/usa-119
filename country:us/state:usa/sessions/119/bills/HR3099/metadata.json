@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Safety Training for Officers on Public Health Threats Act or the STOP Health Threats Act</strong></p><p>This bill directs the Department of Health and Human Services to award grants to local governments for the training of local enforcement officers on the public health threats resulting from building code violations.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To direct the Secretary of Health and Human Services to make grants to local governments for the training of local law enforcement officers on public health threats arising from violations of building codes, and for other purposes."
+      "title": "Safety Training for Officers on Public Health Threats Act"
     },
     {
       "note": "",
-      "title": "Safety Training for Officers on Public Health Threats Act"
+      "title": "To direct the Secretary of Health and Human Services to make grants to local governments for the training of local law enforcement officers on public health threats arising from violations of building codes, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -131,7 +136,8 @@
     ],
     "sponsor_bioguides": [
       "C001059"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +148,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T18:51:48.077736Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

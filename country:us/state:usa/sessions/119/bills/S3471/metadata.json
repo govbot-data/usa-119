@@ -6,16 +6,46 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Agricultural conservation and pollution",
+    "Agricultural insurance",
+    "Agricultural marketing and promotion",
+    "Agricultural practices and innovations",
+    "Agricultural prices, subsidies, credit",
+    "Alaska Natives and Hawaiians",
+    "Climate change and greenhouse gases",
+    "Community life and organization",
+    "Congressional oversight",
+    "Ecology",
+    "Environmental health",
+    "Food assistance and relief",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "Forests, forestry, trees",
+    "Indian social and development programs",
+    "Livestock",
+    "Marine and coastal resources, fisheries",
+    "Minority and disadvantaged businesses",
+    "Nutrition and diet",
+    "Public contracts and procurement",
+    "Rural conditions and development",
+    "Small business",
+    "Supply chain",
+    "Veterans' education, employment, rehabilitation",
+    "Water quality",
+    "Water use and supply",
+    "Wildlife conservation and habitat protection",
+    "Worker safety and health"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Enabling Farmer, Food worker, Environmental, and Climate Targets through Innovative, Values-aligned, and Equitable Food Procurement Act"
+      "title": "A bill to improve purchasing of food by the Department of Agriculture, and for other purposes."
     },
     {
       "note": "",
-      "title": "A bill to improve purchasing of food by the Department of Agriculture, and for other purposes."
+      "title": "Enabling Farmer, Food worker, Environmental, and Climate Targets through Innovative, Values-aligned, and Equitable Food Procurement Act"
     }
   ],
   "other_identifiers": [
@@ -144,7 +174,8 @@
     ],
     "sponsor_bioguides": [
       "M000133"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +186,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T20:26:02.606334Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

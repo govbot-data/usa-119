@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Military Spouse Hiring Act </strong></p><p>This bill allows&nbsp;employers to claim a tax credit for a percentage of qualified wages paid to an employee who is a military spouse by&nbsp;expanding the federal Work Opportunity Tax Credit (WOTC) to add qualified military spouses as a targeted group. (The WOTC applies to employers who hire members of specific targeted groups, such as veterans, ex-felons, and long-term unemployment recipients, and is generally equal to a percentage of the wages paid to such individuals&nbsp;in the first year of employment, up to a maximum amount. Under current law, the wages must be paid before 2026.)</p><p>The bill defines a <em>qualified military spouse</em> as any individual who is certified by a state workforce agency as being (as of the hiring date) a spouse of a member of the Armed Forces.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -460,7 +465,8 @@
     ],
     "sponsor_bioguides": [
       "K000384"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -471,6 +477,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T16:47:06.317274Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

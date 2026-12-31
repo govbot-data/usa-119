@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Crimes against property",
+    "Data collection, sharing, protection",
+    "Law enforcement administration and funding",
+    "Motor vehicles",
+    "Smuggling and trafficking",
+    "State and local government operations"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Auto Theft Prevention Act</strong></p><p>This bill establishes a grant program to combat auto theft and stolen automobile trafficking.</p><p>Specifically, the bill directs the Office of Community Oriented Policing Services&nbsp;within the Department of Justice to award grants for state and local law enforcement agencies to combat auto theft and stolen vehicle trafficking. </p><p>The bill also allows funds under the Community Oriented Policing Services grant program to be used to combat auto thefts and stolen automobile trafficking.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -108,7 +120,8 @@
     ],
     "sponsor_bioguides": [
       "S001207"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +132,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:14:55.503823Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:59Z"
   }
 }

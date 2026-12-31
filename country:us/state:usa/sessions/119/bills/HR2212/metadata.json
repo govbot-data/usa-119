@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Homeland Security",
+    "Government employee pay, benefits, personnel management",
+    "Intelligence activities, surveillance, classified information"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>DHS Intelligence Rotational Assignment Program and Law Enforcement Support Act</strong></p><p>This bill requires all components of the Department of Homeland Security (DHS) Intelligence Enterprise to participate in the Office of the Director of National Intelligence (ODNI) Intelligence Community (IC) Civilian Joint Duty Program.&nbsp;</p><p>The DHS Intelligence Enterprise is the primary mechanism to integrate DHS's intelligence programs. It is composed of the DHS Office of Intelligence and Analysis and the intelligence components of nine other DHS organizations, such as the Transportation Security Administration, the Coast Guard, and U.S. Customs and Border Protection. The IC Civilian Joint Duty Program offers federal civilian intelligence professionals the opportunity to broaden their experience by serving at a&nbsp;different IC element or relevant organization, or in certain positions within the individual's own IC element,&nbsp;for up to three years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -335,7 +344,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -346,6 +356,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T16:25:51.338403Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

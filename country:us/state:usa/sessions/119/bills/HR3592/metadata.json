@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Civil actions and liability",
+    "Environmental assessment, monitoring, research",
+    "Judicial review and appeals",
+    "Licensing and registrations",
+    "Oil and gas"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -254,7 +260,8 @@
     ],
     "sponsor_bioguides": [
       "H001095"
-    ]
+    ],
+    "policy_area": "Law"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -265,6 +272,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:37:34.779657Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

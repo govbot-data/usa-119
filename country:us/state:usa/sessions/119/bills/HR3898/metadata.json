@@ -6,16 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Farmland",
+    "Marine pollution",
+    "Navigation, waterways, harbors",
+    "Seashores and lakeshores",
+    "Solid waste and recycling",
+    "Water quality"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Promoting Efficient Review for Modern Infrastructure Today Act or the PERMIT Act</strong></p><p>This bill limits the scope of the Clean Water Act by redefining <em>navigable waters</em> to exclude (1) waste treatment systems, (2) ephemeral features that flow only in direct response to precipitation, (3) prior converted cropland, (4) groundwater, or (5) any other features determined to be excluded by the U.S. Army Corps of Engineers.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Promoting Efficient Review for Modern Infrastructure Today Act"
+      "title": "To amend the Federal Water Pollution Control Act to make targeted reforms with respect to waters of the United States and other matters, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Federal Water Pollution Control Act to make targeted reforms with respect to waters of the United States and other matters, and for other purposes."
+      "title": "Promoting Efficient Review for Modern Infrastructure Today Act"
     }
   ],
   "other_identifiers": [
@@ -1238,7 +1250,8 @@
     ],
     "sponsor_bioguides": [
       "C001129"
-    ]
+    ],
+    "policy_area": "Environmental Protection"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1249,6 +1262,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:46:36.555095Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:57:50Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Failed Bank Executives Accountability and Consequences Act </strong></p><p>This bill (1) allows the Federal Deposit Insurance Corporation (FDIC) to recover compensation from an executive officer or director of a failed bank, and (2) expands the FDIC\u2019s ability to recover compensation from an executive officer or director of a failed financial company. </p><p>Specifically, any current or former executive officer whose negligence caused financial losses to the company or bank may have their compensation for the preceding two years clawed back by the FDIC. No time limit applies if the financial loss involves fraud. Under current law, compensation may be clawed back from officers or directors at a failed financial company when their culpability meets a higher threshold\u2014that is, if they are substantially responsible for the failed condition rather than negligent.&nbsp;</p><p>In addition, federal banking agencies are allowed to prohibit a party from participation in the affairs of any bank if it is determined that the party negligently caused financial loss to a failed bank.</p><p>The bill also establishes civil penalties for executive officers or directors who caused financial loss to a failed bank.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -89,7 +94,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -100,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T16:19:49.977007Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

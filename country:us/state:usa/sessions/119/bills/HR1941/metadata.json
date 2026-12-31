@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Civil actions and liability",
+    "Computers and information technology",
+    "Criminal procedure and sentencing",
+    "Digital media",
+    "Internet, web applications, social media",
+    "Photography and imaging",
+    "Pornography",
+    "Sex offenses"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Preventing Deepfakes of Intimate Images Act</b></p> <p>This bill makes it a crime to intentionally disclose (or threaten to disclose) a digital depiction that has been altered using digital manipulation of an individual engaging in sexually explicit conduct. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -209,7 +224,8 @@
     ],
     "sponsor_bioguides": [
       "M001206"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -220,6 +236,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:57Z",
     "text_extraction_latest_update": "2026-12-12T18:33:35.381309Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:57Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

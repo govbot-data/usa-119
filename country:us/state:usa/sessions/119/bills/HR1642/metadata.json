@@ -6,8 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Business education",
+    "Employee hiring",
+    "Higher education",
+    "Small business",
+    "Vocational and technical education",
+    "Women in business"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Connecting Small Businesses with Career and Technical Education Graduates Act of 2025</strong></p><p>This bill requires Small Business Development Centers and Women's Business Centers to provide educational information to small businesses about hiring graduates of career and technical education programs.</p><p>This includes, as appropriate, connecting small businesses with career and technical education programs to assist students and graduates of such programs with identifying career opportunities.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -341,7 +353,8 @@
     ],
     "sponsor_bioguides": [
       "W000816"
-    ]
+    ],
+    "policy_area": "Commerce"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -352,6 +365,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:32:24.281762Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Books and print media",
+    "Constitution and constitutional amendments",
+    "Digital media",
+    "Government information and archives",
+    "Library of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill replaces the requirement for the Library of Congress to prepare hardbound versions of the Constitution Annotated and supplements with a requirement for the Library to instead prepare digital versions and publish them online.</p><p>The new requirement applies to the supplement after the Supreme Court term beginning October 2025 and all subsequent editions.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -222,7 +233,8 @@
     ],
     "sponsor_bioguides": [
       "B000740"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -233,6 +245,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T19:55:19.180627Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

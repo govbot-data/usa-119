@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Cemeteries and funerals",
+    "Congressional oversight",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Veterans' organizations and recognition"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -217,7 +223,8 @@
     ],
     "sponsor_bioguides": [
       "M001230"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -228,6 +235,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-07T12:28:17Z",
     "text_extraction_latest_update": "2026-12-12T18:10:04.639468Z",
-    "text_extraction_from_logs_update": "2026-10-07T12:28:17Z"
+    "text_extraction_from_logs_update": "2026-10-07T12:28:17Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

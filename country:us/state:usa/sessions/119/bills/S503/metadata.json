@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Government studies and investigations",
+    "Supply chain",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Network Equipment Transparency Act or the NET Act</strong></p><p>This bill requires the Federal Communications Commission (FCC) to report biennially on the impact of network equipment availability on the deployment of advanced telecommunications capabilities (i.e., broadband). This assessment must be included in the FCC\u2019s reports on the state of the communications marketplace, which are submitted to Congress and published publicly every other year.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -262,7 +272,8 @@
     ],
     "sponsor_bioguides": [
       "H000273"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -273,6 +284,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:58Z",
     "text_extraction_latest_update": "2026-12-12T18:41:27.047324Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:58Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

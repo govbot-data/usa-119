@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill permanently extends the American Samoa economic development tax credit, effective for tax years beginning after December 31, 2021.</p><p>Under current law, certain qualified domestic corporations may be entitled to a tax credit for a percentage of qualified American Samoa wages, allocable employee fringe benefits, and depreciation allowances related to qualified American Samoa tangible property. However, under current law, the tax credit is only available for such corporations for tax years beginning&nbsp;on or before December 31, 2021.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -84,7 +89,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "R000600"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -95,6 +101,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T15:33:35.716449Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

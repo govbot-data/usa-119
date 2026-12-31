@@ -6,8 +6,25 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional oversight",
+    "Congressional-executive branch relations",
+    "Criminal investigation, prosecution, interrogation",
+    "Federal officials",
+    "Government ethics and transparency, public corruption",
+    "Government studies and investigations",
+    "Judges",
+    "Members of Congress",
+    "Presidents and presidential powers, Vice Presidents",
+    "Subversive activities",
+    "Terrorism"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution sets forth two articles of impeachment against President Donald Trump for high crimes and misdemeanors on charges of&nbsp;(1) abuse of presidential power by calling for the execution of Members of Congress, and (2) abuse of presidential power to intimidate federal judges in violation of the separation of powers and independence of the judiciary.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -179,7 +196,8 @@
     ],
     "sponsor_bioguides": [
       "G000553"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -190,6 +208,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:07Z",
     "text_extraction_latest_update": "2026-12-12T16:02:14.281546Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:07Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

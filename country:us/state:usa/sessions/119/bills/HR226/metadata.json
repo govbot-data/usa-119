@@ -6,8 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Electric power generation and transmission",
+    "Floods and storm protection",
+    "Historic sites and heritage areas",
+    "Historical and cultural resources",
+    "Indian lands and resources rights",
+    "Lakes and rivers",
+    "Land transfers",
+    "Land use and conservation",
+    "Monuments and memorials",
+    "Museums, exhibitions, cultural centers",
+    "Parks, recreation areas, trails",
+    "Tennessee",
+    "Water storage",
+    "Water use and supply"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Eastern Band of Cherokee Historic Lands Reacquisition Act</b></p> <p>This bill takes specified lands and easements in Monroe County, Tennessee, into trust for the use and benefit of the Eastern Band of Cherokee Indians. These lands include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to provide support for these properties and cultural programs.</p> <p>The Tennessee Valley Authority (TVA) maintains its right to carry out river control and development on these lands, including temporarily and intermittently flooding certain lands. The bill specifies the structures that may be constructed with the TVA's written consent on certain lands subject to flooding. Additionally, the TVA must be compensated for lost hydropower capacity from future development of these lands.</p> <p>Further, the bill specifies that the United States is not liable for loss or damage resulting from certain activities, such as the permanent flooding of adjacent lands.</p> <p>In addition, the bill outlines the TVA's continuing responsibilities, including those related to environmental remediation.</p> Finally, the bill prohibits gaming on these lands."
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -201,6 +222,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:23Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T13:58:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -338,7 +371,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "F000459"
-    ]
+    ],
+    "policy_area": "Native Americans"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -347,8 +381,9 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:23Z",
+    "logs_latest_update": "2026-12-31T13:58:05Z",
     "text_extraction_latest_update": "2026-12-22T13:20:08.286515Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z",
+    "content_latest_update": "2026-12-31T13:58:05Z"
   }
 }

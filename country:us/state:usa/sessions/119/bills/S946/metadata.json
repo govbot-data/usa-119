@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Drug, alcohol, tobacco use",
+    "Employment and training programs",
+    "Health personnel",
+    "Licensing and registrations",
+    "Medical education",
+    "Mental health",
+    "Prescription drugs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Medication Access and Training Expansion Improvement Act or the MATE Improvement Act</strong></p><p>This bill expands the types of organizations that may provide required training for practitioners registering with the Drug Enforcement Administration (DEA) to dispense (i.e., prescribe or administer) certain controlled substances.</p><p>Current law requires health care practitioners to register with the DEA and complete a one-time training on substance use disorders from specified entities in order to dispense&nbsp;schedule II-V controlled substances. Practitioners who graduated within the last five years from specified types of schools and whose curriculum included similar training on substance use disorders are exempt from having to receive this additional training.</p><p>The bill adds several organizations (e.g., the American Academy of Family Physicians) to the list of entities that may provide the required one-time training for physicians or other practitioners. It also expands the types of practitioners&nbsp;who are exempt from this training requirement to include those who graduated from schools of podiatric medicine or schools of pharmacy within the last five years and received similar training as part of their curriculums.</p><p>The bill applies retroactively, taking effect as if enacted on December 29, 2022.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -122,7 +135,8 @@
     ],
     "sponsor_bioguides": [
       "B001267"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -133,6 +147,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T20:18:34.175821Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:00Z"
   }
 }

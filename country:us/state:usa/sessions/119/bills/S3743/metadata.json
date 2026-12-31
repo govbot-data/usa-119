@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Alternative and renewable resources",
+    "Arizona",
+    "Dams and canals",
+    "Electric power generation and transmission",
+    "Environmental assessment, monitoring, research",
+    "Government studies and investigations",
+    "Water resources funding",
+    "Water storage"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to Senate",
+      "abstract": "<p>This bill directs the Bureau of Reclamation to carry out a feasibility study that analyzes alternatives to address downstream invasive species at Glen Canyon Dam located on the Colorado River in&nbsp;Page, Arizona. The alternatives analyzed may include (1) a thermal curtain to control the temperature of the water released downstream, or (2) a selective water withdrawal system to optimize hydropower generation when releasing cold water from the dam while also protecting the Colorado River from invasive species. Reclamation may initiate the design, construction, and associated activities of the alternative that is recommended and feasible.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -153,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "L000577"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -164,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:51Z",
     "text_extraction_latest_update": "2026-12-12T17:11:17.454992Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:51Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

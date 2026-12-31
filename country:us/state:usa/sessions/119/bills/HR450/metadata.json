@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Fighting Oppression until the Reign of Castro Ends or the FORCE Act</strong></p><p>This bill prohibits removing Cuba from the list of state sponsors of terrorism until the President makes the determination that a transition government in Cuba is in power.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To prohibit the removal of Cuba from the list of state sponsors of terrorism until Cuba satisfies certain conditions, and for other purposes."
+      "title": "Fighting Oppression until the Reign of Castro Ends"
     },
     {
       "note": "",
-      "title": "Fighting Oppression until the Reign of Castro Ends"
+      "title": "To prohibit the removal of Cuba from the list of state sponsors of terrorism until Cuba satisfies certain conditions, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -364,7 +369,8 @@
     ],
     "sponsor_bioguides": [
       "S000168"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -375,6 +381,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:34:11.023290Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

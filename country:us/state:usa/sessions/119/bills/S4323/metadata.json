@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Ensuring Access to Lower-Cost Medicines for Seniors Act</strong></p><p>This bill requires prescription drug plans under the Medicare prescription drug benefit to include generic drugs and biosimilars on their formularies.</p><p>Specifically, the bill requires plans that use formularies to include generic drugs and biosimilars on the formularies and without any requirements (e.g., prior authorization requirements) that are more restrictive as compared to those for brand-name drugs and biologics. Plans that use cost-sharing tiers must also have specific tiers for generic drugs and biosimilars, in accordance with certain limitations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -106,7 +111,8 @@
     ],
     "sponsor_bioguides": [
       "L000575"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -117,6 +123,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:06Z",
     "text_extraction_latest_update": "2026-12-12T16:41:08.001427Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:06Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

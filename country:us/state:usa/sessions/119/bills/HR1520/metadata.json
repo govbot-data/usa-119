@@ -6,13 +6,29 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
-  "other_titles": [
+  "subject": [
+    "Administrative remedies",
+    "Civil actions and liability",
+    "Department of Health and Human Services",
+    "Disability and health-based discrimination",
+    "Organ and tissue donation and transplantation",
+    "Public-private cooperation"
+  ],
+  "abstracts": [
     {
-      "note": "",
-      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes."
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Charlotte Woodward Organ Transplant Discrimination Prevention Act</strong></p><p>This bill expressly prohibits health care providers and other entities involved in matching donated organs with recipients from denying or restricting an individual's access to organ transplants solely on the basis of the individual's disability, except in limited circumstances.</p><p>Specifically, these entities may consider an individual's disability when making decisions about transplants only if a physician finds, based on an individualized evaluation, that the individual's physical or mental disability is medically significant to the provision of the transplant. A disability shall not be considered medically significant if the individual has an adequate support system in place to comply with transplant-related medical requirements.</p><p>These entities must also make reasonable changes to their policies to make transplants and related care more available to individuals with disabilities.</p><p>Aggrieved individuals may bring claims of discrimination to the Office of Civil Rights of the Department of Health and Human Services. The bill provides for expedited resolutions of these claims.</p><p>In addition, the board of directors of the Organ Procurement and Transplantation Network may not issue policies that prohibit or hinder access to an organ transplant based solely on the individual's disability. This network is a public-private partnership linking professionals involved in the U.S. organ donation and transplantation system.&nbsp;</p>"
     },
+    {
+      "note": "Passed Senate",
+      "abstract": "<p><strong>Charlotte Woodward Organ Transplant Discrimination Prevention Act</strong></p><p>This bill expressly prohibits organ transplant service providers that receive federal funds and state and local government programs&nbsp;from denying or restricting an individual's access to organ transplants on the basis of the individual's disability, except in limited circumstances.</p><p>Specifically, these entities may not take into account an individual's disability when providing transplant services, including with respect to eligibility, referrals for services, and placement on waiting lists.&nbsp;Entities must&nbsp;provide reasonable modifications to policies or appropriate auxiliary equipment and services unless doing so changes the fundamental nature of the program or activity involved. Any consideration of an individual's disability must be based on an individualized assessment and comply with the&nbsp;Americans with Disabilities Act of 1990 and other applicable laws.</p><p>The Office for Civil Rights of the Department of Health and Human Services (HHS) must consider for expedited resolution complaints alleging discrimination on the basis of disability with respect to organ transplant services. HHS must annually report to Congress on complaints received and recommendations to improve enforcement of the bill.</p><p>In addition, the bill prohibits discrimination on the basis of disability in the&nbsp;Organ Procurement and Transplantation Network's policies regarding allocating organs. This network is a public-private partnership linking professionals involved in the U.S. organ donation and transplantation system.&nbsp;</p>"
+    },
+    {
+      "note": "Other Summary Version, House",
+      "abstract": "<p><em>The following analysis is based on&nbsp;<a href=\"https://docs.house.gov/billsthisweek/20261207/H1520%20ANS%20(FY%202027%20CR).pdf\">draft bill text</a> that was made available by the House of Representatives.</em></p><p><strong>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</strong></p><p>This bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities. It also prohibits certain policies that deny or restrict access to organ transplants based on an individual\u2019s disability.</p><p>Specifically, the bill provides appropriations through the remainder&nbsp;of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies. The bill also includes the House-passed version of H.R.10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights.</p><p>The bill provides continuing FY2027 appropriations to the other federal agencies through the earlier of March 19, 2027, or the enactment of the applicable appropriations act. This is known as a continuing resolution (CR) and prevents a partial government shutdown that would otherwise occur if the FY2027 appropriations bills that fund these agencies have not been enacted when the existing CR expires on December 11, 2026.</p><p>The&nbsp;CR funds most programs and activities at the FY2026 levels with several exceptions that provide funding flexibility and additional appropriations for various programs.</p><p>In addition, the bill extends several expiring programs and authorities, including authorities related to</p><ul><li>public health,</li><li>human services,</li><li>Medicare,</li><li>surface transportation,</li><li>agriculture,</li><li>cybersecurity,</li><li>defense production, and</li><li>veterans benefits.</li></ul><p>The bill also expressly prohibits organ transplant service providers that receive federal funds and state and local government programs&nbsp;from denying or restricting an individual's access to organ transplants on the basis of the individual's disability, except in limited circumstances.</p>"
+    }
+  ],
+  "other_titles": [
     {
       "note": "",
       "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
@@ -23,15 +39,19 @@
     },
     {
       "note": "",
-      "title": "Further Continuing Appropriations Act, 2027"
-    },
-    {
-      "note": "",
       "title": "Further Surface Transportation Extension Act of 2026"
     },
     {
       "note": "",
       "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants."
+    },
+    {
+      "note": "",
+      "title": "Further Continuing Appropriations Act, 2027"
+    },
+    {
+      "note": "",
+      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -1093,7 +1113,8 @@
     ],
     "sponsor_bioguides": [
       "C001039"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1104,6 +1125,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:16:01Z",
     "text_extraction_latest_update": "2026-12-17T12:18:15.348414Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:16:01Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:16:01Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

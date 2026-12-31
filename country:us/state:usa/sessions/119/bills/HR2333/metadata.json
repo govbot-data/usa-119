@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting Students with Disabilities Act</strong></p><p>This bill prohibits the use of appropriated funds to eliminate the Department of Education's (ED's) oversight of the Individuals with Disabilities Education Act (IDEA). (The IDEA authorizes grant programs that support special education and early intervention services for children with disabilities. Currently, the IDEA is administered by the Office of Special Education Programs&nbsp;in the Office of Special Education and Rehabilitative Services&nbsp;in ED.)</p><p>Specifically, the bill prohibits the use of appropriated funds to eliminate, consolidate, or otherwise restructure any office within ED that administers or enforces programs under the IDEA.</p><p>Further, appropriated funds may not be used to (1) terminate, reassign, or alter the responsibilities of any personnel of any such office; or (2) contract with, or delegate to, any entity outside of ED to administer or enforce IDEA programs.</p><p>(On March 20, 2025, President Donald Trump signed an executive order titled <em>Improving Education</em> <em>Outcomes by Empowering Parents, States, and Communities</em>, calling for the closure of ED and giving authority over education to the states. Further, the Trump Administration has announced plans to transfer ED's oversight of services for students with disabilities to the Department of Health and Human Services.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -441,7 +446,8 @@
     ],
     "sponsor_bioguides": [
       "M001231"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -452,6 +458,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T16:47:28.552516Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Trading, Retention, and Unfair Market Payoffs in Crypto Act of 2025 or the Stop TRUMP in Crypto Act of 2025</strong></p><p>This bill prohibits certain government officials and their families from engaging in specified activities involving digital assets (including financial contracts, products, or instruments that derive their value from a digital asset).&nbsp;</p><p>Specifically, the President, the Vice President, and Members of Congress (and their spouses, children, and children's spouses) are prohibited from</p><ul><li>owning a proportion of such an asset that allows the individual to unilaterally make changes to the asset;</li><li>serving as an officer, director, or owner of an asset issuer;</li><li>issuing, sponsoring, promoting, or receiving any direct or indirect compensation for the sale, marketing, or mining of such an asset in the United States or to a person in the United States; or</li><li>trading assets while the official is in office if the individual has material non-public information about such assets.</li></ul><p>The bill also prohibits indirect engagement in such activities through intermediaries such as trusts or corporations or through other arrangements intended to conceal the individual\u2019s beneficial ownership or control.</p><p>Individuals who violate this bill are subject to penalties including fines and imprisonment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish certain digital asset prohibitions with respect to elected Government officials, and for other purposes."
+      "title": "Stop Trading, Retention, and Unfair Market Payoffs in Crypto Act of 2025"
     },
     {
       "note": "",
-      "title": "Stop Trading, Retention, and Unfair Market Payoffs in Crypto Act of 2025"
+      "title": "To establish certain digital asset prohibitions with respect to elected Government officials, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -427,7 +432,8 @@
     ],
     "sponsor_bioguides": [
       "W000187"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -438,6 +444,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T19:02:20.810636Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

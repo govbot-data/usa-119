@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Strengthening the Vaccines for Children Program Act of 2026</strong></p><p>This bill expands vaccination programs and coverage for children under Medicaid and the Children's Health Insurance Program (CHIP).</p><p>Specifically, the bill expands and otherwise modifies the Vaccines for Children Program, which provides free vaccinations to individuals 18 years of age or younger who are uninsured or underinsured (i.e., with limited or no insurance for vaccines), are eligible for Medicaid, or are American Indians or Alaskan Natives. The bill expands the program to include children enrolled in CHIP. The Government Accountability Office must report on the related effects of the bill's changes.</p><p>The bill also  temporarily requires payments under Medicaid and CHIP for vaccine administration and counseling services for children to be made at a rate that is no less than the rate under Medicare for equivalent services. It also  increases the Federal Medical Assistance Percentage (i.e., federal matching rate) for states that conduct culturally appropriate outreach regarding the benefits of vaccinations for children.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -306,7 +311,8 @@
     ],
     "sponsor_bioguides": [
       "S001216"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -317,6 +323,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:09Z",
     "text_extraction_latest_update": "2026-12-12T17:14:48.561158Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:09Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,16 +6,20 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Disability and paralysis",
+    "Motor vehicles",
+    "Veterans' pensions and compensation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title 38, United States Code, to make certain improvements in the process of the Department of Veterans Affairs for making payments to automobile sellers for automobiles purchased for certain disabled veterans, and for other purposes."
+      "title": "Centralized Reimbursement for Upgraded Innovative Service Equipment Act"
     },
     {
       "note": "",
-      "title": "Centralized Reimbursement for Upgraded Innovative Service Equipment Act"
+      "title": "To amend title 38, United States Code, to make certain improvements in the process of the Department of Veterans Affairs for making payments to automobile sellers for automobiles purchased for certain disabled veterans, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -231,7 +235,8 @@
     ],
     "sponsor_bioguides": [
       "B001321"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -242,6 +247,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-16T10:40:47Z",
     "text_extraction_latest_update": "2026-12-12T16:13:49.132811Z",
-    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z"
+    "text_extraction_from_logs_update": "2026-09-16T10:40:47Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

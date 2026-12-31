@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Department of Health and Human Services",
+    "Employee hiring",
+    "Health care costs and insurance",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicaid",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Protecting America\u2019s Seniors\u2019 Access to Care Act</strong></p><p>This bill prohibits administration, implementation, or enforcement of the rule titled&nbsp;<em>Medicare and Medicaid Programs; Minimum Staffing Standards for Long-Term Care Facilities and Medicaid Institutional Payment Transparency Reporting</em>, which was issued by the Centers for Medicare &amp; Medicaid Services on May 10, 2024.&nbsp;</p><p>Specifically, the bill prohibits administration, implementation, or enforcement of provisions that, among other changes, (1) establish minimum staffing standards for nurses in Medicare and Medicaid long-term care facilities, including requiring a nurse to be onsite 24/7 and requiring a minimum of 3.48 total nurse staffing hours per resident per day; and (2) require state Medicaid programs to report on payments to direct care workers and support staff of nursing facilities and intermediate care facilities for individuals with intellectual disabilities.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -324,7 +337,8 @@
     ],
     "sponsor_bioguides": [
       "F000470"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -335,6 +349,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T18:25:05.769576Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

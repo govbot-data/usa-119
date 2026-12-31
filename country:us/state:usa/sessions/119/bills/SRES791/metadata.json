@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution condemns&nbsp;a Chinese law, known as the Ethnic Unity and Progress Law,&nbsp;for institutionalizing&nbsp;coercive assimilation of ethnic and religious minorities.&nbsp;The resolution also calls on the President to consider related sanctions and urges the Department of State to work with allies to monitor and report on the impacts of the law.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -108,7 +113,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -119,6 +125,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T17:37:23.775447Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:46Z"
   }
 }

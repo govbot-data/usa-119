@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Department of Veterans Affairs",
+    "Executive agency funding and structure",
+    "Veterans' pensions and compensation"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Prioritizing Veterans' Survivors Act&nbsp;</strong></p><p>This bill provides that the Office of Survivors Assistance (OSA) must operate within the Office of the Secretary of the Department of Veterans Affairs. (Currently, OSA operates within the Pension and Fiduciary Service of the Veterans Benefits Administration.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -243,7 +252,8 @@
     ],
     "sponsor_bioguides": [
       "C001133"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -254,6 +264,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:57:34.582608Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

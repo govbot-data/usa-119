@@ -6,8 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Consumer affairs",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Internet, web applications, social media",
+    "Technology assessment",
+    "Technology transfer and commercialization"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Memory Chip Competitiveness Assessment Act of 2026</strong></p><p>This bill requires the Department of Commerce to study and report on the advanced memory technology marketplace. Under the bill, <em>advanced memory technology</em> means semiconductor memory products manufactured using leading-edge process technologies and primarily designed for high-performance, high-bandwidth, or energy-efficient computing applications.</p><p>The study must assess the advanced memory technology supply chain, the impact of market trends on the cost of end products, and mechanisms to increase supply (without acquiring products from North Korea, China, Russia, or Iran). Commerce must provide an opportunity for public comment on the report before finalizing it.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -149,7 +164,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-19T10:48:52Z",
     "text_extraction_latest_update": "2026-12-12T16:56:44.194865Z",
-    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z"
+    "text_extraction_from_logs_update": "2026-09-19T10:48:52Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

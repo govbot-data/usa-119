@@ -6,7 +6,27 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Advisory bodies",
+    "Air quality",
+    "Atmospheric science and weather",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Disaster relief and insurance",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Fires",
+    "First responders and emergency personnel",
+    "Forests, forestry, trees",
+    "Geography and mapping",
+    "Intergovernmental relations",
+    "Public contracts and procurement",
+    "Public-private cooperation"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -133,7 +153,8 @@
     ],
     "sponsor_bioguides": [
       "P000145"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +165,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:30:44.341621Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

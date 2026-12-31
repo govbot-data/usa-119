@@ -6,8 +6,22 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Cardiovascular and respiratory health",
+    "Department of Health and Human Services",
+    "Health technology, devices, supplies",
+    "Home and outpatient care",
+    "Long-term, rehabilitative, and terminal care",
+    "Medicare",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Sustainable Cardiopulmonary Rehabilitation Services in the Home Act</b></p> <p>This bill permanently allows services relating to cardiac rehabilitation programs, intensive cardiac rehabilitation programs, and pulmonary rehabilitation programs to be furnished via telehealth at a beneficiary's home under Medicare. </p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -429,7 +443,8 @@
     ],
     "sponsor_bioguides": [
       "J000302"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -440,6 +455,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:43:03.231095Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

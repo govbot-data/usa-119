@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Manufactured Housing Tenant's Bill of Rights Act of 2025 </strong></p><p>This bill requires manufactured home communities and home parks to meet minimum consumer protections to be eligible for certain federally-backed loans for the construction, substantial rehabilitation, or purchase of these communities.</p><p>Specifically, the Department of Housing and Urban Development is prohibited from insuring such a loan, and Fannie Mae and Freddie Mac are prohibited from purchasing such a loan, unless a borrower provides specified tenant protections, including</p><ul><li>one-year renewable lease terms, unless there is good cause for nonrenewal;</li><li>at least a 60-day advance notice of any increase in rent, or of a sale or closure of the community;</li><li>a five-day grace period for rent payments; and</li><li>a right for a tenant to sell a manufactured home within a reasonable time period after eviction.</li></ul><p>The bill sets forth penalties for violations of these protections.</p><p>The bill also establishes the Manufactured Home Community Lending Standards Commission to propose additional consumer protection standards.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -121,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "Finance and Financial Sector"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -132,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:13Z",
     "text_extraction_latest_update": "2026-12-12T15:58:38.672505Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:13Z",
+    "content_latest_update": "2026-12-31T13:57:44Z"
   }
 }

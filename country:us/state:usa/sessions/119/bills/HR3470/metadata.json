@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Accelerating the Growth of Rural Innovation and Tourism Opportunities to Uphold Rural Industries and Sustainable Marketplaces Act or the AGRITOURISM Act</strong></p><p>This bill establishes an Office of Agritourism&nbsp;within the Department of Agriculture to encourage and promote&nbsp;agritourism activities and businesses in each state.</p><p>Under the bill, agritourism&nbsp;activities and agritourism businesses include educational experiences,&nbsp;outdoor recreation,&nbsp;entertainment and special events,&nbsp;direct sales, and accommodations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Accelerating the Growth of Rural Innovation and Tourism Opportunities to Uphold Rural Industries and Sustainable Marketplaces Act"
+      "title": "To establish in the Department of Agriculture an Office of Agritourism, and for other purposes."
     },
     {
       "note": "",
-      "title": "To establish in the Department of Agriculture an Office of Agritourism, and for other purposes."
+      "title": "Accelerating the Growth of Rural Innovation and Tourism Opportunities to Uphold Rural Industries and Sustainable Marketplaces Act"
     }
   ],
   "other_identifiers": [
@@ -248,7 +253,8 @@
     ],
     "sponsor_bioguides": [
       "S001230"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -259,6 +265,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:19:56.360841Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

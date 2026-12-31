@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Birthright Citizenship Act of 2025 </strong></p><p>This bill limits birthright citizenship by redefining what it means to be <em>subject to the jurisdiction</em> of the United States.</p><p>Currently, a person born in the United States and subject to U.S. jurisdiction is entitled to citizenship. Under the bill, a person is subject to U.S. jurisdiction if he or she is born to a parent who is (1) a U.S. citizen or national, (2) a lawful permanent resident residing in the United States, or (3) a non-U.S. national (<em>alien </em>under federal law)&nbsp;in lawful status who is performing active service in the Armed Forces.</p><p>The bill does not affect the citizenship or nationality status of any person born before the bill's enactment date.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -198,7 +203,8 @@
     ],
     "sponsor_bioguides": [
       "G000359"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -209,6 +215,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:46:34.282418Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:58:07Z"
   }
 }

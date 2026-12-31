@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill removes the lesser prairie-chicken (<em>Tympanuchus pallidicinctus</em>), including each of its distinct population segments, from the threatened and endangered species lists that are published under the Endangered Species Act of 1973. Further, the bill prohibits the U.S. Fish and Wildlife Service from designating such species as threatened or endangered, and thus, protecting such species under such act.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -125,7 +130,8 @@
     ],
     "sponsor_bioguides": [
       "M001198"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -136,6 +142,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T15:46:48.011159Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

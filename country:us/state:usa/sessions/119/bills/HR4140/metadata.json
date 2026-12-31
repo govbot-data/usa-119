@@ -6,7 +6,25 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "Bangladesh",
+    "Burma",
+    "Congressional oversight",
+    "Department of State",
+    "Federal officials",
+    "Foreign aid and international relief",
+    "Government information and archives",
+    "Higher education",
+    "Human rights",
+    "Internet, web applications, social media",
+    "Lawyers and legal services",
+    "Licensing and registrations",
+    "Racial and ethnic relations",
+    "Refugees, asylum, displaced persons",
+    "South Asia",
+    "War crimes, genocide, crimes against humanity"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -342,7 +360,8 @@
     ],
     "sponsor_bioguides": [
       "M001137"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -353,6 +372,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T15:50:55.412280Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

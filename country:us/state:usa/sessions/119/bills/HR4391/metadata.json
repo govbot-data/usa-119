@@ -6,7 +6,28 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Asia",
+    "China",
+    "Congressional oversight",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Environmental assessment, monitoring, research",
+    "Europe",
+    "Human rights",
+    "Industrial facilities",
+    "Industrial policy and productivity",
+    "International organizations and cooperation",
+    "Labor standards",
+    "Manufacturing",
+    "Metals",
+    "Mining",
+    "Public-private cooperation",
+    "Russia",
+    "Solid waste and recycling",
+    "Strategic materials and reserves",
+    "Trade agreements and negotiations",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -144,7 +165,8 @@
     ],
     "sponsor_bioguides": [
       "B001287"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -155,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:53Z",
     "text_extraction_latest_update": "2026-12-12T17:23:24.076841Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

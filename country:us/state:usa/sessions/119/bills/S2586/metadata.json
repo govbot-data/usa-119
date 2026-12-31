@@ -6,24 +6,49 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Alaska",
+    "Aquaculture",
+    "Aquatic ecology",
+    "Biological and life sciences",
+    "Community life and organization",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Employment and training programs",
+    "Environmental assessment, monitoring, research",
+    "Environmental technology",
+    "Fishes",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Higher education",
+    "Industrial facilities",
+    "Intergovernmental relations",
+    "Licensing and registrations",
+    "Marine and coastal resources, fisheries",
+    "Prescription drugs",
+    "Public-private cooperation",
+    "Research and development",
+    "Seafood",
+    "Vocational and technical education"
+  ],
   "abstracts": [],
   "other_titles": [
-    {
-      "note": "",
-      "title": "Marine Aquaculture Research for America Act of 2026"
-    },
     {
       "note": "",
       "title": "MARA Act of 2025"
     },
     {
       "note": "",
-      "title": "A bill to require the Administrator of the National Oceanic and Atmospheric Administration to establish an assessment program for commercial-scale offshore aquaculture through demonstration projects, to establish Aquaculture Centers of Excellence, to support aquaculture workforce development and working waterfronts, and for other purposes."
+      "title": "Marine Aquaculture Research for America Act of 2025"
     },
     {
       "note": "",
-      "title": "Marine Aquaculture Research for America Act of 2025"
+      "title": "Marine Aquaculture Research for America Act of 2026"
+    },
+    {
+      "note": "",
+      "title": "A bill to require the Administrator of the National Oceanic and Atmospheric Administration to establish an assessment program for commercial-scale offshore aquaculture through demonstration projects, to establish Aquaculture Centers of Excellence, to support aquaculture workforce development and working waterfronts, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -172,7 +197,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -183,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:25Z",
     "text_extraction_latest_update": "2026-12-12T20:21:36.336459Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:25Z",
+    "content_latest_update": "2026-12-31T13:58:04Z"
   }
 }

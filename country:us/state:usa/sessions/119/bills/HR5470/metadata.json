@@ -6,7 +6,12 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "California",
+    "Illinois",
+    "Land use and conservation",
+    "Parks, recreation areas, trails"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -382,7 +387,8 @@
     ],
     "sponsor_bioguides": [
       "L000585"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -393,6 +399,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:03Z",
     "text_extraction_latest_update": "2026-12-12T17:46:34.573008Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:03Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -6,16 +6,26 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Asia",
+    "Bank accounts, deposits, capital",
+    "China",
+    "Department of Labor",
+    "Employee benefits and pensions",
+    "Financial services and investments",
+    "Sanctions",
+    "U.S. and foreign investments"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Protecting Americans\u2019 Retirement Savings Act"
+      "title": "To amend the Employment Retirement Income Security Act of 1974 to prohibit plan investments in foreign adversary and sanctioned entities, require disclosure of existing investments in such entities, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Employment Retirement Income Security Act of 1974 to prohibit plan investments in foreign adversary and sanctioned entities, require disclosure of existing investments in such entities, and for other purposes."
+      "title": "Protecting Americans\u2019 Retirement Savings Act"
     }
   ],
   "other_identifiers": [
@@ -99,7 +109,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "M001194"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +121,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T17:38:37.222390Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

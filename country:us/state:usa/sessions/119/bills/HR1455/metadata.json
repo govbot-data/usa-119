@@ -6,16 +6,31 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Emergency communications systems",
+    "Government studies and investigations",
+    "Public-private cooperation",
+    "Radio spectrum allocation",
+    "Research administration and funding",
+    "Technology assessment",
+    "Technology transfer and commercialization",
+    "Telephone and wireless communication"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Institute for Telecommunication Sciences Codification Act or the ITS Codification Act</strong></p><p>This bill provides statutory authority for the Institute for Telecommunication Sciences (ITS), which serves as the telecommunications research and engineering arm of the National Telecommunications and Information Administration.</p><p>The bill also directs ITS to establish an initiative to support the development of emergency communication and tracking technologies for use in locating trapped individuals in confined spaces (e.g., underground mines) and other environments where conventional radio communication is limited.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Institute for Telecommunication Sciences Codification Act"
+      "title": "To codify the Institute for Telecommunication Sciences and to direct the Assistant Secretary of Commerce for Communications and Information to establish an initiative to support the development of emergency communication and tracking technologies, and for other purposes."
     },
     {
       "note": "",
-      "title": "To codify the Institute for Telecommunication Sciences and to direct the Assistant Secretary of Commerce for Communications and Information to establish an initiative to support the development of emergency communication and tracking technologies, and for other purposes."
+      "title": "Institute for Telecommunication Sciences Codification Act"
     }
   ],
   "other_identifiers": [
@@ -301,7 +316,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -312,6 +328,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:18Z",
     "text_extraction_latest_update": "2026-12-12T18:29:20.771796Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:18Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

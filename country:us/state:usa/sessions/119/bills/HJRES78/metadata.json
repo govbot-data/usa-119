@@ -6,8 +6,20 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "California",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Endangered and threatened species",
+    "Fishes"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This joint resolution nullifies the rule issued by the U.S. Fish and Wildlife Service titled <em>Endangered and Threatened Wildlife and Plants; Endangered Species Status for the San Francisco Bay-Delta Distinct Population Segment of the Longfin Smelt</em> and published on July 30, 2024. The rule lists the San Francisco Bay-Delta distinct population segment of longfin smelt, a fish species of the Pacific Coast, as an endangered species. Thus, the joint resolution removes protection for the species under the Endangered Species Act of 1973.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -270,7 +282,8 @@
     ],
     "sponsor_bioguides": [
       "L000578"
-    ]
+    ],
+    "policy_area": "Animals"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -281,6 +294,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:19Z",
     "text_extraction_latest_update": "2026-12-12T15:30:29.347033Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

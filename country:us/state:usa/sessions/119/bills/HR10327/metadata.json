@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Cost Estimates Improvement Act</strong></p><p>This bill requires cost estimates prepared by the Congressional Budget Office or the Joint Committee on Taxation to include the costs of servicing the public debt.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -276,7 +281,8 @@
     ],
     "sponsor_bioguides": [
       "C001115"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -287,6 +293,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-12T12:23:01Z",
     "text_extraction_latest_update": "2026-12-12T15:35:05.027218Z",
-    "text_extraction_from_logs_update": "2026-09-12T12:23:01Z"
+    "text_extraction_from_logs_update": "2026-09-12T12:23:01Z",
+    "content_latest_update": "2026-12-31T13:57:51Z"
   }
 }

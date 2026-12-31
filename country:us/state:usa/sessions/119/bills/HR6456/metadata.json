@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This bill requires the Department of Veterans Affairs to disinter the remains of Fernando V. Cota from Fort Sam Houston National Cemetery, Texas, after notifying his next of kin. The VA must&nbsp;relinquish the remains to the next of kin or, if no next of kin responds to the notification, arrange for the disposition of the remains. Cota was interred prior to the enactment of regulations that would have barred his interment due to a 1975&nbsp;rape conviction.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -109,7 +114,8 @@
     ],
     "sponsor_bioguides": [
       "L000603"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -120,6 +126,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:15Z",
     "text_extraction_latest_update": "2026-12-12T15:53:06.776217Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

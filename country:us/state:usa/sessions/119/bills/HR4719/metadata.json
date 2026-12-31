@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Freedom to Move Act</b></p> <p>This bill directs the Department of Transportation to award competitive five-year grants (i.e., Freedom to Move Grants) to states, local governments, transit agencies, and nonprofit organizations in both rural and urban areas to cover the lost fare revenue for fare-free public transportation and improve public transportation.</p> <p>Grants must be used to support (1) implementing a fare-free transit program; and (2) efforts to improve public transportation, particularly in underserved communities, such as costs associated with efforts to provide more safe, frequent, and reliable bus service, including bus stop safety and accessibility improvements, and pedestrian and bike shelters.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -340,7 +345,8 @@
     ],
     "sponsor_bioguides": [
       "P000617"
-    ]
+    ],
+    "policy_area": "Transportation and Public Works"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -351,6 +357,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T17:09:08.766085Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:58:14Z"
   }
 }

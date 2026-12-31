@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Endangered and threatened species",
+    "Fishes",
+    "Lakes and rivers",
+    "Missouri River",
+    "Montana",
+    "Water resources funding"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -115,7 +123,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "D000634"
-    ]
+    ],
+    "policy_area": "Water Resources Development"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -126,6 +135,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:10Z",
     "text_extraction_latest_update": "2026-12-12T18:32:39.890336Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:10Z",
+    "content_latest_update": "2026-12-31T13:58:06Z"
   }
 }

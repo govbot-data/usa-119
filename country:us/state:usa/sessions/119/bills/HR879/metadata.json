@@ -6,8 +6,16 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Health care costs and insurance",
+    "Medicare"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Medicare Patient Access and Practice Stabilization Act of 2025</strong></p><p>This bill increases certain payment adjustments under the Medicare physician fee schedule for services furnished between April 1, 2025, and January 1, 2026.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1878,7 +1886,8 @@
     ],
     "sponsor_bioguides": [
       "M001210"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1889,6 +1898,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T16:45:26.854942Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

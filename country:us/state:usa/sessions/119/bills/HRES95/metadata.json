@@ -6,8 +6,22 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Elementary and secondary education",
+    "Higher education",
+    "North Carolina",
+    "Protest and dissent",
+    "Racial and ethnic relations",
+    "Teaching, teachers, curricula",
+    "U.S. history"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution recognizes (1) the Greensboro Four for their contributions to the civil rights movement and the significant role they played as a catalyst for the formation of the Student Non-Violent Coordinating Committee, (2) the value of ethnic and racial diversity in the United States, and (3) the continued importance of sit-ins as an effective form of nonviolent resistance. The resolution also encourages states to include information about the Greensboro Four in their educational curriculums.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -233,7 +247,8 @@
     ],
     "sponsor_bioguides": [
       "A000370"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -244,6 +259,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:47Z",
     "text_extraction_latest_update": "2026-12-12T19:36:47.571597Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:47Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:47Z",
+    "content_latest_update": "2026-12-31T13:57:49Z"
   }
 }

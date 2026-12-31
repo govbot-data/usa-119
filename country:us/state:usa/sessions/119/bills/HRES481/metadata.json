@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Colorado",
+    "First Amendment rights",
+    "Religion",
+    "Violent crime"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution condemns the June 1, 2025, targeted act of terror in Boulder, Colorado, as an act of ideologically motivated violence and reaffirms the House of Representatives' commitment to protecting the rights of all Americans to assemble peacefully and practice their faith without fear of violence.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -820,7 +830,8 @@
     ],
     "sponsor_bioguides": [
       "V000133"
-    ]
+    ],
+    "policy_area": "Civil Rights and Liberties, Minority Issues"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -831,6 +842,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:37:45.956458Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

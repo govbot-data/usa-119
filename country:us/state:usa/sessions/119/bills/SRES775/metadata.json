@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This resolution reaffirms the U.S. commitment to protect the safety, health, and well-being of refugees and asylum seekers. The resolution calls upon the Department of State, the Department of Homeland Security, the Department of Health and Human Services, and the U.S. Mission to the United Nations to partner with the international community to solve existing conflicts, prevent new conflicts from emerging, and tackle the root causes of involuntary migration.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -340,7 +345,8 @@
     ],
     "sponsor_bioguides": [
       "S001181"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -351,6 +357,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T18:19:27.956659Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

@@ -6,16 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Building construction",
+    "District of Columbia",
+    "Executive agency funding and structure",
+    "Government buildings, facilities, and property",
+    "Maryland",
+    "Virginia"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "To establish a competitive bidding process for the relocation of the headquarters of Executive agencies, and for other purposes."
+      "title": "Strategic Withdrawal of Agencies for Meaningful Placement Act"
     },
     {
       "note": "",
-      "title": "Strategic Withdrawal of Agencies for Meaningful Placement Act"
+      "title": "To establish a competitive bidding process for the relocation of the headquarters of Executive agencies, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -119,7 +126,8 @@
     ],
     "sponsor_bioguides": [
       "H001091"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -130,6 +138,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:11Z",
     "text_extraction_latest_update": "2026-12-12T15:40:57.676488Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:11Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

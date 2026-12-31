@@ -7,7 +7,12 @@
     "resolution"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution states that the United Nations Security Council should immediately impose an arms embargo against the military of Burma (Myanmar) and hold it accountable for its ongoing violations of human rights.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -227,7 +232,8 @@
     ],
     "sponsor_bioguides": [
       "T000478"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -238,6 +244,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-02T12:50:40Z",
     "text_extraction_latest_update": "2026-12-12T16:52:39.430155Z",
-    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z"
+    "text_extraction_from_logs_update": "2026-10-02T12:50:40Z",
+    "content_latest_update": "2026-12-31T13:57:54Z"
   }
 }

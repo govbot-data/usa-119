@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Smart Cities and Communities Act of 2025</strong></p><p>This bill establishes programs and grants to support the adoption and advancement of smart city or community technologies. A <em>smart city or community</em> is one in which innovative, advanced, and trustworthy information, communication, and energy technologies are applied to&nbsp;achieve&nbsp;certain goals, including economic growth and improved quality of life.</p><p>Under the bill, the Department of Commerce must (1) establish a regional demonstration grant program to support advanced smart city or community technology projects; (2) convene a working group to develop cybersecurity tools for such technologies; and (3) establish a program to promote international trade of such technologies. With other specified agencies, Commerce must establish an interagency council to coordinate federal activities and funding related to smart cities or&nbsp;communities.</p><p>The Department of Labor must establish a pilot program to furnish competitive grants for technology-based job training and education programs that provide an industry-recognized certificate or certification.</p><p>The Department of Energy (DOE) must implement a pilot program to improve the access of cities and communities to the expertise and infrastructure of the DOE national laboratories to promote smart city or community technologies. DOE must also expand its Technologist in Residence pilot program to include partnerships between national laboratories and cities or communities.</p><p>Finally, the Government Accountability Office must study and identify financial and procurement mechanisms to fund smart city or community activities and ways to leverage private sector investment.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -99,7 +104,8 @@
     ],
     "sponsor_bioguides": [
       "D000617"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:08Z",
     "text_extraction_latest_update": "2026-12-12T16:19:41.879387Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
+    "content_latest_update": "2026-12-31T13:57:53Z"
   }
 }

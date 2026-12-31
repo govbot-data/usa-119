@@ -6,7 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Commemorative events and holidays",
+    "Conflicts and wars",
+    "Congressional tributes",
+    "Europe",
+    "Human rights",
+    "Poland",
+    "Racial and ethnic relations",
+    "Religion",
+    "War crimes, genocide, crimes against humanity",
+    "World history"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -131,7 +142,8 @@
     ],
     "sponsor_bioguides": [
       "R000608"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -142,6 +154,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:04Z",
     "text_extraction_latest_update": "2026-12-12T19:31:25.481481Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:04Z",
+    "content_latest_update": "2026-12-31T13:58:01Z"
   }
 }

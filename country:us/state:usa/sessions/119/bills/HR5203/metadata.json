@@ -6,7 +6,15 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Employment and training programs",
+    "Government employee pay, benefits, personnel management",
+    "Health personnel",
+    "Law enforcement officers",
+    "Sex offenses",
+    "Veterans' medical care"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -124,7 +132,8 @@
     ],
     "sponsor_bioguides": [
       "M001234"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -135,6 +144,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:56:37.248129Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:09Z"
   }
 }

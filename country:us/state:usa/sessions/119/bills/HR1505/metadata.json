@@ -6,7 +6,23 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Administrative remedies",
+    "Alternative dispute resolution, mediation, arbitration",
+    "Civil actions and liability",
+    "Emergency medical services and trauma care",
+    "Employment discrimination and employee rights",
+    "Federal Labor Relations Authority",
+    "Federal preemption",
+    "Fires",
+    "First responders and emergency personnel",
+    "Government employee pay, benefits, personnel management",
+    "Health personnel",
+    "Labor-management relations",
+    "Law enforcement officers",
+    "State and local government operations"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -700,7 +716,8 @@
     ],
     "sponsor_bioguides": [
       "S001212"
-    ]
+    ],
+    "policy_area": "Labor and Employment"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -711,6 +728,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T20:01:17.140625Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

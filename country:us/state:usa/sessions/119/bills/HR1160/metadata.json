@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Care Provider Shortage Minimization Act of 2025</strong></p><p>This bill provides statutory authority to classify qualified locum tenens physicians and advanced care practitioners as independent contractors for federal tax purposes. (Locum tenens generally refers to an individual who temporarily fulfills the duties of another individual and is commonly used to refer to temporary staffing in the healthcare industry.)</p><p>Under current law, independent contractors are considered self-employed for federal tax purposes and, thus, are required to make quarterly estimated income tax payments and pay self-employment taxes (Social Security and Medicare taxes). (Other federal tax reporting requirements and obligations apply.)</p><p>The bill defines a <em>qualified locum tenens physician or advanced care practitioner</em> as an individual who provides temporary services for not more than one continuous year at a site of service as (1) a doctor of medicine, osteopathy, dentistry, optometry, or podiatry (authorized to provide such services by the state, U.S. possession, or U.S. territory in which such services are performed);&nbsp;or (2) a nurse practitioner, physician\u2019s assistant, or certified registered nurse anesthetist.&nbsp;The term also includes an individual who provides such temporary services and is otherwise considered a physician under the Social Security Act (e.g., certain chiropractors).</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -171,7 +176,8 @@
     ],
     "sponsor_bioguides": [
       "C001103"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -182,6 +188,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T16:56:08.213494Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

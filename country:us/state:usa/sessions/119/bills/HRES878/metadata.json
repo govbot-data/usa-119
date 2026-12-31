@@ -6,8 +6,18 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "House of Representatives",
+    "Illinois",
+    "Legislative rules and procedure",
+    "Members of Congress"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p>This resolution expresses that the House of Representatives disapproves of the behavior of Representative Jes\u00fas G. \u201cChuy\u201d Garc\u00eda of Illinois.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -202,7 +212,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "G000600"
-    ]
+    ],
+    "policy_area": "Congress"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -213,6 +224,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:18Z",
     "text_extraction_latest_update": "2026-12-12T19:46:55.370127Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:18Z",
+    "content_latest_update": "2026-12-31T13:57:48Z"
   }
 }

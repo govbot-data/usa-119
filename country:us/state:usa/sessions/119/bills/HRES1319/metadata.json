@@ -6,7 +6,19 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Child care and development",
+    "Child health",
+    "Child safety and welfare",
+    "Elementary and secondary education",
+    "Family services",
+    "Food assistance and relief",
+    "Health care coverage and access",
+    "Income tax credits",
+    "Nutrition and diet",
+    "Poverty and welfare assistance",
+    "Preschool education"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -155,7 +167,8 @@
     ],
     "sponsor_bioguides": [
       "T000481"
-    ]
+    ],
+    "policy_area": "Social Welfare"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -166,6 +179,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:04:44.931166Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:58:12Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Department of Energy Quantum Leadership Act of 2025</strong></p><p>This bill modifies and reauthorizes various Department of Energy (DOE) programs related to quantum research and development and establishes several new, related research programs.</p><p>Specifically, the bill expands the scope of DOE\u2019s quantum information science research program to include research, development, and demonstration on quantum information science, engineering, and technology. Among other requirements, DOE must (1) establish an early-stage research and development program in high-performance quantum computing; (2) study quantum science, engineering, and technology supply chain needs; and (3) establish a university-led trainee program to address quantum workforce development needs.</p><p>The bill also reauthorizes the National Quantum Information Science Research Centers and the Quantum User Expansion for Science and Technology program through FY2030. Further, the bill modifies DOE\u2019s quantum network infrastructure program to require research related to the development of (1) quantum network and entanglement distribution protocols or applications, and (2) high-efficiency room-temperature photon detectors for quantum photonic applications.</p><p>Finally, the bill establishes an instrumentation and infrastructure program to maintain U.S. leadership in quantum information science, engineering, and technology; develop domestic quantum supply chains; and provide resources for the broader scientific community. In carrying out the program, DOE must develop, design, build, purchase, and commercialize specialized equipment, laboratory infrastructure, and state-of-the-art instrumentation. In coordination with industry and institutions of higher education, DOE must support the development of quantum foundries focused on meeting the device, hardware, software, and materials needs of the scientific community and the quantum supply chain.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -133,7 +138,8 @@
     ],
     "sponsor_bioguides": [
       "D000563"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -144,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:02Z",
     "text_extraction_latest_update": "2026-12-12T15:36:29.582787Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:02Z",
+    "content_latest_update": "2026-12-31T13:58:15Z"
   }
 }

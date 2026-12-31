@@ -6,16 +6,45 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Arab-Israeli relations",
+    "Bahrain",
+    "Cancer",
+    "Child health",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Drug safety, medical device, and laboratory regulation",
+    "Executive agency funding and structure",
+    "Food and Drug Administration (FDA)",
+    "Government information and archives",
+    "Government studies and investigations",
+    "Health information and medical records",
+    "International law and treaties",
+    "Israel",
+    "Licensing and registrations",
+    "Medical research",
+    "Organ and tissue donation and transplantation",
+    "Performance measurement",
+    "Prescription drugs",
+    "Research administration and funding",
+    "Telephone and wireless communication",
+    "United Arab Emirates",
+    "User charges and fees"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Give Kids a Chance Act of 2025</strong></p><p>This bill expands the Food and Drug Administration\u2019s (FDA\u2019s) authority with respect to research on rare pediatric diseases, including by permitting the FDA to take enforcement action against drug sponsors that fail to satisfy pediatric study requirements and by reauthorizing programs that support pediatric research.&nbsp;</p><p>Specifically, the bill</p><ul><li>modifies requirements relating to molecularly targeted pediatric cancer investigations to permit research on new drugs in combination with active ingredients that have already been approved, provided certain conditions are met;</li><li>permits the FDA to take enforcement action against drug sponsors that fail to comply with pediatric study requirements, if such sponsors demonstrated a lack of due diligence in satisfying the requirement;</li><li>renews the FDA\u2019s authority to award priority review vouchers to sponsors of new products intended to treat rare pediatric diseases through September 30, 2029; and</li><li>reauthorizes through FY2027 certain funding for the National Institutes of Health to support priority pediatric research.&nbsp;</li></ul><p>The bill also provides statutory authority for the FDA\u2019s interpretation of the orphan drug exclusivity period. The bill specifies, consistent with FDA regulations, that the seven-year market exclusivity period for drugs for rare diseases or conditions (i.e., orphan drugs) prohibits the approval of the same drug for the same approved use or indication with respect to the disease or condition. (In <em>Catalyst Pharmaceuticals, Inc. v. Becerra</em>, a court rejected the FDA\u2019s interpretation and held that orphan drug exclusivity extends to all uses or indications for the disease or condition.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "Give Kids a Chance Act of 2025"
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act with respect to molecularly targeted pediatric cancer investigations, and for other purposes."
     },
     {
       "note": "",
-      "title": "To amend the Federal Food, Drug, and Cosmetic Act with respect to molecularly targeted pediatric cancer investigations, and for other purposes."
+      "title": "Give Kids a Chance Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -3118,7 +3147,8 @@
     ],
     "sponsor_bioguides": [
       "M001157"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -3129,6 +3159,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T16:43:41.408904Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:58Z"
   }
 }

@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Supporting Students and Families Act</strong></p><p>This bill establishes a nonrefundable federal income tax credit of up to $200 for&nbsp;eligible elementary and secondary school supply expenses. (Limits apply.)</p><p>The bill defines <em>eligible elementary and secondary school supply expenses</em> as expenses for books, supplies, and other equipment&nbsp;paid in connection with the enrollment or attendance of a dependent at a public, private, or religious school.</p><p>The tax credit is reduced for taxpayers with a modified adjusted gross (MAGI) income exceeding $150,000, and no tax credit is allowed once a taxpayer\u2019s MAGI equals $215,000.&nbsp; &nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -95,7 +100,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "L000599"
-    ]
+    ],
+    "policy_area": "Taxation"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -106,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T06:21:10Z",
     "text_extraction_latest_update": "2026-12-12T18:01:26.281082Z",
-    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z"
+    "text_extraction_from_logs_update": "2026-08-09T06:21:10Z",
+    "content_latest_update": "2026-12-31T13:58:08Z"
   }
 }

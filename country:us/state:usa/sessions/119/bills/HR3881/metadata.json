@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Stop Dangerous Sanctuary Cities Act</strong></p><p>This bill addresses issues related to state and local government cooperation with federal immigration enforcement efforts, including by prohibiting uncooperative jurisdictions from receiving certain grants.</p><p>Specifically, the bill prohibits a sanctuary jurisdiction from receiving grants under certain Economic Development Assistance Programs and the Community Development Block Grant Program. Under the bill, a<em> sanctuary jurisdiction</em> is a state or local government that has in effect a statute, policy, or practice that prohibits or restricts (1) information sharing with another government entity about an individual's immigration status, or (2) compliance with a lawfully issued Department of Homeland Security (DHS) detainer request or notification of release request.</p><p>When complying with a DHS-issued detainer, a state or local government shall be deemed to be acting as an agent of DHS with all authority available to DHS officers and employees. The bill also limits the legal liability of a state or local government for complying with a detainer.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -276,7 +281,8 @@
     ],
     "sponsor_bioguides": [
       "L000600"
-    ]
+    ],
+    "policy_area": "Immigration"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -287,6 +293,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T17:52:17.059227Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:58:03Z"
   }
 }

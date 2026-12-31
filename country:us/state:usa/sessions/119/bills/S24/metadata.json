@@ -6,8 +6,18 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Idaho",
+    "Postal service"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p>This bill designates the facility of the U.S. Postal Service located at 154 First Avenue East in Jerome, Idaho, as the Representative Maxine Bell Post Office.</p>"
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
@@ -224,7 +234,8 @@
     ],
     "sponsor_bioguides": [
       "C000880"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -235,6 +246,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T22:40:11Z",
     "text_extraction_latest_update": "2026-12-12T17:52:30.933346Z",
-    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z"
+    "text_extraction_from_logs_update": "2026-12-11T22:40:11Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

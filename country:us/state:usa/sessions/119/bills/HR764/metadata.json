@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Global Health, Empowerment and Rights Act</strong></p><p>This bill establishes that a foreign nongovernmental organization shall not be disqualified from receiving certain U.S. international development assistance solely because&nbsp;the organization provides medical services (including counseling and referral services) using non-U.S. government funds if the medical services do not violate the laws of the country in which they are being provided. Such foreign organizations shall not be subject to requirements relating to their use of non-U.S. funds for advocacy or lobbying activities other than those that apply to U.S. nongovernmental organizations receiving such assistance.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1338,7 +1343,8 @@
     ],
     "sponsor_bioguides": [
       "F000462"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1349,6 +1355,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T18:05:51.695872Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

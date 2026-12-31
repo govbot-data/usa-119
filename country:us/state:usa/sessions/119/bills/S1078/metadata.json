@@ -6,7 +6,46 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advisory bodies",
+    "Alabama",
+    "Arkansas",
+    "Colorado",
+    "Congressional oversight",
+    "Department of the Interior",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Marine and coastal resources, fisheries",
+    "Maryland",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Mississippi River",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Mexico",
+    "New York State",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Pest management",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Virginia",
+    "Water resources funding",
+    "Watersheds",
+    "West Virginia",
+    "Wisconsin"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -112,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "W000437"
-    ]
+    ],
+    "policy_area": "Public Lands and Natural Resources"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -123,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T20:32:29.924278Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:11Z"
   }
 }

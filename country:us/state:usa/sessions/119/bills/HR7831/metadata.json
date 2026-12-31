@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Licensing and registrations",
+    "Mining",
+    "Oil and gas"
+  ],
+  "abstracts": [
+    {
+      "note": "Reported to House",
+      "abstract": "<p><strong>License to Drill Act</strong></p><p>This bill extends through FY2037 the Bureau of Land Management\u2019s (BLM\u2019s) authority to collect oil and gas permit processing fees. For each new permit application, BLM collects a fee that is transferred to the BLM Permit Processing Improvement Fund.&nbsp;(Under current law, the fees are authorized through FY2026.)</p>"
+    },
+    {
+      "note": "Public Law",
+      "abstract": "<p><strong>License to Drill Act</strong></p><p>This act extends through FY2037 the Bureau of Land Management\u2019s (BLM\u2019s) authority to collect oil and gas permit processing fees. For each new permit application, BLM collects a fee that is transferred to the BLM Permit Processing Improvement Fund.&nbsp;(Under current law, the fees are authorized through FY2026.)</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -494,7 +507,8 @@
     ],
     "sponsor_bioguides": [
       "K000403"
-    ]
+    ],
+    "policy_area": "Energy"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -505,6 +519,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-22T10:50:10Z",
     "text_extraction_latest_update": "2026-12-12T19:29:45.854376Z",
-    "text_extraction_from_logs_update": "2026-10-22T10:50:10Z"
+    "text_extraction_from_logs_update": "2026-10-22T10:50:10Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

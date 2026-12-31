@@ -6,8 +6,74 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative remedies",
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Alliances",
+    "American Battle Monuments Commission",
+    "Animal protection and human-animal relationships",
+    "Appropriations",
+    "Armed Forces Retirement Home",
+    "Building construction",
+    "California",
+    "Cemeteries and funerals",
+    "Collective security",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Currency",
+    "Department of Defense",
+    "Department of Veterans Affairs",
+    "Disability and paralysis",
+    "Disability assistance",
+    "District of Columbia",
+    "Domestic violence and child abuse",
+    "Drug, alcohol, tobacco use",
+    "Emergency communications systems",
+    "Employment and training programs",
+    "Environmental health",
+    "Europe",
+    "Executive agency funding and structure",
+    "Family planning and birth control",
+    "Government employee pay, benefits, personnel management",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Government trust funds",
+    "Hazardous wastes and toxic substances",
+    "Health facilities and institutions",
+    "Health information and medical records",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Housing and community development funding",
+    "Indian social and development programs",
+    "International organizations and cooperation",
+    "Internet, web applications, social media",
+    "Life, casualty, property insurance",
+    "Long-term, rehabilitative, and terminal care",
+    "Medical research",
+    "Mental health",
+    "Military facilities and property",
+    "Military personnel and dependents",
+    "Mississippi",
+    "National Guard and reserves",
+    "Neurological disorders",
+    "Research administration and funding",
+    "Sex and reproductive health",
+    "Specialized courts",
+    "Veterans' education, employment, rehabilitation",
+    "Veterans' loans, housing, homeless programs",
+    "Veterans' medical care",
+    "Veterans' pensions and compensation",
+    "Women's health"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2027</strong></p><p>This bill provides FY2027 appropriations for military construction, the Department of Veterans Affairs (VA), and related agencies.</p><p>The bill provides appropriations to the Department of Defense (DOD) for military construction for</p><ul><li>the Army;</li><li>the Navy and Marine Corps;</li><li>the Air Force;</li><li>Defense-wide agencies and activities;</li><li>the Army and Air National Guard; and</li><li>the Army, Navy, and Air Force Reserves.</li></ul><p>The bill also provides appropriations to DOD for</p><ul><li>the North Atlantic Treaty Organization (NATO) Security Investment Program;</li><li>the Base Closure Account;</li><li>Construction and Operation and Maintenance of Family Housing for the Army, the Navy and Marine Corps, the Air Force, and Defense-wide agencies and activities;</li><li>the Family Housing Improvement Fund; and</li><li>the Military Unaccompanied Housing Improvement Fund.</li></ul><p>Within the VA budget, the bill provides appropriations for</p><ul><li>the Veterans Benefits Administration,</li><li>the Veterans Health Administration,</li><li>the National Cemetery Administration,</li><li>Departmental Administration, and</li><li>the Cost of War Toxic Exposures Fund.</li></ul><p>The bill provides appropriations for related agencies and programs, including</p><ul><li>the American Battle Monuments Commission,</li><li>the U.S. Court of Appeals for Veterans Claims,</li><li>Cemeterial Expenses of the Army, and</li><li>the Armed Forces Retirement Home.</li></ul><p>The bill also sets forth requirements and restrictions for using funds provided by this and other appropriations acts.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -1703,7 +1769,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "C001051"
-    ]
+    ],
+    "policy_area": "Economics and Public Finance"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -1714,6 +1781,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:22:21Z",
     "text_extraction_latest_update": "2026-12-12T17:44:08.030393Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:22:21Z",
+    "content_latest_update": "2026-12-31T13:57:47Z"
   }
 }

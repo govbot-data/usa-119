@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Broadband Expansion And Deployment Fee Equity and Efficiency Act of 2025 or the BEAD FEE Act of 2025</strong></p><p>This bill limits the nature of fees that states and territories receiving Broadband Equity, Access, and Deployment (BEAD) program funding may impose on applicants seeking authorization to construct or deploy broadband infrastructure.&nbsp;</p><p>(The BEAD Program is administered by the National Telecommunications and Information Administration and provides funding to eligible entities for broadband deployment, connectivity, mapping, and adoption projects. <em>Eligible entities</em> include U.S. states, territories, and the District of Columbia.)&nbsp;</p><p>Under the bill, BEAD funds may not be provided to an eligible entity if the entity or a political subdivision of the entity charges fees (1) to consider a request to place, construct, or modify broadband infrastructure; or (2) for the use of a right-of-way owned or managed by the entity or a political subdivision, or for the use of infrastructure within such a right-of-way, to place, construct, or modify broadband infrastructure. However, this restriction does not apply to  fees that are competitively neutral, technology neutral, nondiscriminatory, publicly disclosed, and based on actual, direct, and objectively reasonable costs.  Any such fee must be described to applicants in a manner that distinguishes between (1) recurring and nonrecurring fees, and (2) the use of infrastructure on which there is no existing broadband infrastructure and the use of infrastructure on which there is existing broadband infrastructure as of the date of the application.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Infrastructure Investment and Jobs Act to require States and political subdivisions of States to streamline certain fees relating to broadband infrastructure in order to receive grant funds under the Broadband Equity, Access, and Deployment Program, and for other purposes."
+      "title": "Broadband Expansion And Deployment Fee Equity and Efficiency Act of 2025"
     },
     {
       "note": "",
-      "title": "Broadband Expansion And Deployment Fee Equity and Efficiency Act of 2025"
+      "title": "To amend the Infrastructure Investment and Jobs Act to require States and political subdivisions of States to streamline certain fees relating to broadband infrastructure in order to receive grant funds under the Broadband Equity, Access, and Deployment Program, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "A000372"
-    ]
+    ],
+    "policy_area": "Science, Technology, Communications"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:56Z",
     "text_extraction_latest_update": "2026-12-12T16:38:23.824458Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:56Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -6,8 +6,21 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency planning and evacuation",
+    "Infectious and parasitic diseases",
+    "Intergovernmental relations",
+    "Manufacturing",
+    "Medical tests and diagnostic methods",
+    "Public contracts and procurement",
+    "Research and development"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Diagnostics Testing Preparedness Plan Act of 2025</strong></p><p>This bill requires the Department of Health and Human Services (HHS) to develop and publish a plan for the rapid development and distribution of diagnostic tests in response to a chemical, biological, radiological, or nuclear&nbsp;threat, including an emerging infectious disease, that causes or has significant potential to cause a declared public health emergency.</p><p>Specifically, HHS must coordinate with any relevant public and private entities, such as government entities&nbsp;and device manufacturers, in creating the  plan and facilitating its collaborative implementation. The plan must take into consideration certain factors specified in the bill, including domestic testing capacity, novel technologies, and medical supply needs. HHS must publish the plan within one year after enactment of the bill and then update the plan every three years.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -138,7 +151,8 @@
     ],
     "sponsor_bioguides": [
       "M001215"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -149,6 +163,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:03Z",
     "text_extraction_latest_update": "2026-12-12T15:44:02.669939Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
+    "content_latest_update": "2026-12-31T13:57:57Z"
   }
 }

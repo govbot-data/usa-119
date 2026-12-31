@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>Stop the Screwworms With Active Readiness and Mitigation Act of 2025 or the Stop the SWARM Act of 2025</strong></p><p>This bill directs the Department of Agriculture to submit a report to Congress on the New&nbsp;World Screwworm (NWS) domestic readiness and response initiative of the Animal and Plant Health Inspection Service.</p><p>NWS is a species of parasitic fly. The flies lay eggs in open wounds and body openings of warm-blooded animals (e.g., livestock, pets, and wildlife) and people. The eggs hatch into parasitic maggots that burrow into and feed on living tissue or flesh.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -101,7 +106,8 @@
     ],
     "sponsor_bioguides": [
       "C001056"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -112,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:54Z",
     "text_extraction_latest_update": "2026-12-12T16:25:03.426419Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:54Z",
+    "content_latest_update": "2026-12-31T13:57:56Z"
   }
 }

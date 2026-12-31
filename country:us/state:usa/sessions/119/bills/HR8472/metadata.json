@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Support for Ownership and Investment in Land Act of 2026</strong></p><p>This bill establishes a pilot program for an expedited qualification and approval process for eligible Department of Agriculture (USDA) farm ownership loans.</p><p>Under a new pilot program, USDA must streamline the application review process for borrowers seeking (1) direct farm ownership loans, or (2)&nbsp;USDA guaranteed farm ownership loans that are serviced by a Preferred Certified Lender. Specifically, USDA must consider streamlining the process for (1) certifying eligibility and reviewing financial information, and (2) making determinations&nbsp;regarding the farming plan and financial situation of an applicant.</p><p>The pilot program expires on September 30, 2031.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -100,7 +105,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "B001298"
-    ]
+    ],
+    "policy_area": "Agriculture and Food"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -111,6 +117,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:42:43.666300Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

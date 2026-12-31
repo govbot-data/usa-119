@@ -7,7 +7,12 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in Senate",
+      "abstract": "<p><strong>For Sale Act of 2025</strong></p><p>This bill requires the General Services Administration (GSA) to sell the following federal buildings for fair market value at highest and best use:</p><ul><li>the Department of Agriculture South Building,</li><li>the Hubert&nbsp;H. Humphrey Federal Building,</li><li>the Frances Perkins Federal Building,</li><li>the James&nbsp;V. Forrestal Building,</li><li>the Theodore Roosevelt Federal Building, and</li><li>the Robert&nbsp;C. Weaver Federal Building.</li></ul><p>Federal agencies currently occupying these buildings must vacate them and relocate to another federal building within 18 months of enactment. GSA must sell the buildings within two years of vacancy.&nbsp;</p><p>GSA may not sell these buildings to any foreign person, foreign entity, or entity of which a foreign person is a beneficial owner. The sales of these buildings are exempt from certain statutory requirements, including those associated with specified environmental and historic preservation laws.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -97,7 +102,8 @@
     ],
     "sponsor_bioguides": [
       "E000295"
-    ]
+    ],
+    "policy_area": "Government Operations and Politics"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -108,6 +114,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:16Z",
     "text_extraction_latest_update": "2026-12-12T19:20:13.462303Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }

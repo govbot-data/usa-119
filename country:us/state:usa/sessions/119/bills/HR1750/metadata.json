@@ -6,8 +6,38 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Administrative law and regulatory procedures",
+    "Congressional oversight",
+    "Data collection, sharing, protection",
+    "Department of Health and Human Services",
+    "Education programs funding",
+    "Employee hiring",
+    "Employment and training programs",
+    "Government lending and loan guarantees",
+    "Government studies and investigations",
+    "Health information and medical records",
+    "Health personnel",
+    "Health programs administration and funding",
+    "Health promotion and preventive care",
+    "Higher education",
+    "Indian social and development programs",
+    "Medical education",
+    "Medical research",
+    "Medicare",
+    "Minority employment",
+    "Minority health",
+    "National Institutes of Health (NIH)",
+    "Racial and ethnic relations",
+    "Research and development",
+    "Student aid and college costs"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Health Equity and Rare Disease Act of 2025 or the HEARD Act of 2025</strong></p><p>This bill establishes Department of Health and Human Services (HHS) grants and other initiatives to address rare diseases or conditions (e.g., those affecting less than 200,000 people in the United States) in racial and ethnic minority populations.&nbsp;</p><p>For example, to advance such purposes, the bill establishes within&nbsp;HHS</p><ul><li>grants to public and private nonprofit entities for data collection and public outreach,</li><li>grants to health professions schools to improve health care and minority representation in research regarding rare diseases and conditions,</li><li>grants to tribal epidemiology centers and tribal and urban Indian health centers for research regarding rare diseases and conditions in tribal communities,</li><li>scholarships and educational loan repayment for medical school students who agree to work as health care professionals serving populations with rare diseases or conditions,</li><li>initiatives to coordinate research and other activities across the National Institutes of Health, and</li><li>public health awareness and education campaigns.</li></ul><p>Also, the bill requires&nbsp;HHS to submit various reports to Congress on topics including (1) the federal government\u2019s research and public health activities regarding rare diseases or conditions in minority populations, (2) regulatory barriers to treating rare diseases in Medicare beneficiaries of color, and (3) strategies for research and development of treatments for rare diseases or conditions that disproportionately impact minority populations.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -150,7 +180,8 @@
     ],
     "sponsor_bioguides": [
       "S001159"
-    ]
+    ],
+    "policy_area": "Health"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -161,6 +192,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:01Z",
     "text_extraction_latest_update": "2026-12-12T15:35:55.726163Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

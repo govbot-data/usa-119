@@ -6,7 +6,15 @@
   "classification": [
     "resolution"
   ],
-  "subject": [],
+  "subject": [
+    "Congressional oversight",
+    "Department of State",
+    "International law and treaties",
+    "Middle East",
+    "Nuclear power",
+    "Nuclear weapons",
+    "Saudi Arabia"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -137,7 +145,8 @@
     ],
     "sponsor_bioguides": [
       "M001176"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -148,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T21:48:20Z",
     "text_extraction_latest_update": "2026-12-12T18:33:31.350193Z",
-    "text_extraction_from_logs_update": "2026-12-10T21:48:20Z"
+    "text_extraction_from_logs_update": "2026-12-10T21:48:20Z",
+    "content_latest_update": "2026-12-31T13:57:45Z"
   }
 }

@@ -7,15 +7,20 @@
     "bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Supporting Providers of English Language Learning Act or the SPELL Act</b></p> <p>This bill allows elementary and secondary school teachers who teach English learners, bilingual students, or dual language immersion students to receive additional amounts of student loan forgiveness and loan cancellation.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
-      "title": "To amend the Higher Education Act of 1965 to provide additional amounts of loan forgiveness to teachers of English learners and teachers of bilingual and dual language immersion students, and for other purposes."
+      "title": "Supporting Providers of English Language Learning Act"
     },
     {
       "note": "",
-      "title": "Supporting Providers of English Language Learning Act"
+      "title": "To amend the Higher Education Act of 1965 to provide additional amounts of loan forgiveness to teachers of English learners and teachers of bilingual and dual language immersion students, and for other purposes."
     }
   ],
   "other_identifiers": [
@@ -99,7 +104,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "E000297"
-    ]
+    ],
+    "policy_area": "Education"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -110,6 +116,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:14Z",
     "text_extraction_latest_update": "2026-12-12T16:37:53.892212Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:14Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

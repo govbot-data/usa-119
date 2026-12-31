@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Assault and harassment offenses",
+    "Congressional oversight",
+    "Criminal procedure and sentencing",
+    "Law enforcement officers",
+    "Violent crime"
+  ],
   "abstracts": [],
   "other_titles": [
     {
@@ -87,7 +93,8 @@
     "cosponsor_bioguides": [],
     "sponsor_bioguides": [
       "T000476"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -98,6 +105,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:12Z",
     "text_extraction_latest_update": "2026-12-12T18:18:34.965101Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:12Z",
+    "content_latest_update": "2026-12-31T13:57:55Z"
   }
 }

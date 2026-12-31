@@ -6,8 +6,17 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "Emergency medical services and trauma care",
+    "Health care costs and insurance",
+    "Veterans' medical care"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><b>Removing Extraneous Loopholes Insuring Every Veteran Emergency Act or the RELIEVE Act</b></p> <p>This bill expands eligibility for Department of Veterans Affairs (VA) reimbursement of emergency treatment for veterans who are treated in a non-VA facility. Specifically, the bill waives the requirement that a veteran must have received VA care within the 24-month period preceding the furnishing of emergency treatment if the veteran receives such emergency treatment within the 60-day period following their enrollment in the VA health care system.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -149,7 +158,8 @@
     ],
     "sponsor_bioguides": [
       "B001301"
-    ]
+    ],
+    "policy_area": "Armed Forces and National Security"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -160,6 +170,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T15:44:54.946871Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:58:10Z"
   }
 }

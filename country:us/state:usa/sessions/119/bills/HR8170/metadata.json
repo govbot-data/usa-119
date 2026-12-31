@@ -6,16 +6,38 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "Advanced technology and technological innovations",
+    "Asia",
+    "Caribbean area",
+    "China",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Cuba",
+    "Diplomacy, foreign officials, Americans abroad",
+    "Europe",
+    "Homeland security",
+    "Hong Kong",
+    "Industrial facilities",
+    "Iran",
+    "Licensing and registrations",
+    "Macau",
+    "Manufacturing",
+    "Middle East",
+    "North Korea",
+    "Russia",
+    "Supply chain",
+    "Trade restrictions"
+  ],
   "abstracts": [],
   "other_titles": [
     {
       "note": "",
-      "title": "Multilateral Alignment of Technology Controls on Hardware Act"
+      "title": "To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes."
     },
     {
       "note": "",
-      "title": "To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes."
+      "title": "Multilateral Alignment of Technology Controls on Hardware Act"
     }
   ],
   "other_identifiers": [
@@ -393,7 +415,8 @@
     ],
     "sponsor_bioguides": [
       "B001322"
-    ]
+    ],
+    "policy_area": "International Affairs"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -404,6 +427,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:34:55Z",
     "text_extraction_latest_update": "2026-12-12T17:12:54.424277Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:34:55Z",
+    "content_latest_update": "2026-12-31T13:58:02Z"
   }
 }

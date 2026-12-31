@@ -6,8 +6,19 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
-  "abstracts": [],
+  "subject": [
+    "District of Columbia",
+    "Federal district courts",
+    "Jurisdiction and venue",
+    "Maryland",
+    "Virginia"
+  ],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Venue Named Under Exception Act or the VENUE Act</strong></p><p>This bill changes the venue rules for cases involving criminal offenses on federal property in the National Capital Region. <em>Venue </em>refers to the court where it is proper for a case to proceed.</p><p>Specifically, the bill requires certain cases involving criminal offenses committed on federal property in the National Capital Region (Washington, DC and specified regions of Maryland and Virginia) to be brought in the district of the last known residence of the offender (or of any one of two or more joint offenders). If the last residence of the offender is not known,&nbsp;then the case may be brought in DC.&nbsp;</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -105,7 +116,8 @@
     ],
     "sponsor_bioguides": [
       "S001224"
-    ]
+    ],
+    "policy_area": "Crime and Law Enforcement"
   },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/government",
@@ -116,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-22T08:35:00Z",
     "text_extraction_latest_update": "2026-12-12T19:51:36.293572Z",
-    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z"
+    "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
+    "content_latest_update": "2026-12-31T13:57:52Z"
   }
 }
