@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="billres.xsl"?>
+<!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">
+<bill bill-stage="Introduced-in-House" dms-id="H0F213288588F4B0BBB3DFA9AFBC80844" public-private="public" key="H" bill-type="olc"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dublinCore>
+<dc:title>119 HR 11594 IH: Establishing Best Practices for DoD Family Child Care Act</dc:title>
+<dc:publisher>U.S. House of Representatives</dc:publisher>
+<dc:date>2026-12-21</dc:date>
+<dc:format>text/xml</dc:format>
+<dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+</dublinCore>
+</metadata>
+<form>
+<distribution-code display="yes">I</distribution-code><congress display="yes">119th CONGRESS</congress><session display="yes">2d Session</session><legis-num display="yes">H. R. 11594</legis-num><current-chamber>IN THE HOUSE OF REPRESENTATIVES</current-chamber><action display="yes"><action-date date="20261221">December 21, 2026</action-date><action-desc><sponsor name-id="E000301">Ms. Elfreth</sponsor> introduced the following bill; which was referred to the <committee-name committee-id="HAS00">Committee on Armed Services</committee-name></action-desc></action><legis-type>A BILL</legis-type><official-title display="yes">To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.</official-title></form><legis-body id="HB41566EAA89E4C739C7B792BFC2105F4" style="OLC">
+        <section id="HE9B1B8FC7DF94E9BA925E1693F20A661" section-type="section-one">
+            <enum>1.</enum>
+            <header>Short title</header>
+ <text display-inline="no-display-inline">This Act may also be cited as the <quote><short-title>Establishing Best Practices for DoD Family Child Care Act</short-title></quote>.</text>
+        </section> 
+<section id="HB7261AD5870845F4B5A787E5B7C69CF2"><enum>2.</enum><header>Department of Defense best practices guide for Family Child Care homes</header> 
+<subsection id="H5A670237A56C4E37B29731F3A38E9100">
+        <enum>(a)</enum>
+        <header>Department-Wide family child care guide required</header>
+ <text>Not later than one year after the date of enactment of this Act, the Secretary of Defense shall publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation.</text>
+      </subsection> 
+<subsection id="H6DA5152BA87149339CBDC6B99F8B7C39"><enum>(b)</enum><header>Consultation requirement</header><text>In developing the guide required under subsection (a), the Secretary of Defense shall consult with military departments, military installations, Family Child Care program administrators, and established Family Child Care providers operating under successful Family Child Care programs across the Department of Defense to identify and incorporate best practices, lessons learned, and approaches that have demonstrated success in expanding participation and reducing barriers to establishing and operating Family Child Care homes.</text></subsection> <subsection id="H8C01C3F16F0A4619BC293759CF4E667A"><enum>(c)</enum><header>Required elements</header><text>The guide required under subsection (a) shall include, at a minimum—</text> 
+<paragraph id="H9D7ACC97DE9041F187C5ACD0DE2390C8"><enum>(1)</enum><text>an overview of the process for becoming a certified Family Child Care provider;</text></paragraph> <paragraph id="H3A288F506C704ACD9ED42F8C0BFF80F6"><enum>(2)</enum><text>standardized information regarding training, inspections, background checks, licensing, and certification requirements;</text></paragraph> 
+<paragraph id="H682F81970F714F6AA1473F9AA92DD338"><enum>(3)</enum><text>guidance regarding available financial assistance, startup support, subsidies, grants, and reimbursement opportunities;</text></paragraph> <paragraph id="HCAD14083B9174AB2A6461D68C6AC734F"><enum>(4)</enum><text>information on liability coverage, safety standards, and emergency preparedness requirements;</text></paragraph> 
+<paragraph id="H44283C21FA854D4880053EB1BAC141EF"><enum>(5)</enum><text>recommendations for reducing administrative barriers to establishing Family Child Care homes; and</text></paragraph> <paragraph id="H16F549892AF64A93AE15B6CDD001DD2A"><enum>(6)</enum><text>any additional information the Secretary determines appropriate to support prospective Family Child Care providers.</text></paragraph></subsection> 
+<subsection id="HC054C27E9BC54C0BA429C7AEC4F3923E"><enum>(d)</enum><header>Public availability</header><text>The Secretary shall make the guide required under subsection (a) publicly available on an internet website of the Department of Defense in a searchable and accessible format for military families.</text></subsection> <subsection id="H666348EBA99C41A59F012FD1A5C8F0BD"> <enum>(e)</enum> <header>Service-Specific appendices</header> <paragraph id="H005710B5F81F4D20B2533D3E76A58AED"> <enum>(1)</enum> <header>In general</header> <text>The Secretary of Defense shall encourage the Secretaries of the military departments to publish and maintain service-specific appendices accompanying the guide required under subsection (a).</text>
+        </paragraph>
+        <paragraph id="H747CFB3534BB44AF9C771EDD61269E58">
+          <enum>(2)</enum>
+          <header>Contents</header>
+ <text>A service-specific appendix under paragraph (1) may include—</text> <subparagraph id="HE317E29CB18E4156A60A297F1E4E066D"> <enum>(A)</enum> <text>service-specific policies or procedures;</text>
+          </subparagraph>
+          <subparagraph id="H9B7A236DF2A840F4B0E2FC44B0570992">
+            <enum>(B)</enum>
+ <text>installation-level best practices;</text> </subparagraph> <subparagraph id="H201A276EB0F748BEAD9F40B1D244E46C"> <enum>(C)</enum> <text>information regarding unique operational requirements or child care demands within the military department concerned;</text>
+          </subparagraph>
+          <subparagraph id="H1DB15BF49EA14DB4A5DDF6FEA4C49AF9">
+            <enum>(D)</enum>
+ <text>guidance regarding military housing considerations related to Family Child Care homes; and</text>
+          </subparagraph>
+          <subparagraph id="HCA4208E7579B4AEC87319CC26A8C3525">
+            <enum>(E)</enum>
+ <text>points of contact and resources specific to the military department concerned.</text>
+          </subparagraph>
+        </paragraph>
+      </subsection> 
+<subsection id="H463B13093BFF4E939CEA2D635353D196"><enum>(f)</enum><header>Briefing</header><text display-inline="yes-display-inline">Not later than 18 months after the date of enactment of this Act, the Secretary of Defense shall provide a briefing to the Committee on Armed Services and the Committee on Appropriations of the House of Representatives and the Committee on Armed Services and the Committee on Appropriations of the Senate regarding—</text> <paragraph id="H84C92A10903049FC83FF6AEF3018595F"><enum>(1)</enum><text>actions taken to implement this section;</text></paragraph> 
+<paragraph id="HD2088505EF0F40BF9BAFCAA788C4D3D2"><enum>(2)</enum><text>efforts to improve awareness of Family Child Care opportunities among military spouses and families;</text></paragraph> <paragraph id="HC45434C0BED048C090EAB907B5D123B9"><enum>(3)</enum><text>barriers identified in the establishment of Family Child Care homes; and</text></paragraph> 
+<paragraph id="H45E0ED3FCE4543CE9715D23EC764C55E"><enum>(4)</enum><text>recommendations for legislative or administrative action to improve military child care capacity.</text></paragraph></subsection></section> </legis-body></bill>
+
