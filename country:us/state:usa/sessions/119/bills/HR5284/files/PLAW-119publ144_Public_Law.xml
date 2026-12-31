@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><pLaw xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+
+<?I97 140 STAT. ?>
+<?I98 140 STAT. ?>
+<?I99 140 STAT. ?>
+<?I50 PUBLIC LAW 119–144—NOV. 20, 2026?>
+<?I51 PUBLIC LAW 119–144—NOV. 20, 2026?>
+<?I52 PUBLIC LAW 119–144—NOV. 20, 2026?>
+
+
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>Public Law 119–144: To require the Social Security Administration to make changes to the social security terminology used in the rules, regulation, guidance, or other materials of the Administration.</dc:title>
+<dc:type>Public Law</dc:type><docNumber>144</docNumber>
+<citableAs>Public Law 119–144</citableAs><citableAs>140 Stat. 1119</citableAs>
+<approvedDate>2026-11-20</approvedDate>
+<dc:date>2026-11-20</dc:date>
+<dc:publisher>United States Government Publishing Office</dc:publisher><dc:creator>National Archives and Records Administration</dc:creator><dc:creator>Office of the Federal Register</dc:creator><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+<processedBy>GPO Locator to USLM Converter 4.15.130;Stage2.20260828</processedBy><processedDate>2026-12-01</processedDate>
+<congress>119</congress><publicPrivate>public</publicPrivate>
+</meta>
+<preface><centerRunningHead>PUBLIC LAW 119–144—NOV. 20, 2026</centerRunningHead>
+<page identifier="/us/stat/140/1119">140 STAT. 1119</page>
+<dc:type>Public Law</dc:type><docNumber>119–144</docNumber>
+<congress value="119">119th Congress</congress>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize12" style="-uslm-lc:I658005">An Act</docTitle>
+<officialTitle class="indentUp0 firstIndent1 fontsize8" style="-uslm-lc:I658011">To require the Social Security Administration to make changes to the social security terminology used in the rules, regulation, guidance, or other materials of the Administration.<sidenote><p class="centered fontsize8" id="x1cd9ff59-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658076"><approvedDate date="2026-11-20">Nov. 20, 2026</approvedDate></p><p class="centered fontsize8" id="x1cd9ff5a-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658076">[<ref href="/us/bill/119/hr/5284">H.R. 5284</ref>]<?GPOvSpace 08?></p></sidenote></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I658120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula><sidenote><p class="leftAlign firstIndent0 fontsize8" id="x1cd9ff5b-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658180">Claiming Age Clarity Act.</p><p class="leftAlign firstIndent0 fontsize8" id="x1cd9ff5c-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658180"><ref href="/us/usc/t42/s416">42 USC 416 note</ref>.</p></sidenote>
+<section id="d525e92" identifier="/us/pl/119/144/s1" style="-uslm-lc:I658146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I658120">  This Act may be cited as the “<shortTitle role="act">Claiming Age Clarity Act</shortTitle>”.</content></section>
+<section id="d525e102" identifier="/us/pl/119/144/s2" style="-uslm-lc:I658141"><num class="fontsize12" value="2">SEC. 2. </num><sidenote><p class="leftAlign firstIndent0 fontsize8" id="x1cda266d-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658180">Deadline.</p></sidenote><heading class="fontsize12">CHANGES TO SOCIAL SECURITY TERMINOLOGY.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="x1cda748e-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658120">  Not later than the later of the date that is 12 months after the date of enactment of this Act or January 1, 2027, the Commissioner of Social Security shall ensure that, in any rules, regulation, guidance, or other materials of the Social Security Administration, whether online or in print—</chapeau><paragraph class="fontsize10" id="y1cda748f-edb8-11f1-a115-8dfc04d24904" identifier="/us/pl/119/144/s2/1" role="definitions" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>the term “<term>early eligibility age</term>” is replaced with the term “<term>minimum monthly benefit age</term>”;</content></paragraph>
+<paragraph class="fontsize10" id="y1cda7490-edb8-11f1-a115-8dfc04d24904" identifier="/us/pl/119/144/s2/2" role="definitions" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>the terms “full retirement age” and “normal retirement age” are replaced with the term “<term>standard monthly benefit age</term>”; and</content></paragraph>
+<paragraph class="fontsize10" id="y1cda7491-edb8-11f1-a115-8dfc04d24904" identifier="/us/pl/119/144/s2/3" role="definitions" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><content>the term “<term>delayed retirement credit</term>” shall not be used and any reference to age 70 as the maximum age up to which delayed retirement credits can be received shall be replaced with the term “<term>maximum monthly benefit age</term>”.</content></paragraph>
+</section>
+<action>
+<actionDescription style="-uslm-lc:I658030">Approved</actionDescription> <date date="2026-11-20">November 20, 2026</date>.</action>
+</main>
+<legislativeHistory>
+<heading class="block" style="-uslm-lc:I658031"><inline class="underline">LEGISLATIVE HISTORY</inline>—<ref href="/us/bill/119/hr/5284">H.R. 5284</ref>:</heading>
+<note>
+<headingText style="-uslm-lc:I658032">HOUSE REPORTS:</headingText> ┐No. <ref href="/us/hrpt/119/330">119–330</ref> (<committee>Comm. on Ways and Means</committee>).
+</note>
+<note>
+<heading class="block" style="-uslm-lc:I658032">CONGRESSIONAL RECORD:</heading>
+<subheading style="-uslm-lc:I658033">Vol. 171 (2025):</subheading>
+<p class="indentUp2 firstIndent-1" id="x1cda9ba2-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658034">Dec. 1, considered and passed House.</p><subheading style="-uslm-lc:I658033">Vol. 172 (2026):</subheading>
+<p class="indentUp2 firstIndent-1" id="x1cda9ba3-edb8-11f1-a115-8dfc04d24904" style="-uslm-lc:I658034">Sept. 29, considered and passed Senate.</p></note>
+</legislativeHistory>
+<endMarker>○</endMarker>
+</pLaw>
