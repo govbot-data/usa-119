@@ -1259,6 +1259,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Don Bacon",
       "classification": "primary",
       "entity_type": "person",
@@ -1460,7 +1468,8 @@
       "M001196",
       "D000623",
       "T000460",
-      "V000130"
+      "V000130",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "B001298"

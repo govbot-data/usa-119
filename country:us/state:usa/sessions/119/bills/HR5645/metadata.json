@@ -20,10 +20,6 @@
   ],
   "abstracts": [
     {
-      "note": "Introduced in House",
-      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/H5645_SUS_xml%5b1%5d.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Pray Safe Act of 2025</strong></p><p>This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters,&nbsp;terrorist attacks, and other threats or incidents. DHS&nbsp;must annually update the clearinghouse and periodically report these updates to Congress.</p><p>Additionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.</p><p>The bill's requirements sunset four years after the bill's enactment.</p>"
-    },
-    {
       "note": "Passed House",
       "abstract": "<p><em></em><strong>Pray Safe Act of 2025</strong></p><p>This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters,&nbsp;terrorist attacks, and other threats or incidents. DHS&nbsp;must annually update the clearinghouse and periodically report these updates to Congress.</p><p>Additionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.</p><p>The bill's requirements sunset four years after the bill's enactment.</p>"
     }
@@ -783,7 +779,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-905",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt905/CRPT-119hrpt905.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -864,7 +872,7 @@
     "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-31T14:31:21.162696Z",
     "text_extraction_from_logs_update": "2026-12-29T14:43:06Z",
-    "content_latest_update": "2026-12-31T13:58:14Z",
+    "content_latest_update": "2027-01-01T14:19:23Z",
     "text_extraction_from_content_update": "2026-12-31T13:58:14Z"
   }
 }

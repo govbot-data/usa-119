@@ -12,10 +12,6 @@
   ],
   "abstracts": [
     {
-      "note": "Introduced in House",
-      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/H7882_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p>This bill&nbsp;authorizes the Bureau of Land Management (BLM) to lease deposits of minerals located on federal land within the city of Carlsbad, New&nbsp;Mexico, if the city provides written consent. When issuing a lease, the BLM must include a no&nbsp;surface occupancy stipulation in it. A lessee or operator of such lease must provide certain financial assurances before commencing operations under the lease.&nbsp;</p>"
-    },
-    {
       "note": "Passed House",
       "abstract": "<p><em></em>This bill&nbsp;authorizes the Bureau of Land Management (BLM) to lease deposits of minerals located on federal land within the city of Carlsbad, New&nbsp;Mexico, if the city provides written consent. When issuing a lease, the BLM must include a no&nbsp;surface occupancy stipulation in it. A lessee or operator of such lease must provide certain financial assurances before commencing operations under the lease.&nbsp;</p>"
     }
@@ -281,6 +277,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "H. Rept. 119-916",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt916/CRPT-119hrpt916.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -314,7 +321,7 @@
     "logs_latest_update": "2026-12-11T22:40:07Z",
     "text_extraction_latest_update": "2026-12-31T14:18:52.968391Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:07Z",
-    "content_latest_update": "2026-12-31T13:57:46Z",
+    "content_latest_update": "2027-01-01T14:19:08Z",
     "text_extraction_from_content_update": "2026-12-31T13:57:46Z"
   }
 }

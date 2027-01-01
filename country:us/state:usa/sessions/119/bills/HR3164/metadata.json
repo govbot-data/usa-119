@@ -73,6 +73,16 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I.",
+      "date": "2026-12-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1453,7 +1463,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:16Z",
+    "logs_latest_update": "2027-01-01T14:19:14Z",
     "text_extraction_latest_update": "2026-12-31T14:02:45.500100Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
     "content_latest_update": "2026-12-31T13:57:58Z",

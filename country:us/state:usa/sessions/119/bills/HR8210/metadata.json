@@ -98,6 +98,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:16Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-985, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:17Z"
+      }
+    },
+    {
+      "description": "Committee on Ways and Means discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:17Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 858.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:17Z"
+      }
     }
   ],
   "sponsorships": [
@@ -200,7 +230,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:16Z",
+    "logs_latest_update": "2027-01-01T14:19:17Z",
     "text_extraction_latest_update": "2026-12-31T14:04:10.086826Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:16Z",
     "content_latest_update": "2026-12-31T13:58:10Z",

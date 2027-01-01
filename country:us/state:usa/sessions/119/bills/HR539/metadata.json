@@ -1452,6 +1452,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "W. Gregory Steube",
       "classification": "primary",
       "entity_type": "person",
@@ -1671,7 +1679,8 @@
       "C001133",
       "M001232",
       "G000606",
-      "H001066"
+      "H001066",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "S001214"

@@ -977,6 +977,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gerald E. Connolly",
       "classification": "primary",
       "entity_type": "person",
@@ -1130,7 +1138,8 @@
       "M001246",
       "A000380",
       "D000624",
-      "F000462"
+      "F000462",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "C001078"

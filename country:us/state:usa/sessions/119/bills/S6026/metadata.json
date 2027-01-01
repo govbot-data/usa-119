@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6026",
-  "title": "A bill to amend the Housing and Community Development Act of 1980 to strengthen verification of eligibility for certain housing assistance, and for other purposes.",
+  "title": "Housing Assistance Eligibility Verification Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Housing and Community Development Act of 1980 to strengthen verification of eligibility for certain housing assistance, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6026"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6026is/xml/BILLS-119s6026is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6026is/pdf/BILLS-119s6026is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +98,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:23Z",
     "text_extraction_latest_update": "2026-12-22T13:21:04.842585Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:23Z",
+    "content_latest_update": "2027-01-01T14:19:15Z"
   }
 }

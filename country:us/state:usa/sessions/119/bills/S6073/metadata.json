@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6073",
-  "title": "A bill to award career pathways innovation grants to local educational agencies and consortia of local educational agencies, to provide technical assistance within the Office of Career, Technical, and Adult Education to administer the grants and support the local educational agencies with the preparation of grant applications and management of grant funds, to amend the Higher Education Act of 1965 to support community college and industry partnerships, and for other purposes.",
+  "title": "21st Century Workforce Partnerships Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to award career pathways innovation grants to local educational agencies and consortia of local educational agencies, to provide technical assistance within the Office of Career, Technical, and Adult Education to administer the grants and support the local educational agencies with the preparation of grant applications and management of grant funds, to amend the Higher Education Act of 1965 to support community college and industry partnerships, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6073"
@@ -49,7 +54,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6073is/xml/BILLS-119s6073is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6073is/pdf/BILLS-119s6073is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +98,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:34Z",
     "text_extraction_latest_update": "2026-12-22T13:19:32.860122Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:34Z",
+    "content_latest_update": "2027-01-01T14:19:14Z"
   }
 }

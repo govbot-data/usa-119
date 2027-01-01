@@ -127,6 +127,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher R. Deluzio",
       "classification": "primary",
       "entity_type": "person",
@@ -182,7 +190,8 @@
       "H001094",
       "P000607",
       "C001080",
-      "G000606"
+      "G000606",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "D000530"

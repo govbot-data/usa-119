@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11614",
-  "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
+  "title": "National Public Health Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11614"
@@ -51,7 +56,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11614ih/xml/BILLS-119hr11614ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11614ih/pdf/BILLS-119hr11614ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -79,6 +100,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-27T13:06:16Z",
     "text_extraction_latest_update": "2026-12-27T13:07:58.468098Z",
-    "text_extraction_from_logs_update": "2026-12-27T13:06:16Z"
+    "text_extraction_from_logs_update": "2026-12-27T13:06:16Z",
+    "content_latest_update": "2027-01-01T14:19:22Z"
   }
 }

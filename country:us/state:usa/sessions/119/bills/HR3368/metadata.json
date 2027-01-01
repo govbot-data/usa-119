@@ -1167,6 +1167,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -1352,7 +1360,8 @@
       "D000629",
       "M001245",
       "F000454",
-      "L000560"
+      "L000560",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "R000617"

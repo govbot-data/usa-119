@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6047",
-  "title": "A bill to increase and ensure the adequacy of the human blood and blood component supply of the United States.",
+  "title": "ABCD Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Teresa A. Burroughs Advancing Blood Collection and Donation Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to increase and ensure the adequacy of the human blood and blood component supply of the United States."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6047"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6047is/xml/BILLS-119s6047is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6047is/pdf/BILLS-119s6047is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +102,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:26Z",
     "text_extraction_latest_update": "2026-12-22T13:21:58.693270Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:26Z",
+    "content_latest_update": "2027-01-01T14:19:15Z"
   }
 }

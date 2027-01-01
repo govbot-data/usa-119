@@ -77,6 +77,36 @@
       "_processing": {
         "log_file_created": "2026-09-18T13:28:44Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-997, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
+    },
+    {
+      "description": "Committee on Energy and Commerce discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 870.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
     }
   ],
   "sponsorships": [
@@ -233,7 +263,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T13:28:44Z",
+    "logs_latest_update": "2027-01-01T14:19:16Z",
     "text_extraction_latest_update": "2026-12-31T14:37:55.307365Z",
     "text_extraction_from_logs_update": "2026-09-18T13:28:44Z",
     "content_latest_update": "2026-12-31T13:57:45Z",

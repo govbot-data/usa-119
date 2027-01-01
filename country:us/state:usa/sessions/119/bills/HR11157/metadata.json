@@ -63,6 +63,14 @@
       "organization_id": null
     },
     {
+      "name": "George Whitesides",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"George Whitesides\"}",
+      "organization_id": null
+    },
+    {
       "name": "Josh Gottheimer",
       "classification": "primary",
       "entity_type": "person",
@@ -104,7 +112,8 @@
   "extras": {
     "cosponsor_bioguides": [
       "M001224",
-      "F000466"
+      "F000466",
+      "W000830"
     ],
     "sponsor_bioguides": [
       "G000583"

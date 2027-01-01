@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6059",
-  "title": "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 and an Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (Public Law 119-21) to provide certain benefits to noncitizens, and for other purposes.",
+  "title": "LIFT the BAR Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Lifting Immigrant Families Through Benefits Access Restoration Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 and an Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (Public Law 119-21) to provide certain benefits to noncitizens, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6059"
@@ -105,7 +114,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6059is/xml/BILLS-119s6059is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6059is/pdf/BILLS-119s6059is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -141,6 +166,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:28Z",
     "text_extraction_latest_update": "2026-12-22T13:21:27.256719Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:28Z",
+    "content_latest_update": "2027-01-01T14:19:16Z"
   }
 }

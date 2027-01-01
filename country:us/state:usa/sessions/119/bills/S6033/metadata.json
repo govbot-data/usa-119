@@ -1,14 +1,27 @@
 {
   "legislative_session": "119",
   "identifier": "S 6033",
-  "title": "A bill to require elementary schools, secondary schools, and institutions of higher education receiving Federal funds to disclose partnerships and agreements with covered foreign entities, and for other purposes.",
+  "title": "SAFE Education Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Safeguarding American Education from Foreign Exploitation Act"
+    },
+    {
+      "note": "",
+      "title": "Educational Partnership Review Board Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to require elementary schools, secondary schools, and institutions of higher education receiving Federal funds to disclose partnerships and agreements with covered foreign entities, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6033"
@@ -49,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6033is/xml/BILLS-119s6033is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6033is/pdf/BILLS-119s6033is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:32Z",
     "text_extraction_latest_update": "2026-12-22T13:22:51.039021Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:32Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:32Z",
+    "content_latest_update": "2027-01-01T14:19:13Z"
   }
 }

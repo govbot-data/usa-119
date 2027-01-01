@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6011",
-  "title": "A bill to reform the Payment Integrity Information Act of 2019 to ensure executive agencies focus on fraud prevention, and for other purposes.",
+  "title": "ZOMBIE Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to reform the Payment Integrity Information Act of 2019 to ensure executive agencies focus on fraud prevention, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Zeroing Out Monetary Benefits Improperly Expended Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6011"
@@ -49,7 +58,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6011is/xml/BILLS-119s6011is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6011is/pdf/BILLS-119s6011is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -77,6 +102,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:53Z",
     "text_extraction_latest_update": "2026-12-18T11:57:34.125291Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:53Z",
+    "content_latest_update": "2027-01-01T14:19:14Z"
   }
 }

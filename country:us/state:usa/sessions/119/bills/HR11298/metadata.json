@@ -71,6 +71,14 @@
       "organization_id": null
     },
     {
+      "name": "Ro Khanna",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ro Khanna\"}",
+      "organization_id": null
+    },
+    {
       "name": "Troy A. Carter",
       "classification": "primary",
       "entity_type": "person",
@@ -113,7 +121,8 @@
     "cosponsor_bioguides": [
       "T000193",
       "C000537",
-      "M001225"
+      "M001225",
+      "K000389"
     ],
     "sponsor_bioguides": [
       "C001125"

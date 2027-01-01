@@ -479,7 +479,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-904",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt904/CRPT-119hrpt904.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -526,7 +538,7 @@
     "logs_latest_update": "2026-12-25T12:51:16Z",
     "text_extraction_latest_update": "2026-12-31T14:33:41.126746Z",
     "text_extraction_from_logs_update": "2026-12-25T12:51:16Z",
-    "content_latest_update": "2026-12-31T13:57:47Z",
+    "content_latest_update": "2027-01-01T14:19:15Z",
     "text_extraction_from_content_update": "2026-12-31T13:57:47Z"
   }
 }

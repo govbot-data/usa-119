@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6065",
-  "title": "A bill to require the Secretary of Health and Human Services, acting through the Assistant Secretary for Strategic Preparedness and Response, to use advance market commitments and offtake agreements to support biotechnology, and for other purposes.",
+  "title": "BioPACT Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Biotechnology Purchasing through Advance Commitment and Transactions Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to require the Secretary of Health and Human Services, acting through the Assistant Secretary for Strategic Preparedness and Response, to use advance market commitments and offtake agreements to support biotechnology, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6065"
@@ -57,7 +66,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6065is/xml/BILLS-119s6065is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6065is/pdf/BILLS-119s6065is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:39Z",
     "text_extraction_latest_update": "2026-12-22T13:20:46.865058Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:39Z",
+    "content_latest_update": "2027-01-01T14:19:16Z"
   }
 }

@@ -948,6 +948,14 @@
       "organization_id": null
     },
     {
+      "name": "Chris Pappas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Pappas\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nathaniel Moran",
       "classification": "primary",
       "entity_type": "person",
@@ -1105,7 +1113,8 @@
       "T000487",
       "L000593",
       "M001225",
-      "D000623"
+      "D000623",
+      "P000614"
     ],
     "sponsor_bioguides": [
       "M001224"

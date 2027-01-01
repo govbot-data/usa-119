@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6069",
-  "title": "A bill to ban stock trading for certain senior Government officials, and for other purposes.",
+  "title": "STOP Stock Trading Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Stopping Top Officials from Profiting through Stock Trading Act"
+    },
+    {
+      "note": "",
+      "title": "A bill to ban stock trading for certain senior Government officials, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6069"
@@ -57,7 +66,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6069is/xml/BILLS-119s6069is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6069is/pdf/BILLS-119s6069is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +112,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:05Z",
     "text_extraction_latest_update": "2026-12-29T14:45:37.438123Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:05Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:05Z",
+    "content_latest_update": "2027-01-01T14:19:14Z"
   }
 }

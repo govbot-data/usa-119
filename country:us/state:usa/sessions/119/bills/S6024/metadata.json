@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6024",
-  "title": "A bill to amend chapter 131 of title 5, United States Code, to require certain restrictions on stocks for Members of Congress, the President, the Vice President, the Chief Justice of the United States, Associate Justices of the Supreme Court of the United States, and their spouses and dependents, and for other purposes.",
+  "title": "Stopping Insider Trading Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend chapter 131 of title 5, United States Code, to require certain restrictions on stocks for Members of Congress, the President, the Vice President, the Chief Justice of the United States, Associate Justices of the Supreme Court of the United States, and their spouses and dependents, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6024"
@@ -97,7 +102,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6024is/xml/BILLS-119s6024is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6024is/pdf/BILLS-119s6024is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -132,6 +153,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:54Z",
     "text_extraction_latest_update": "2026-12-18T11:59:34.865649Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:54Z",
+    "content_latest_update": "2027-01-01T14:19:15Z"
   }
 }

@@ -106,6 +106,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:17Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-998, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:23Z"
+      }
+    },
+    {
+      "description": "Committee on Science, Space, and Technology discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:23Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 871.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -193,7 +223,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:17Z",
+    "logs_latest_update": "2027-01-01T14:19:23Z",
     "text_extraction_latest_update": "2026-12-31T14:28:14.103521Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:17Z",
     "content_latest_update": "2026-12-31T13:58:08Z",

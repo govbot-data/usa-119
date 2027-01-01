@@ -112,6 +112,46 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:03Z"
       }
+    },
+    {
+      "description": "Reported by the Committee on Natural Resources. H. Rept. 119-1003, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Committee on Transportation discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Committee on Ways and Means discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 876.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -403,7 +443,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:03Z",
+    "logs_latest_update": "2027-01-01T14:19:11Z",
     "text_extraction_latest_update": "2026-12-31T14:02:46.526889Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:03Z",
     "content_latest_update": "2026-12-31T13:57:52Z",

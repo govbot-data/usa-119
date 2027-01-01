@@ -1460,6 +1460,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brendan F. Boyle",
       "classification": "primary",
       "entity_type": "person",
@@ -1686,7 +1694,8 @@
       "G000606",
       "F000477",
       "C001072",
-      "E000299"
+      "E000299",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "B001296"

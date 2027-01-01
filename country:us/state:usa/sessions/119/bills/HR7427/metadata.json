@@ -104,6 +104,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-994, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:18Z"
+      }
+    },
+    {
+      "description": "Committee on the Judiciary discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:18Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 867.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:18Z"
+      }
     }
   ],
   "sponsorships": [
@@ -200,7 +230,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:00Z",
+    "logs_latest_update": "2027-01-01T14:19:18Z",
     "text_extraction_latest_update": "2026-12-31T14:24:57.397945Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
     "content_latest_update": "2026-12-31T13:57:52Z",

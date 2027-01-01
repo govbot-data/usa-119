@@ -368,6 +368,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "LaMonica McIver",
       "classification": "primary",
       "entity_type": "person",
@@ -444,7 +452,8 @@
       "E000297",
       "B001300",
       "R000621",
-      "G000606"
+      "G000606",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "M001229"

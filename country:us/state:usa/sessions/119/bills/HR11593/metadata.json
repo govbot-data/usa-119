@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11593",
-  "title": "To amend the Child Nutrition Act of 1966 to increase the age of eligibility for children to receive benefits under the special supplemental nutrition program for women, infants, and children, and for other purposes.",
+  "title": "WIC Act of 2026",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the Child Nutrition Act of 1966 to increase the age of eligibility for children to receive benefits under the special supplemental nutrition program for women, infants, and children, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Wise Investment in Children Act of 2026"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11593"
@@ -107,7 +116,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11593ih/xml/BILLS-119hr11593ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11593ih/pdf/BILLS-119hr11593ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -143,6 +168,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:10Z",
     "text_extraction_latest_update": "2026-12-24T13:10:44.458762Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:10Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:10Z",
+    "content_latest_update": "2027-01-01T14:19:17Z"
   }
 }

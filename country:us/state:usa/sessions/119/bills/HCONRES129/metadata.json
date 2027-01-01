@@ -120,6 +120,14 @@
       "organization_id": null
     },
     {
+      "name": "Dina Titus",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dina Titus\"}",
+      "organization_id": null
+    },
+    {
       "name": "Marcy Kaptur",
       "classification": "primary",
       "entity_type": "person",
@@ -169,7 +177,8 @@
       "L000273",
       "R000600",
       "C001051",
-      "V000130"
+      "V000130",
+      "T000468"
     ],
     "sponsor_bioguides": [
       "K000009"

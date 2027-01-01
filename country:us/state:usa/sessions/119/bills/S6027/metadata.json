@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6027",
-  "title": "A bill to amend the Federal Election Campaign Act of 1971 to reduce the number of members of the Federal Election Commission from 6 to 5, to revise the method of selection and terms of service of members of the Commission, to distribute the powers of the Commission between the Chair and the remaining members, and for other purposes.",
+  "title": "Restoring Integrity to America\u2019s Elections Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend the Federal Election Campaign Act of 1971 to reduce the number of members of the Federal Election Commission from 6 to 5, to revise the method of selection and terms of service of members of the Commission, to distribute the powers of the Commission between the Chair and the remaining members, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6027"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6027is/xml/BILLS-119s6027is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6027is/pdf/BILLS-119s6027is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:33Z",
     "text_extraction_latest_update": "2026-12-22T13:19:33.552441Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
+    "content_latest_update": "2027-01-01T14:19:22Z"
   }
 }

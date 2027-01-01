@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "S 6001",
-  "title": "A bill to establish a green transportation infrastructure grant program, and for other purposes.",
+  "title": "BUILD GREEN Infrastructure and Jobs Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to establish a green transportation infrastructure grant program, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation\u2019s Infrastructure and Jobs Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6001"
@@ -97,7 +106,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6001is/xml/BILLS-119s6001is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6001is/pdf/BILLS-119s6001is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-16",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -132,6 +157,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T11:55:52Z",
     "text_extraction_latest_update": "2026-12-18T11:59:08.306707Z",
-    "text_extraction_from_logs_update": "2026-12-18T11:55:52Z"
+    "text_extraction_from_logs_update": "2026-12-18T11:55:52Z",
+    "content_latest_update": "2027-01-01T14:19:15Z"
   }
 }

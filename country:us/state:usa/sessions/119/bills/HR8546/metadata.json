@@ -14,10 +14,6 @@
   ],
   "abstracts": [
     {
-      "note": "Introduced in House",
-      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h8546_rh_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Pechanga Band of Indians Water Rights Settlement Technical Amendments Act</strong></p><p>This bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luise\u00f1o Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.</p><p>The Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's&nbsp;claims to water rights in the Santa Margarita River Watershed in Riverside County, California. The settlement agreement became enforceable on October 1, 2020.</p><p>First, the bill revises the definition of&nbsp;<em>reservation</em> under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date.</p><p>Second, the bill expands the allowable uses of the Pechanga Water Quality Account to include activities to address water quality issues within the Wolf Valley Basin. Currently, these funds must be used only for&nbsp;groundwater desalination activities within the basin.</p>"
-    },
-    {
       "note": "Passed House",
       "abstract": "<p><em></em><strong>Pechanga Band of Indians Water Rights Settlement Technical Amendments Act</strong></p><p>This bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luise\u00f1o Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.</p><p>The Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's&nbsp;claims to water rights in the Santa Margarita River Watershed in Riverside County, California. The settlement agreement became enforceable on October 1, 2020.</p><p>First, the bill revises the definition of&nbsp;<em>reservation</em> under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date.</p><p>Second, the bill expands the allowable uses of the Pechanga Water Quality Account to include activities to address water quality issues within the Wolf Valley Basin. Currently, these funds must be used only for&nbsp;groundwater desalination activities within the basin.</p>"
     }
@@ -290,7 +286,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-918",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt918/CRPT-119hrpt918.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -321,7 +329,7 @@
     "logs_latest_update": "2026-12-11T22:40:03Z",
     "text_extraction_latest_update": "2026-12-31T14:39:26.156529Z",
     "text_extraction_from_logs_update": "2026-12-11T22:40:03Z",
-    "content_latest_update": "2026-12-31T13:57:58Z",
+    "content_latest_update": "2027-01-01T14:19:08Z",
     "text_extraction_from_content_update": "2026-12-31T13:57:58Z"
   }
 }

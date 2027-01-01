@@ -351,6 +351,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Delia C. Ramirez",
       "classification": "primary",
       "entity_type": "person",
@@ -434,7 +442,8 @@
       "J000305",
       "B001328",
       "D000635",
-      "N000191"
+      "N000191",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "R000617"

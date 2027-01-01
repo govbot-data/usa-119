@@ -112,6 +112,36 @@
       "_processing": {
         "log_file_created": "2026-09-17T13:14:46Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1007, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:08Z"
+      }
+    },
+    {
+      "description": "Committee on Agriculture discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:08Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 880.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -179,7 +209,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-17T13:14:46Z",
+    "logs_latest_update": "2027-01-01T14:19:08Z",
     "text_extraction_latest_update": "2026-12-31T14:07:20.532281Z",
     "text_extraction_from_logs_update": "2026-09-17T13:14:46Z",
     "content_latest_update": "2026-12-31T13:58:04Z",

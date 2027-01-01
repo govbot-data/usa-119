@@ -23,11 +23,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "To amend title XVIII of the Social Security Act with respect to payment for remote patient monitoring under the Medicare program."
+      "title": "Rural Patient Monitoring Access Act"
     },
     {
       "note": "",
-      "title": "Rural Patient Monitoring Access Act"
+      "title": "To amend title XVIII of the Social Security Act with respect to payment for remote patient monitoring under the Medicare program."
     }
   ],
   "other_identifiers": [
@@ -78,6 +78,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1013, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:18Z"
       }
     }
   ],
@@ -235,7 +245,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:34:53Z",
+    "logs_latest_update": "2027-01-01T14:19:18Z",
     "text_extraction_latest_update": "2026-12-31T14:02:51.464596Z",
     "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
     "content_latest_update": "2026-12-31T13:57:54Z",

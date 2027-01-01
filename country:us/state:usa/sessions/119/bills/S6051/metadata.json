@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6051",
-  "title": "A bill to amend title 38, United States Code, to provide presumptive benefits to nuclear weapons technicians who served in the Armed Forces during the Cold War period, and for other purposes.",
+  "title": "Cold War Nuclear Weapons Technician Veteran Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend title 38, United States Code, to provide presumptive benefits to nuclear weapons technicians who served in the Armed Forces during the Cold War period, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6051"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6051is/xml/BILLS-119s6051is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6051is/pdf/BILLS-119s6051is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:33Z",
     "text_extraction_latest_update": "2026-12-22T13:20:26.191406Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
+    "content_latest_update": "2027-01-01T14:19:17Z"
   }
 }

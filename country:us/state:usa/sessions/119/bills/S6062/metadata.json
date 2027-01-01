@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6062",
-  "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+  "title": "Doctors Not AI Act",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6062"
@@ -57,7 +62,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6062is/xml/BILLS-119s6062is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6062is/pdf/BILLS-119s6062is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +108,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:41Z",
     "text_extraction_latest_update": "2026-12-22T13:21:02.504200Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:41Z",
+    "content_latest_update": "2027-01-01T14:19:08Z"
   }
 }

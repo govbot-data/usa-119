@@ -267,6 +267,48 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:17:33Z"
       }
+    },
+    {
+      "description": "Vetoed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
+    },
+    {
+      "description": "The Chair laid before the House the veto message from the President.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
+    },
+    {
+      "description": "The Chair announced that the objections of the President to H.R. 5682 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-218).",
+      "date": "2026-12-31T20:04:28+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
+    },
+    {
+      "description": "Without objection, the veto message of the President on the bill, H.R. 5682, together with the accompanying bill, is referred to the Committee on Natural Resources.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:16Z"
+      }
     }
   ],
   "sponsorships": [
@@ -435,7 +477,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:17:33Z",
+    "logs_latest_update": "2027-01-01T14:19:16Z",
     "text_extraction_latest_update": "2026-12-31T14:29:35.316003Z",
     "text_extraction_from_logs_update": "2026-12-22T13:17:33Z",
     "content_latest_update": "2026-12-31T13:57:46Z",

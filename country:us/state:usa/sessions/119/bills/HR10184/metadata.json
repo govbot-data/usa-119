@@ -89,6 +89,56 @@
       "_processing": {
         "log_file_created": "2026-09-18T13:28:29Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-993, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Committee on the Judiciary discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Committee on Small Business discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Committee on Oversight and Gov Reform discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 866.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -437,7 +487,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-18T13:28:29Z",
+    "logs_latest_update": "2027-01-01T14:19:14Z",
     "text_extraction_latest_update": "2026-12-31T14:38:38.619796Z",
     "text_extraction_from_logs_update": "2026-09-18T13:28:29Z",
     "content_latest_update": "2026-12-31T13:57:45Z",

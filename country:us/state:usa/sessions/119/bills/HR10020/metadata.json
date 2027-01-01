@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Nanette Diaz Barrag\u00e1n",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nanette Diaz Barrag\\u00e1n\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -155,7 +163,8 @@
       "L000397",
       "E000299",
       "G000606",
-      "F000476"
+      "F000476",
+      "B001300"
     ],
     "sponsor_bioguides": [
       "D000624"

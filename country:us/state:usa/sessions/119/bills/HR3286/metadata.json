@@ -14,10 +14,6 @@
   ],
   "abstracts": [
     {
-      "note": "Introduced in House",
-      "abstract": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h3286_rh_xml.pdf\">draft bill&nbsp;text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Mammoth Cave National Park Boundary Adjustment Act of 2026</strong></p><p>This bill authorizes the National Park Service (NPS) to expand the&nbsp;boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for&nbsp;the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.</p>"
-    },
-    {
       "note": "Passed House",
       "abstract": "<p><em></em><strong>Mammoth Cave National Park Boundary Adjustment Act of 2026</strong></p><p>This bill authorizes the National Park Service (NPS) to expand the&nbsp;boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for&nbsp;the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.</p>"
     }
@@ -25,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025"
+      "title": "To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes."
     },
     {
       "note": "",
-      "title": "To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes."
+      "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025"
     }
   ],
   "other_identifiers": [
@@ -393,7 +389,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "H. Rept. 119-911",
+      "links": [
+        {
+          "url": "https://www.congress.gov/119/crpt/hrpt911/CRPT-119hrpt911.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -428,7 +436,7 @@
     "logs_latest_update": "2026-12-25T12:51:10Z",
     "text_extraction_latest_update": "2026-12-31T14:15:03.333611Z",
     "text_extraction_from_logs_update": "2026-12-25T12:51:10Z",
-    "content_latest_update": "2026-12-31T13:57:51Z",
+    "content_latest_update": "2027-01-01T14:19:16Z",
     "text_extraction_from_content_update": "2026-12-31T13:57:51Z"
   }
 }

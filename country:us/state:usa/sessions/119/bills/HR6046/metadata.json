@@ -16,7 +16,12 @@
     "Telephone and wireless communication",
     "User charges and fees"
   ],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "Introduced in House",
+      "abstract": "<p><strong>Broadband and Telecommunications RAIL Act</strong></p><p>This bill establishes a framework for the placement or modification of broadband or telecommunications equipment in a railroad corridor.</p><p>Specifically, if a broadband or telecommunications provider is seeking to place or modify equipment within a railroad carrier\u2019s right-of-way, the provider must submit an application to the carrier. A carrier must approve or deny an application within 60 days of receipt, and may only deny an application for safety reasons or if the placement or modification would substantially interfere with or damage railroad infrastructure. Once an application is approved, work must be scheduled in coordination with the carrier and generally must begin within 30 days. A provider must pay the railroad carrier for actual costs incurred with respect to the application.</p><p>However, if a provider has been authorized by a state or local government to place or modify equipment in a public right-of-way in an area that intersects with a railroad corridor, the provider need only notify the relevant railroad carrier and schedule the work in coordination with the carrier. Work must generally begin between 15 and 30 days after the notification is submitted. No fee is required.</p><p>A provider or carrier may petition the Federal Communications Commission (FCC) for relief if the other has failed to comply with these provisions.</p><p>The FCC must promulgate regulations to implement these provisions in a manner that ensures railroad safety, provides a timelier process for emergency situations, and prevents substantial interference with railroad infrastructure or operations, among other requirements.</p>"
+    }
+  ],
   "other_titles": [
     {
       "note": "",
@@ -101,6 +106,26 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-22T08:35:15Z"
+      }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Energy and Commerce. H. Rept. 119-978.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 851.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
       }
     }
   ],
@@ -201,10 +226,10 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:15Z",
+    "logs_latest_update": "2027-01-01T14:19:11Z",
     "text_extraction_latest_update": "2026-12-31T14:28:31.071832Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:15Z",
-    "content_latest_update": "2026-12-31T13:58:00Z",
+    "content_latest_update": "2027-01-01T14:19:11Z",
     "text_extraction_from_content_update": "2026-12-31T13:58:00Z"
   }
 }

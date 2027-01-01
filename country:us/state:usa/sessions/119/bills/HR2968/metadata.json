@@ -68,6 +68,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:08Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Small Business. H. Rept. 119-975, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:22Z"
+      }
+    },
+    {
+      "description": "Committee on House Administration discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:22Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 848.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:22Z"
+      }
     }
   ],
   "sponsorships": [
@@ -272,7 +302,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:08Z",
+    "logs_latest_update": "2027-01-01T14:19:22Z",
     "text_extraction_latest_update": "2026-12-31T14:31:37.297468Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:08Z",
     "content_latest_update": "2026-12-31T13:57:44Z",

@@ -121,6 +121,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:00Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-990, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:21Z"
+      }
+    },
+    {
+      "description": "Committee on Homeland Security discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:21Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 863.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:21Z"
+      }
     }
   ],
   "sponsorships": [
@@ -733,14 +763,6 @@
       "organization_id": null
     },
     {
-      "name": "Julie Fedorchak",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Julie Fedorchak\"}",
-      "organization_id": null
-    },
-    {
       "name": "Randy Feenstra",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -754,6 +776,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Mark DeSaulnier\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Julie Fedorchak",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julie Fedorchak\"}",
       "organization_id": null
     },
     {
@@ -1112,9 +1142,9 @@
       "F000470",
       "F000468",
       "P000613",
-      "F000482",
       "F000446",
       "D000623",
+      "F000482",
       "H001091",
       "M001215",
       "F000462",
@@ -1149,7 +1179,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:00Z",
+    "logs_latest_update": "2027-01-01T14:19:21Z",
     "text_extraction_latest_update": "2026-12-31T14:48:11.858326Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:00Z",
     "content_latest_update": "2026-12-31T13:58:04Z",

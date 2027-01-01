@@ -199,6 +199,14 @@
       "organization_id": null
     },
     {
+      "name": "Josh Gottheimer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Gottheimer\"}",
+      "organization_id": null
+    },
+    {
       "name": "James A. Himes",
       "classification": "primary",
       "entity_type": "person",
@@ -263,7 +271,8 @@
       "D000623",
       "F000476",
       "J000298",
-      "P000620"
+      "P000620",
+      "G000583"
     ],
     "sponsor_bioguides": [
       "H001047"

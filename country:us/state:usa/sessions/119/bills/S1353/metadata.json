@@ -326,6 +326,18 @@
       "_processing": {
         "log_file_created": "2026-12-24T13:07:22Z"
       }
+    },
+    {
+      "description": "Signed by President.",
+      "date": "2026-12-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -609,7 +621,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T13:07:22Z",
+    "logs_latest_update": "2027-01-01T14:19:15Z",
     "text_extraction_latest_update": "2026-12-31T14:13:09.345153Z",
     "text_extraction_from_logs_update": "2026-12-24T13:07:22Z",
     "content_latest_update": "2026-12-31T13:58:05Z",

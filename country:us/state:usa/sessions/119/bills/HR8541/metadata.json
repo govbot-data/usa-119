@@ -167,6 +167,14 @@
       "organization_id": null
     },
     {
+      "name": "Jared Huffman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jared Huffman\"}",
+      "organization_id": null
+    },
+    {
       "name": "Debbie Dingell",
       "classification": "primary",
       "entity_type": "person",
@@ -232,7 +240,8 @@
       "W000808",
       "C001080",
       "B001300",
-      "F000476"
+      "F000476",
+      "H001068"
     ],
     "sponsor_bioguides": [
       "D000624"

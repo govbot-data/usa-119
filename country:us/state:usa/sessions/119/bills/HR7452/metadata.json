@@ -79,6 +79,14 @@
       "organization_id": null
     },
     {
+      "name": "Ben Cline",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ben Cline\"}",
+      "organization_id": null
+    },
+    {
       "name": "W. Gregory Steube",
       "classification": "primary",
       "entity_type": "person",
@@ -128,7 +136,8 @@
       "R000609",
       "V000133",
       "B000825",
-      "B001309"
+      "B001309",
+      "C001118"
     ],
     "sponsor_bioguides": [
       "S001214"

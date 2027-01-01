@@ -71,6 +71,16 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:19Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1012, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:21Z"
+      }
     }
   ],
   "sponsorships": [
@@ -963,6 +973,14 @@
       "organization_id": null
     },
     {
+      "name": "Hillary J. Scholten",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hillary J. Scholten\"}",
+      "organization_id": null
+    },
+    {
       "name": "Claudia Tenney",
       "classification": "primary",
       "entity_type": "person",
@@ -1125,7 +1143,8 @@
       "B001295",
       "R000305",
       "D000628",
-      "I000058"
+      "I000058",
+      "S001221"
     ],
     "sponsor_bioguides": [
       "T000478"
@@ -1139,7 +1158,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:19Z",
+    "logs_latest_update": "2027-01-01T14:19:21Z",
     "text_extraction_latest_update": "2026-12-31T14:22:26.889907Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:19Z",
     "content_latest_update": "2026-12-31T13:57:57Z",

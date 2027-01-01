@@ -97,6 +97,36 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:35:01Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1000, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Committee on Armed Services discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 873.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -163,7 +193,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:35:01Z",
+    "logs_latest_update": "2027-01-01T14:19:14Z",
     "text_extraction_latest_update": "2026-12-31T14:07:37.474083Z",
     "text_extraction_from_logs_update": "2026-07-22T08:35:01Z",
     "content_latest_update": "2026-12-31T13:57:47Z",

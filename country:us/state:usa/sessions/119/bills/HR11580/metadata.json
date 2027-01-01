@@ -1,14 +1,23 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11580",
-  "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.",
+  "title": "BLADE Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes."
+    },
+    {
+      "note": "",
+      "title": "Blocking Large-Scale Adversarial Distillation Efforts Act"
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11580"
@@ -51,7 +60,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11580ih/xml/BILLS-119hr11580ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11580ih/pdf/BILLS-119hr11580ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -79,6 +104,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-24T13:07:24Z",
     "text_extraction_latest_update": "2026-12-24T13:10:41.801683Z",
-    "text_extraction_from_logs_update": "2026-12-24T13:07:24Z"
+    "text_extraction_from_logs_update": "2026-12-24T13:07:24Z",
+    "content_latest_update": "2027-01-01T14:19:12Z"
   }
 }

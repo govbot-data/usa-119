@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "S 6048",
-  "title": "A bill to amend chapter 44 of title 18, United States Code, to ensure that all firearms are traceable, and for other purposes.",
+  "title": "Ghost Guns and Untraceable Firearms Act of 2026",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "A bill to amend chapter 44 of title 18, United States Code, to ensure that all firearms are traceable, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-s6048"
@@ -201,7 +206,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6048is/xml/BILLS-119s6048is.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6048is/pdf/BILLS-119s6048is.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -249,6 +270,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T13:17:36Z",
     "text_extraction_latest_update": "2026-12-22T13:20:02.896000Z",
-    "text_extraction_from_logs_update": "2026-12-22T13:17:36Z"
+    "text_extraction_from_logs_update": "2026-12-22T13:17:36Z",
+    "content_latest_update": "2027-01-01T14:19:17Z"
   }
 }

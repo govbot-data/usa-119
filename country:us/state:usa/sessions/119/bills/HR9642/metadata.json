@@ -77,6 +77,26 @@
       "_processing": {
         "log_file_created": "2026-07-22T08:34:53Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1014.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:23Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 884.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -236,7 +256,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-22T08:34:53Z",
+    "logs_latest_update": "2027-01-01T14:19:23Z",
     "text_extraction_latest_update": "2026-12-31T14:04:26.366525Z",
     "text_extraction_from_logs_update": "2026-07-22T08:34:53Z",
     "content_latest_update": "2026-12-31T13:57:57Z",

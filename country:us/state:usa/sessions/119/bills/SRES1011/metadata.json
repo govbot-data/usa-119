@@ -57,7 +57,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Agreed to Senate",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres1011ats/xml/BILLS-119sres1011ats.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres1011ats/pdf/BILLS-119sres1011ats.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-20",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -87,6 +103,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-29T14:43:06Z",
     "text_extraction_latest_update": "2026-12-29T14:46:08.632027Z",
-    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z"
+    "text_extraction_from_logs_update": "2026-12-29T14:43:06Z",
+    "content_latest_update": "2027-01-01T14:19:16Z"
   }
 }

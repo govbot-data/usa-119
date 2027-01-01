@@ -1,14 +1,19 @@
 {
   "legislative_session": "119",
   "identifier": "HR 11621",
-  "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
+  "title": "No Shortcuts for ICE Act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
   ],
   "subject": [],
   "abstracts": [],
-  "other_titles": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes."
+    }
+  ],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-us-119-hr11621"
@@ -75,7 +80,23 @@
     }
   ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced in House",
+      "links": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11621ih/xml/BILLS-119hr11621ih.xml",
+          "media_type": "text/xml"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11621ih/pdf/BILLS-119hr11621ih.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-12-24",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -107,6 +128,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-27T13:06:22Z",
     "text_extraction_latest_update": "2026-12-27T13:07:51.345058Z",
-    "text_extraction_from_logs_update": "2026-12-27T13:06:22Z"
+    "text_extraction_from_logs_update": "2026-12-27T13:06:22Z",
+    "content_latest_update": "2027-01-01T14:19:19Z"
   }
 }

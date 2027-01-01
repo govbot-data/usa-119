@@ -69,6 +69,36 @@
       "_processing": {
         "log_file_created": "2026-08-09T06:21:06Z"
       }
+    },
+    {
+      "description": "Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-986, Part I.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Committee on Rules discharged.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
+    },
+    {
+      "description": "Placed on the Union Calendar, Calendar No. 859.",
+      "date": "2026-12-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:19:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -327,7 +357,7 @@
     "division_id": "ocd-division/country:us"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T06:21:06Z",
+    "logs_latest_update": "2027-01-01T14:19:11Z",
     "text_extraction_latest_update": "2026-12-31T14:03:05.755115Z",
     "text_extraction_from_logs_update": "2026-08-09T06:21:06Z",
     "content_latest_update": "2026-12-31T13:57:46Z",
