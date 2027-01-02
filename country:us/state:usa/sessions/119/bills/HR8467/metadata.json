@@ -21,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Zeroing Out Monetary Benefits Improperly Expended Act"
+      "title": "To reform the Payment Integrity Information Act of 2019 to ensure executive agencies focus on fraud prevention, and for other purposes."
     },
     {
       "note": "",
-      "title": "To reform the Payment Integrity Information Act of 2019 to ensure executive agencies focus on fraud prevention, and for other purposes."
+      "title": "Zeroing Out Monetary Benefits Improperly Expended Act"
     }
   ],
   "other_identifiers": [
@@ -183,7 +183,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 6011",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Engrossed in House",

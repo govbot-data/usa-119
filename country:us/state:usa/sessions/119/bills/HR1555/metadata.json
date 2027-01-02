@@ -161,6 +161,11 @@
   ],
   "related_bills": [
     {
+      "identifier": "HR 2347",
+      "legislative_session": "119",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "HR 1205",
       "legislative_session": "118",
       "relation_type": "companion"
